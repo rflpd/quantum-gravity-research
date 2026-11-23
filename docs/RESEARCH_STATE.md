@@ -1,5 +1,23 @@
 # Research State: Start Here
 
+## November23 quota STOP at10% — P20 batch interrupted
+
+Direct guard07:19:02UTC reports10% weekly remaining, decisionpause.
+Solver PID54236/session37220 interrupted with exit130; watcher
+PID54124/session28525 independently exited3 at07:19:21UTC on quota pause.
+Only essential continuation state saved; no new scientific checks permitted.
+Three completed chains saved as
+data/derived/modular-bootstrap/continuation-p20-partial-20261123.json:
+c=4 at60/100 digits (P20 gap1.00016147188579), c=12 at60 digits
+(P20 gap2.00872507744832). The c=12 second-precision chain was interrupted;
+c=64 chains were not completed. No final batch precision assertion or P20
+dual audit ran. Preserve this partial report; do not label it a completed
+replication or certified bound. Last full validated batch remains P12.
+Next permitted run: fresh quota check, reuse saved complete chains, finish
+the missing precision/c64 chains and run the extended dual audit. Avoid
+restarting completed calculations unnecessarily. All three goal milestones
+remain incomplete. Previous Jacobian turn and partial chains are progress.
+
 ## November23 analytic Jacobian validated
 
 Continuation now defaults to an analytic derivative recurrence and Jacobian;

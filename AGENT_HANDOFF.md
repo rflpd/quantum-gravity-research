@@ -1,5 +1,14 @@
 # Agent Handoff: JWST Cosmic Cycle Study
 
+## November23 STOP:10% weekly remaining, goal paused
+
+Guard07:19:02UTC reached the user's10% threshold. Solver54236 and
+watcher54124 stopped (solver exit130, watcher quota exit3); partial P20
+report preserved, see RESEARCH_STATE.
+Three chains completed, remaining checks unfinished; P12 remains the last
+complete batch. No new research until fresh quota permits or user explicitly
+changes threshold. Preserve full goal and resume missing work, not duplicates.
+
 ## November23 analytic Jacobian checkpoint
 
 Faster derivative implementation validated independently and against the

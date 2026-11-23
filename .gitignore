@@ -24,6 +24,7 @@
 !/data/derived/modular-bootstrap/continuation-p12.json
 !/data/derived/modular-bootstrap/dual-continuation-p12.json
 !/data/derived/modular-bootstrap/jacobian-check.json
+!/data/derived/modular-bootstrap/continuation-p20-partial-20261123.json
 !/data/derived/modular-bootstrap/continuation.json
 !/data/derived/modular-bootstrap/continuation-failed-zero-seed.json
 __pycache__/
