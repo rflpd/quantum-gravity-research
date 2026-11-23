@@ -5,6 +5,7 @@ root suffice for its positivity on the half-line. This checks the numerical
 polynomial, not rounding-error enclosures or an exact extremal functional.
 """
 import hashlib
+import argparse
 import json
 from pathlib import Path
 import mpmath as mp
@@ -40,16 +41,21 @@ def audit(c,dps,row):
 
 
 if __name__=='__main__':
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--max-order',type=int,default=8)
+    args=parser.parse_args()
+    if args.max_order<4 or args.max_order%2:parser.error('max-order must be even and at least4')
     root=Path(__file__).resolve().parents[1]/'data/derived/modular-bootstrap'
-    data=(root/'continuation.json').read_bytes();source=json.loads(data)
+    suffix='' if args.max_order==8 else f'-p{args.max_order}'
+    data=(root/f'continuation{suffix}.json').read_bytes();source=json.loads(data)
     rows=[audit(chain['c'],chain['dps'],row) for chain in source['results'] for row in chain['chain'] if 'gap' in row]
     assert all(r['positive_shifted_coefficients'] for r in rows), 'Sufficient positivity check failed; investigate, do not relax'
     for c in (4,12,64):
-        for P in (4,6,8):
+        for P in range(4,args.max_order+1,2):
             pair=[r for r in rows if r['c']==c and r['P']==P]
             assert len(pair)==2
             with mp.workdps(110):
                 assert max(abs(mp.mpf(x)/mp.mpf(y)-1) for x,y in zip(pair[0]['shifted_coefficients'],pair[1]['shifted_coefficients']))<mp.mpf('1e-25')
     report={'scope':'Numerical dual checks; exact sign with rounding residuals remains unproved','input_sha256':hashlib.sha256(data).hexdigest(),'results':rows}
-    (root/'dual-continuation.json').write_text(json.dumps(report,indent=2)+'\n')
+    (root/f'dual-continuation{suffix}.json').write_text(json.dumps(report,indent=2)+'\n')
     print(json.dumps({'cases_passed':len(rows),'orders':sorted(set(r['P'] for r in rows)),'scope':report['scope']}))

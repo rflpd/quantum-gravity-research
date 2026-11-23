@@ -1,5 +1,22 @@
 # Research State: Start Here
 
+## November23 P=12 continuation and numerical dual audit
+
+Both continuation and dual-audit scripts now accept --max-order12, writing
+separate reports to preserve earlier results. All chains atc=4,12,64
+reachP=12 at60/100 decimal digits and pass30 numerical dual checks.
+P=12 gap candidates:1.0016846077,2.0350381803,9.0491143610 respectively.
+They remain above exact anchors1,2 and target8.086588. No extrapolation
+or replication claim. Reports: continuation-p12.json and
+dual-continuation-p12.json under data/derived/modular-bootstrap/.
+Commands: python scripts/modular_bootstrap_continuation.py --max-order12
+and python scripts/modular_bootstrap_dual_audit.py --max-order12
+(Use a space between --max-order and12.)
+Next increase order and assess computational scaling; interval/strict
+positivity, full benchmark reproduction, proof audit and extension remain
+open. Previous audit turn was progress. Meter07:10:05UTC11%, stop10%.
+Solver completed; watcher50026 stopped at checkpoint; no agents running.
+
 ## November23 dual numerical checks extend through P=8
 
 scripts/modular_bootstrap_dual_audit.py passes18 cases (P=4,6,8;

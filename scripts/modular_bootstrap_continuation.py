@@ -1,5 +1,6 @@
 """Small-order primal continuation, not an optimality certificate."""
 import json
+import argparse
 from pathlib import Path
 import mpmath as mp
 from modular_bootstrap_primal_p4 import solve
@@ -46,11 +47,16 @@ def chain(c,dps,max_order=8):
 
 
 if __name__=='__main__':
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--max-order',type=int,default=8)
+    args=parser.parse_args()
+    if args.max_order<4 or args.max_order%2:parser.error('max-order must be even and at least4')
     rows=[]
-    path=Path(__file__).resolve().parents[1]/'data/derived/modular-bootstrap/continuation.json'
+    name='continuation.json' if args.max_order==8 else f'continuation-p{args.max_order}.json'
+    path=Path(__file__).resolve().parents[1]/'data/derived/modular-bootstrap'/name
     for c in (4,12,64):
         for dps in (60,100):
-            row=chain(c,dps);rows.append(row)
+            row=chain(c,dps,args.max_order);rows.append(row)
             path.write_text(json.dumps({'scope':'Primal candidates; dual checks beyond P4 pending','central_result_reproduced':False,'results':rows},indent=2)+'\n')
             print(json.dumps({'c':c,'dps':dps,'chain':[{'P':r['P'],'gap':r.get('gap'),'status':r.get('status','solved')} for r in row['chain']]}),flush=True)
     with mp.workdps(110):

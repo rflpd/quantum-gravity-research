@@ -1,5 +1,12 @@
 # Agent Handoff: JWST Cosmic Cycle Study
 
+## November23 P=12 checkpoint
+
+Three two-precision continuation chains and30 numerical dual checks pass.
+c=64 candidate9.0491143610 still above target8.086588. See RESEARCH_STATE.
+Main goal incomplete; next higher-order convergence/certification work.
+Meter07:10:05UTC11%, stop10%; all owned processes stopped.
+
 ## November23 numerical dual audit through P=8
 
 All18 cases pass shifted-coefficient positivity and precision comparisons.
