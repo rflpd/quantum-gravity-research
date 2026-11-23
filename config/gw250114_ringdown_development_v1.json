@@ -1,0 +1,33 @@
+{
+  "status": "DEVELOPMENT ONLY; NOT A PUBLISHED-ANALYSIS REPRODUCTION",
+  "reference": "https://arxiv.org/html/2509.08054v1#A3",
+  "reference_bundle_sha256": "385dee99e0c0cd93503945e4e090104371d5d989d0b9a664a2047de6646a5640",
+  "reference_sample_member": "data/analysis_settings_maxL_sample.txt",
+  "reference_posterior_member": "data/ringdown_areas/220_10.5M_final_mass_spin_area.hdf5",
+  "modes": [[1, -2, 2, 2, 0]],
+  "start_offset_final_mass_units": 10.5,
+  "duration_seconds": 0.05,
+  "input_sampling_rate_hz": 4096,
+  "output_sampling_rate_hz": 4096,
+  "conditioning_window_seconds": [-256, 256],
+  "conditioning": {"f_min": 10, "trim": 0.125, "remove_mean": true},
+  "noise_window_seconds": [-128, -8],
+  "welch": {"nperseg": 16384, "noverlap": 8192, "average": "median", "window": "hann"},
+  "psd_censor_hz": [20, 1830],
+  "model": {"m_min": 30, "m_max": 120, "chi_min": 0, "chi_max": 0.99, "a_scale_max": 5e-20, "flat_amplitude_prior": true, "marginalized": false},
+  "sampling": {"seeds": [2026091401, 2026091402], "chains_per_seed": 4, "warmup": 1000, "draws": 1000, "target_accept_prob": 0.95, "max_tree_depth": 10},
+  "differences_from_published": [
+    "4 kHz start-sample selection instead of native 16 kHz selection",
+    "0.05 s likelihood duration instead of 0.6 s",
+    "Local off-source Welch PSD instead of released full-signal PSD",
+    "512 s conditioning window instead of 634 s",
+    "Mass and spin bounds are local development choices pending released configuration",
+    "ringdown 1.1.0 and local dependency versions have not been matched to the published runtime"
+  ],
+  "remaining_systematics": [
+    "Continuous-wave hardware injections are flagged present; no injection removal applied",
+    "No calibration uncertainty marginalization",
+    "Gaussian stationary noise and the single Kerr mode are assumptions, not conclusions",
+    "No independent inspiral fit, start-time scan, injection recovery or independent-event validation"
+  ]
+}

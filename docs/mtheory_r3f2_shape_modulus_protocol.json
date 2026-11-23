@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "scope": "Volume-preserving internal shape-modulus gate for the partial R3F2 rescue",
+  "geometry": "S4 x T3 internal factor with fixed coordinate F4 flux",
+  "deformation": "S4 metric scale exp(2 chi), T3 metric scale exp(-8 chi/3), preserving internal volume",
+  "inputs": "Verified Kerr R3F2 shape rows and the radion-required c5/lambda ratio",
+  "interpretation": "Restricted omitted-field consistency test; failure does not rule out the completed 11D theory"
+}

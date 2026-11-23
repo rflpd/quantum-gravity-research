@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "scope": "Approved bounded EFT-validity audit of four already inspected response settings; algebra and eight diagnostic setting/recipe combinations, no new QNM solves or broad scan",
+  "dependencies": {
+    "config/physics_bridge_protocol_v1.json": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+    "data/index/physics_bridge_validation_register_v1.json": "cee397ec29c77138b0ae8bc1dcb6709e64fac9bc362fcc217d367dad7c669655",
+    "docs/rn_response_pilot_results_20260918.md": "e8ce2f1baa0325a851ed6c910fb666d03b6aa50c1c4e84c0f536359f591fb8a1",
+    "data/derived/rn-response-pilot-v1/run_20260918T131931992807Z/matching.json": "78aeaeffb70bf679b61a4ec0101c92f01ff4187805702055d2854109a84b43a5",
+    "data/derived/rn-response-pilot-v1/run_20260918T131931992807Z/artifacts.json": "3cdfae575eca220ae62fa2029f88850cb4715a086047ac2f483c364e1ac7bd96",
+    "data/derived/rn-response-pilot-v1/verification_20260918T132531866157Z.json": "52782152fdc975d1172ca4c10b57796e24bf0a0a437f643d1e08241f8094dd1d",
+    "scripts/verify_rn_response_pilot.py": "5b8c4b08cdfb91be8fc9a9c6a70894fcdc54276aa6f4c645be6a39f22fb22556",
+    "data/raw/physics-bridge-references/theory-discovery-batch1-v1/melville_2401.05524v1.pdf": "21a46d05f8d4617b86ed8e75b3a50b14003080bc70ed5ce580e28f718775c06a",
+    "data/raw/physics-bridge-references/dirac-batch1-v1/bastianelli_0812.4849v1.pdf": "c0ba0b57f459cd03fa9ec36234e58e64acd214ab570d577806307b01cbf66071",
+    "data/raw/physics-bridge-references/dirac-batch1-v1/boyce_santos_jhep12_2025_017.pdf": "3c3011fc02fa646a51b99edea6551aa25099d376f357fc298ece6a0c95d28d48"
+  },
+  "domain_screens": {
+    "u_mM_min": "10", "lambda_e2_over_16pi2_max": "0.01",
+    "epsilon_E_max": "0.01", "sqrt_K_over_m2_max": "0.01",
+    "omega_over_m_max": "0.1", "angular_momentum_over_m_rplus_max": "0.2",
+    "kappa_over_M_max": "0.1", "kappa_m_max": "1",
+    "lcfa_tunneling_length_over_rplus_max": "0.1"
+  },
+  "numerical_coefficient_padding": "1e-8",
+  "padding_status": "Outward diagnostic padding exceeds observed mesh/map discrepancies; NOT a rigorously certified numerical or EFT remainder",
+  "recipes": [
+    {"name":"small_charge_to_mass", "u":"100", "lambda":"0.001", "z":"1"},
+    {"name":"local_field_diagnostic", "u":"1000", "lambda":"0.001", "epsilon_E":"0.01"}
+  ],
+  "unknowns": {"H_D":null,"H_S":null,"full_EFT_remainder":null,"curved_space_discharge_rate":null,"independent_RN_response_replication":null},
+  "resources": {"workers":1,"wall_seconds_max":30,"output_bytes_max":1000000,"new_acquisition_bytes_max":0,"cumulative_counted_acquisition_bytes":2169487159,"free_disk_bytes_min":107374182400,"paid_services":false,"automatic_deletion":false},
+  "decision_scope": "Only the specified leading matter contribution at the four saved settings; no general theorem, complete UV theory, stationarity certificate or observational claim"
+}

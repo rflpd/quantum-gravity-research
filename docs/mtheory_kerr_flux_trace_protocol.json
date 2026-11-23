@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "scope": "Constant-flux stress extension of the local EH+GB trace control",
+  "flux_profiles": [
+    "external F0123 Freund-Rubin-type 4-form with signed stress amplitude Q_ext",
+    "internal F4567 4-form with signed stress amplitude Q_int"
+  ],
+  "trace_stress": {
+    "external_block": "-2 Q_ext - 2 Q_int",
+    "internal_block": "(7/2) Q_ext + (1/2) Q_int"
+  },
+  "fit": "Unconstrained least squares for one constant lambda, Q_ext and Q_int across all nine points and both traces",
+  "interpretation": "Permissive constant-flux trace control only; flux quantization, profiles, backreaction and full tensor equations are absent."
+}

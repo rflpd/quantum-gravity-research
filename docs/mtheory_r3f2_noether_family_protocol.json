@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "scope": "Provenance-constrained linear-in-F Noether family for the partial R3F2 basis",
+  "source": {
+    "title": "Toward the Determination of R^3 F^2 Terms in M-theory",
+    "author": "Yoshifumi Hyakutake",
+    "url": "https://arxiv.org/abs/hep-th/0703154",
+    "version": "v2",
+    "equation": "section 4, equation (result)"
+  },
+  "source_sha256": {
+    "arxiv_eprint_gzip": "2f5b5a6ebfdfdcdfc20df648620f01376e4658352203091c7bf9324427f6ce49",
+    "extracted_tex": "5370a1c6e9fe4940471df4364a185add023aebdaba0f7848e5726343f7dc9045"
+  },
+  "sourced_relations_used": {
+    "B21[5]": "b5",
+    "B21[29]": "-b30/2",
+    "B21[30]": "b30"
+  },
+  "control": "Nine fixed Kerr probes on the verified Kerr x S4 x T3 shape report, with internal-only baseline subtracted on the curved branch",
+  "tests": [
+    "The sourced B21[29]/B21[30] combination cancels on the flat branch.",
+    "The same combination cancels on the curved external rows after baseline subtraction.",
+    "The remaining sourced external family has rank one and is proportional to B21[5]."
+  ],
+  "interpretation": "A partial Noether provenance gate; the O(F^2), DF and metric-variation completion remains open"
+}

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "scope": "Source-free spatially varying 4-form flux control on flat T7",
+  "space": "Flat compact seven-torus with Euclidean internal metric",
+  "equations": "dF4=0 and d(*7 F4)=0 for a source-free internal flux",
+  "Fourier_control": "For nonzero wavevector k, verify |k wedge F|^2 + |i_k F|^2 = |k|^2 |F|^2 on all 4-form basis states",
+  "profile_controls": [
+    "f(y0) dy0^dy1^dy2^dy3: Bianchi passes but Maxwell has a source",
+    "f(y4) dy0^dy1^dy2^dy3: Maxwell passes but Bianchi has a source"
+  ],
+  "interpretation": "Exact flat-T7 form control only; nontrivial geometry, localized sources and full backreaction are not constructed."
+}

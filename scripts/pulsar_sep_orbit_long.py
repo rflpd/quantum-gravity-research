@@ -1,0 +1,71 @@
+#!/usr/bin/env python3
+"""Compare two orbit steppers over the full integration span; require unchanged baseline output."""
+import difflib
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import time
+from pulsar_sep_stage import ROOT,WORK,digest
+from pulsar_sep_nutimo_build import CORE,TEMPO
+
+OUT=ROOT/'data/derived/pulsar-sep-orbit-long-v1'
+SRC=ROOT/'.tools/pulsar-nutimo-v1'
+
+
+def main():
+    if OUT.exists():
+        raise FileExistsError('Preserve capture')
+    if shutil.disk_usage(ROOT).free<101*1024**3:
+        raise RuntimeError('Disk reserve')
+    for path,sha in json.loads((ROOT/'data/derived/pulsar-sep-stage-v1/checks.json').read_text())['hashes'].items():
+        if digest(ROOT/path)!=sha:
+            raise ValueError('Staged input changed')
+    original=SRC/'AllTheories3Bodies.cpp'
+    import tarfile
+    with tarfile.open(ROOT/'data/raw/pulsar-sep-model-v1/nutimo.tar.bz2') as archive:
+        if original.read_bytes()!=archive.extractfile('nutimo/src/AllTheories3Bodies.cpp').read():
+            raise ValueError('Source changed')
+    text=original.read_text()
+    anchor='// Do the backward integration'
+    if text.count(anchor)!=1:
+        raise ValueError('Ambiguous insertion')
+    snippet=ROOT/'scripts/pulsar_sep_orbit_long.inc'
+    patched=text.replace(anchor,snippet.read_text()+'\n'+anchor)
+    OUT.mkdir()
+    source=OUT/'AllTheories3Bodies.cpp'
+    source.write_text(patched)
+    (OUT/'capture.patch').write_text(''.join(difflib.unified_diff(text.splitlines(True),patched.splitlines(True),fromfile='original/AllTheories3Bodies.cpp',tofile='instrumented/AllTheories3Bodies.cpp')))
+    objects=[SRC/(n+'.o') for n in CORE+['evaluator'] if n!='AllTheories3Bodies']
+    result=dict(status='STARTED',records=[],hashes={str(p.relative_to(ROOT)):digest(p) for p in objects+[original,snippet,Path(__file__),source]})
+    env=dict(os.environ,TEMPO2=str(WORK/'runtime'),PULSAR_PHASE_DIR=str(OUT),OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1')
+    commands=[(['g++','-std=gnu++11','-O2','-I'+str(TEMPO),'-I'+str(SRC),'-c',str(source),'-o',str(OUT/'compute.o')],60),
+              (['g++',str(OUT/'compute.o')]+list(map(str,objects))+[str(TEMPO/'.libs/libtempo2.a'),str(TEMPO/'sofa/.libs/libsofa.a'),'-llapack','-lblas','-lgfortran','-lm','-ldl','-o',str(OUT/'evaluator')],60),
+              ([str(OUT/'evaluator'),'model.par','selected.tim',str(OUT/'residuals.tsv')],600)]
+    start=time.monotonic()
+    try:
+        for command,timeout in commands:
+            log=OUT/f'{len(result["records"]):02d}.log'
+            with log.open('xb') as stream:
+                proc=subprocess.run(command,cwd=WORK,env=env,stdout=stream,stderr=subprocess.STDOUT,timeout=timeout)
+            result['records'].append(dict(command=command,returncode=proc.returncode,log_sha256=digest(log)))
+            if proc.returncode:
+                raise RuntimeError('Capture command failed')
+            if sum(p.stat().st_size for p in OUT.iterdir() if p.is_file())>128*1024**2:
+                raise RuntimeError('Output budget')
+        result['residual_bytes_identical']=digest(OUT/'residuals.tsv')==digest(ROOT/'data/derived/pulsar-sep-baseline-v1/residuals.tsv')
+        if not result['residual_bytes_identical']:
+            raise ValueError('Instrumentation changed baseline')
+        result['status']='CAPTURED_IDENTICAL'
+    except Exception as exc:
+        result.update(status='FAILED',error=repr(exc));raise
+    finally:
+        result.update(elapsed_seconds=time.monotonic()-start,outputs={p.name:digest(p) for p in OUT.iterdir() if p.is_file()})
+        with (OUT/'checks.json').open('x') as stream:
+            json.dump(result,stream,indent=2);stream.write('\n')
+    print(result['status'])
+
+
+if __name__=='__main__':
+    main()

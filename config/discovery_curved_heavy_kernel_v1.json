@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "scope": "Primary-source gate for local massive-field stress tensors versus a missing curved retarded black-hole kernel",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "scripts/geometry_bridge_benchmark.py": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+    "scripts/audit_discovery_sources.py": "63e51b70b9a7ec7fc415fac5590d2d4d2892abb75339c73379a512afd1cdfc8f",
+    "data/index/physics_bridge_validation_register_v1.json": "cee397ec29c77138b0ae8bc1dcb6709e64fac9bc362fcc217d367dad7c669655",
+    "docs/heavy_form_factor_validity_20260927.md": "e8002d5af4de43cb519c606a7d8d8f325764ebf4f3c4365f4937b4fe80f063b8",
+    "data/derived/heavy-form-factor-v1/report.json": "2bdfdb5a06792ea908a6dfb85d51d8aea1335fddd37a1e2074189bcb7a340bf4"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2173319389,
+    "new_stored_source_bytes_max": 6000000,
+    "additional_metadata_reserve_bytes": 1000000,
+    "source_bytes_including_receipts_max": 7000000,
+    "selected_papers_max": 3,
+    "http_concurrency": 1,
+    "workers": 1,
+    "science_runs": false,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "sources": [
+    {
+      "name": "matyjasek_tryniecki_0901.2746v1.pdf",
+      "arxiv_version": "0901.2746v1",
+      "url": "https://arxiv.org/pdf/0901.2746v1",
+      "maximum_bytes": 2000000,
+      "role": "Schwarzschild local massive-scalar stress tensor from a3/a4 and reduced-order backreaction"
+    },
+    {
+      "name": "belokogne_folacci_1404.7422v3.pdf",
+      "arxiv_version": "1404.7422v3",
+      "url": "https://arxiv.org/pdf/1404.7422v3",
+      "maximum_bytes": 2000000,
+      "role": "Kerr-Newman local large-mass stress tensors for scalar, Dirac and Proca fields"
+    },
+    {
+      "name": "taylor_hiscock_anderson_gr-qc_9911119v1.pdf",
+      "arxiv_version": "gr-qc/9911119v1",
+      "url": "https://arxiv.org/pdf/gr-qc/9911119v1",
+      "maximum_bytes": 2000000,
+      "role": "Reissner-Nordstrom semiclassical background perturbation sourced by a massive scalar"
+    }
+  ]
+}

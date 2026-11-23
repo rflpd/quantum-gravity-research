@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "scope": "Approved independent normalization cross-check and static response-supplement audit; no author-code evaluation or mode computation",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "docs/dirac_batch1_results_20260918.md": "2992cee6ab1db247d5eacbcf48464dc664c61fc7f5324b137f125a3c80d36b06",
+    "config/discovery_dirac_batch1_v1.json": "637e418d56189a3e2abd846c96d0c60918fdfa0a3fe93ebc32abdbfc2d7d8617",
+    "docs/dirac_batch1_contract_20260918.md": "80c3b1020bb3f6e2d60ac869260af2f869f56006f551cc5343e150194565144e",
+    "scripts/geometry_bridge_benchmark.py": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+    "data/index/physics_bridge_validation_register_v1.json": "cee397ec29c77138b0ae8bc1dcb6709e64fac9bc362fcc217d367dad7c669655",
+    "data/raw/physics-bridge-references/dirac-batch1-v1/boyce_santos_jhep12_2025_017.pdf": "3c3011fc02fa646a51b99edea6551aa25099d376f357fc298ece6a0c95d28d48",
+    "data/raw/physics-bridge-references/dirac-batch1-v1/bastianelli_0812.4849v1.pdf": "c0ba0b57f459cd03fa9ec36234e58e64acd214ab570d577806307b01cbf66071"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2165842436,
+    "new_stored_source_bytes_max": 6000000,
+    "additional_metadata_reserve_bytes": 1000000,
+    "source_bytes_including_receipts_max": 7000000,
+    "archive_members_max": 100,
+    "archive_uncompressed_bytes_max": 32000000,
+    "archive_member_bytes_max": 16000000,
+    "http_concurrency": 1,
+    "science_runs": false,
+    "author_code_execution": false,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "sources": [
+    {
+      "name": "cheung_remmen_1407.7865v4.pdf",
+      "kind": "pdf",
+      "version": "arXiv:1407.7865v4, 2014-12-21, journal-matched numbering",
+      "url": "https://arxiv.org/pdf/1407.7865v4",
+      "maximum_bytes": 2000000,
+      "role": "Independent author group and operator basis for scalar/fermion matching; not an independent experimental validation"
+    },
+    {
+      "name": "boyce_santos_13130_2025_27719_MOESM1_ESM.zip",
+      "kind": "zip",
+      "version": "Published supplement linked from JHEP12(2025)017 on 2026-09-18; first-retrieval hash pins bytes",
+      "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2FJHEP12%282025%29017/MediaObjects/13130_2025_27719_MOESM1_ESM.zip",
+      "maximum_bytes": 4000000,
+      "role": "Static inventory and equation/convention inspection only; no Mathematica evaluation, solver execution or data fitting"
+    }
+  ]
+}

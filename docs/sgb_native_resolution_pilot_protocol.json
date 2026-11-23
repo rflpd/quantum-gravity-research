@@ -1,0 +1,12 @@
+{
+  "levels": ["low", "high"],
+  "columns": "0, floor(free_columns/2), free_columns-4, free_columns-3, free_columns-2, free_columns-1",
+  "u_decimal": [".173", ".683", ".9983"],
+  "radius_ratios": ["1.0000001", "2", "10"],
+  "radius_policy": "true_Kerr_root times decimal ratio; production compactification radius unchanged",
+  "precision_digits": [100, 120],
+  "saved_digits": 40,
+  "absolute_check_gate": "1e-60",
+  "checks": ["horizon quantities", "cached versus original field/correction jets", "fresh geometry action agreement", "action linearity"],
+  "scope": "Prespecified new-resolution pilot; neither full-column certification nor a fit or convergence result. No source or reserved physical probe changes."
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "scope": "Known derivative-F eight-derivative sectors on the harmonic S4 x T3 flux control",
+  "geometry": "S4_K x T3 with F4=f vol(S4), f constant",
+  "identities": "nabla vol(S4)=0 and nabla vol(T3)=0",
+  "consequence": "DF4=0, so (DF)^2 R^2 and (DF)^4 sectors vanish on this branch",
+  "source": "https://arxiv.org/abs/hep-th/0506073 displays linearized R2F2 combinations; its covariantization limitation is retained",
+  "boundary": "R3 F2 and other no-derivative F-dependent terms are not supplied by this zero test"
+}

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "scope": "Approved direction-selection source subset; no raw observations",
+  "plan_sha256": "c29b7ea5f6f953e81c0a9b76e95be6e0d7fdb22eafe4b8e17782fc54331ab9b9",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "helper_sha256": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+  "resources": {
+    "previous_counted_acquisition_bytes": 2181846815,
+    "new_stored_source_bytes_max": 29000000,
+    "additional_metadata_reserve_bytes": 1000000,
+    "source_bytes_including_receipts_max": 52428800,
+    "generated_bytes_max": 104857600,
+    "aggregate_numerical_cpu_seconds_max": 3600,
+    "http_concurrency": 1
+  },
+  "sources": [
+    {"name": "oppenheim_sajjad_2605.05375v1.pdf", "arxiv_version": "2605.05375v1", "url": "https://arxiv.org/pdf/2605.05375v1", "maximum_bytes": 4000000},
+    {"name": "hirotani_matsumura_2603.29230v2.pdf", "arxiv_version": "2603.29230v2", "url": "https://arxiv.org/pdf/2603.29230v2", "maximum_bytes": 4000000},
+    {"name": "delrio_ester_2401.08783v2.pdf", "arxiv_version": "2401.08783v2", "url": "https://arxiv.org/pdf/2401.08783v2", "maximum_bytes": 3000000},
+    {"name": "dai_miao_ma_2411.17588v1.pdf", "arxiv_version": "2411.17588v1", "url": "https://arxiv.org/pdf/2411.17588v1", "maximum_bytes": 3000000},
+    {"name": "armano_etal_2405.05207v3.pdf", "arxiv_version": "2405.05207v3", "url": "https://arxiv.org/pdf/2405.05207v3", "maximum_bytes": 10000000},
+    {"name": "helou_etal_1606.03637v1.pdf", "arxiv_version": "1606.03637v1", "url": "https://arxiv.org/pdf/1606.03637v1", "maximum_bytes": 2000000},
+    {"name": "donadi_etal_2111.13490v1.pdf", "arxiv_version": "2111.13490v1", "url": "https://arxiv.org/pdf/2111.13490v1", "maximum_bytes": 3000000}
+  ]
+}

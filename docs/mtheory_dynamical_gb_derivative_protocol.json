@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "scope": "Exact derivative-radion Gauss-Bonnet control on a flat 4+7 product",
+  "geometry": "Einstein-frame metric diag(-z^-7,z^-7,z^-7,z^-7,z^2,...,z^2), z=exp(b phi(t))",
+  "jet": "p=dphi/dt and q=d2phi/dt2 at the evaluation point",
+  "operator": "GB11=Riemann^2-4 Ricci^2+R^2 computed from the full 11D Christoffel and Riemann tensors",
+  "integration_control": "separate the exact total derivative from the surviving first-derivative quartic term",
+  "interpretation": "Flat-product derivative control only; no external GB4 curvature, flux, shape modes, or full compactification."
+}

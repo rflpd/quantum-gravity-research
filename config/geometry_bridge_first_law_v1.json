@@ -1,0 +1,64 @@
+{
+  "benchmark_id": "geometry_bridge_first_law_v1",
+  "status": "frozen_before_first_execution",
+  "scope": "Step 4 only: source derivation audit, finite-state first law and restricted AdS3 static polynomial metric controls. Not the full all-balls theorem or a new theory fit.",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "scripts/geometry_bridge_benchmark.py": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+    "config/geometry_bridge_benchmark_v1.json": "82d5d39b6e97d9d330ce24090206cb393edc1a05fd1538e2e6a38d9fdd743e28",
+    "data/index/physics_bridge_validation_register_v1.json": "cee397ec29c77138b0ae8bc1dcb6709e64fac9bc362fcc217d367dad7c669655"
+  },
+  "resources": {
+    "workers": 1,
+    "threads_per_worker": 1,
+    "http_workers": 1,
+    "new_stored_source_bytes_max": 4000000,
+    "previous_counted_acquisition_bytes": 2111669309,
+    "additional_metadata_reserve_bytes": 10000000,
+    "numerical_wall_seconds_max": 60
+  },
+  "sources": [
+    {"name": "faulkner_2017_v2.pdf", "url": "https://arxiv.org/pdf/1312.7856v2", "arxiv_version": "1312.7856v2", "maximum_bytes": 2000000},
+    {"name": "lashkari_2013_v2.pdf", "url": "https://arxiv.org/pdf/1308.3716v2", "arxiv_version": "1308.3716v2", "maximum_bytes": 2000000}
+  ],
+  "quantum": {
+    "reference_probabilities": [0.5, 0.3, 0.2],
+    "steps": [0.04, 0.02, 0.01, 0.005],
+    "directions": [
+      {"name": "population_and_coherence", "real": [[0.06, 0.04, -0.02], [0.04, -0.02, 0.0], [-0.02, 0.0, -0.04]], "imag": [[0.0, 0.01, 0.0], [-0.01, 0.0, 0.03], [0.0, -0.03, 0.0]]},
+      {"name": "coherence_only", "real": [[0.0, 0.04, -0.02], [0.04, 0.0, 0.0], [-0.02, 0.0, 0.0]], "imag": [[0.0, 0.01, 0.0], [-0.01, 0.0, 0.03], [0.0, -0.03, 0.0]]}
+    ]
+  },
+  "geometry": {
+    "metric": "ds^2 = L^2/z^2 * (-f(z) dt^2 + dx^2 + dz^2/f(z)); f = 1 + eta*q(z)",
+    "q_powers": [2, 4, 6],
+    "profiles": [
+      {"name": "einstein_mass", "coefficients": [-0.1, 0.0, 0.0]},
+      {"name": "quartic_off_shell", "coefficients": [-0.1, 0.04, 0.0]},
+      {"name": "one_interval_cancellation", "coefficients": [-0.1, 0.04, -0.07]}
+    ],
+    "interval_radii": [0.5, 1.0, 1.5],
+    "central_charges": [60.0, 600.0],
+    "ads_radii": [0.75, 2.0],
+    "curvature_z": [0.2, 0.5, 0.9, 1.2],
+    "curvature_eta": [-0.02, 0.02],
+    "units": "hbar = speed_of_light = k_B = 1; coordinates in a fixed reference length unit; q_p coefficients have inverse-length^p units",
+    "stress_dictionary": "delta<T_tt> = -c_CFT*q_2/(24*pi), a conditional holographic input",
+    "entropy_dictionary": "delta S_bulk = delta D/(4*G3); G3 = 3*L/(2*c_CFT), assumed",
+    "variation": "derivative with respect to eta at eta=0, fixed boundary interval, epsilon->0; no finite-cutoff entropy comparison"
+  },
+  "numerics": {
+    "quad_epsabs": 1e-11,
+    "quad_epsrel": 1e-11,
+    "quad_limit": 200,
+    "comparison_atol": 1e-10,
+    "comparison_rtol": 1e-9,
+    "connection_complex_step": 1e-20,
+    "curvature_atol": 1e-9,
+    "quantum_derivative_error_per_step_squared": 0.001,
+    "quantum_arithmetic_atol": 5e-12,
+    "quadratic_scaling_rtol": 0.03,
+    "rank_absolute_tolerance": 1e-10
+  },
+  "interpretation": "A known conditional relationship and explicitly analyst-designed counterexample. One matching interval is insufficient. No blind test, new particle, observational anomaly or unique quantum-gravity theory."
+}

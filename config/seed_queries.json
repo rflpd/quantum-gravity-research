@@ -1,0 +1,109 @@
+{
+  "science_terms": [
+    "accretion",
+    "active galactic nucleus",
+    "agn",
+    "balmer break",
+    "balmer decrement",
+    "black hole",
+    "black-hole seed",
+    "broad h alpha",
+    "broad-line agn",
+    "deep field",
+    "dust echo",
+    "duty cycle",
+    "early universe",
+    "emission line",
+    "fe-k",
+    "galaxy evolution",
+    "high redshift",
+    "lensed quasar",
+    "lensing",
+    "line variability",
+    "little red dot",
+    "lrd",
+    "lsst",
+    "obscured agn",
+    "outflow",
+    "quasar",
+    "quasi-periodic",
+    "reionization",
+    "rubin",
+    "strong lensing",
+    "super-eddington",
+    "tidal disruption",
+    "variability",
+    "x-ray spectroscopy",
+    "xrism"
+  ],
+  "priority_hlsps": [
+    "jades",
+    "ceers",
+    "glass-jwst",
+    "fresco",
+    "smiles",
+    "phangs-jwst"
+  ],
+  "pilot_budget_gb": 40,
+  "cross_archive_sources": [
+    {
+      "name": "HEASARC",
+      "role": "X-ray and gamma-ray confirmation of accreting black holes, AGN, quasars, transients, and high-energy variability.",
+      "priority_missions": [
+        "Chandra",
+        "XMM-Newton",
+        "NuSTAR",
+        "Swift",
+        "Fermi",
+        "NICER",
+        "XRISM"
+      ]
+    },
+    {
+      "name": "ALMA Science Archive",
+      "role": "Millimeter/submillimeter gas, dust, star-forming fuel, molecular lines, and high-redshift galaxy structure.",
+      "priority_missions": [
+        "ALMA"
+      ]
+    },
+    {
+      "name": "ZTF / IRSA",
+      "role": "Optical light curves for variability, AGN flickering, quasar behavior, tidal disruption events, and periodic candidates.",
+      "priority_missions": [
+        "ZTF"
+      ]
+    },
+    {
+      "name": "MAST",
+      "role": "JWST and Hubble imaging/spectra for infrared and optical morphology, deep fields, and long-baseline comparisons.",
+      "priority_missions": [
+        "JWST",
+        "HST",
+        "TESS"
+      ]
+    },
+    {
+      "name": "LAMBDA",
+      "role": "Cosmic microwave background context for early-universe boundary conditions.",
+      "priority_missions": [
+        "Planck",
+        "WMAP",
+        "COBE"
+      ]
+    }
+  ],
+  "frontier_priority_terms": [
+    "little red dot",
+    "lrd",
+    "high-redshift broad-line agn",
+    "black-hole seed",
+    "super-eddington accretion",
+    "line variability",
+    "strongly lensed agn",
+    "xrism fe-k spectroscopy",
+    "rubin lsst variability",
+    "ztf light curve",
+    "dust echo",
+    "agn duty cycle"
+  ]
+}

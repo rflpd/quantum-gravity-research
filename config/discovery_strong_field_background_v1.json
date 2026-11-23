@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "scripts/geometry_bridge_benchmark.py": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+    "scripts/audit_strong_field_love_sources.py": "91150916e8094ee2ba6cb7b2b6991602def48b3bf02750682eb6de92d969b0f5",
+    "data/raw/physics-bridge-references/dirac-batch1-v1/bastianelli_0812.4849v1.pdf": "c0ba0b57f459cd03fa9ec36234e58e64acd214ab570d577806307b01cbf66071",
+    "data/raw/physics-bridge-references/strong-field-love-v1/barbosa_2602.00349v2.pdf": "eabfa5a2f146003d399d991257e342e07988b2c92c3f491266ac7890adf96bac",
+    "data/raw/physics-bridge-references/strong-field-love-v1/noumi_2601.20962v2.pdf": "1342635c9e956373695d06845c853b4dba3a8c7bdeb4d2dc25e097759b1ba82c"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2179819443,
+    "new_stored_source_bytes_max": 0,
+    "additional_metadata_reserve_bytes": 2000000,
+    "source_bytes_including_receipts_max": 2000000,
+    "selected_papers_max": 0,
+    "http_concurrency": 1,
+    "workers": 4,
+    "numerical_wall_seconds_max": 600,
+    "derived_bytes_max": 2000000,
+    "new_QNM_solves": false,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "calculation": {
+    "dps": 45,
+    "chi": [0.01, 1, 100, 10000],
+    "radial_orders": [48, 96, 192],
+    "quadrature_relative_tolerance": 1e-8,
+    "weak_field_relative_tolerance": 0.0001,
+    "recipe_chi": 10000,
+    "recipe_x": 1000,
+    "ell": 2,
+    "couplings": ["0.3", "1", "4pi"],
+    "eta": [0.5, 0.9, 0.99, 0.999],
+    "screens": {"loop":0.01, "action":0.1, "derivative":0.01, "curvature":0.01, "angular":0.1, "gravity":0.01, "horizon_gap":0.1, "source_radius_min":3, "source_chi_min":10},
+    "complete_validity": null,
+    "lifetime": null,
+    "far_zone_tidal_response": null,
+    "novelty_claim": false
+  }
+}

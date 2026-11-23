@@ -1,0 +1,13 @@
+{
+  "version":1,
+  "protocol_sha256":"ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "scripts/strong_field_background.py":"8c96625a3303861e719cf3b7bcda898782b5ccec87fe592b24fc9f6b15892baf",
+    "data/derived/strong-field-love-v1/background_20260918T203622725092Z.json":"1f3b30bdb5af3beeea0fc2afe2455b1d8b1606adbbb27029c0504530467a18c7",
+    "data/raw/physics-bridge-references/dirac-batch1-v1/bastianelli_0812.4849v1.pdf":"c0ba0b57f459cd03fa9ec36234e58e64acd214ab570d577806307b01cbf66071",
+    "data/raw/physics-bridge-references/strong-field-love-v1/barbosa_2602.00349v2.pdf":"eabfa5a2f146003d399d991257e342e07988b2c92c3f491266ac7890adf96bac",
+    "data/raw/physics-bridge-references/strong-field-love-v1/noumi_2601.20962v2.pdf":"1342635c9e956373695d06845c853b4dba3a8c7bdeb4d2dc25e097759b1ba82c"
+  },
+  "resources": {"previous_counted_acquisition_bytes":2179819443, "new_stored_source_bytes_max":0, "additional_metadata_reserve_bytes":2000000, "workers":4, "numerical_wall_seconds_max":600, "derived_bytes_max":2000000},
+  "calculation": {"chi":["0.01","1","100","10000"], "dps":45, "mp_relative_tolerance":"1e-30", "weak_relative_tolerance":"0.0001", "strong_asymptotic_relative_tolerance":"0.0001", "dielectric_screen":"0.1", "previous_ledger":"data/derived/strong-field-love-v1/background_20260918T203622725092Z.json", "novelty_claim":false, "black_hole_tidal_response":null}
+}

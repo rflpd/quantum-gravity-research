@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "scope": "Breathing-mode omitted-field equation in flat T7 toy curvature reduction",
+  "action_terms": "4D Einstein-frame two-derivative term plus toy reduced Gauss-Bonnet density exp(7b phi) GB4",
+  "control": "Vary constant phi symbolically; evaluate the resulting source on six existing Kerr-background points",
+  "points": [0, 864, 1727, 1989, 2204, 2312],
+  "interpretation": "Obstruction test for the toy GB operator only. Not a statement about the full 11D R^4 completion, stabilized compactifications, or current-model physical qualification."
+}

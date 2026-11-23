@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "scope": "Two primary PDFs for a strong-field magnetic black-hole validity gate; no response scan or observational forecast",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "scripts/geometry_bridge_benchmark.py": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+    "scripts/audit_discovery_sources.py": "63e51b70b9a7ec7fc415fac5590d2d4d2892abb75339c73379a512afd1cdfc8f"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2178390914,
+    "new_stored_source_bytes_max": 8000000,
+    "additional_metadata_reserve_bytes": 1000000,
+    "source_bytes_including_receipts_max": 9000000,
+    "selected_papers_max": 2,
+    "http_concurrency": 1,
+    "workers": 1,
+    "numerical_wall_seconds_max": 120,
+    "derived_bytes_max": 2000000,
+    "science_runs": false,
+    "new_QNM_solves": false,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "sources": [
+    {"name":"barbosa_2602.00349v2.pdf", "arxiv_version":"2602.00349v2", "url":"https://arxiv.org/pdf/2602.00349v2", "maximum_bytes":4000000},
+    {"name":"noumi_2601.20962v2.pdf", "arxiv_version":"2601.20962v2", "url":"https://arxiv.org/pdf/2601.20962v2", "maximum_bytes":4000000}
+  ]
+}

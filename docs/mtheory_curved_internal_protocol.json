@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "scope": "Constant-radion omitted-field control with curved seven-dimensional factor",
+  "geometry": "4D external product 7D constant-curvature internal space",
+  "einstein_frame": "2a+7b=0",
+  "operator": "Einstein-Hilbert plus toy Gauss-Bonnet density with coefficient lambda",
+  "internal_curvature": "R7=42 k and GB7=840 k^2",
+  "points": [0, 864, 1727, 1989, 2204, 2312],
+  "diagnostic": "Set R4=0 and lambda=1 on saved Kerr-background points; test whether one constant k can make the radion source vanish at every point",
+  "interpretation": "Product-reduction control only. It is not a full 11D R^4 compactification or a physical black-hole prediction."
+}

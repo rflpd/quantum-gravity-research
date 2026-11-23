@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "scope": "Approved five-step synthetic pilot and decision report only",
+  "proposal": "config/discovery_causal_filter_pilot_v1.json",
+  "proposal_sha256": "b9da7c69c9a54bcff010ddb3ffbf854dd3b15f0d174139e697dfc7de749b566c",
+  "implementation_choices": {
+    "grid": "Odd N cell centres x_i=(2W/N)*(i-(N-1)/2), i=0,...,N-1",
+    "interpolant": "Linear between cell centres, constant from each outer centre to its window edge",
+    "pv_matrix": "Integration by parts against log|u-x_i|, analytic segment integrals, divided by pi",
+    "update": "All components updated simultaneously: g_new=(g-i*(H_W*g+tail))/2",
+    "oracle": "tail is the independently integrated complex Hilbert contribution of the baseline truth on (-infinity,-W) union (W,infinity); fixed at every iteration, NOT estimated from measured data",
+    "rng": "numpy.Generator(PCG64(seed)); draw real then imaginary arrays on the positive half including centre; set centre imaginary to zero; reflect with Hermitian parity",
+    "pairing": "Same seed at fixed W,N across tails and iterations; seed reuse across different grids does NOT mean identical physical noise samples",
+    "scoring": "Piecewise-constant midpoint quadrature; clip each cell's weight to the scoring interval; full-window score includes both outer cells",
+    "periodic_control": "Odd N=257, Fourier multiplier +i*sign(fftfreq(N)); zero-frequency coefficient set to zero explicitly",
+    "case_accounting": "3 widths * 3 grids * 2 tails * (3 deterministic cases + 8 noise seeds) = 198 histories; 5 stored iterations = 990 rows"
+  },
+  "control_parameters": {
+    "full_line_points": [-3.0, -1.0, -0.4, 0.0, 0.4, 1.0, 3.0],
+    "full_line_integration_split": 32.0,
+    "quad_limit": 400,
+    "quad_vec_cache_bytes": 2000000,
+    "finite_pv_grid_points": 17,
+    "finite_pv_half_width": 4.0,
+    "finite_pv_indices": [0, 4, 8, 12, 16],
+    "periodic_points": 257,
+    "periodic_seed": 1700
+  },
+  "constraints": {
+    "no_proposal_parameter_or_tolerance_changes": true,
+    "aggregate_experiment_seconds_including_controls": 300,
+    "failed_attempts_count_towards_time_and_output": true,
+    "unfinalized_attempt_charges_full_reserved_time": true,
+    "execution_lock": "exclusive nonblocking filesystem lock",
+    "working_memory_enforcement": "RLIMIT_AS at 1 GiB; peak RSS also reported",
+    "source_network_access": false,
+    "author_figure_replication_claim": false,
+    "downstream_metric_fit": false
+  }
+}

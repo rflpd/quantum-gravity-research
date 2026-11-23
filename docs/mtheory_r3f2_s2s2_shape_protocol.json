@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "scope": "Internal shape-modulus gate for the partial R3F2 sector on S2 x S2 x T3",
+  "geometry": "Kerr x S2(Y1) x S2(Y2) x T3 with fixed coordinate F4 flux and Y1=Y2=f=1 at the reference point",
+  "radion_match": "Uniform internal scaling has GB density exponent +7, mixed R3F2 exponent -3, and B21[5]_total/GB4=16, giving c5/lambda=7/48",
+  "shape_modes": {
+    "symmetric": "(c_S2a,c_S2b,c_T3)=(1,1,-4/3), preserving internal volume",
+    "antisymmetric": "(c_S2a,c_S2b,c_T3)=(1,-1,0), preserving internal volume"
+  },
+  "symmetric_exponents": {
+    "GB4": 0,
+    "B21_5_total": -10,
+    "B21_29": -8
+  },
+  "target": "10*(7/48)*(B21[5]_a+B21[5]_b)",
+  "fit_basis": "8*B21[29] + constant",
+  "interpretation": "Restricted omitted-field consistency test; failure does not rule out the completed 11D theory"
+}

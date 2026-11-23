@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "scope": "Curved graviton response source consistency and photon-orbit geometry, not a physical black-hole prediction",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "scripts/geometry_bridge_benchmark.py": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+    "scripts/audit_discovery_sources.py": "63e51b70b9a7ec7fc415fac5590d2d4d2892abb75339c73379a512afd1cdfc8f",
+    "scripts/heavy_curvature_reach.py": "243818fbcb633c719e7ddf24d1083e22a07f47384343ce4c560a01785f70159f",
+    "scripts/retarded_response_calibration.py": "044308fd13c7cf4be61cbe0501808510ac9621882256a3473fc0169b018c3310",
+    "docs/retarded_response_results_20260918.md": "45861354c7d052e065904f6ef1fdd8882803779f8d6a679cec485cae2e503419",
+    "data/index/physics_bridge_validation_register_v1.json": "cee397ec29c77138b0ae8bc1dcb6709e64fac9bc362fcc217d367dad7c669655"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2172210728,
+    "new_stored_source_bytes_max": 8000000,
+    "additional_metadata_reserve_bytes": 1000000,
+    "source_bytes_including_receipts_max": 9000000,
+    "selected_papers_max": 4,
+    "http_concurrency": 1,
+    "workers": 1,
+    "numerical_wall_seconds_max": 60,
+    "derived_bytes_max": 1000000,
+    "new_QNM_solves": false,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "sources": [
+    {"name":"hu_gr-qc_0402029v1.pdf", "arxiv_version":"gr-qc/0402029v1", "url":"https://arxiv.org/pdf/gr-qc/0402029v1", "maximum_bytes":2000000, "role":"Induced metric covariance, distributional smearing and initial-state restrictions"},
+    {"name":"eftekharzadeh_1011.4903v2.pdf", "arxiv_version":"1011.4903v2", "url":"https://arxiv.org/pdf/1011.4903v2", "maximum_bytes":2000000, "role":"Thermal conformal massless scalar Schwarzschild noise, selected separated-point components"},
+    {"name":"stanley_1106.4675v2.pdf", "arxiv_version":"1106.4675v2", "url":"https://arxiv.org/pdf/1106.4675v2", "maximum_bytes":2000000, "role":"Massive minimally coupled scalar-loop graviton propagation in a Penrose limit"},
+    {"name":"stanley_JHEP10_2011_096.pdf", "arxiv_version":null, "url":"https://link.springer.com/content/pdf/10.1007/JHEP10(2011)096.pdf", "maximum_bytes":2000000, "role":"Published version cross-check of normalization and off-shell threshold"}
+  ],
+  "calculation": {
+    "mass_squared": 1,
+    "s_over_mass_squared": [3,4,5,8,16,100],
+    "polarizations": [[[0,1],[1,0]],[[1,0],[0,-1]]],
+    "geometry": "Schwarzschild M=1, r=3M, affine energy E=1; radial and polar screen",
+    "mass_times_M": [10,100],
+    "ell": [2,20,900,90000],
+    "mpmath_dps": 60,
+    "quadrature_tolerance": "1e-45",
+    "absolute_loop_normalization": null,
+    "full_black_hole_retarded_kernel": null,
+    "physical_gravitational_QNM_shift": null,
+    "omitted_term_error_bound": null,
+    "observational_likelihood": null
+  }
+}

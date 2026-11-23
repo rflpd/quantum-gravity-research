@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "scope": "Source-controlled closure gate for mapping the heavy-scalar m^-4 action to vacuum quartic gravitational QNM operators",
+  "sources": [
+    {
+      "id": "matyjasek_tryniecki_0901.2746v1",
+      "title": "Quantum effects of the massive scalar field in the Schwarzschild spacetime",
+      "pdf": "data/raw/physics-bridge-references/curved-heavy-kernel-v1/matyjasek_tryniecki_0901.2746v1.pdf",
+      "receipt": "data/raw/physics-bridge-references/curved-heavy-kernel-v1/matyjasek_tryniecki_0901.2746v1.pdf.receipt.json",
+      "sha256": "97aaa1dd8bbf5ad88264d579ddb3b9f78b48349561f7926e2baf7ee1e634395e",
+      "arxiv_version": "0901.2746v1",
+      "markers": [
+        "functional differentiation",
+        "2582 primitive terms",
+        "a3 and a4",
+        "particle creation which is a nonlocal effect",
+        "semiclassical Einstein field equations"
+      ]
+    },
+    {
+      "id": "cano_2409.04517v2",
+      "title": "Higher-derivative corrections to the Kerr quasinormal mode spectrum",
+      "pdf": "data/raw/physics-bridge-references/theory-discovery-batch1-v1/cano_2409.04517v2.pdf",
+      "receipt": "data/raw/physics-bridge-references/theory-discovery-batch1-v1/cano_2409.04517v2.pdf.receipt.json",
+      "sha256": "a7e0b39ddc47c20336c9d6e94b846a14b40b3947451407661d1d04605ed11cb4",
+      "arxiv_version": "2409.04517v2",
+      "markers": [
+        "most general",
+        "eight derivatives",
+        "modified Teukolsky",
+        "linear corrections",
+        "quasinormal mode frequencies"
+      ]
+    },
+    {
+      "id": "avramidi_hep-th_9510140v3",
+      "title": "Covariant methods for the calculation of the effective action in quantum field theory and investigation of higher derivative quantum gravity",
+      "pdf": "data/raw/physics-bridge-references/m4-operator-closure-v1/avramidi_hep-th_9510140.pdf",
+      "receipt": "data/raw/physics-bridge-references/m4-operator-closure-v1/avramidi_hep-th_9510140.pdf.receipt.json",
+      "sha256": "bb73951e081378d92810c81b75b3425c815bcbf0295a9d693a61e858d81855ea",
+      "arxiv_version": "hep-th/9510140v3",
+      "markers": [
+        "coincidence limits",
+        "B3",
+        "B4",
+        "1/m4",
+        "Table 1"
+      ]
+    },
+    {
+      "id": "vandeven_hep-th_9708152v1",
+      "title": "Index-Free Heat Kernel Coefficients",
+      "pdf": "data/raw/physics-bridge-references/m4-operator-closure-v1/vandeven_hep-th_9708152.pdf",
+      "receipt": "data/raw/physics-bridge-references/m4-operator-closure-v1/vandeven_hep-th_9708152.pdf.receipt.json",
+      "sha256": "19d5ca11c1479cd507bb44530dab9ba07aeea59564f8d71f63efb84fece47b75",
+      "arxiv_version": "hep-th/9708152v1",
+      "markers": [
+        "a scalar field in a Ricci flat space",
+        "a2 through a4 contain only",
+        "a4 :",
+        "9 terms",
+        "K(2 K6)"
+      ]
+    },
+    {
+      "id": "fliegner_9707189v2",
+      "title": "The Higher Derivative Expansion of the Effective Action by the String Inspired Method. Part II",
+      "pdf": "data/raw/physics-bridge-references/m4-operator-closure-v1/fliegner_9707189.pdf",
+      "receipt": "data/raw/physics-bridge-references/m4-operator-closure-v1/fliegner_9707189.pdf.receipt.json",
+      "sha256": "7770037590aee0c0d102abb3660bcf052d8041777eed32e73adb2f72280c65bd",
+      "arxiv_version": "hep-th/9707189v2",
+      "markers": [
+        "one-loop effective actions in non-Abelian gauge theory",
+        "minimal basis of invariants",
+        "case of massive scalars in the loop",
+        "background consisting of both a gauge field and a scalar potential",
+        "partial integrations are not necessary"
+      ]
+    },
+    {
+      "id": "dunbar_norridge_9408014v3",
+      "title": "Calculation of Graviton Scattering Amplitudes using String-Based Methods",
+      "pdf": "data/raw/physics-bridge-references/m4-operator-closure-v1/dunbar_norridge_9408014.pdf",
+      "receipt": "data/raw/physics-bridge-references/m4-operator-closure-v1/dunbar_norridge_9408014.pdf.receipt.json",
+      "sha256": "b8785bbee7a005ad03155ba27749a06f128daafb42813541294f6afb1b15c443",
+      "arxiv_version": "hep-th/9408014v3",
+      "markers": [
+        "all one-loop amplitudes for four-graviton scattering",
+        "arbitrary internal particle content",
+        "scalar contribution",
+        "on-shell",
+        "ultra-violet finite"
+      ]
+    }
+  ],
+  "local_gate_inputs": [
+    {
+      "path": "data/derived/matyjasek-photon-sphere-m4-v1/report.json",
+      "sha256": "8a7149e979ef676978d616d0dec94452cf693961578bd5e4c6d2609ea59a74c5",
+      "checks": {
+        "decision.published_m4_background_geometric_benchmark": true,
+        "decision.retarded_gravitational_kernel_available": false,
+        "decision.physical_gravitational_QNM_shift": null
+      }
+    },
+    {
+      "path": "data/derived/heavy-form-factor-v1/report.json",
+      "sha256": "2bdfdb5a06792ea908a6dfb85d51d8aea1335fddd37a1e2074189bcb7a340bf4",
+      "checks": {
+        "status": "FINITE_MASS_FORM_FACTOR_AUDIT_NOT_BLACK_HOLE_PREDICTION"
+      }
+    },
+    {
+      "path": "data/derived/quartic-matching-v1/matching_20260918T182930501969Z.json",
+      "sha256": "d2c10d7904302f5da75f02478f422ea5a1025608a022de24d30185ba03138e95",
+      "checks": {
+        "status": "KNOWN_LOCAL_PRINCIPAL_R4_PHASE_MATCHED_NOT_FULL_CAUSAL_KERNEL",
+        "all_checks_pass": true,
+        "action_coefficients_times_pi2_m4": ["11/9676800", "1/9676800"],
+        "full_contact_terms": null,
+        "full_curved_Ward_identity": null,
+        "physical_gravitational_QNM_shift": null
+      }
+    }
+  ],
+  "new_QNM_solve": false,
+  "new_physics_claim": false
+}

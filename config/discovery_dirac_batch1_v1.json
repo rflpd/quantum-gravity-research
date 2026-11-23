@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "scope": "Approved Dirac-inspired steps 1-3: bounded prior-art audit, matter matching and paper-level lifetime comparison; no numerical science",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "docs/dirac_inspired_next_steps_20260918.md": "e2368b3d57f8478f5d5d87c40c3800405547730352aae32ef23c37ed1d13770c",
+    "docs/theory_discovery_batch1_results_20260918.md": "4a024739c7fc40dc7bcb98d8fc74426e67c4ca8bc4ea656b14418ccb1b792de1",
+    "scripts/geometry_bridge_benchmark.py": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+    "scripts/audit_discovery_sources.py": "63e51b70b9a7ec7fc415fac5590d2d4d2892abb75339c73379a512afd1cdfc8f",
+    "data/index/physics_bridge_validation_register_v1.json": "cee397ec29c77138b0ae8bc1dcb6709e64fac9bc362fcc217d367dad7c669655",
+    "data/raw/physics-bridge-references/theory-discovery-batch1-v1/melville_2401.05524v1.pdf": "21a46d05f8d4617b86ed8e75b3a50b14003080bc70ed5ce580e28f718775c06a"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2163250347,
+    "new_stored_source_bytes_max": 19000000,
+    "additional_metadata_reserve_bytes": 1000000,
+    "source_bytes_including_receipts_max": 20000000,
+    "selected_papers_max": 4,
+    "http_concurrency": 1,
+    "science_runs": false,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "sources": [
+    {
+      "name": "boyce_santos_jhep12_2025_017.pdf",
+      "arxiv_version": null,
+      "publication_version": "JHEP12(2025)017 published 2025-12-02; Cambridge repository bitstream 56f7a570-d5b1-4668-ac29-249f0c5f83f4",
+      "doi": "10.1007/JHEP12(2025)017",
+      "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/56f7a570-d5b1-4668-ac29-249f0c5f83f4/content",
+      "maximum_bytes": 10000000,
+      "role": "Published physical coupled modes, field-redefinition invariants and electron-loop lifetime benchmark; not presumed identical to arXiv v1"
+    },
+    {
+      "name": "bastianelli_0812.4849v1.pdf",
+      "arxiv_version": "0812.4849v1",
+      "url": "https://arxiv.org/pdf/0812.4849v1",
+      "maximum_bytes": 3000000,
+      "role": "Charged scalar and spinor one-loop matching with curvature-photon operators and explicit conventions"
+    },
+    {
+      "name": "nomura_yoshida_2111.06273v2.pdf",
+      "arxiv_version": "2111.06273v2",
+      "url": "https://arxiv.org/pdf/2111.06273v2",
+      "maximum_bytes": 3000000,
+      "role": "Nearest generic nonlinear-electrodynamics coupled-mode calculation; novelty and electric/magnetic conventions"
+    }
+  ],
+  "unused_allowance": "Fourth source and 3000000 PDF bytes remain unallocated; a separate pinned addendum within the same aggregate ceilings is required before use"
+}

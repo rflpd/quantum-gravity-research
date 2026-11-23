@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "scope": "Finite-mass derivative-expansion audit for the known flat massive-scalar tensor response; no curved QNM prediction",
+  "dependencies": {
+    "scripts/retarded_response_calibration.py": "044308fd13c7cf4be61cbe0501808510ac9621882256a3473fc0169b018c3310",
+    "docs/heavy_curvature_results_20260918.md": "d0c2bbc04f0b0870cdd8b20dbeee41cee8e226e39ac1dc3bb7dc0bfa670ceb3f",
+    "data/derived/heavy-curvature-v1/reach_20260918T165643078214Z.json": "dca8057335debff589a9eacb62f570b37af2e18422b1de5ed91d671b3a2798e1"
+  },
+  "resources": {
+    "new_acquisition_bytes_max": 0,
+    "workers": 1,
+    "wall_seconds_max": 60,
+    "derived_bytes_max": 1000000,
+    "mpmath_dps": 140,
+    "free_disk_bytes_min": 107374182400
+  },
+  "calculation": {
+    "saved_schwarzschild_mode": "Omega0 = 0.37367168441804155 - 0.08896231568893610 i, ell=2, n=0",
+    "omega_real": "0.37367168441804155",
+    "omega_imag": "-0.08896231568893610",
+    "u_mM": ["10", "20", "50", "100", "1000"],
+    "series_terms": [1, 2, 3, 5, 8],
+    "series_domain": "|q| < 4, q = -(M omega0)^2/(mM)^2, p=0 flat-space scale control",
+    "remainder_tolerance": "1e-110"
+  }
+}

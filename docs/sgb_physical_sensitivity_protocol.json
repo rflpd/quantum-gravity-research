@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "design": "data/derived/sgb-native-paired-design-v1/design.npz",
+  "arm": "corrected",
+  "method": "Economic QR then SVD of R, scipy gesdd; no normal equations; unchanged binary64 matrix",
+  "directions": "Three smallest singular values, ascending; right-vector largest-magnitude entry made positive, paired left-vector same sign",
+  "arithmetic_gates": "Both singular-pair residual L2 / sigma_max < 1e-12; selected left/right Gram deviation < 1e-10",
+  "resolution_flag": "Both pair residual L2 / corresponding sigma < 1e-3; report without relaxing gate if false",
+  "residual_arithmetic": "Recompute both pair residuals against original matrix in longdouble",
+  "replay": "Fresh QR/SVD and exact array/report comparison; retain failure, do not retry for desired pass",
+  "interpretation": "Euclidean normalized solver-coordinate conditioning, not physical norm or continuum error bound. Do not alter fit, weights, cutoff or resolution. Native field/horizon response requires separately recovered directions. Reserved24 untouched."
+}

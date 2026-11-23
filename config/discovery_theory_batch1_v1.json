@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "scope": "Approved theory-discovery steps 1-4, bounded source audit and paper-level derivation; no numerical science run",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "docs/theory_discovery_plan_20260918.md": "0a0a64aa2fca86a1e9925203cc13cbbe50783bb18b2b4e50508a044f818c1246",
+    "scripts/geometry_bridge_benchmark.py": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+    "scripts/audit_discovery_sources.py": "63e51b70b9a7ec7fc415fac5590d2d4d2892abb75339c73379a512afd1cdfc8f",
+    "data/index/physics_bridge_validation_register_v1.json": "cee397ec29c77138b0ae8bc1dcb6709e64fac9bc362fcc217d367dad7c669655",
+    "config/beyond_kerr_subset_v1.json": "76753fc29e6255da9503f4684d011c20aea958c9870cfc2e3847c32ce1391270",
+    "data/raw/physics-bridge-references/geometry-nonuniqueness-v1/camanho_2014_v1.pdf": "438de2669b885155f1c6ceeaaae0ed0e97845f848b1309b1b71ee143c2e13724"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2152924549,
+    "new_stored_source_bytes_max": 19000000,
+    "additional_metadata_reserve_bytes": 1000000,
+    "source_bytes_including_receipts_max": 20000000,
+    "selected_papers_max": 5,
+    "http_concurrency": 1,
+    "science_runs": false,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "sources": [
+    {"name": "melville_2401.05524v1.pdf", "arxiv_version": "2401.05524v1", "url": "https://arxiv.org/pdf/2401.05524v1", "maximum_bytes": 5000000, "role": "Direct prior art; distinguish UV/IR causality from QNM lifetime conjecture"},
+    {"name": "cano_2409.04517v2.pdf", "arxiv_version": "2409.04517v2", "url": "https://arxiv.org/pdf/2409.04517v2", "maximum_bytes": 3000000, "role": "Action, mode conventions, overtone and perturbative limitations"},
+    {"name": "silva_2404.11110v2.pdf", "arxiv_version": "2404.11110v2", "url": "https://arxiv.org/pdf/2404.11110v2", "maximum_bytes": 2000000, "role": "Nonrotating modes and explicit frequency-dependent EFT validity"},
+    {"name": "silva_2601.13411v2.pdf", "arxiv_version": "2601.13411v2", "url": "https://arxiv.org/pdf/2601.13411v2", "maximum_bytes": 8000000, "role": "2026 finite-time gravitational waveform and mode-identification limitations"},
+    {"name": "kehagias_riotto_2411.12428v1.pdf", "arxiv_version": "2411.12428v1", "url": "https://arxiv.org/pdf/2411.12428v1", "maximum_bytes": 1000000, "role": "Direct causality-to-ringdown suppression argument and additional UV/experimental assumptions"}
+  ]
+}

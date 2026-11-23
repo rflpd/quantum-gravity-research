@@ -1,0 +1,24 @@
+{
+  "schema": "nled-gravity-constraints-v1",
+  "dependencies": {
+    "scripts/nled_gravity_constraints.py": "771b5b40a37332bdc5d40a38efcfc532ddf2d9d4acb84ca2e56a20863348b257",
+    "tests/test_nled_gravity_constraints.py": "ffe3ed14963877d598e2566391bc49345effaf44114a7804ab6fe53db1c9c669",
+    "docs/nled_gravity_constraint_contract_20260920.md": "7624c424ace60eb39a6bdaecd3a206a9c232115542bd6aefe88e9bb6bcb7f185",
+    "docs/nled_gravity_constraint_derivation_20260920.md": "5044278cdb6d54dfe44cead3264141414eef8c8e2993fe86f548e1f71f1a9596",
+    "scripts/nled_mode_projection.py": "35a0ad93280e8986a8705a7da1f21a5a1aef03b8defbbd6e257099fcf9cd15ff",
+    "scripts/nled_jet_response.py": "e3455d37097da8d14d5558c922efa95d56138a87db7af8d95c0abe947cd8d8d8",
+    "data/raw/physics-bridge-references/nled-static-v1/nomura_yoshida_soda_2004.07560v2.pdf": "86a7c0dbbc0e1e78277caa58e5b9e742da58082ccdc4a9c9c7094d7e9ae4f52a"
+  },
+  "radii": ["3/2", "3"],
+  "angles": ["7/10", "6/5"],
+  "charges": ["2", "-2"],
+  "eta": "1/2",
+  "families": [0, 1],
+  "precisions": [50, 70],
+  "workers": 32,
+  "wall_seconds": 600,
+  "max_output_bytes": 2000000,
+  "minimum_free_bytes": 107374182400,
+  "additional_acquisition_bytes": 0,
+  "success_status": "CLASSICAL_BULK_CONSTRAINT_CALIBRATION_CHECKED"
+}

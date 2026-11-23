@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "scripts/nled_boundary_response.py": "ddc1fb15b2db454fd7c7c06d9b3942832be6e3ee2c97799b341665918a55f17d",
+    "data/derived/nled-boundary-v1/boundary_20260918T210009657446Z.json": "eae63c0111beb2709f137461e1e7ff2c9e86e2b5a67fed3fbfa4e455fecc1237",
+    "data/raw/physics-bridge-references/nled-static-v1/nomura_yoshida_soda_2004.07560v2.pdf": "86a7c0dbbc0e1e78277caa58e5b9e742da58082ccdc4a9c9c7094d7e9ae4f52a"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2180650901,
+    "new_stored_source_bytes_max": 0,
+    "additional_metadata_reserve_bytes": 1000000,
+    "workers": 4,
+    "numerical_wall_seconds_max": 600,
+    "derived_bytes_max": 10000000,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "calculation": {
+    "dps": 45,
+    "analytic_settings": [
+      {"eta": "0.3", "ell": 2, "alpha": "0.01", "beta": "0.0175"},
+      {"eta": "0.5", "ell": 3, "alpha": "0.02", "beta": "0.03"}
+    ],
+    "analytic_radii": ["1.2", "2", "5"],
+    "analytic_tolerance": 1e-35,
+    "negative_control_floor": 1e-8,
+    "scaled_response_tolerance": 1e-7,
+    "condition_max": 1000000,
+    "ode_rtol": 2e-11,
+    "ode_atol": 1e-13,
+    "exact_sqrt_eta": ["1/4", "1/2", "3/4"]
+  }
+}

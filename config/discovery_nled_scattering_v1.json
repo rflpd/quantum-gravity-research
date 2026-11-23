@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "scripts/nled_boundary_response.py": "ddc1fb15b2db454fd7c7c06d9b3942832be6e3ee2c97799b341665918a55f17d",
+    "data/derived/nled-boundary-v1/boundary_20260918T210009657446Z.json": "eae63c0111beb2709f137461e1e7ff2c9e86e2b5a67fed3fbfa4e455fecc1237",
+    "data/raw/physics-bridge-references/nled-static-v1/nomura_yoshida_soda_2004.07560v2.pdf": "86a7c0dbbc0e1e78277caa58e5b9e742da58082ccdc4a9c9c7094d7e9ae4f52a",
+    "data/raw/physics-bridge-references/nled-scattering-v1/martel_poisson_grqc0502028v1.pdf": "6b9ef2af0fb9ebddcd4e46e8a71466e2ea821cd4f43e25f03c7757c1a05056be",
+    "data/raw/physics-bridge-references/nled-scattering-v1/pradhan_2607.24982v1.pdf": "76f81ff47fcdd0aa1b01571616c550d1bfb241dff5e15292c63d41bff27c6b73"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2181846815,
+    "new_stored_source_bytes_max": 0,
+    "additional_metadata_reserve_bytes": 1000000,
+    "workers": 16,
+    "numerical_wall_seconds_max": 1200,
+    "derived_bytes_max": 10000000,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "calculation": {
+    "g": 0.3, "eta": 0.5, "ell": 2, "m_rplus": 1000,
+    "chi_h": [0.01, 100], "omega": [0.2, 0.5],
+    "primary_profile_nodes": 513, "control_profile_nodes": 257,
+    "horizon_offsets": [0.00001, 0.000001],
+    "radii": [120, 240], "jost_orders": [6, 8],
+    "solvers": ["DOP853", "Radau"],
+    "ode_rtol": 2e-11, "ode_atol": 2e-13, "ode_max_step": 0.5,
+    "numerical_tolerance": 1e-7, "profile_tolerance": 1e-6,
+    "weak_quartic_tolerance": 1e-7, "incoming_condition_max": 100000000,
+    "contrast_resolution_factor": 10,
+    "angular_orders": [24, 48], "flux_ell": [2, 3, 4]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "scope": "Exact curvature-plus-derivative radion Gauss-Bonnet control",
+  "geometry": "Einstein-frame 4D de Sitter flat-slicing jet times flat T7, z=exp(b phi(t))",
+  "external_metric": "ds4^2=-dt^2+exp(2 H t)(dx^2+dy^2+dz^2), evaluated at t=0",
+  "jet": "p=dphi/dt and q=d2phi/dt2 at the evaluation point",
+  "operator": "Full 11D Gauss-Bonnet invariant from explicit Christoffel/Riemann contractions",
+  "integration_control": "separate all exact total derivatives from the surviving H and radion-gradient terms",
+  "interpretation": "Local de Sitter-jet control only; not a Kerr reduction or full 11D effective action."
+}

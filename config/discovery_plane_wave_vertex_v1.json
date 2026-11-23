@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "scope": "Independent pre-caustic plane-wave graviton mode and separated scalar-loop vertex checks, not a full causal kernel",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "scripts/geometry_bridge_benchmark.py": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+    "scripts/scalar_loop_normalization.py": "d77f964e19af603fbb21981d0c368447eb2e62df3346b98e0782646c71551e16",
+    "docs/scalar_loop_results_20260918.md": "57bad9911054bad3f615a8e11ff236dc6b14591a431ede050dd323cb642355a1",
+    "data/index/scalar_loop_conventions_v1.json": "2aadc4c343053ed902f29597c00e7fe41d3730f83a2eac8653b3bd6e2de78b83",
+    "data/index/physics_bridge_validation_register_v1.json": "cee397ec29c77138b0ae8bc1dcb6709e64fac9bc362fcc217d367dad7c669655",
+    "data/raw/physics-bridge-references/curved-response-v1/stanley_1106.4675v2.pdf": "ad0ff2f938edd8c9cef10c949d31a63481a7b0d346b463c58870d06e2a6773e6"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2173319389,
+    "new_stored_source_bytes_max": 0,
+    "additional_metadata_reserve_bytes": 1000000,
+    "workers": 1,
+    "numerical_wall_seconds_max": 120,
+    "derived_bytes_max": 1000000,
+    "new_QNM_solves": false,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "calculation": {
+    "vacuum_tidal_pairs": [["0","0"],["1","-1"],["-1/3","1/3"]],
+    "vertex_tidal_pairs": [["0","0"],["1","-1"],["-1/3","1/3"],["1","1"]],
+    "polarizations": [[[0,1],[1,0]],[[1,0],[0,-1]]],
+    "mode_u": ["0","0.3"],
+    "mode_omega": ["1","5"],
+    "separations": ["0.1","0.5","1"],
+    "feynman_xi": ["0.2","0.5","0.8"],
+    "vertex_omega": "2",
+    "small_t": ["0.01","0.005"],
+    "mpmath_dps": 60,
+    "tensor_tolerance": "1e-45",
+    "vertex_tolerance": "1e-45",
+    "gauss_hermite_order": 4,
+    "quadrature_tolerance": 1e-11,
+    "small_t_residual_over_t6_max": "10",
+    "full_contact_terms": null,
+    "full_curved_Ward_identity": null,
+    "global_causal_contour": null,
+    "curvature_operator_matching": null,
+    "physical_gravitational_QNM_shift": null
+  }
+}

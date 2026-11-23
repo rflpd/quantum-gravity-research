@@ -1,0 +1,45 @@
+{
+  "benchmark_id": "geometry_bridge_ads3_interval_v1",
+  "status": "frozen_before_first_numerical_benchmark",
+  "approved_plan": "docs/geometry_bridge_research_plan_20260915.md",
+  "scope": "Steps 1-3 only: dictionary, source assumptions, single vacuum interval benchmark. No observational or alternative-theory fit.",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "resources": {
+    "workers": 1,
+    "threads_per_worker": 1,
+    "http_workers": 1,
+    "new_stored_source_bytes_max": 8000000,
+    "previous_counted_acquisition_bytes": 2109997135,
+    "additional_metadata_reserve_bytes": 10000000,
+    "reserve_note": "Prior counted acquisitions plus 370805-byte table subset; 10 MB conservative metadata allowance retained, not a measured network-traffic total.",
+    "numerical_wall_seconds_max": 60
+  },
+  "geometry": {
+    "metric": "ds^2 = L^2/z^2 * (-dt^2 + dx^2 + dz^2)",
+    "state": "vacuum, one interval on an infinite boundary line, equal time",
+    "units": "hbar = speed_of_light = k_B = 1; c_CFT denotes central charge",
+    "central_charge_relation": "c_CFT = 3*L/(2*G3), assumed dictionary, not inferred",
+    "interval_length": 1.0,
+    "ads_radii": [0.75, 2.0],
+    "central_charges": [60.0, 600.0],
+    "cutoff_ratios": [0.0001, 0.001, 0.01, 0.05, 0.2, 0.4],
+    "regulators": ["boundary_anchored", "cutoff_endpoints"]
+  },
+  "numerics": {
+    "quad_epsabs_per_radius": 1e-11,
+    "quad_epsrel": 1e-11,
+    "quad_limit": 300,
+    "replica_complex_step": 1e-5,
+    "length_rtol": 1e-9,
+    "length_atol_per_radius": 1e-10,
+    "replica_rtol": 1e-9,
+    "cutoff_scaling_rtol": 1e-5
+  },
+  "sources": [
+    {"name": "rt_2006_v2.pdf", "url": "https://arxiv.org/pdf/hep-th/0603001v2", "arxiv_version": "hep-th/0603001v2", "maximum_bytes": 2000000},
+    {"name": "calabrese_cardy_2008_v3.pdf", "url": "https://arxiv.org/pdf/hep-th/0405152v3", "arxiv_version": "hep-th/0405152v3", "maximum_bytes": 2000000},
+    {"name": "quantum_geometry_1997_v1.pdf", "url": "https://arxiv.org/pdf/gr-qc/9706069v1", "arxiv_version": "gr-qc/9706069v1", "maximum_bytes": 2000000},
+    {"name": "phase_space_2020_v4.pdf", "url": "https://arxiv.org/pdf/1906.08616v4", "arxiv_version": "1906.08616v4", "maximum_bytes": 3000000}
+  ],
+  "interpretation": "Software and analytic reproduction of a known conditional correspondence. Finite-cutoff residuals are scheme effects, not quantum corrections or new observations."
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "scope": "Analytic many-heavy-species reach envelope for the same vacuum cubic operator, not a spectrum search",
+  "dependencies": {
+    "docs/heavy_curvature_results_20260918.md": "d0c2bbc04f0b0870cdd8b20dbeee41cee8e226e39ac1dc3bb7dc0bfa670ceb3f",
+    "scripts/heavy_curvature_reach.py": "243818fbcb633c719e7ddf24d1083e22a07f47384343ce4c560a01785f70159f",
+    "data/index/heavy_curvature_matching_v1.json": "6c399d904efa2fb3519ef8dc15ed2578505ceacac266206bcecd6b967479219d",
+    "data/derived/heavy-curvature-v1/reach_20260918T165643078214Z.json": "dca8057335debff589a9eacb62f570b37af2e18422b1de5ed91d671b3a2798e1"
+  },
+  "screens": {"u_min":"10","collective_loop_proxy_max":"0.01","kappa_m_max":"0.1","v_max":"0.1"},
+  "collective_screen_status": "Explicit conservative positive degree-weighted loop proxy, not a universal necessary condition, rigorous loop error bound or species-scale theorem",
+  "species_weights": {"real_scalar":1,"complex_scalar":2,"dirac":-4},
+  "v_for_controls":"0.001",
+  "controls": [
+    {"name":"one_real","entries":[{"species":"real_scalar","count":1,"u":"10"}]},
+    {"name":"one_dirac","entries":[{"species":"dirac","count":1,"u":"10"}]},
+    {"name":"balanced_equal_mass","entries":[{"species":"real_scalar","count":4,"u":"10"},{"species":"dirac","count":1,"u":"10"}]},
+    {"name":"mixed_masses","entries":[{"species":"real_scalar","count":2,"u":"10"},{"species":"dirac","count":3,"u":"20"}]},
+    {"name":"over_budget_negative_control","entries":[{"species":"dirac","count":10000,"u":"10"}]}
+  ],
+  "resources":{"workers":1,"wall_seconds_max":30,"new_acquisition_bytes_max":0,"derived_bytes_max":200000,"free_disk_bytes_min":107374182400},
+  "unknowns":{"actual_particle_spectrum":null,"full_EFT_remainder":null,"independent_UV_cubic_coefficient":null,"observational_likelihood":null}
+}

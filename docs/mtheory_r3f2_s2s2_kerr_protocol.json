@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "scope": "Lorentzian Kerr shape inventory of the partial R3F2 basis on S2 x S2 x T3",
+  "source": "https://arxiv.org/abs/hep-th/0703154, section 3, equation (15)",
+  "geometry": "Kerr exterior x S2(Y1) x S2(Y2) x T3, with F4=f vol(S2) wedge vol(S2)",
+  "frame": "The external Kerr Riemann tensor is transformed to a local orthonormal frame; the 11D inverse metric is diagonal with one negative entry",
+  "controls": [
+    "Kerr x T7",
+    "Kerr x S2(Y1) x S2(Y2) x T3 with Y1=1,Y2=0",
+    "Kerr x S2(Y1) x S2(Y2) x T3 with Y1=0,Y2=1",
+    "Kerr x S2(Y1) x S2(Y2) x T3 with Y1=Y2=1",
+    "internal-only baselines for each internal curvature control"
+  ],
+  "checks": [
+    "The Y1 and Y2 mixed external rows agree under factor exchange.",
+    "After removing the common flat external baseline, the Y1=Y2=1 curvature increment equals the sum of the two unit-curvature increments.",
+    "The flat branch retains B21[29]/B21[30] proportionality.",
+    "The combined curved Kerr shape matrix has rank two."
+  ],
+  "interpretation": "A Lorentzian fixed-background shape control only; it does not provide missing coefficients, metric variation or a corrected 11D solution"
+}

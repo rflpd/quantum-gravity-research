@@ -1,0 +1,32 @@
+{
+  "purpose": "Development posterior sensitivity and computational scaling; not a GR test",
+  "reference_sha256": "e350badbcf052c5b99c683efc35c0ab8a1022246c26dada5944e99b7650dc2e8",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "reference_runs": [
+    "sampler_20260914T160309865628Z_whitened_seed2026091404_validation_4chains",
+    "sampler_20260914T160311041753Z_whitened_seed2026091405_validation_4chains"
+  ],
+  "covariance_variants": ["scaled_acf_squared", "scaled_acf_literal", "unscaled_factor_then_scaled"],
+  "input_variants": ["released", "integer_even_implicit_n", "integer_odd_implicit_n", "integer_odd_explicit_n", "peak_even_implicit_n", "peak_odd_implicit_n", "peak_odd_explicit_n"],
+  "workers": 4,
+  "worker_cpus": [12, 13, 14, 15],
+  "evaluation_batch_size": 32,
+  "fixed_point_ratio_atol": 1e-7,
+  "psis_k_warning": 0.7,
+  "notes": [
+    "Every retained draw from both seeds is evaluated; no posterior-based selection or thinning.",
+    "Raw and Pareto-smoothed importance weights are both recorded; report both seeds separately.",
+    "Importance weight concentration ESS is not autocorrelation-adjusted posterior ESS.",
+    "A low Pareto k is a diagnostic, not proof that unvisited support or all systematics are covered.",
+    "Covariance variants are controlled floating-point experiments; input controls reproduce or remove the odd-length artifact, not a new noise calibration.",
+    "No pass threshold for new physics is introduced; the frozen discovery protocol is unchanged."
+  ],
+  "layout_benchmark": {
+    "logical_cpu_counts": [4, 8, 16, 32],
+    "chains_per_logical_cpu": 1,
+    "seed": 2026091404,
+    "phase": "pilot",
+    "outer_seconds_limit_per_run": 930,
+    "notes": "Same per-chain warmup/draw counts and prior; total workload increases with chains. Measure throughput, CPU cost and convergence, not fixed-total-work speedup. Layout runs execute one at a time."
+  }
+}

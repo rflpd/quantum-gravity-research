@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "scope": "Direct Kerr shape comparison between the partial R3F2 basis and the external Gauss-Bonnet invariant",
+  "basis_source": "https://arxiv.org/abs/hep-th/0703154, section 3, equation (15)",
+  "geometry": "fixed Kerr exterior with spin 0.85, internal S4 x T3, unit S4 curvature and F4=f vol(S4)",
+  "controls": "Nine saved exterior probes; flat-internal and curved-internal contractions; internal-only baseline subtracted",
+  "target": "The external Kerr Gauss-Bonnet scalar from the exact fixed-Kerr geometry, not a corrected 11D field equation",
+  "interpretation": "Shape alignment only; coefficients, completion and metric variation remain unresolved"
+}

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "scope": "Minimum omitted shape-source requirement after the partial R3F2 shape gate",
+  "geometry": "S4 x T3 internal factor with fixed coordinate F4 flux and nine saved Kerr probes",
+  "inputs": "Verified direct R3F2 shape rows and the radion-matching c5/lambda ratio",
+  "known_shape_basis": "8*B21[29] + constant, with B21[30] proportional to B21[29] on this control",
+  "target": "10*(7/144)*B21[5]",
+  "definition": "required_completion = target - least_squares_projection(target, known_shape_basis)",
+  "interpretation": "A necessary source-pattern ledger for omitted completion sectors; not an operator identification or coefficient derivation",
+  "acceptance": [
+    "The target and projection use the same nine fixed probes as the shape gate.",
+    "The residual is retained with sign and probe metadata.",
+    "The residual is orthogonal to the fitted known basis up to floating-point tolerance.",
+    "No coefficient is assigned to the omitted completion."
+  ]
+}

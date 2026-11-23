@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "scope": "No-flux local 11D Einstein-Hilbert plus Gauss-Bonnet equation control",
+  "geometry": "Same spin-0.85 Kerr x flat-T7 warped scalar jets",
+  "equation": "E_AB + lambda H_AB = 0, with E_AB=R_AB-1/2 G_AB R and H_AB the GB Lovelock tensor",
+  "diagnostic": "Compare lambda required by external and internal block traces at each point",
+  "normalization": "b=0.1, 1/sqrt(63), 1 controls; b=0 is the zero-warp control",
+  "interpretation": "Necessary local no-flux test only; flux stress, R4 completion, shape modes and full scalar equations are absent."
+}

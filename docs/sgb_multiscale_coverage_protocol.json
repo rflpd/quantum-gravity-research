@@ -1,0 +1,15 @@
+{
+  "n": 26,
+  "lmax": 30,
+  "far_radial_rule": "numpy.geomspace(1e-4, 1e-2, 5)",
+  "near_radial_rule": "1 - numpy.geomspace(1e-4, 1e-3, 4)",
+  "angular_rule": "Reuse the 36 unique angular coordinates from the first 1728 original training points, sorted ascending",
+  "added_count": 324,
+  "pilot_indices": [0, 179, 180, 215, 288, 323],
+  "validation_x_decimal": [".000177", ".00073", ".0073", ".127", ".577", ".957", ".99927", ".99973"],
+  "validation_u_decimal": [".227", ".757", ".9991"],
+  "validation_rule": "Cartesian product, 24 fixed points, never fit to these points",
+  "local_operator_policy": "Same binary64-rounded radius and angular inputs as old cache; 100-digit assembly with complex step1e-45, 75 saved digits; pilot compared with120-digit assembly and step1e-55",
+  "fit_policy": "Preserve old1989 rows and fixed map, component norms, cutoff1e-11, split arithmetic and100/120 recovery; only add new training rows",
+  "caveat": "Adding rows changes the effective least-squares objective despite fixed per-component weights. No claim that coverage is the only cause or that this test will succeed."
+}

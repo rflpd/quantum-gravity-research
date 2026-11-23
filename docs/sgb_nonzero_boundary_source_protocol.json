@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "target": "docs/sgb_nonzero_boundary_target_protocol.json",
+  "pilot_training_indices": [0, 864, 1727, 1989, 2204, 2312],
+  "algebra": "t^2=1-a^2 with a exact binary64 0.85; true outer horizon R=1+t, positive square-root branch",
+  "construction": "Symbolically differentiate metric perturbation; reduce each of112 entries to h0+t*h1 with exact rational h0,h1; verify polynomial reconstruction modulo t^2-(1-a^2). Apply existing exact rational tangent Ricci separately to h0 and h1, then recombine by linearity.",
+  "independent_comparison": "Numerically differentiate the analytic target with mpmath, apply production jet-to-metric map and complex-step Ricci",
+  "precision_digits": [100, 120],
+  "saved_source_digits": 60,
+  "normalized_gate": "1e-70",
+  "normalization": "abs(actual-exact)/(1+abs(exact))",
+  "controls": "Exact rational/radical/mixed/reciprocal reductions, conjugate norm identity, and rejection of a deliberately corrupted decomposition",
+  "scope": "Six-point source pilot only. No rounded-horizon substitution, fitted source, constrained-map qualification or physical discovery."
+}

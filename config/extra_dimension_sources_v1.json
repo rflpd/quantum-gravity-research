@@ -1,0 +1,14 @@
+{
+  "plan_sha256": "0c13e3f5967f9575dd223f273a358725f7e565a4473da0f7c0c18b351ec4b179",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "resources": {
+    "previous_counted_acquisition_bytes": 2213979527,
+    "new_stored_source_bytes_max": 20000000,
+    "additional_metadata_reserve_bytes": 1000000
+  },
+  "sources": [
+    {"name": "han_9811350v4.pdf", "arxiv_version": "hep-ph/9811350v4", "url": "https://arxiv.org/pdf/hep-ph/9811350v4", "maximum_bytes": 4000000},
+    {"name": "lee_2002.11761v1.pdf", "arxiv_version": "2002.11761v1", "url": "https://arxiv.org/pdf/2002.11761v1", "maximum_bytes": 4000000},
+    {"name": "venugopalan_published_2026.pdf", "arxiv_version": "journal:10.1038/s41598-026-35656-6", "url": "https://web.stanford.edu/group/grattalab/Publications/Gautam_2026_ScientificReports.pdf", "maximum_bytes": 12000000}
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "scope": "Absolute spatially projected retarded stress kernel and finite delayed metric-source response in a plane-wave control",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "scripts/geometry_bridge_benchmark.py": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+    "scripts/stress_bitensor.py": "11fb7243b0ff93d480b6c7ed3ab031e2ffe95886cc2460cd80fec1c1b974e431",
+    "scripts/separated_stress_response.py": "cbc6a8a87370a0d8c5f5e5bfabaadfe9d19a2fc5c6366f2165932d6489d919d7",
+    "scripts/plane_wave_vertex.py": "f1ec64af542686b3acede296e9847015e788f507a7466cb063e5b743b85f50dd",
+    "scripts/scalar_loop_normalization.py": "d77f964e19af603fbb21981d0c368447eb2e62df3346b98e0782646c71551e16",
+    "scripts/retarded_response_calibration.py": "044308fd13c7cf4be61cbe0501808510ac9621882256a3473fc0169b018c3310",
+    "scripts/quartic_phase_matching.py": "1382b67060f4d1e1ac937b3591167509dfc6232883a2ea9f3541db7ec804b1f1",
+    "docs/stress_bitensor_results_20260918.md": "7a55554928d533cdd9a97f9a0ab4fc7d76fc658394bb4eab53300e0558e32538",
+    "docs/retarded_projection_next_gate_20260918.md": "bdcd0ec060926d529f4bea62321a8f42ca29570ef2738a170734326ae08e4fc2",
+    "data/raw/physics-bridge-references/curved-response-v1/stanley_1106.4675v2.pdf": "ad0ff2f938edd8c9cef10c949d31a63481a7b0d346b463c58870d06e2a6773e6",
+    "data/raw/physics-bridge-references/retarded-response-v1/anderson_gr-qc_0209075v1.pdf": "4e26dc86db024faff92108bf732c33fe4877a7cd4238a320e51a792234cf2a78"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2178390914,
+    "new_stored_source_bytes_max": 0,
+    "additional_metadata_reserve_bytes": 2000000,
+    "workers": 6,
+    "threads_per_worker": 1,
+    "numerical_wall_seconds_max": 600,
+    "derived_bytes_max": 2000000,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "calculation": {
+    "dps": 50,
+    "mp_tolerance": "1e-32",
+    "double_tolerance": "1e-11",
+    "vertex": {"h":["0","1"], "U":["1/4","1/2","1"], "omega":["1","2"], "xi":["1/5","1/2","4/5"], "hermite_order":4},
+    "mass_arguments": [["0","0"],["1/32","0"],["1/8","0"],["1/2","0"],["2","0"],["8","0"],["1/2","-1/4"],["2","-1/2"]],
+    "flat_q": [["-10","0"],["-5","0"],["-4","0"],["-1","0"],["0","0"],["1","0"],["10","0"],["-1","-1"]],
+    "flat_omega": ["1","2"],
+    "laplace_ratios": ["-1/2","1/4","2"],
+    "local_U": ["1e-4","5e-5"],
+    "local_tolerance": "1e-30",
+    "pulse": {"h":["0","1"], "mass":["0","1","3"], "omega":"2", "center":"1/2", "half_width":"1/4", "orders":[24,48,96], "relative_tolerance":"1e-8", "scale_floor":"1e-20"},
+    "curved_coincident_contact_terms": null,
+    "self_consistent_metric_solution": null,
+    "black_hole_QNM_shift": null,
+    "novelty_claim": false
+  }
+}

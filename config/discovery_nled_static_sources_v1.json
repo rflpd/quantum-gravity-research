@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "scope": "One original derivation for static master-to-physical field reconstruction",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "scripts/geometry_bridge_benchmark.py": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+    "scripts/audit_discovery_sources.py": "63e51b70b9a7ec7fc415fac5590d2d4d2892abb75339c73379a512afd1cdfc8f"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2179819443,
+    "new_stored_source_bytes_max": 3000000,
+    "additional_metadata_reserve_bytes": 100000,
+    "source_bytes_including_receipts_max": 3100000,
+    "selected_papers_max": 1,
+    "http_concurrency": 1,
+    "science_runs": false,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "sources": [
+    {"name": "nomura_yoshida_soda_2004.07560v2.pdf", "arxiv_version": "2004.07560v2", "url": "https://arxiv.org/pdf/2004.07560v2", "maximum_bytes": 3000000}
+  ]
+}

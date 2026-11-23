@@ -1,0 +1,50 @@
+{
+  "benchmark_id": "geometry_bridge_nonuniqueness_v1",
+  "status": "frozen_before_first_execution",
+  "scope": "Bounded step 5: Einstein/Gauss-Bonnet AdS5 comparison at matched effective radius and c. Known theoretical counterexample, not a fit, a full CFT construction or continuation of the AdS3 geometry.",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "scripts/geometry_bridge_benchmark.py": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+    "scripts/geometry_bridge_first_law.py": "9ac7309eaa526680f243fd84e6f1a6dbbd77c9e5359d7234b6e2b211592e7479",
+    "config/geometry_bridge_first_law_v1.json": "1e9368594130a3037494f77ba93593ff8cd45838451ab01a5ce766c867e1419f",
+    "data/index/physics_bridge_validation_register_v1.json": "cee397ec29c77138b0ae8bc1dcb6709e64fac9bc362fcc217d367dad7c669655"
+  },
+  "resources": {
+    "workers": 1, "threads_per_worker": 1, "http_workers": 1,
+    "new_stored_source_bytes_max": 10000000,
+    "previous_counted_acquisition_bytes": 2112306200,
+    "additional_metadata_reserve_bytes": 10000000,
+    "numerical_wall_seconds_max": 60
+  },
+  "sources": [
+    {"name": "buchel_2010_v2.pdf", "url": "https://arxiv.org/pdf/0911.4257v2", "arxiv_version": "0911.4257v2", "maximum_bytes": 3000000},
+    {"name": "myers_sinha_2011_v2.pdf", "url": "https://arxiv.org/pdf/1011.5819v2", "arxiv_version": "1011.5819v2", "maximum_bytes": 3000000},
+    {"name": "fan_2020_v2.pdf", "url": "https://arxiv.org/pdf/1912.01013v2", "arxiv_version": "1912.01013v2", "maximum_bytes": 2000000},
+    {"name": "camanho_2014_v1.pdf", "url": "https://arxiv.org/pdf/1407.5597v1", "arxiv_version": "1407.5597v1", "maximum_bytes": 3000000}
+  ],
+  "model": {
+    "bulk_dimension": 5, "boundary_dimension": 4,
+    "action": "I = (1/(2*ellP^3))*integral sqrt(-g) [12/L_bare^2 + R + lambda*L_bare^2*X4/2]",
+    "X4": "R_abcd R^abcd - 4 R_ab R^ab + R^2",
+    "branch": "Einstein-connected root f_inf = 2/(1+sqrt(1-4*lambda))",
+    "matching": "Fix effective AdS radius and c; tune bare radius and positive ellP^3. This is algebraic matching, not observational parameter estimation.",
+    "effective_radii": [0.75, 2.0],
+    "central_charges_c": [100.0, 1000.0],
+    "couplings": [-0.19444444444444445, -0.15, -0.05, 0.0, 0.01, 0.05, 0.09],
+    "cutoff_ratios": [0.01, 0.005, 0.0025, 0.00125],
+    "dimension_controls": [3, 4, 5, 7],
+    "rejected_flux_couplings": [-0.25, 0.12],
+    "bounds_note": "-7/36 <= lambda <= 9/100 are necessary conformal energy-flux screens in this normalization, not a proof of UV completeness or all-background stability. Endpoints are saturation controls.",
+    "units": "hbar = speed_of_light = k_B = 1; L_bare and effective_radius have length units; ellP^3 has length^3 units; a,c,lambda,f_inf are dimensionless"
+  },
+  "numerics": {
+    "rtol": 1e-10, "atol": 1e-10,
+    "curvature_atol": 1e-9,
+    "quad_epsabs": 1e-12, "quad_epsrel": 1e-12,
+    "quad_limit": 300,
+    "log_slope_rtol": 1e-4,
+    "rank_absolute_tolerance": 1e-10,
+    "complex_step": 1e-20
+  },
+  "interpretation": "Equal geometry and normalized linear response do not imply equal interactions or entropy data. a/c distinguishes this restricted family only. No astronomical mapping, new observation, independent second-order theorem proof, fitted theory family or final-theory claim."
+}

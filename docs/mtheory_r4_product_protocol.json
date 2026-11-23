@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "scope": "Named 11D Riemann-quartic operator on a 4D x 7D constant-curvature product",
+  "source_operator": "e^-1 L_R4 = 32(4 I1 - I2), from arXiv:1711.11313v2 Eq. (2.2), in an on-shell field-redefinition basis",
+  "invariants": [
+    "I1=R_abce R^a_d^c_g R^b_f^d_h R^efgh",
+    "I2=R_abce R^ab_df R^cd_gh R^efgh"
+  ],
+  "geometry": "4D external and 7D internal constant-sectional-curvature product",
+  "einstein_frame": "2a+7b=0",
+  "flux_scope": "Zero F4 or covariantly constant F4 for which the derivative-F4 terms in the cited representative vanish",
+  "interpretation": "Exact product-operator scaling control, not a full compactification or a physical black-hole prediction."
+}

@@ -1,0 +1,13 @@
+{
+  "description": "Frozen after the original18point benchmark, before evaluating these30new manufactured probes. Not external/blinded validation or physical data.",
+  "offgrid_x_decimal": [".000137", ".00317", ".083", ".431", ".873", ".99983"],
+  "u_decimal": [".119", ".563", ".9917"],
+  "horizon_epsilon_decimal": ["1e-5", "1e-7", "1e-9", "1e-11"],
+  "horizon_rule": "r=true_Kerr_root*(1+epsilon), x=production_p/r, recomputed within each precision context",
+  "offgrid_rule": "r=production_p/x without binary64 radius rounding; same convention as the inspected diagnostic",
+  "precision_digits": [100, 120],
+  "saved_digits": 40,
+  "transform_absolute_gate": "1e-60",
+  "fit_labels": ["raw-0", "raw-1", "corrected-0", "corrected-1"],
+  "policy": "No refits, source changes, retries selected for improvement, or reserved24physical evaluations. Retain all outcomes. Gates certify arithmetic only; compare errors descriptively without a physical acceptance claim."
+}

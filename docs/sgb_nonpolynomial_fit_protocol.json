@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "status": "Frozen before any non-polynomial source fit",
+  "target_protocol": "docs/sgb_nonpolynomial_target_protocol.json",
+  "source_cache": "data/derived/sgb-nonpolynomial-source-cache-v1/sources.npz",
+  "source_requirement": "All2313 pointwise checks, exact six-pilot agreement and full numerical reconstruction replay must pass before fit",
+  "levels": [
+    {"name": "low", "n": 22, "L": 26, "design": "data/derived/sgb-native-resolution-design-v1/low/design.npz"},
+    {"name": "baseline", "n": 26, "L": 30, "design": "data/derived/sgb-native-paired-design-v1/design.npz"},
+    {"name": "high", "n": 30, "L": 34, "design": "data/derived/sgb-native-resolution-design-v1/high/design.npz"}
+  ],
+  "arms": ["raw", "corrected"],
+  "repetitions_per_arm": 2,
+  "driver": "scipy.linalg.lstsq gelsy",
+  "cutoff": "1e-11",
+  "weights": "Existing frame_scale(points,4,p) and existing eight component norms, unchanged across levels and arms. No new-source normalization or tuning after outcomes.",
+  "rhs_conversion": "Exact rational source -> nearest binary64; check equality to60-digit cached source rounded to binary64. Apply frame weights/norms in longdouble then binary64, matching existing design assembly.",
+  "weight_audit": "Before fitting, report per-component raw and weighted maximum and L2 magnitudes and ratios to old polynomial source. This describes inherited weighting, not statistically justified noise whitening or an invariant norm. Do not compare absolute fit errors across targets as if equally normalized.",
+  "design_requirements": "Recheck existing full replay, structural and action-check receipts and array hashes. Do not rebuild or tune matrices for this target.",
+  "solve_diagnostics": "Retain every solution/rank; extended-precision residual and stationarity diagnostics; exact repetition comparisons without selecting a winner.",
+  "recovery": {"precision_digits": [100, 120], "serialized_digits": 70, "retain_80_digit_disagreements": true},
+  "field_diagnostics": "Original18 plus existing frozen30 probe definitions. Compare recovered field (with horizon correction for corrected arm) to independent analytic non-polynomial target jets. Both100/120digits; retain signed40-digit jet/mixed-equation/ingoing records and geometry gates. No polynomial target substitution.",
+  "precision_agreement": "Agreement is a numerical-evaluation gate, not an accuracy acceptance threshold or physical qualification.",
+  "comparison": "Report all levels, arms, repetitions and points. Use unchanged coordinate-dependent diagnostics. No best metric or level selection; no presumption of monotonic convergence. Fixed grid and simultaneous n/L changes do not isolate radial versus angular convergence.",
+  "reserved24": "Untouched",
+  "limits": "Manufactured zero-charge, zero-horizon-data target. Nonzero boundary/charge cases and independent physical-source validation remain outstanding. No observational or new-physics claim."
+}

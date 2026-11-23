@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "scope": "Approved discovery batch 1: primary-source acquisition and audit only",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "scripts/geometry_bridge_benchmark.py": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+    "data/index/physics_bridge_validation_register_v1.json": "cee397ec29c77138b0ae8bc1dcb6709e64fac9bc362fcc217d367dad7c669655"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2114997815,
+    "new_stored_source_bytes_max": 39000000,
+    "additional_metadata_reserve_bytes": 1000000,
+    "source_bytes_including_receipts_max": 40000000,
+    "http_concurrency": 1,
+    "selected_papers_max": 12,
+    "science_runs": false,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "sources": [
+    {"name": "feng_2608.16517v1.pdf", "arxiv_version": "2608.16517v1", "url": "https://arxiv.org/pdf/2608.16517v1", "maximum_bytes": 5000000},
+    {"name": "wang_guo_2609.10967v1.pdf", "arxiv_version": "2609.10967v1", "url": "https://arxiv.org/pdf/2609.10967v1", "maximum_bytes": 3000000},
+    {"name": "bilson_0807.3695v2.pdf", "arxiv_version": "0807.3695v2", "url": "https://arxiv.org/pdf/0807.3695v2", "maximum_bytes": 3000000},
+    {"name": "jokela_ponni_2007.00010v2.pdf", "arxiv_version": "2007.00010v2", "url": "https://arxiv.org/pdf/2007.00010v2", "maximum_bytes": 3000000},
+    {"name": "hashimoto_2008.10883v2.pdf", "arxiv_version": "2008.10883v2", "url": "https://arxiv.org/pdf/2008.10883v2", "maximum_bytes": 2000000},
+    {"name": "jokela_etal_2504.07016v2.pdf", "arxiv_version": "2504.07016v2", "url": "https://arxiv.org/pdf/2504.07016v2", "maximum_bytes": 4000000},
+    {"name": "fan_yang_2310.10419v3.pdf", "arxiv_version": "2310.10419v3", "url": "https://arxiv.org/pdf/2310.10419v3", "maximum_bytes": 3000000},
+    {"name": "fan_yang_2511.12886v2.pdf", "arxiv_version": "2511.12886v2", "url": "https://arxiv.org/pdf/2511.12886v2", "maximum_bytes": 5000000},
+    {"name": "aziz_howl_2510.19714v3.pdf", "arxiv_version": "2510.19714v3", "url": "https://arxiv.org/pdf/2510.19714v3", "maximum_bytes": 5000000},
+    {"name": "marletto_etal_2511.07348v1.pdf", "arxiv_version": "2511.07348v1", "url": "https://arxiv.org/pdf/2511.07348v1", "maximum_bytes": 1000000},
+    {"name": "gundhi_etal_2604.19696v3.pdf", "arxiv_version": "2604.19696v3", "url": "https://arxiv.org/pdf/2604.19696v3", "maximum_bytes": 3000000},
+    {"name": "vidal_iyer_2607.03429v1.pdf", "arxiv_version": "2607.03429v1", "url": "https://arxiv.org/pdf/2607.03429v1", "maximum_bytes": 2000000}
+  ]
+}

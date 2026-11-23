@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "scope": "Off-shell product-density control for the sourced linear-in-F R3F2 Noether family",
+  "source_protocol": "docs/mtheory_r3f2_noether_family_protocol.json",
+  "geometry": {
+    "manifold": "M4 = S2(x1) x S2(x2), internal = S4(y) x T3",
+    "dimensions": 11,
+    "riemann_convention": "R_abcd = k (delta_ac delta_bd - delta_ad delta_bc) on each constant-curvature factor",
+    "flux": "F4 = vol(S4), with unit local normalization",
+    "internal_reference": "y=1 and x1=x2=0 baseline is subtracted from every sourced family column"
+  },
+  "controls": [
+    [0, 0], [1, 0], [0, 1], [1, 1], [1, -1],
+    [2, 3], [-1, 2], [2, -1], [3, 1], [2, 2]
+  ],
+  "targets": {
+    "gauss_bonnet_4d": "8*x1*x2",
+    "mixed_B21_5_after_baseline": "192*(x1^2+x2^2)"
+  },
+  "tests": [
+    "Evaluate all 30 published B21 contractions at every control point.",
+    "Substitute every sourced linear-in-F coefficient relation and form one response column per free b-parameter.",
+    "Subtract the internal-only response at (x1,x2)=(0,0) from each family column.",
+    "Measure the numerical rank and least-squares residual against the 4D Gauss-Bonnet target.",
+    "Record the result as an off-shell density-shape boundary, not a metric-variation no-go theorem."
+  ],
+  "tolerances": {
+    "zero_shape": 1e-12,
+    "rank_rcond": 1e-12,
+    "expected_family_rank": 2
+  }
+}

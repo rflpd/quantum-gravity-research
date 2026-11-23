@@ -1,0 +1,26 @@
+{
+  "version":1,
+  "protocol_sha256":"ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies":{
+    "scripts/strong_field_background.py":"8c96625a3303861e719cf3b7bcda898782b5ccec87fe592b24fc9f6b15892baf",
+    "scripts/constitutive_response.py":"71aa9e9d7ce09d33d65d97a307360c628f972e176ac966531a5175e04cfcf1cc",
+    "data/raw/physics-bridge-references/dirac-batch1-v1/nomura_yoshida_2111.06273v2.pdf":"a8badbe7e2fbc4d50cfc3b981eaee19c87a068dae0dc471f02eba183d5b3a299",
+    "data/raw/physics-bridge-references/dirac-batch1-v1/bastianelli_0812.4849v1.pdf":"c0ba0b57f459cd03fa9ec36234e58e64acd214ab570d577806307b01cbf66071",
+    "data/raw/physics-bridge-references/strong-field-love-v1/barbosa_2602.00349v2.pdf":"eabfa5a2f146003d399d991257e342e07988b2c92c3f491266ac7890adf96bac"
+  },
+  "resources":{"previous_counted_acquisition_bytes":2179819443,"new_stored_source_bytes_max":0,"additional_metadata_reserve_bytes":10000000,"workers":8,"solver_workers":5,"numerical_wall_seconds_max":1200,"derived_bytes_max":10000000},
+  "calculation":{
+    "g":0.3,"eta":0.5,"ell":2,"m_rplus":1000,
+    "chi_h":[0.01,100],"radii":[3,10,30],
+    "field_min":1e-8,"field_max":100,"profile_sizes":[257,513],
+    "field_controls":[0.01,1,100],"dps":45,
+    "horizon_offsets":[1e-5,1e-6],"ode_rtol":2e-11,"ode_atol":1e-13,
+    "green_orders":[96,192],
+    "field_relative_tolerance":1e-8,"profile_relative_tolerance":1e-5,
+    "matrix_identity_tolerance":1e-11,"response_absolute_tolerance":1e-8,
+    "response_relative_tolerance":1e-8,"green_absolute_tolerance":1e-10,
+    "green_relative_tolerance":1e-5,
+    "weak_field_coefficient_relative_tolerance":0.0002,
+    "full_EFT_remainder_bound":null,"lifetime":null,"asymptotic_Love_matrix":null,"novelty_claim":false
+  }
+}

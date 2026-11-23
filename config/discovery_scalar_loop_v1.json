@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "scope": "Independent flat tensor stress-response normalization and causal conventions before curved propagation",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "scripts/geometry_bridge_benchmark.py": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+    "scripts/retarded_response_calibration.py": "044308fd13c7cf4be61cbe0501808510ac9621882256a3473fc0169b018c3310",
+    "scripts/curved_response_consistency.py": "1bcdf169c9f648b52b1f11696a6076bc5d04611e9dfb371b5494f6af4b1bf0df",
+    "docs/curved_response_results_20260918.md": "ee3304b79f9f7248beace65fc57287dc2441d32b916c417292d4106838dc814b",
+    "data/index/physics_bridge_validation_register_v1.json": "cee397ec29c77138b0ae8bc1dcb6709e64fac9bc362fcc217d367dad7c669655",
+    "data/raw/physics-bridge-references/retarded-response-v1/anderson_gr-qc_0209075v1.pdf": "4e26dc86db024faff92108bf732c33fe4877a7cd4238a320e51a792234cf2a78",
+    "data/raw/physics-bridge-references/curved-response-v1/stanley_1106.4675v2.pdf": "ad0ff2f938edd8c9cef10c949d31a63481a7b0d346b463c58870d06e2a6773e6"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2173319389,
+    "new_stored_source_bytes_max": 0,
+    "additional_metadata_reserve_bytes": 1000000,
+    "workers": 1,
+    "numerical_wall_seconds_max": 120,
+    "derived_bytes_max": 1000000,
+    "new_QNM_solves": false,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "calculation": {
+    "mass": "1",
+    "real_q": ["0.01","1","10","-1","-3.9","-4","-4.1","-5","-8","-16"],
+    "complex_q": [["1","0.5"],["1","-0.5"],["-5","0.25"],["-5","-0.25"]],
+    "cut_frequency_signs": [1,-1],
+    "s_over_m2": [3,4,5,8,16,100],
+    "polarizations": [[[0,1],[1,0]],[[1,0],[0,-1]]],
+    "momentum_pairs": [
+      {"mass":4, "p":[5,3,0,0], "pprime":[5,-3,0,0]},
+      {"mass":4, "p":[5,3,0,0], "pprime":[5,0,3,0]},
+      {"mass":1, "p":[3,2,2,0], "pprime":[3,0,2,2]}
+    ],
+    "improvement_xi": ["0","1/6","1"],
+    "local_coefficients_count": 8,
+    "kubo_energy": "2",
+    "kubo_frequencies": [["1","0.5"],["-1","0.5"],["3","0.5"]],
+    "mpmath_dps": 70,
+    "comparison_tolerance": "1e-45",
+    "kubo_tolerance": "1e-25",
+    "curved_kernel": null,
+    "physical_gravitational_QNM_shift": null,
+    "full_curved_Ward_identity": null,
+    "full_curvature_operator_matching": null
+  }
+}

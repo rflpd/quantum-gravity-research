@@ -1,0 +1,129 @@
+"""Six-point, fixed-degree coverage control with double and HP assembly arms."""
+import argparse
+from concurrent.futures import ProcessPoolExecutor
+import json
+from pathlib import Path
+import sys
+
+import mpmath as mp
+import numpy as np
+
+import sgb_coefficient_angular_sequence as solver
+import sgb_rotating_refinement as assembly
+from sgb_near_horizon_assembly_audit import POINTS
+from sgb_operator_precision_audit import mp_ricci
+from sgb_spectral_precision_audit import spectral_jets
+from sgb_source_precision_audit import source_at
+
+OUT = solver.ROOT/'data/derived/sgb-coverage-pilot-v1'
+
+
+def build(point):
+    assembly.init_worker()
+    x,u = point
+    rp = 1+np.sqrt(1-.85**2)
+    r = rp/x
+    basis = solver.basis_jets(x,u,26,30,rp)
+    op,target = assembly.assemble(point)
+    double = np.array([op[i,j] for i,j in solver.COMPONENTS])@basis
+    double_target = np.array([target[i,j] for i,j in solver.COMPONENTS])
+    results = []
+    for digits in (80,100):
+        with mp.workdps(digits):
+            a,rv,uv,pv = map(lambda z:mp.mpf(float(z)),(.85,r,u,rp))
+            bg = list(map(mp.mpf,assembly.BACKGROUND(a,rv,uv)))
+            mapping = np.asarray(assembly.MAPPING(a,rv,uv),dtype=object)
+            step = mp.mpf('1e-35' if digits==80 else '1e-45')
+            operator = mp.matrix(8,24)
+            for k in range(24):
+                value = mp_ricci([v+mp.j*step*mp.mpf(mapping[i,k]) for i,v in enumerate(bg)])
+                for j,(b,c) in enumerate(solver.COMPONENTS):
+                    operator[j,k] = mp.im(value[b,c])/step
+            expanded = operator*mp.matrix(basis.tolist())
+            high = np.array(expanded.tolist(),dtype=float)
+            ells = sorted(assembly.COEFFICIENTS)
+            scalar = np.array([assembly.COEFFICIENTS[ell] for ell in ells]).T
+            source,_,_ = source_at(assembly.BACKGROUND,a,rv,uv,spectral_jets(scalar,ells,pv/rv,uv,pv))
+            high_target = np.array([float(source[i,j]) for i,j in solver.COMPONENTS])
+            rounding = float(max(abs(mp.mpf(float(high[i,j]))-expanded[i,j]) for i in range(8) for j in range(high.shape[1])))
+            results.append((high,high_target,rounding))
+    assert np.array_equal(results[0][0],results[1][0])
+    assert np.array_equal(results[0][1],results[1][1])
+    return double,double_target,results[1][0],results[1][1],dict(x=x,u=u,
+        high_precision_rounded_expansion_agrees=True,max_absolute_expanded_rounding_error=results[1][2],
+        max_absolute_double_vs_hp_expanded_difference=float(np.max(abs(double-results[1][0]))))
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--verify',action='store_true')
+    args = parser.parse_args()
+    if args.verify:
+        report = json.loads((OUT/'report.json').read_text())
+        for path,expected in report['hashes'].items():
+            assert solver.hashes([solver.ROOT/path])[path] == expected
+        print('Coverage pilot artifact hashes verified; no assembly or fit rerun.')
+        return
+    OUT.mkdir(parents=True,exist_ok=False)
+    cache = np.load(solver.PRIOR/'operators.npz')
+    assert not set(POINTS).intersection(map(tuple,cache['points']))
+    with ProcessPoolExecutor(max_workers=6) as pool:
+        extra = list(pool.map(build,POINTS))
+    np.savez(OUT/'extra-rows.npz',points=POINTS,double=np.array([v[0] for v in extra]),
+             double_target=np.array([v[1] for v in extra]),hp=np.array([v[2] for v in extra]),
+             hp_target=np.array([v[3] for v in extra]))
+    state = {}
+
+    def trace(frame,event,arg):
+        if frame.f_code is solver.fit.__code__ and event=='return':
+            state.update(frame.f_locals)
+        return trace
+
+    solver.BASE = OUT/'baseline'
+    sys.settrace(trace)
+    try:
+        baseline = solver.fit((30,False))
+    finally:
+        sys.settrace(None)
+    baseline_file = OUT/'baseline/report.json'
+    baseline_file.write_text(json.dumps(dict(rows=[baseline]),indent=2)+'\n')
+    reference = solver.ROOT/'data/derived/sgb-coefficient-radial-sequence-v1/degree-26.json'
+    try:
+        solver.compare(json.loads(reference.read_text())['rows'][0],baseline)
+        failure = None
+    except AssertionError as exc:
+        failure = str(exc)
+    rows = [dict(arm='baseline',**baseline)]
+    added = np.load(OUT/'extra-rows.npz')
+    scale = solver.frame_scale(np.array(POINTS),4,state['rp'])
+    for arm in ('double','hp'):
+        matrix = (added[arm]@state['null'])*scale[:,:,None]/state['norms'][None,:,None]
+        rhs = added[arm+'_target']*scale/state['norms']
+        design = np.concatenate((state['design'],matrix.reshape(-1,state['null'].shape[1])))
+        y = np.concatenate((state['y'],rhs.ravel()))
+        columns = np.linalg.norm(design,axis=0)
+        solution,_,rank,sv = np.linalg.lstsq(design/columns,y,rcond=1e-11)
+        full = state['null']@(solution/columns)
+        residual = state['op']@full-state['target']
+        row = dict(n=26,lmax=30,scheme='frame_r4',arm=arm,coefficients=full.tolist(),
+                   rank=int(rank),free=state['null'].shape[1],condition=float(sv[0]/sv[-1]),
+                   component_norms=state['norms'].tolist(),boundary_error=float(np.max(abs(state['constraints']@full))))
+        nt,ne = state['nt'],state['ne']
+        for name,sl in (('test',slice(nt,nt+ne)),('corner',slice(nt+ne,None))):
+            row[name+'_frame_r4_max'] = float(np.max(abs(residual[sl]*state['scale'][sl])))
+        (OUT/arm).mkdir()
+        (OUT/arm/'report.json').write_text(json.dumps(dict(rows=[row]),indent=2)+'\n')
+        rows.append(row)
+        print(json.dumps({k:v for k,v in row.items() if k!='coefficients'}),flush=True)
+    paths = [Path(__file__),Path(solver.__file__),reference,OUT/'extra-rows.npz',OUT/'baseline/degree-30.json']
+    paths += [OUT/arm/'report.json' for arm in ('baseline','double','hp')]
+    paths += [solver.ROOT/path for path in json.loads((OUT/'baseline/degree-30.json').read_text())['hashes']]
+    paths += [solver.ROOT/'scripts'/p for p in ('sgb_near_horizon_assembly_audit.py','sgb_rotating_refinement.py','sgb_source_precision_audit.py',
+             'sgb_operator_precision_audit.py','sgb_spectral_precision_audit.py','sgb_kerr_source.py','sgb_linear_metric_operator.py')]
+    report = dict(rows=rows,baseline_reference_failure=failure,assembly_audits=[v[4] for v in extra],
+                  hashes=solver.hashes(paths),scope='Sparse six-point coverage pilot. Same old rows, weights, boundary nullspace. HP arm includes HP local operator, source and expansion into frozen double basis, then double storage/reduction/solve. Not a high-precision fit or all-angle convergence test.')
+    (OUT/'report.json').write_text(json.dumps(report,indent=2)+'\n')
+
+
+if __name__=='__main__':
+    main()

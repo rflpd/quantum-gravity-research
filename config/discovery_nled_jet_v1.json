@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "scripts/nled_curvature_action.py": "f61640e8e1c777e3887b1bab428d49a166341b54920526a0f37c0c6e8aac98d1",
+    "data/derived/nled-curvature-v1/curvature_20260918T224707913243Z.json": "fc58465e12e730c49505dc2a69399bebd3017517c92caebdd3a4deca3f720b52",
+    "data/raw/physics-bridge-references/dirac-batch1-v1/bastianelli_0812.4849v1.pdf": "c0ba0b57f459cd03fa9ec36234e58e64acd214ab570d577806307b01cbf66071"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2181846815,
+    "new_stored_source_bytes_max": 0,
+    "additional_metadata_reserve_bytes": 1000000,
+    "workers": 24, "numerical_wall_seconds_max": 1800,
+    "derived_bytes_max": 20000000, "paid_services": false,
+    "automatic_deletion": false
+  },
+  "calculation": {
+    "eta": "1/2", "radius": "3/2", "m_rplus": "1000",
+    "chi_h": ["1/100", "100"], "proper_times": ["7/10", "13/10"],
+    "digits": 50, "orders": [24, 40],
+    "steps": ["0.002", "0.001", "0.0005"],
+    "weak_field_scale": "0.00001", "weak_tolerance": "1e-8",
+    "algebra_tolerance": "1e-30", "hessian_tolerance": "1e-7",
+    "hessian_scale_floor": "0.000001"
+  }
+}

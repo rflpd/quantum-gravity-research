@@ -1,0 +1,22 @@
+{
+  "status": "FROZEN_BEFORE_REPAIR_SAMPLING",
+  "approved_plan": "docs/physics_bridge_next_steps_v3.md",
+  "base_comparison_sha256": "4b40c9a77f6acbbd8f64281b5817a453184c2bbcbd0bae3a0eb5bb50b2171354",
+  "input_manifest_sha256": "7fd2e51efe155c8013c64c2a8f21030a132a165896f06eef97180f6ac7fd3720",
+  "method": "ordered_uniform_rosenblatt_v1",
+  "model": "agnostic_two",
+  "start_M": 10,
+  "seeds": [2026091521, 2026091522],
+  "pilot_seed": 2026091521,
+  "pilot": {"warmup": 128, "draws": 128, "chunk": 64, "seconds_limit": 900},
+  "validation": {"warmup": 512, "draws": 1024, "chunk": 256, "seconds_limit": 1800},
+  "maximum_sampling_runs": 3,
+  "notes": [
+    "One pilot and two primary fits only; no automatic retries or replacement seeds",
+    "Same physical frequency, damping and amplitude priors; independent unit-square damping coordinates",
+    "The ordered physical damping density is normalized as 2/(g_max-g_min)^2",
+    "Likelihood unchanged; physical and old latent diagnostics remain in the sampling gate",
+    "A constant prior normalization difference from the reference is accounted for; no model evidence computed",
+    "No new observations, injections, theory fits or held-out data in this milestone"
+  ]
+}

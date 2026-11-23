@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "scope": "Curved S4 x T3 internal factor with harmonic top-form flux on warped Kerr jets",
+  "geometry": "Four-dimensional warped Kerr jet x S4_K x T3, with S4 sectional curvature K",
+  "flux": "F4=f vol(S4), dF4=0 and d(*7 F4)=0",
+  "equation": "E_AB + lambda H_AB + T_AB(q)=0",
+  "stress_parameter": "q=f^2/2 >= 0; block-trace coefficients are (-2,+2,-3/2) for (4D,S4,T3)",
+  "fit": "At each fixed K fit one lambda and one global q across all nine probes and all three block traces; scan 0<=K<=1",
+  "interpretation": "Explicit curved-and-flux local control only; source actions, shape equations, full R4 terms and a global compactification are absent."
+}

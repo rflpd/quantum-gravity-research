@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "scope": "Product-geometry curvature-operator reduction control",
+  "geometry": "4D external product 7D internal space, constant breathing field phi, warp exponents a,b",
+  "einstein_frame": "2a+7b=0",
+  "operator": "Gauss-Bonnet density Riemann^2-4 Ricci^2+R^2, used as a toy operator-level control",
+  "internal_cases": ["flat T7", "constant-curvature K7 with R7=42k and GB7=840k^2"],
+  "interpretation": "Exact scaling/product control only. It is not a derivation of the full 11D eight-derivative R^4 completion, a consistent compactification, or a unique current-model coupling."
+}

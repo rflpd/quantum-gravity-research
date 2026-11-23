@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "scope": "Exact symbolic control of the sourced m^-2 Schwarzschild massive-scalar RSET transcription",
+  "source_gate_config": "config/discovery_curved_heavy_kernel_v1.json",
+  "source_pdf": "data/raw/physics-bridge-references/curved-heavy-kernel-v1/matyjasek_tryniecki_0901.2746v1.pdf",
+  "source_pdf_sha256": "97aaa1dd8bbf5ad88264d579ddb3b9f78b48349561f7926e2baf7ee1e634395e",
+  "source_equations": "Eqs. (7)-(9), (23)-(26), and (35) of arXiv:0901.2746v1",
+  "couplings": ["0", "1/6", "1"],
+  "controls": {
+    "coordinate": "z=r/M",
+    "eta": "xi-1/6",
+    "metric": "f=1-2/z",
+    "conservation": "B' + f'/(2f)*(B-A) + 2/z*(B-C)",
+    "horizon": "A(2)-B(2)"
+  },
+  "new_acquisition_bytes": 0,
+  "new_QNM_solves": false,
+  "new_physics_claim": false
+}

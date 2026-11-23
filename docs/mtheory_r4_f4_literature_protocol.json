@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "scope": "Provenance gate for F4-dependent eight-derivative 11D terms",
+  "sources": [
+    {
+      "id": "peeters_vanhove_westerberg_2001",
+      "url": "https://arxiv.org/abs/hep-th/0010167",
+      "role": "Supersymmetric R4 completion to second order in fermions"
+    },
+    {
+      "id": "hyakutake_ogushi_2006",
+      "url": "https://arxiv.org/abs/hep-th/0601092",
+      "role": "Two-parameter local-supersymmetry R4 construction; form-dependent completion is outside the stated ansatz"
+    },
+    {
+      "id": "peeters_plefka_stern_2005",
+      "url": "https://arxiv.org/abs/hep-th/0507178",
+      "role": "Four-point (DF)^2 R^2 and (DF)^4 sectors; ambiguity and higher-point boundary"
+    },
+    {
+      "id": "bakhtiarizadeh_2017",
+      "url": "https://arxiv.org/abs/1711.11313",
+      "role": "Named on-shell R4 representative already used by local controls"
+    },
+    {
+      "id": "deser_seminara_2005",
+      "url": "https://arxiv.org/abs/hep-th/0506073",
+      "role": "Ten linearized R2F2 combinations and explicit covariantization limitation"
+    },
+    {
+      "id": "hyakutake_2007",
+      "url": "https://arxiv.org/abs/hep-th/0703154",
+      "role": "Partial R3F2 Noether analysis with 30 independent bosonic basis terms"
+    }
+  ],
+  "evidence": {
+    "derivative_F_sectors_available": true,
+    "r4_local_susy_two_parameter_structure": true,
+    "r4_bosonic_type_iia_match": true,
+    "r4_form_dependent_completion_shown": false,
+    "linearized_R2F2_combinations_displayed": true,
+    "partial_R3F2_basis_available": true,
+    "partial_R3F2_term_count": 30,
+    "R3F2_coefficients_complete": false,
+    "R3F2_F2_cancellation_complete": false,
+    "four_point_amplitude_ambiguities_remain": true,
+    "no_derivative_R3F2_requires_higher_point": true,
+    "form_graviton_covariantization_resolved": false,
+    "complete_F4_dependent_metric_action_available_for_current_use": false
+  },
+  "decision": "Use the sourced partial R3F2 basis as the next extraction target, but do not invent or fit its missing coefficients. A faithful dynamical implementation still requires the DF/F2 completion and metric variation."
+}

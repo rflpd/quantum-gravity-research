@@ -1,0 +1,16 @@
+{
+  "status": "development_software_audit_not_a_GR_test",
+  "reference_sha256": "e350badbcf052c5b99c683efc35c0ab8a1022246c26dada5944e99b7650dc2e8",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "seeds": [2026091404, 2026091405],
+  "pilot": {"warmup": 128, "draws": 128, "chunk": 64, "seconds_limit": 900},
+  "validation": {"warmup": 512, "draws": 1024, "chunk": 256, "seconds_limit": 1800},
+  "target_accept_prob": 0.9,
+  "max_tree_depth": 9,
+  "dense_mass": true,
+  "fixed_point_logl_ratio_atol": 1e-7,
+  "fixed_point_gradient_atol": 1e-6,
+  "comparison_mcse_multiplier": 4.0,
+  "comparison_note": "Development mean comparisons use combined MCSE, not a calibrated discovery test or full distribution equivalence proof.",
+  "notes": ["Original reference model priors are preserved, including uniform amplitude hyper-scale.", "No posterior-predictive quadrature draws in the computational audit; marginalized parameters and derived f,g are retained.", "Pilot convergence does not establish validation; production requires two seeds and frozen convergence checks.", "No raw-input replication claim from fitting published processed strain."]
+}

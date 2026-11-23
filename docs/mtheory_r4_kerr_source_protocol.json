@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "scope": "External Kerr shape control for one named 11D R4 representative",
+  "source_operator": "P4=32(4 I1-I2), from arXiv:1711.11313v2 Eq. (2.2), on-shell field-redefinition basis",
+  "invariants": "I1=R_abce R^a_d^c_g R^b_f^d_h R^efgh; I2=R_abce R^ab_df R^cd_gh R^efgh",
+  "source_shape": "With lambda normalized to 1, compare 7 GB4 + 21 gamma P4 + C across nine Kerr probes",
+  "fit": "Fit one global gamma and one global constant C; C is an over-permissive stand-in for internal curvature and flux zero modes",
+  "interpretation": "Shape compatibility only; no R4 metric variation, F4-dependent terms or compactification is constructed."
+}

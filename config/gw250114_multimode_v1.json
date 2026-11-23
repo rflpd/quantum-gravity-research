@@ -1,0 +1,37 @@
+{
+  "status": "FROZEN_DEVELOPMENT_COMPARISON_BEFORE_NEW_POSTERIORS",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "models": ["kerr_220_221", "agnostic_two"],
+  "primary_start_M": 10,
+  "control_starts_M": [8, 12],
+  "reference_mass_solar": 68.4089747,
+  "reference_peak_gps": "1420878141.235932112",
+  "solar_mass_seconds": 4.92549094764126745136e-6,
+  "seeds": [2026091501, 2026091502],
+  "chains": 4,
+  "fixed_point_seed": 2026091500,
+  "fixed_point_count": 37,
+  "fixed_point_logl_ratio_atol": 1e-7,
+  "fixed_point_gradient_atol": 1e-6,
+  "pilot": {"warmup": 128, "draws": 128, "chunk": 64, "seconds_limit": 900},
+  "validation": {"warmup": 512, "draws": 1024, "chunk": 256, "seconds_limit": 1800},
+  "target_accept_prob": 0.9,
+  "max_tree_depth": 9,
+  "dense_mass": true,
+  "sampling_gate": {"rhat_max": 1.01, "ess_bulk_min": 400, "ess_tail_min": 400, "divergences": 0},
+  "initial_values": {
+    "kerr_220_221": [[60.0, 0.5, 0.8, 0.8], [84.0, 0.85, 3.0, 3.0]],
+    "agnostic_two": [[240.0, 200.0, 200.0, 700.0, 1.0, 1.0], [210.0, 260.0, 300.0, 1100.0, 3.0, 3.0]]
+  },
+  "prior_draws": 100000,
+  "prior_seed": 2026091510,
+  "notes": [
+    "Both branches use their own exact archived priors, including ordered damping and its Jacobian",
+    "Primary and control times use released fixed mass/peak convention, never posterior mass",
+    "Fixed released processed strain, sky, calibration and covariance: not exact raw replication",
+    "A scale hyperparameter is not a measured amplitude or proof of a nonzero signal",
+    "GR branch ties frequencies and damping to mass/spin and is not an independent GR test",
+    "All starts and failed runs retained; no model evidence or discovery threshold is defined",
+    "Long runs require passing software checks and a measured pilot cost; injection calibration is conditional"
+  ]
+}

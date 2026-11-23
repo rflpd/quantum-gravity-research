@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "scope": "Evaluation precision/control details frozen before nonzero-boundary field or boundary diagnostics, supplementary to unchanged fit protocol",
+  "field": "Use unchanged 48-point evaluator with explicit new analytic-target callback and new recovered parameters;100/120digits40digit agreement and existing metric/roundtrip gates",
+  "boundary_angles": "Six angles from target protocol",
+  "boundary_precision_digits": [100, 120],
+  "boundary_saved_digits": 80,
+  "boundary_cross_precision_gate": "abs(error100-error120)/(1+abs(error120)) < 1e-70",
+  "boundary_zero_handling": "Retain signed near-zero values at both precisions; never replace small values with exact zero to obtain serialized agreement",
+  "correction_control": "At each angle and precision, corrected null must be below1e-70 and corrected kappa/omega must match the raw field's own u=0 reference within1e-70. This checks correction structure, NOT closeness to target constants.",
+  "accuracy": "No retrospective acceptance threshold. Retain actual errors relative to c=1,null=0,kappa=1/10,omega=-(1-1/R)/2 and angular variation.",
+  "repetition": "Check every fit independently; preserve both repetitions and compare records exactly"
+}

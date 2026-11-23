@@ -1,0 +1,62 @@
+"""Two independently bounded radial sampling jobs for the source interval."""
+from concurrent.futures import ThreadPoolExecutor
+import hashlib
+import json
+import os
+from pathlib import Path
+import signal
+import subprocess
+
+
+def main():
+    input_root = Path('data/derived/direct-wave-startup-geometry-v1')
+    receipt = json.loads((input_root/'report.json').read_text())
+    assert receipt['gate_pass']
+    for path,digest in receipt['hashes'].items():
+        assert hashlib.sha256(Path(path).read_bytes()).hexdigest()==digest
+    pinned = Path('data/raw/direct-wave-gsn-runtime-v1/receipts.json')
+    for row in json.loads(pinned.read_text())['rows']:
+        assert hashlib.sha256(Path(row['path']).read_bytes()).hexdigest()==row['sha256']
+    setup_path = Path('data/derived/direct-wave-gsn-setup-v1/report.json')
+    setup = json.loads(setup_path.read_text())
+    out = Path('data/derived/direct-wave-startup-radial-v1')
+    out.mkdir(exist_ok=False)
+    script = Path('scripts/direct_wave_startup_radial.jl')
+    manifest = Path('.local-tools/direct-wave-gsn-env-v1/Manifest.toml')
+    assert hashlib.sha256(manifest.read_bytes()).hexdigest()=='d89e3c4945a0fb2f0c4911a827e9f8c468f0756ecbc48cd88b41326fd870562e'
+    env = {**os.environ,'JULIA_DEPOT_PATH':setup['depot'],'JULIA_NUM_THREADS':'1',
+           'JULIA_PKG_PRECOMPILE_AUTO':'0','OPENBLAS_NUM_THREADS':'1','OMP_NUM_THREADS':'1'}
+
+    def run(omega):
+        folder = out/str(omega)
+        folder.mkdir()
+        command = ['.local-tools/orca-julia-v1/julia-1.10.10/bin/julia','--startup-file=no',
+                   '--compile=min','--project=.local-tools/direct-wave-gsn-env-v1',str(script),
+                   str(folder),str(omega),str(input_root/'radii.txt')]
+        with (folder/'runtime.log').open('w') as log:
+            proc = subprocess.Popen(command,env=env,stdout=log,stderr=subprocess.STDOUT,start_new_session=True)
+            try:
+                code = proc.wait(timeout=600)
+                status = 'complete' if code==0 else 'failed'
+            except subprocess.TimeoutExpired:
+                os.killpg(proc.pid,signal.SIGKILL)
+                code = proc.wait()
+                status = 'timeout_group_killed_and_reaped'
+        record = dict(omega=omega,status=status,exit_code=code,command=command)
+        print(json.dumps(record),flush=True)
+        return record
+
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        rows = list(pool.map(run,(.5,-.5)))
+    paths = [Path(__file__),script,pinned,setup_path,manifest,input_root/'report.json']
+    paths.extend(out.rglob('runtime.log'))
+    paths.extend(out.rglob('radial.toml'))
+    report = dict(rows=rows,status='complete' if all(r['status']=='complete' for r in rows) else 'incomplete',
+                  timeout_seconds_per_job=600,workers=2,
+                  hashes={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in paths})
+    (out/'report.json').write_text(json.dumps(report,indent=2)+'\n')
+    print(json.dumps(dict(status=report['status'])),flush=True)
+
+
+if __name__ == '__main__':
+    main()

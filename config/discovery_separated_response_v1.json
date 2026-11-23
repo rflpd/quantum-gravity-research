@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "scope": "Finite-mass separated stress susceptibility in a specified plane-wave state; not black-hole ringdown",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "scripts/geometry_bridge_benchmark.py": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+    "scripts/audit_discovery_sources.py": "63e51b70b9a7ec7fc415fac5590d2d4d2892abb75339c73379a512afd1cdfc8f",
+    "scripts/scalar_loop_normalization.py": "d77f964e19af603fbb21981d0c368447eb2e62df3346b98e0782646c71551e16",
+    "scripts/plane_wave_vertex.py": "f1ec64af542686b3acede296e9847015e788f507a7466cb063e5b743b85f50dd",
+    "docs/quartic_sign_audit_results_20260918.md": "d6e6cf640f9ee04117ccfe7a11cc691ea2da93496bbd650696c144226a0708a3"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2177673928,
+    "new_stored_source_bytes_max": 4000000,
+    "additional_metadata_reserve_bytes": 1000000,
+    "source_bytes_including_receipts_max": 5000000,
+    "selected_papers_max": 2,
+    "http_concurrency": 1,
+    "workers": 1,
+    "numerical_wall_seconds_max": 120,
+    "derived_bytes_max": 1000000,
+    "new_QNM_solves": false,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "sources": [
+    {"name":"khusnutdinov_2508.11558v2.pdf", "arxiv_version":"2508.11558v2", "url":"https://arxiv.org/pdf/2508.11558v2", "maximum_bytes":2000000},
+    {"name":"harte_1309.5020v2.pdf", "arxiv_version":"1309.5020v2", "url":"https://arxiv.org/pdf/1309.5020v2", "maximum_bytes":2000000}
+  ],
+  "calculation": {
+    "dps": 50,
+    "mp_residual_tolerance": "1e-30",
+    "double_residual_tolerance": "1e-11",
+    "tidal_h": ["0","1/4","1"],
+    "mass": ["0","1","3"],
+    "proper_separation": ["1/2","1"],
+    "ward_tidal_h": ["0","1"],
+    "ward_mass": "1",
+    "ward_proper_separation": "1",
+    "smearing": {"center_separation":"3/4", "half_width":"1/10", "tidal_h":["0","1"], "mass":["1","3"], "orders":[24,48,96], "relative_tolerance":"1e-8", "scale_floor":"1e-20"},
+    "full_distributional_contact_terms": null,
+    "full_gravitational_response": null,
+    "black_hole_QNM_shift": null,
+    "novelty_claim": false
+  }
+}

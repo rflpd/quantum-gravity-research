@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "scope": "Local 11D warped-product Gauss-Bonnet jet audit on the saved Kerr scalar",
+  "geometry": "4D Kerr metric plus flat T7, phi=0 at the evaluation point, a=-7b/2, b=1 control",
+  "inputs": "Kerr metric first/second derivatives and saved degree-128/angular-64 leading scalar first/second jets",
+  "points": "spin a=0.85 at (r/r_plus,u)=(1.2,0.2),(2,-0.6),(5,0.7), repeated as the existing source audit",
+  "checks": [
+    "zero scalar jets reproduce the known Kerr GB4 invariant",
+    "full warped 11D GB density is compared with the zero-gradient Kerr value",
+    "derivative correction is retained as a local operator diagnostic"
+  ],
+  "interpretation": "Local jet audit only; b=1 is a normalization control, not a physical compactification parameter or rotating solution."
+}

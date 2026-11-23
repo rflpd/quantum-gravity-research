@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "scope": "Independent scale-factor variation of the mixed R3F2 product term",
+  "geometry": "M4(X) x S4(Y) x T3 with F4=f vol(S4)",
+  "variables": "alpha and beta are independent logarithmic external and internal scale factors",
+  "comparison": "Mixed B21[5] term versus the external 4D Gauss-Bonnet density",
+  "interpretation": "Product variation control only; not the full 11D metric variation"
+}

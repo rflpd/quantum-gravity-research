@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "purpose": "Independent smooth rational manufactured target, not a physical source or theory prediction",
+  "spin": "exact binary64 0.85",
+  "p": "exact binary64 float(1+numpy.sqrt(1-.85**2))",
+  "x": "p/r",
+  "Delta": "r*r-2*r+a*a",
+  "D": "1+25*(x-1/2)**2",
+  "q": "(Delta/r**2)**3/D",
+  "fields": ["x**2*q*P2(u)", "2*x*q*P4(u)", "-x**2*q*P2(u)", "-x**2*q*P2(u)+x**2*(1-u**2)*q*P4(u)"],
+  "charge": 0,
+  "boundary_scope": "Zero value and first two radial derivatives at the true outer horizon. Zero charge; nonzero boundary/charge qualification remains separate.",
+  "pilot_training_indices": [0, 864, 1727, 1989, 2204, 2312],
+  "source": "Direct symbolically differentiated metric perturbation and exact rational tangent Ricci, NOT design times coefficients",
+  "comparison": "Independent mpmath differentiation of closed-form scalar fields through existing production jet-to-metric map and complex-step Ricci",
+  "precision_digits": [100, 120],
+  "serialized_source_digits": 60,
+  "relative_gate": "1e-70",
+  "relative_error_definition": "max abs(actual-exact)/(1+abs(exact))",
+  "reserved_probes": "Untouched",
+  "fit_status": "No fit in source-pilot batch. Freeze a separate fitting protocol before solving; preserve prior polynomial target, weights and results."
+}

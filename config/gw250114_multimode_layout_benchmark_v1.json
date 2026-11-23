@@ -1,0 +1,31 @@
+{
+  "status": "FROZEN_BEFORE_LAYOUT_BENCHMARK",
+  "approved_plan": "docs/physics_bridge_v3_layout_benchmark_20260915.md",
+  "base_comparison_sha256": "4b40c9a77f6acbbd8f64281b5817a453184c2bbcbd0bae3a0eb5bb50b2171354",
+  "repair_config_sha256": "debf37bc24e795b5b9dde0e18f303d80c3c422553f7f74d95fc9d8e574caa59c",
+  "input_manifest_sha256": "7fd2e51efe155c8013c64c2a8f21030a132a165896f06eef97180f6ac7fd3720",
+  "model": "agnostic_two",
+  "start_M": 10,
+  "method": "ordered_uniform_rosenblatt_v1",
+  "chains": 4,
+  "cpus": [0, 1, 2, 3],
+  "layout_order": ["pmap", "processes"],
+  "control": {"seed": 2026091530, "warmup": 64, "draws": 64, "chunk": 32, "seconds_limit": 120},
+  "pilot": {"seed": 2026091531, "warmup": 256, "draws": 128, "chunk": 64, "seconds_limit": 900},
+  "physical_initial_value": [240.0, 200.0, 200.0, 700.0, 1.0, 1.0],
+  "control_sample_atol": 1e-9,
+  "forecast_only": {"warmup": 512, "draws": 1024, "seconds_limit": 1800},
+  "batch_seconds_limit": 2160,
+  "termination_grace_seconds": 10,
+  "notes": [
+    "One paired seed, fixed order, sequential layouts on the same physical cores; exploratory local timing, not a general throughput benchmark",
+    "Split one master PRNG key into four explicit keys; pmap gets the batch, process i gets key i; identical physical initial values",
+    "The synthetic control must match samples within 1e-9, discrete step/divergence records and final PRNG keys exactly before real-data pilots",
+    "Both real pilots use 256 warmup and 128 draws; not a matched warmup comparison with the earlier 128-warmup repair",
+    "Same physical likelihood/prior and all physical, new and original latent diagnostics; no diagnostic pruning",
+    "Four process chains are one four-chain pilot, not four independent validated experiments",
+    "No retries, replacement seeds, longer fits, new observations, injections, held-out inspection or alternative-gravity fits",
+    "Any forecast is a conservative linear extrapolation including compilation, not a measured long-run runtime",
+    "Faster raw draws or a short-run convergence pass alone cannot establish a reliable GR test"
+  ]
+}

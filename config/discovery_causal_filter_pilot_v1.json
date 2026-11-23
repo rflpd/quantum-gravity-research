@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "status": "PROPOSAL_ONLY_NOT_EXECUTED",
+  "scope": "One bounded synthetic causality-filter audit; not a bulk metric reconstruction or new physics claim",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "config/discovery_source_audit_v2.json": "c9e7fe5a9ed5f5102804bde541b1bc4ac27126dca4df1548a69a4b3081746e65",
+    "data/raw/physics-bridge-references/discovery-audit-v1/fan_yang_2511.12886v2.pdf": "88350fcfb49ab15ac3708ceecf2183e86c6ca389c669b46ceeba8977253b31d5",
+    "data/index/physics_bridge_validation_register_v1.json": "cee397ec29c77138b0ae8bc1dcb6709e64fac9bc362fcc217d367dad7c669655"
+  },
+  "question": "Does repeated finite-window causal averaging reduce true response error, or introduce tail/discretization bias beyond the first full-line projection?",
+  "changed_assumption": "Complete spectral access versus a finite measured frequency window",
+  "equations": {
+    "hilbert": "Hf(w) = (1/pi) PV integral f(u)/(u-w) du",
+    "simultaneous_map": "P(R,I) = ((R+H(I))/2, (I-H(R))/2)",
+    "ideal_identity": "P^2-P = -diag(Id+H^2,Id+H^2)/4 = 0 when H^2=-Id",
+    "truth": "G0(w)=1/(omega0^2-(w+i*gamma)^2)",
+    "causal_contaminant": "deltaG(w)=amplitude/(omega1^2-(w+i*gamma1)^2)",
+    "anticausal_control": "complex conjugate of deltaG on the real axis"
+  },
+  "physical_domain": {
+    "units": "All frequencies and responses nondimensionalized; no astronomical or CFT identification",
+    "omega0": 1.0,
+    "gamma": 0.2,
+    "omega1": 1.7,
+    "gamma1": 0.3,
+    "coherent_contaminant_amplitude": 0.05,
+    "requirements": ["lower-half-plane poles for truth/causal control", "G(-w)=conj(G(w))", "decaying full-line response", "no unrecorded contact terms or UV subtractions"]
+  },
+  "sampling": {
+    "window_half_widths": [4.0, 8.0, 16.0],
+    "grid_points": [257, 513, 1025],
+    "iterations_recorded": [0, 1, 2, 10, 50],
+    "maximum_iterations": 50,
+    "independent_noise_seeds": [1701, 1702, 1703, 1704, 1705, 1706, 1707, 1708],
+    "noise_sigma_absolute_per_component": 0.05,
+    "noise_symmetry": "Draw nonnegative-frequency components independently; reflect real evenly and imaginary oddly; I(0)=0",
+    "central_scoring_interval": [-2.0, 2.0],
+    "also_score": "full measured window, including edges",
+    "noise_controls": ["zero", "independent measurement noise", "coherent causal contamination", "anti-causal contamination"],
+    "tail_controls": ["zero completion", "exact truth tail reimposed each iteration: ORACLE_DIAGNOSTIC_ONLY"]
+  },
+  "independent_checks": [
+    "Derive ideal idempotence from H^2=-Id; do not count it as novelty",
+    "Check sign and full-line causal pair against rational analytic expressions and independent principal-value quadrature",
+    "Implement finite-window transform by explicit piecewise-linear PV integration; handle endpoints by analytic one-sided limits or a declared cell-centered rule",
+    "Use a separate zero-mean periodic Fourier control with DC explicitly removed/accounted for; do not conflate its boundary conditions with the full line"
+  ],
+  "metrics": [
+    "quadrature-weighted L2 error relative to truth, central and full windows",
+    "noise-free bias by window/grid/tail/iteration",
+    "P2_minus_P residual on ideal control and finite-window projection defect",
+    "causal contamination retained and anti-causal contamination suppressed",
+    "iteration 50 versus iteration 1 improvement and bias, all noise seeds",
+    "grid-refinement residual and dependence on oracle tail information"
+  ],
+  "gates": {
+    "ideal_control_atol": 1e-10,
+    "ideal_control_rtol": 1e-8,
+    "full_line_quadrature_atol": 1e-9,
+    "full_line_quadrature_rtol": 1e-7,
+    "finite_grid_rule": "Report refinement; do not apply ideal roundoff tolerance to truncated quadrature",
+    "causal_contaminant_rule": "Ideal P must retain the causal contaminant within ideal tolerance",
+    "noise_free_rule": "Any measured denoising gain must be reported alongside zero-noise bias and tail dependence",
+    "novelty_rule": "No CANDIDATE_NEW_RESULT from projection identities or generic finite-band ill-posedness alone",
+    "replication_rule": "No claim to reproduce author figures without matched subtraction, discretization, tail and noise conventions",
+    "stop_rule": "After this pilot, write continue/pivot/stop; do not automatically extend to metric fitting"
+  },
+  "resources": {
+    "workers_max": 1,
+    "inner_threads": 1,
+    "numerical_wall_seconds_max": 300,
+    "working_memory_bytes_max": 1073741824,
+    "output_bytes_max": 20000000,
+    "new_acquisition_bytes_max": 0,
+    "free_disk_bytes_min": 107374182400,
+    "observations": false,
+    "mcmc": false,
+    "metric_or_action_fits": false,
+    "holdouts": false,
+    "paid_services": false,
+    "outreach": false,
+    "automatic_deletion": false
+  }
+}

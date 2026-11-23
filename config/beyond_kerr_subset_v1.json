@@ -1,0 +1,33 @@
+{
+  "purpose": "Published theory-table audit only; no observational likelihood or gravity fit",
+  "repository": "pacmn91/BeyondKerrQNM",
+  "commit": "0afe6281bec6a6224bfd55fe4600d5966c6a7135",
+  "tree": "9724325ed9718a1937e49ef422e9451aff9dbc36",
+  "paper": "https://arxiv.org/html/2409.04517v2",
+  "operator": "cubic_even",
+  "modes": [[2, 2, 0], [2, 2, 1]],
+  "polarizations": ["plus", "minus"],
+  "report_spin_ceilings": [0.5, 0.7, 0.8, 0.9, 0.93, 0.95],
+  "ceiling_note": "Descriptive audit bins, not accepted theory-validity limits. Retain every source row. No refitting or posterior inspection.",
+  "resources": {
+    "http_workers": 1,
+    "new_stored_bytes_max": 2000000,
+    "previous_counted_acquisition_bytes": 2109626330,
+    "additional_metadata_reserve_bytes": 10000000,
+    "reserve_note": "Conservative allowance for earlier metadata and this turn's unretained source inspection, not a measured transfer count. Do not erase other acquisition ledgers."
+  },
+  "files": [
+    ["LICENSE", 35149, "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"],
+    ["README.md", 639, "a44139a51904e19df4f17e09e22bb3bac31ca29e"],
+    ["Fits/00ReadMe.txt", 668, "576cb7676690c301e185da681b8adf7060846f76"],
+    ["QNM_shifts/00ReadMe.txt", 784, "086efc8fbcbc5ae61432817103af7bee888deda6"],
+    ["Fits/cubic_even_plus_l2_m2_n0.txt", 202, "2866d47060b13befaed062062a694b3be6d12a91"],
+    ["Fits/cubic_even_plus_l2_m2_n1.txt", 205, "3ed01bbb8c2f449c8e0c13675711d70a7c58ee9f"],
+    ["Fits/cubic_even_minus_l2_m2_n0.txt", 211, "3afd0d63386eef5801c0545a33b05c058fec6125"],
+    ["Fits/cubic_even_minus_l2_m2_n1.txt", 192, "d416223b1d6e961011e0d33133406c24649347c8"],
+    ["QNM_shifts/cubic_even_domega_plus_l2_m2_n0.txt", 8388, "5d277c3f072e70fe05141ced37c9fa4713711797"],
+    ["QNM_shifts/cubic_even_domega_plus_l2_m2_n1.txt", 8281, "83b9ddd71f4adc94fc4bc9cd3b9ac30831d37e46"],
+    ["QNM_shifts/cubic_even_domega_minus_l2_m2_n0.txt", 8502, "0ac45bf18414fd83babd33c0f8f6c4ea803e2392"],
+    ["QNM_shifts/cubic_even_domega_minus_l2_m2_n1.txt", 8373, "3bb1aa427bc7b802f17b13be1769bcc146589eb2"]
+  ]
+}

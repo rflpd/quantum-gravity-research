@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "scope": "Independent external/internal scale equations for the product EFT",
+  "fields": "4D scale A, 7D scale B, toy GB coefficient lambda, named R4 coefficient gamma, signed flux amplitudes q_in and q_ext",
+  "geometry": "4D x 7D product with constant curvature scalars and quartic curvature invariants",
+  "operators": "Einstein-Hilbert, toy Gauss-Bonnet, named R4 product coefficients 9216 and 80640, fixed-flux sectors",
+  "diagnostic": "Derive dL/dA and dL/dB independently, then verify the Einstein-frame radion projection a*dL/dA+b*dL/dB",
+  "interpretation": "Algebraic product-EOM control only; no full tensor compactification or physical black-hole solution."
+}

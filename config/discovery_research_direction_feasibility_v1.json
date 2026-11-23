@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "plan_sha256": "c29b7ea5f6f953e81c0a9b76e95be6e0d7fdb22eafe4b8e17782fc54331ab9b9",
+  "classification": "SOURCE_REPRODUCTION_AND_IDENTIFIABILITY_AUDIT_NOT_OBSERVATIONS",
+  "constants": {
+    "source": "Installed scipy 1.18.1 constants, frozen as decimal inputs; no precision claim beyond source uncertainties",
+    "hbar": "1.0545718176461565e-34",
+    "G": "6.6743e-11",
+    "atomic_mass": "1.66053906892e-27",
+    "proton_mass": "1.67262192595e-27",
+    "electron_mass": "9.1093837139e-31",
+    "c": "299792458",
+    "joules_per_eV": "1.602176634e-19"
+  },
+  "A": {"alpha_beta": [["3", "0"], ["4", "1"], ["1", "-1"], ["1", "1/10"], ["1", "3/10"]]},
+  "B": {"eta": "0.5", "mu": "1000", "g": "0.3", "chi_h": ["0.01", "1", "100"]},
+  "C": {
+    "mass_kg": "1.928", "density_kg_m3": "19881", "side_m": "0.046",
+    "r_c_m": "1e-7", "lattice_m": "4e-10",
+    "psd_m2_s4_per_Hz": ["2.704e-29", "7.5e-32"],
+    "published_csl_per_s": ["2.96e-8", "8.3e-11"],
+    "published_dp_m": ["4.01e-14", "2.855e-13"],
+    "synthetic_backgrounds": ["2", "4", "7"],
+    "synthetic_excess": ["1", "4", "9"],
+    "synthetic_shifts": ["0", "0.075", "0.75", "1.5"],
+    "synthetic_averages": 10
+  },
+  "checks": {"published_relative_tolerance": 0.02, "independent_relative_tolerance": 1e-12, "exact_fraction_checks": true},
+  "resources": {"workers": 1, "native_threads": 1, "per_run_cpu_seconds_max": 30, "per_run_output_bytes_max": 1000000}
+}

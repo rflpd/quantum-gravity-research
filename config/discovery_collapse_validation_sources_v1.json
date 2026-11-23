@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "scope": "Approved bounded collapse-inference validation; no observations",
+  "plan_sha256": "524b04f88bf380fda06c08044622fcca29f5ff90c62eabb098293b1043a8754d",
+  "helper_sha256": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "resources": {
+    "previous_counted_acquisition_bytes": 2193454693,
+    "new_stored_source_bytes_max": 9000000,
+    "additional_metadata_reserve_bytes": 1000000,
+    "source_bytes_including_receipts_max": 26214400,
+    "generated_bytes_max": 52428800,
+    "aggregate_numerical_cpu_seconds_max": 600,
+    "http_concurrency": 1
+  },
+  "sources": [
+    {"name": "altamura_vinante_carlesso_2501.08971v2.pdf", "arxiv_version": "2501.08971v2", "url": "https://arxiv.org/pdf/2501.08971v2", "maximum_bytes": 3000000},
+    {"name": "carlesso_etal_1606.04581v3.pdf", "arxiv_version": "1606.04581v3", "url": "https://arxiv.org/pdf/1606.04581v3", "maximum_bytes": 3000000},
+    {"name": "cavalleri_etal_1107.2520v1.pdf", "arxiv_version": "1107.2520v1", "url": "https://arxiv.org/pdf/1107.2520v1", "maximum_bytes": 3000000}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "scope": "4D Einstein-frame dynamical breathing-mode control from an 11D 4+7 product",
+  "geometry": "G11=exp(2a phi)g4+exp(2b phi)h7 with phi depending on 4D coordinates",
+  "einstein_frame": "2a+7b=0",
+  "retained_terms": "11D Einstein-Hilbert reduction plus zero-gradient external part of toy exp(7b phi) GB4 coupling",
+  "current_model_convention": "normalized scalar equation box(theta)+GB4=0",
+  "omitted_terms": "radion-derivative Gauss-Bonnet terms, internal curvature stabilization, fluxes, shape modes, and full R4 completion",
+  "interpretation": "Conditional normalization map only; not a derivation of the full scalar-Gauss-Bonnet action or a physical black-hole solution."
+}

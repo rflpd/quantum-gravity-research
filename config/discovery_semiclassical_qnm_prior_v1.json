@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "scope": "Primary-manuscript consistency audit for a recent semiclassical Schwarzschild QNM prior-art claim",
+  "source_pdf": "data/raw/physics-bridge-references/semiclassical-qnm-prior-v1/haddad_semiclassical_qnm_2026-02-02.pdf",
+  "source_receipt": "data/raw/physics-bridge-references/semiclassical-qnm-prior-v1/haddad_semiclassical_qnm_2026-02-02.pdf.receipt.json",
+  "source_pdf_sha256": "2243202bce45e247cc42f069cb511c0ada97bbc0f55a35623bbabba98f81d5c9",
+  "source_equations": "Eqs. (18)-(32), (68)-(70), and Appendix B of the local manuscript",
+  "markers": [
+    "The perturbation equations",
+    "tortoise coordinate",
+    "The QNM frequency shift",
+    "The integrals in Eq. (68)",
+    "continued-fraction method"
+  ],
+  "printed_qnm": {
+    "M_omega_220": "0.37367-0.08896i",
+    "dimensionless_rH_omega_220": "0.74734-0.17792i"
+  },
+  "coordinate_audit": {
+    "dimensionless_radius": "x=r/rH",
+    "source_metric": "A=f*(1+h*a1), B=f^-1*(1+h*b1)",
+    "physical_tortoise": "d rstar_phys/dr=sqrt(B/A)=f^-1*(1+h*(b1-a1)/2)",
+    "printed_tortoise": "d rstar_printed/dr=f^-1",
+    "equation_level_term_when_converted": "D=2*s*(omega^2-V0)+(1/2)*d2s/drstar0^2, s=(b1-a1)/2"
+  },
+  "settings": {
+    "ell": 2,
+    "x": [1.2, 1.5, 2, 3, 5, 10],
+    "gamma_factor_stripped": true
+  },
+  "new_acquisition_bytes": 800370,
+  "new_QNM_solves": false,
+  "new_physics_claim": false
+}

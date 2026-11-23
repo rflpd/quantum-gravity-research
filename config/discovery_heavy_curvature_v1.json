@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "scope": "Bounded one-loop pure-curvature matching and Schwarzschild fundamental-mode reach calculation; no new solver or observational fit",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "docs/rn_validity_results_20260918.md": "770f3899c0811afffb61bae8959f56f17c406488bbd74297cc0616ef0393d92e",
+    "docs/research_inspiration_shortlist_20260918.md": "8b53fc05d21c547b0f05cf46d5d04789fbac2e702c15216f3e1f0a5e7f913ee1",
+    "data/index/physics_bridge_validation_register_v1.json": "cee397ec29c77138b0ae8bc1dcb6709e64fac9bc362fcc217d367dad7c669655",
+    "scripts/geometry_bridge_benchmark.py": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+    "scripts/audit_discovery_sources.py": "63e51b70b9a7ec7fc415fac5590d2d4d2892abb75339c73379a512afd1cdfc8f",
+    "data/raw/physics-bridge-references/theory-discovery-batch1-v1/cano_2409.04517v2.pdf": "a7e0b39ddc47c20336c9d6e94b846a14b40b3947451407661d1d04605ed11cb4",
+    "config/beyond_kerr_subset_v1.json": "76753fc29e6255da9503f4684d011c20aea958c9870cfc2e3847c32ce1391270",
+    "scripts/audit_beyond_kerr_tables.py": "81e2b62f3daf115defa9b045aec66f01617b91633cad85bbc9d1a14ae34956ec",
+    "data/derived/rn-response-pilot-v1/run_20260918T131931992807Z/reference.json": "7c28c82a8b3e2a9ed5fdcfb55c6312250af4e0ce9d3ce8250c8e7825f5119825"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2169487159,
+    "new_stored_source_bytes_max": 7000000,
+    "additional_metadata_reserve_bytes": 1000000,
+    "source_bytes_including_receipts_max": 8000000,
+    "selected_papers_max": 3,
+    "http_concurrency": 1,
+    "workers": 1,
+    "arithmetic_wall_seconds_max": 30,
+    "derived_bytes_max": 1000000,
+    "new_QNM_solves": false,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "sources": [
+    {"name":"goon_1611.02705v2.pdf", "arxiv_version":"1611.02705v2", "url":"https://arxiv.org/pdf/1611.02705v2", "maximum_bytes":4000000, "role":"Corrected heavy-field curvature coefficients, real/Dirac multiplicities, conventions and thermal cross-check"},
+    {"name":"goon_erratum_jhep03_2017_161.pdf", "arxiv_version":null, "url":"https://link.springer.com/content/pdf/10.1007/JHEP03(2017)161.pdf", "maximum_bytes":1000000, "role":"Published erratum; identify which coefficients changed"},
+    {"name":"matyjasek_gr-qc_9912020v2.pdf", "arxiv_version":"gr-qc/9912020v2", "url":"https://arxiv.org/pdf/gr-qc/9912020v2", "maximum_bytes":2000000, "role":"Independent proper-time coefficient table and RN limitations; check only relevant invariant combination"}
+  ],
+  "calculation": {
+    "background": "Schwarzschild, Q=0 and chi=0, fixed asymptotic geometric mass M",
+    "mode": {"ell":2,"m":2,"n":0,"parities":["minus","plus"]},
+    "operator": "I3=R_ab^cd R_cd^ef R_ef^ab",
+    "species": ["real_scalar","complex_scalar","dirac"],
+    "u_mM_min": "10",
+    "v_kappa_over_M_max": "0.1",
+    "kappa_m_max": "0.1",
+    "response_component_padding": "0.001",
+    "padding_status": "Outward sensitivity allowance, not a certified QNM error enclosure; retain all signed source errors and never interpret them as standard deviations",
+    "charged_background_response": null,
+    "full_EFT_remainder": null,
+    "observation_likelihood": null
+  }
+}

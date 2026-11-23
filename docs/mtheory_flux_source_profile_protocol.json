@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "scope": "Source-supported sinusoidal internal 4-form profile and its four-dimensional zero-mode trace control",
+  "space": "Flat compact seven-torus with Euclidean internal metric",
+  "profile": "F4=(f0+f1 sin(k y0)) dy0^dy1^dy2^dy3",
+  "equations": "dF4=0 and d(*7 F4)=J7",
+  "averages": "<f^2>=f0^2+f1^2/2, <J7>=0, <|J7|^2>=f1^2 k^2/2",
+  "trace_control": "Fit one constant lambda and one nonnegative effective internal-flux amplitude q=<f^2> to both EH+GB block traces at all nine Kerr-jet points",
+  "interpretation": "The profile is source-supported and tests the internal zero mode; localized brane stress, warp backreaction and full tensor equations are not constructed."
+}

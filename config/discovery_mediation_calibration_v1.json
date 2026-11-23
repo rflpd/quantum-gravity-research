@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "scope": "Approved five-step restricted matter-transfer calibration batch; no new source acquisition",
+  "approved_plan_sha256_before_status_update": "d9c02f3999d28d66b70cf60af969c3828b6f2919b29da6c5af2670b19864943f",
+  "dependencies": {
+    "config/physics_bridge_protocol_v1.json": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+    "data/index/physics_bridge_validation_register_v1.json": "cee397ec29c77138b0ae8bc1dcb6709e64fac9bc362fcc217d367dad7c669655",
+    "data/raw/physics-bridge-references/discovery-audit-v1/aziz_howl_2510.19714v3.pdf": "a26fcb9f2add435c66ab6aa0ac86bcaf049481ee3c41e87e20cefc4dd63dc391",
+    "data/raw/physics-bridge-references/discovery-audit-v1/marletto_etal_2511.07348v1.pdf": "7015329ee8ee16bed787ba7203ac1fc5cd68d0acf7a560a8b8b41a87d138547b",
+    "data/raw/physics-bridge-references/discovery-audit-v1/gundhi_etal_2604.19696v3.pdf": "be52d0173385948210fb5c99dbc184b892c05d996d9a363bce63c31497254745",
+    "data/raw/physics-bridge-references/discovery-audit-v1/vidal_iyer_2607.03429v1.pdf": "2d90d1101b66c0cd868bd8a36fe8b41070e393a78902a8837111aa12dda52f99"
+  },
+  "model": {
+    "modes": ["A0", "A1", "B0", "B1"],
+    "input_occupations": [1, 0, 1, 0],
+    "particles": 2,
+    "hamiltonian": "Closed number-conserving quadratic; segment generators are integrated h*dt with hbar=1",
+    "postselection": "Exactly one boson in A and one in B",
+    "witness": "I/2-|Phi+><Phi+| in the predeclared mode basis",
+    "calibration": "All |U_ij|^2 stored; theorem conservatively retains l=sum_B |U_i0|^2 and r=sum_A |U_i2|^2",
+    "uncertainty": "Simultaneous bounds 0<=l<=L<=0.5, 0<=r<=R<=0.5; no real calibration dataset",
+    "unknown_phases": "Must belong to a common unitary; no independent entrywise phase optimization",
+    "novelty": "UNRESOLVED outside the four cached primary sources"
+  },
+  "cases": {
+    "saturating_leakages": [0.0, 0.000001, 0.001, 0.01, 0.1, 0.25, 0.5, 0.9, 1.0],
+    "phase_multiples_of_pi": [0.0, 0.5, 1.0],
+    "exclude_zero_success_rotation_pairs": [[0.0, 1.0], [1.0, 0.0]],
+    "local_seeds": [17101, 17102, 17103, 17104],
+    "general_seeds": [17201, 17202, 17203, 17204, 17205, 17206, 17207, 17208],
+    "low_transfer_seeds": [17301, 17302, 17303, 17304, 17305, 17306, 17307, 17308],
+    "rng": "numpy.Generator(PCG64(seed)); real then imaginary normal 4x4 arrays, Hermitian symmetrization, spectral norm normalization; two draws for two segments",
+    "general_segment_norm": 0.6,
+    "low_transfer_cross_block_factor": 0.025,
+    "same_path_rotation_angles": [0.0, 0.1, 0.39269908169872414, 0.7853981633974483, 0.7854981633974483, 1.0471975511965976],
+    "rare_success_delta": [0.000001, 0.000000001],
+    "quadratic_cases_expected": 269,
+    "out_of_domain_controls_expected": 1,
+    "out_of_domain": "Local H_A H_B preparation, exp(-i*pi*n_A1*n_B1), local H_B readout; no single-particle cross transfer",
+    "interval_upper_caps": [0.001, 0.01, 0.05, 0.1, 0.25, 0.5],
+    "target_fidelity_excesses": [0.001, 0.01, 0.1, 0.25]
+  },
+  "gates": {
+    "absolute_amplitude_tolerance": 2e-12,
+    "scalar_identity_tolerance": 2e-10,
+    "bound_tolerance": 2e-9,
+    "zero_success_probability_threshold": 1e-24,
+    "conditional_amplitude_tolerance": "2*absolute_amplitude_tolerance/sqrt(p); no conditional score below zero-success threshold",
+    "artifact_scalar_tolerance": 2e-9,
+    "phase_ambiguity_expected": "All 16 populations and success probabilities identical across rotation-family phases; Phi+ fidelity follows analytic phase formula",
+    "scope": "Tests of a written derivation, not a proof by sampling or certification of full-table global optimum"
+  },
+  "resources": {
+    "workers": 1,
+    "inner_threads": 1,
+    "numerical_wall_seconds_max": 300,
+    "working_memory_bytes_max": 1073741824,
+    "output_bytes_max": 20000000,
+    "free_disk_bytes_min": 107374182400,
+    "new_acquisition_bytes_max": 0,
+    "paid_services": false,
+    "automatic_deletion": false,
+    "accounting": "Aggregate controls, science and independent artifact verification; failed attempts count; unfinished runs reserve all allocated time. Tests and implementation reported separately."
+  }
+}

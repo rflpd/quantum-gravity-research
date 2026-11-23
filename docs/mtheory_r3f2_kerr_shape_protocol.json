@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "scope": "Lorentzian shape inventory of Hyakutake's partial R3F2 basis",
+  "source": "https://arxiv.org/abs/hep-th/0703154, section 3, equation (15)",
+  "geometry": "Kerr exterior x S4 x T3, with optional S4 curvature Y and F4=f vol(S4)",
+  "frame": "The external Kerr Riemann tensor is transformed to an orthonormal frame by an eigendecomposition of the local Lorentzian metric; the 11D inverse metric is then diagonal with one negative entry",
+  "controls": [
+    "Kerr x T7 with Y=0",
+    "Kerr x S4 x T3 with Y=1",
+    "internal-only S4 baseline with external curvature removed"
+  ],
+  "contractions": "Repeated lower indices are paired with the diagonal inverse metric in the orthonormal frame; sparse support is used for exact block selection",
+  "interpretation": "This measures the independent curvature-flux shapes available to the partial basis on saved Kerr probes; it does not supply missing coefficients or a metric variation"
+}

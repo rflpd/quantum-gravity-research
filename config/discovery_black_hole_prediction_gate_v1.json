@@ -1,0 +1,19 @@
+{
+  "plan_sha256": "db0c010dfa8a87c9d504a4c4da6e251d42603e68733cbc8ba09528d707defc8e",
+  "helper_sha256": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "resources": {
+    "previous_counted_acquisition_bytes": 2196477411,
+    "new_stored_source_bytes_max": 17000000,
+    "additional_metadata_reserve_bytes": 1000000,
+    "source_bytes_including_receipts_max": 26214400,
+    "generated_bytes_max": 52428800,
+    "aggregate_numerical_cpu_seconds_max": 600
+  },
+  "sources": [
+    {"name": "karbstein_2108.02068v1.pdf", "arxiv_version": "2108.02068v1", "url": "https://arxiv.org/pdf/2108.02068v1", "maximum_bytes": 3000000},
+    {"name": "karbstein_1903.06998v2.pdf", "arxiv_version": "1903.06998v2", "url": "https://arxiv.org/pdf/1903.06998v2", "maximum_bytes": 3000000},
+    {"name": "abe_noumi_yoshimura_2305.17062v2.pdf", "arxiv_version": "2305.17062v2", "url": "https://arxiv.org/pdf/2305.17062v2", "maximum_bytes": 5000000},
+    {"name": "ahmed_etal_2608.23620v1.pdf", "arxiv_version": "2608.23620v1", "url": "https://arxiv.org/pdf/2608.23620v1", "maximum_bytes": 6000000}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "purpose": "Paired raw/corrected basis-resolution controls for the unchanged manufactured problem; fixed before computing new maps or solves.",
+  "levels": {"low": {"n": 22, "lmax": 26}, "baseline": {"n": 26, "lmax": 30}, "high": {"n": 30, "lmax": 34}},
+  "spin_binary64": 0.85,
+  "operator_and_source_cache": "data/derived/sgb-combined-native-operators-v1/operators.npz",
+  "baseline_map": "data/derived/sgb-refined-coordinate-map-v1/transform.npz",
+  "baseline_design": "data/derived/sgb-native-paired-design-v1/design.npz",
+  "map_method": "Same constraints/coefficient map, binary64 null_space rcond1e-11, economic QR, three extended residual refinements, rounded and extended variants retained",
+  "map_gate": 1e-8,
+  "map_checks": ["map_error", "gram_error", "constraint_error", "span_error"],
+  "map_replay": "Reconstruct all columns and rerun all gates; retain failed replay evidence, never select a retry silently",
+  "training_points": 2313,
+  "weights": "Unchanged component norms; separate column normalization for each resolution and raw/corrected arm",
+  "assembly_digits": 100,
+  "solver": "scipy.linalg.lstsq lapack_driver=gelsy, cond=1e-11; two retained runs per arm",
+  "recovery": "100/120digit agreement at70saved digits; retain80digit differences",
+  "diagnostics": "Use unchanged18inspected and30fresh-manufactured probe definitions, all four outcomes per resolution; no reserved24physical probes",
+  "source_policy": "Original independently constructed source unchanged; analytic target evaluated independently of new coefficient counts",
+  "interpretation": "Changing radial/angular basis sizes together on a fixed collocation grid does not isolate either direction or establish continuum convergence. Retain every resolution and failure; do not choose only the smallest error. Additional boundary/charge target content and physical-source tests remain separate."
+}

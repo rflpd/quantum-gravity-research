@@ -1,0 +1,150 @@
+# Completed abstract screening and targeted follow-up
+
+Date: 2026-10-01. Goal remains ACTIVE and unchanged. This batch advances
+the prior-art and adversarial-review requirements; it does not complete
+the original open-question qualification or discover a new physical law.
+
+## What changed
+
+The original frozen three-seed archive now has a recorded first-abstract
+decision for every one of its 104 records: 24 escalate, 59 adjacent,
+21 out_of_scope. The earlier and later halves were screened separately
+by the parent and another agent. Every selected abstract was available.
+
+A separate incoming-citation snapshot for 2107.07516 and 2606.17625
+returned 23 and 1 records respectively, all retrieved within the existing
+three-page cap. Its 24 distinct records were screened: 8 escalate and
+16 adjacent. Across both snapshots there are 120 unique INSPIRE records,
+not necessarily 120 distinct works. Some theses have duplicate records.
+The snapshots contain 130 seed-record links, not 130 separate papers.
+
+Decisions are priorities, not full-text exclusions. The follow-up targets
+next-order methods more specifically, so its escalation of shared records
+2637281 and 2799939 is compatible with their original adjacent disposition.
+Use the union of escalations for review; do not average away a warning.
+
+## Reproducible records
+
+- [Original earlier-half decisions](../data/derived/holographic-citation-audit-v1/abstract-screening-earlier.json).
+- [Original later-half decisions](../data/derived/holographic-citation-audit-v1/abstract-screening-later.json).
+- [Follow-up citation index](../data/derived/holographic-citation-followup-v1/citation-index.json).
+- [Follow-up decisions](../data/derived/holographic-citation-followup-v1/abstract-screening.json).
+- [Combined screening register](../data/derived/holographic-citation-followup-v1/screening-register.json).
+
+The register verifies snapshot hashes, record identity, complete disjoint
+slices, metadata, available abstracts and explicit reasons. It does not
+mechanically verify the correctness of a scientific screening judgment.
+The old review-register-v2.json remains frozen: its pending flags describe
+the earlier stage and are superseded only for abstract coverage by this
+new register. Its full-text and novelty limitations remain applicable.
+
+```text
+screening-register.json SHA256
+1dcf64c541fc605d5cdefb53d9e28f18bc2fc4baaac010ad5c16ebfe0b13bd18
+follow-up citation-index.json SHA256
+63a2c81fbd1777bd417460ebf3df02890c9867c6e1b861c612affb185f583550
+```
+
+All HTTP responses and receipts are in
+`data/raw/holographic-citation-followup-v1/`. The follow-up wrappers reuse
+the existing archive helpers with separate directories and seeds; neither
+the original helper code nor its frozen data was changed.
+
+## New primary-source comparison
+
+[Bhattacharya and Parrikar, 2512.11754v2](https://arxiv.org/abs/2512.11754v2),
+revised April 14, 2026, was downloaded and checked in selected sections:
+introduction/setup and sections 3.3-4.1. It treats double-trace source
+states and quantum-extremal shape response at order lambda^2 G. It neglects
+graviton fluctuations. Equation (3.40) retains matter terms; after (3.44),
+the authors explicitly defer reproducing the full relative entropy and
+focus on the gravitational terms. Thus general shape-response machinery
+is prior art, not something we should claim to invent. This is not the
+same state family as our vacuum/one-particle mixture, nor a demonstrated
+replacement for our cutoff-uniform cubic bound. This selected-section
+comparison does not establish that the full scalar problem remains open
+everywhere in the current literature.
+
+Local [PDF](../data/raw/holographic-citation-followup-v1/2512.11754v2.pdf)
+and [extracted text](../data/derived/holographic-citation-followup-v1/2512.11754v2.txt),
+especially text lines 167-218 and 981-1080. Receipt records 1703864 bytes,
+empty extraction stderr, retrieval time, URL and both checksums. PDF SHA256:
+`169b4d656963817f26473702be368d96e807872d1c7a313aad1fd69f0d1d7d8a`.
+
+The supplemental web searches were exactly:
+`"Bootstrapping Quantum Extremal Surfaces" bulk entropy II`,
+`"2107.07516" "bulk entanglement" corrections`, and `"2606.17625"`.
+These were exploratory navigation, not an archived exhaustive search.
+No conclusion rests on the absence of a search result.
+
+## Adversarial proof review
+
+The [separate agent review](holographic_independent_proof_review_20261001.md)
+found no blocking mathematical error in the examined common-algebra,
+closed-product, relative-Lp limit and Tomita/Galerkin steps. It supplied
+additional explanations for abbreviated arguments. This is not external
+human review, formal verification, or independent numerical replication.
+
+The most important residual qualification is physical identification:
+published scalar mode data and our moving-mode calculation are inputs.
+The reviewer did not independently reconstruct equivalence to the local
+net generated by wedge-supported Klein-Gordon smearings. The strict
+strip, reference-relative norm, exact spectral integral and free-field
+order remain part of the claim. The review does not certify interacting
+gravity, strip endpoints or floating-point quadrature errors.
+
+Review SHA256:
+`46a673de4733c6a658ef21850f87544883ec2211ac494c1d84b2dfd0a001808b`.
+
+## Decision and next bounded batch
+
+Do not start a large next-order numerical campaign yet. The present
+G^0 result and its error control are useful foundations, but the complete
+order-G observable and its renormalization are not implemented. The
+larger quantum-gravity ambition remains the motivation, not an achieved
+conclusion or an excuse to skip these requirements.
+
+1. Resolve the most direct remaining remainder overlap: 2503.08698,
+   2509.18464, and INSPIRE 2143045 (bosonic-channel perturbation).
+   Record actual theorem hypotheses and cutoff dependence, including
+   unfavorable findings. Then review the other escalations as needed.
+2. Compare the known scalar FLM benchmark 2404.03252 and the new modular
+   diagram framework with the exact state, order and observable we use.
+   Do not silently replace a mixed-state path by a pure source state.
+3. Write the next-order ledger: second-order metric/area response,
+   entropy-induced surface displacement, metric-dependent matter entropy,
+   interacting-state corrections, and counterterms/gauge conditions.
+   Any omitted contribution must carry an order argument, not a guess.
+4. Choose one independently reproducible static contribution only after
+   that ledger is consistent. A reproduced published term is a benchmark,
+   not a novelty claim. Full finite-G accuracy remains uncertified.
+5. Reassess novelty and feasibility with the findings. Keep the original
+   bound question separate from any proposed higher-order extension;
+   changing the subject does not satisfy the original qualification.
+
+The geometric local-net identification qualification should stay explicit
+in any review draft. Investigate it if a stronger physical claim depends
+on it; do not conceal it with further numerical agreement.
+
+## Verification commands
+
+```bash
+python3 scripts/holographic_citation_audit.py --verify
+python3 scripts/holographic_citation_followup.py --verify
+python3 scripts/holographic_citation_review.py --verify
+python3 scripts/holographic_abstract_screening.py --verify
+python3 scripts/holographic_followup_sources.py
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -m unittest discover -s tests -p 'test_citation*.py'
+```
+
+The four registers replay exactly and the source receipt verifies.
+The citation test command passes 10 tests (4 existing, 6 new), including
+mutated hash, missing/duplicate/reordered records, bad metadata, missing
+reason, invalid abstract selection and overlapping coverage. These tests
+check research bookkeeping, not continuum physics or scientific novelty.
+
+Final regression run: 75 `test_holographic_*.py` tests, 67
+`test_entropy_*.py` tests and 10 `test_citation*.py` tests passed:
+152 total, comprising the previous 132 research tests and 20 archive
+tests. All 25 relative links in this note and the new proof review resolve.
+All command sessions completed and both agents were closed.

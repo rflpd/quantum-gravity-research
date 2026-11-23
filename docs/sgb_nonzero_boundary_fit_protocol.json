@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "status": "Frozen before any fit to the nonzero-boundary target",
+  "target_protocol": "docs/sgb_nonzero_boundary_target_protocol.json",
+  "source_protocol": "docs/sgb_nonzero_boundary_source_protocol.json",
+  "source_cache": "data/derived/sgb-nonzero-boundary-source-cache-v1/sources.npz",
+  "binary64_source": "data/derived/sgb-nonzero-boundary-rounding-v1/sources_binary64.npz",
+  "requirements": "Full2313-source replay, exact six-pilot equality and all18504 exact midpoint rounding certificates before solving. Recheck existing design replay, structural/action gates and hashes.",
+  "levels": [
+    {"name": "low", "n": 22, "L": 26, "design": "data/derived/sgb-native-resolution-design-v1/low/design.npz"},
+    {"name": "baseline", "n": 26, "L": 30, "design": "data/derived/sgb-native-paired-design-v1/design.npz"},
+    {"name": "high", "n": 30, "L": 34, "design": "data/derived/sgb-native-resolution-design-v1/high/design.npz"}
+  ],
+  "arms": ["raw", "corrected"],
+  "repetitions_per_arm": 2,
+  "driver": "scipy.linalg.lstsq gelsy",
+  "cutoff": "1e-11",
+  "weights": "Existing frame_scale(points,4,p) and eight component norms, unchanged; use certified binary64 sources, longdouble weighting and final binary64 cast as in earlier assembly.",
+  "weight_audit": "Report raw/weighted component maxima and L2 scales before fits. Fixed inherited weights are not an observational noise model or invariant norm. No post-result retuning or cross-target absolute-error equivalence.",
+  "recovery": {"precision_digits": [100, 120], "serialized_digits": 70, "retain_80_digit_disagreements": true},
+  "field_diagnostics": "All original18 and frozen30 locations; compare to sgb_nonzero_boundary_target.jets with exact trueR.100/120digits40digit agreement, all signed jet/mixed-equation/ingoing errors, existing metric/roundtrip gates. Retain both repetitions.",
+  "boundary_diagnostics": "At the six angles in target protocol, compare recovered c to1 and native true-horizon null/kappa/omega to0,1/10,-(1-1/R)/2, respectively. Use each arm's actual field including correction when applicable.100/120digits; retain signed errors and variation with angle. Do not force target constants on fitted fields.",
+  "comparison": "All levels, arms, repetitions and diagnostic points retained. Report errors without best-fit selection or retrospective acceptance gates. This is a low-degree nonzero-mode qualification case, not a continuum-convergence proof.",
+  "reserved24": "Untouched",
+  "limits": "c is an implementation asymptotic parameter, not established electric or ADM charge. This target ties omega to c and does not independently span all possible boundary constants. No physical-source promotion solely from this test."
+}

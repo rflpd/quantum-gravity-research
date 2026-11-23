@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "data/raw/physics-bridge-references/dirac-batch1-v1/bastianelli_0812.4849v1.pdf": "c0ba0b57f459cd03fa9ec36234e58e64acd214ab570d577806307b01cbf66071"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2181846815,
+    "new_stored_source_bytes_max": 0,
+    "additional_metadata_reserve_bytes": 1000000,
+    "workers": 9,
+    "numerical_wall_seconds_max": 1800,
+    "derived_bytes_max": 10000000,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "calculation": {
+    "eta": "1/2", "radii": ["3/2", "3", "10"],
+    "chi_h": ["1/100", "1", "100"], "m_rplus": "1000",
+    "digits": 50, "orders": [24, 40],
+    "proper_time_panels": ["0", "0.001", "0.01", "0.1", "1", "10", "40", "80"],
+    "tail_end": "120", "geometry_tolerance": "1e-25",
+    "weak_tolerance": "1e-8", "integration_tolerance": "1e-6",
+    "tail_tolerance": "1e-20"
+  }
+}

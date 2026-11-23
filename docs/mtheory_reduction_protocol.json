@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "scope": "11D supergravity circle-reduction control and D=11 to D=4 field inventory",
+  "circle_ansatz": "ds11^2=exp(-2 phi/3) ds10,string^2 + exp(4 phi/3)(dz+C1)^2",
+  "control": "Direct symbolic Ricci calculation for a 10D diagonal base with phi(x) and zero KK vector, followed by integration-by-parts coefficient check",
+  "inventory": "C3 decomposition on S1 and metric/C3 component counts on a T7 product reduction",
+  "conventions": "Bosonic metric sector; exact curvature sign is tested internally by the direct calculation. Form-field action coefficients and higher-derivative terms are ledger entries, not yet derived in this batch.",
+  "interpretation": "Low-energy supergravity/reduction control only. Not a derivation of full M-theory, a consistent scalar-only 4D truncation, or the current scalar-Gauss-Bonnet coupling."
+}

@@ -1,0 +1,8 @@
+requests>=2.31
+astropy>=8.0
+astroquery>=0.4.11
+matplotlib>=3.11
+scipy>=1.18
+photutils>=3.0
+pds4_tools==1.4
+spiceypy==8.2.0

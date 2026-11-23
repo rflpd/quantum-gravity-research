@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "scope": "Fixed physical-source consistency test, not a new metric fit or action derivation",
+  "spin": "exact binary64 0.85",
+  "points_decimal": [["0.027", "-0.923"], ["0.683", "-0.923"], ["0.9995", "-0.997"]],
+  "coordinate_rule": "x,u exact supplied decimals; p exact production binary64 outer-radius scale; r=p/x in arbitrary precision",
+  "scalar_cases": ["off_shell:1/r+u^2/r^2", "stored degree128/angular64 scalar interpolant at a=.85"],
+  "predicted_identity": "covariant_divergence(S_G)_mu = (1/2)*partial_mu(theta)*(box(theta)+GB)",
+  "source": "Existing arbitrary-precision physical Ricci source, trace-reversed to Einstein source before differentiation",
+  "derivative": "mpmath differentiation of source components plus explicit connection terms; no finite-difference step tuning",
+  "precision_digits": [80, 100],
+  "saved_digits": 60,
+  "identity_normalized_gate": "1e-55",
+  "cross_precision_normalized_gate": "1e-50",
+  "normalization": "abs(actual-expected)/(1+abs(expected))",
+  "negative_controls": "For off-shell cases, zero predicted divergence and doubling computed source/divergence must each disagree by more than1e-30; retain all values",
+  "limits": "Sampled consistency of inherited source formula and differentiation. Cannot identify arbitrary conserved additions or certify an independent derivation from the action. Scalar truncation and physical metric qualification remain separate."
+}

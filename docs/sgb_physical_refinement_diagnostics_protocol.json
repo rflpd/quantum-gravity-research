@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "refinement": "data/derived/sgb-physical-refinement-v2/states.npz",
+  "states": ["iteration0", "iteration1", "iteration2", "iteration3"],
+  "locations": "Existing original18 plus frozen30 from sgb_native_fresh_probe_protocol.json",
+  "source": "Fresh inherited physical Ricci source from unchanged scalar interpolant",
+  "precision": [100, 120],
+  "retained_digits": 40,
+  "correction": "Apply unchanged horizon correction to every recovered iterate before field equation and boundary evaluation",
+  "interpretation": "Compare all iterates descriptively; no best-iterate selection, refit, physical acceptance threshold or independent validation."
+}

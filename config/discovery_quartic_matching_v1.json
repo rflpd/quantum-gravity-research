@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "scope": "Leading plane-wave quartic-curvature phase coefficient matching, not full causal response",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "scripts/geometry_bridge_benchmark.py": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+    "scripts/audit_discovery_sources.py": "63e51b70b9a7ec7fc415fac5590d2d4d2892abb75339c73379a512afd1cdfc8f",
+    "scripts/plane_wave_vertex.py": "f1ec64af542686b3acede296e9847015e788f507a7466cb063e5b743b85f50dd",
+    "data/index/plane_wave_vertex_sources_v1.json": "617f2b00f0fc93486dbdd117961115569e8e3f4d854bcf6c973bfac24487acf9",
+    "docs/plane_wave_vertex_results_20260918.md": "1db1ef66751385987a69e66e854db27ce8ca21bc93e018b8b39b1990c6fdd6a2",
+    "data/index/physics_bridge_validation_register_v1.json": "cee397ec29c77138b0ae8bc1dcb6709e64fac9bc362fcc217d367dad7c669655"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2173319389,
+    "new_stored_source_bytes_max": 5000000,
+    "additional_metadata_reserve_bytes": 1000000,
+    "source_bytes_including_receipts_max": 6000000,
+    "selected_papers_max": 1,
+    "http_concurrency": 1,
+    "workers": 1,
+    "numerical_wall_seconds_max": 120,
+    "derived_bytes_max": 1000000,
+    "new_QNM_solves": false,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "sources": [{"name":"bern_2103.12728v2.pdf", "arxiv_version":"2103.12728v2", "url":"https://arxiv.org/pdf/2103.12728v2", "maximum_bytes":5000000, "role":"Independent real-scalar quartic-curvature Wilson coefficients"}],
+  "calculation": {
+    "tidal_h": ["0","1","-1","1/3"],
+    "screen_rotation_cos_sin": [["1","0"],["3/5","4/5"]],
+    "omega": ["1","2"],
+    "amplitudes": ["-2","-1","1","2"],
+    "full_contact_terms": null,
+    "full_curved_Ward_identity": null,
+    "global_causal_contour": null,
+    "subleading_curvature_operator_matching": null,
+    "physical_gravitational_QNM_shift": null
+  }
+}

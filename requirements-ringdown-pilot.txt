@@ -1,0 +1,5 @@
+# Additional dependencies for the Python 3.12 research environment.
+# Full environment is captured in dated verification checkpoints.
+qnm==0.4.4
+gwosc==0.8.3
+h5py==3.16.0

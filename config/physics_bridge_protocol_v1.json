@@ -1,0 +1,29 @@
+{
+  "protocol_id": "physics_bridge_v1_20260914",
+  "status": "frozen_before_new_baseline_fits",
+  "approved_plan": "docs/physics_bridge_next_10_steps.md",
+  "development_data": ["mess_rs_15006_006_odf", "mess_rs_15035_035_odf", "GW250114_082203", "previously inspected JWST targets"],
+  "evidence_classes": ["observation", "published_model_dependent_estimate", "local_model_prediction", "synthetic_control"],
+  "resources": {"cpu_workers_total": 32, "threads_per_worker": 1, "http_transfers_total": 4, "http_transfers_per_host": 2, "additional_data_bytes_max": 10737418240, "free_disk_bytes_min": 107374182400, "paid_services": false, "automatic_raw_deletion": false},
+  "baseline_checks": {
+    "sampling_rhat_max": 1.01,
+    "sampling_bulk_ess_min": 400,
+    "sampling_tail_ess_min": 400,
+    "sampling_divergences_max": 0,
+    "independent_sampling_seeds_min": 2,
+    "ringdown_short_debug_run_is_reproduction": false,
+    "matching_reference_configuration_required": true,
+    "published_full_signal_gr_posterior_is_independent_test": false,
+    "mercury_rms_improvement_alone_is_gr_test": false
+  },
+  "hypothesis_limit": {"alternative_theory_families_max": 2, "arbitrary_frequency_shifts_are_diagnostics_only": true, "alternative_search_before_validated_baseline": false},
+  "validation_selection": {
+    "mercury": "First two chronological available two-way Doppler arcs after 2015-02-04, not locally inspected, with complete calibration/trajectory/attitude coverage and no documented maneuver overlap; select by metadata before residual inspection. Same-instrument temporal validation, not independent instrument replication.",
+    "gravitational_waves": "First two locally uninspected, confidently catalogued binary-black-hole events ranked by published network SNR (descending, GPS ascending tie-break), at least two operating detectors and supported release settings; exclude GW250114. Record every eligibility exclusion and select before inspecting strain or fit residuals.",
+    "budget_excess": "Record eligibility and cost, defer acquisition rather than silently change the selection rule",
+    "cross_dataset_dependence": "Track common calibrations, priors, observations and waveform assumptions; no multiplication of heuristic scores",
+    "blindness": "Development and analyst-known simulations are unblinded; no claimed blind injection without separate custody of the answer"
+  },
+  "search_controls": {"selection_and_nuisance_refitting_in_null_pipeline": true, "searchwide_error_calibration_required": true, "astrophysical_discovery_threshold": null, "threshold_note": "No discovery claim permitted until a separate pre-validation threshold amendment is frozen and calibrated; finite simulation counts cannot establish unsupported tail significance."},
+  "amendment_policy": "Do not overwrite this protocol. New data-driven changes require a new version and disclosure of observations already inspected."
+}

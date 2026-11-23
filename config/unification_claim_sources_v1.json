@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "plan_sha256": "924a86b6a6faf9ff3762b8fc6dd66adff3e7f239c1d8e0e5031a1ce76539e453",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "resources": {
+    "previous_counted_acquisition_bytes": 2200823347,
+    "new_stored_source_bytes_max": 20000000,
+    "additional_metadata_reserve_bytes": 1000000,
+    "total_new_retained_bytes_max": 52428800
+  },
+  "cached_sources": [
+    "data/raw/physics-bridge-references/discovery-audit-v1/aziz_howl_2510.19714v3.pdf",
+    "data/raw/physics-bridge-references/discovery-audit-v1/gundhi_etal_2604.19696v3.pdf",
+    "data/raw/physics-bridge-references/discovery-audit-v1/vidal_iyer_2607.03429v1.pdf",
+    "data/raw/physics-bridge-references/research-direction-v1/oppenheim_sajjad_2605.05375v1.pdf",
+    "data/raw/physics-bridge-references/research-direction-v1/hirotani_matsumura_2603.29230v2.pdf"
+  ],
+  "sources": [
+    {"name": "aziz_howl_2510.19714v3.pdf", "arxiv_version": "2510.19714v3", "url": "https://arxiv.org/pdf/2510.19714v3", "maximum_bytes": 10000000},
+    {"name": "di_biagio_2511.02683v5.pdf", "arxiv_version": "2511.02683v5", "url": "https://arxiv.org/pdf/2511.02683v5", "maximum_bytes": 4000000},
+    {"name": "schneider_etal_2511.19242v3.pdf", "arxiv_version": "2511.19242v3", "url": "https://arxiv.org/pdf/2511.19242v3", "maximum_bytes": 2000000},
+    {"name": "gundhi_etal_2604.19696v3.pdf", "arxiv_version": "2604.19696v3", "url": "https://arxiv.org/pdf/2604.19696v3", "maximum_bytes": 4000000}
+  ]
+}

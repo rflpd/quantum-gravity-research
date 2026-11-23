@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "scope": "Source-anchored first-order scalar test-field WKB response on the m^-2 and m^-4 Schwarzschild backgrounds",
+  "source_pdf": "data/raw/physics-bridge-references/curved-heavy-kernel-v1/matyjasek_tryniecki_0901.2746v1.pdf",
+  "source_pdf_sha256": "97aaa1dd8bbf5ad88264d579ddb3b9f78b48349561f7926e2baf7ee1e634395e",
+  "source_equations": "Eqs. (28)-(32) and (37) of arXiv:0901.2746v1",
+  "upstream_evidence_report": "data/derived/curved-heavy-kernel-v1/evidence.json",
+  "upstream_evidence_sha256": "4102770db8e76fa8d239357fb9d23b164cf3563e09159aa2c036bad8997b619b",
+  "upstream_rset_report": "data/derived/matyjasek-rset-v1/report.json",
+  "upstream_rset_sha256": "96de62c2dfb916b3e2c306a4682e2bafe4272a62cc8b34cb48804b460da58762",
+  "upstream_m2_report": "data/derived/matyjasek-photon-sphere-v1/report.json",
+  "upstream_m2_report_sha256": "f5d68d64c78c1d0d78144306006f554cc07d3fdad44f878b16a44cfc0e5dadf4",
+  "upstream_m4_report": "data/derived/matyjasek-photon-sphere-m4-v1/report.json",
+  "upstream_m4_report_sha256": "8a7149e979ef676978d616d0dec94452cf693961578bd5e4c6d2609ea59a74c5",
+  "couplings": ["0", "1/6"],
+  "multipoles": [2, 3, 5, 10, 20, 50, 100],
+  "overtone": 0,
+  "mpmath_dps": 50,
+  "normalization": {
+    "mass_scale": "M=1",
+    "m2_parameter": "e=epsilon/(pi*m^2)",
+    "m4_parameter": "u=epsilon/(pi*m^4)",
+    "physical_value_assigned": false
+  },
+  "method": {
+    "field": "massless minimally coupled scalar test field",
+    "potential": "V=N*ell*(ell+1)/r^2 + d(N*F)/dr/(2*r)",
+    "tortoise_operator": "d/dr*=sqrt(N*F)*d/dr",
+    "wkb_order": "first barrier WKB: omega^2=V_peak-i(n+1/2)*sqrt(-2*d2V/dr*2)",
+    "boundary_conditions": "not globally integrated"
+  },
+  "new_acquisition_bytes": 0,
+  "new_QNM_solves": false,
+  "new_physics_claim": false
+}

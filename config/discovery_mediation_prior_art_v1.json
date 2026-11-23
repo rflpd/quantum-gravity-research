@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "scope": "Approved focused prior-art and apparatus-applicability audit; no science runs",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "scripts/geometry_bridge_benchmark.py": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+    "scripts/audit_discovery_sources.py": "63e51b70b9a7ec7fc415fac5590d2d4d2892abb75339c73379a512afd1cdfc8f",
+    "config/discovery_mediation_calibration_v1.json": "8983271056c0dc76bb87fd93c8d79e7af0ce50a7313f6902bf3246ab4abb487b",
+    "docs/quantum_mediation_calibration_derivation_20260917.md": "0b07c3f513d75f5b3770c50da53427b6b75b821155b3e6b9a96c0b49cd7fbd10",
+    "data/index/physics_bridge_validation_register_v1.json": "cee397ec29c77138b0ae8bc1dcb6709e64fac9bc362fcc217d367dad7c669655"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2133035838,
+    "new_stored_source_bytes_max": 15000000,
+    "additional_metadata_reserve_bytes": 1000000,
+    "source_bytes_including_receipts_max": 16000000,
+    "selected_papers_max": 7,
+    "http_concurrency": 1,
+    "science_runs": false,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "sources": [
+    {
+      "name": "wiseman_vaccaro_quantph0210002v2.pdf",
+      "arxiv_version": "quant-ph/0210002v2",
+      "url": "https://arxiv.org/pdf/quant-ph/0210002v2",
+      "maximum_bytes": 500000,
+      "role": "Operational entanglement and local-number postselection baseline"
+    },
+    {
+      "name": "van_velsen_quantph0503204v1.pdf",
+      "arxiv_version": "quant-ph/0503204v1",
+      "url": "https://arxiv.org/pdf/quant-ph/0503204v1",
+      "maximum_bytes": 1000000,
+      "role": "General lossless two-photon scattering and concurrence"
+    },
+    {
+      "name": "lofranco_compagno_1712.00706v2.pdf",
+      "arxiv_version": "1712.00706v2",
+      "url": "https://arxiv.org/pdf/1712.00706v2",
+      "maximum_bytes": 2000000,
+      "role": "Spatial-overlap amplitudes, concurrence and success probability"
+    },
+    {
+      "name": "barros_etal_1912.04208v1.pdf",
+      "arxiv_version": "1912.04208v1",
+      "url": "https://arxiv.org/pdf/1912.04208v1",
+      "maximum_bytes": 3000000,
+      "role": "Photonic experimental implementation and indistinguishability controls"
+    },
+    {
+      "name": "dipietra_etal_2410.19601v1.pdf",
+      "arxiv_version": "2410.19601v1",
+      "url": "https://arxiv.org/pdf/2410.19601v1",
+      "maximum_bytes": 1000000,
+      "role": "Nanodiamond path readout and gravitational-mediation assumptions"
+    },
+    {
+      "name": "vicentini_etal_2405.21029v3.pdf",
+      "arxiv_version": "2405.21029v3",
+      "url": "https://arxiv.org/pdf/2405.21029v3",
+      "maximum_bytes": 6000000,
+      "role": "Apparatus proposal revised 2026-09-03; calibrations versus forecasts"
+    },
+    {
+      "name": "rizaldy_etal_2609.10697v1.pdf",
+      "arxiv_version": "2609.10697v1",
+      "url": "https://arxiv.org/pdf/2609.10697v1",
+      "maximum_bytes": 1000000,
+      "role": "Current differential-decoherence witness assumptions; theoretical not observed"
+    }
+  ],
+  "selection": "Version metadata and abstracts inspected before freezing. Full equations compared after acquisition. Other online leads are metadata-only unless explicitly included. No exhaustive novelty certification."
+}

@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "scope": "Coefficient-independent radion scaling of the partial R3F2 product shapes",
+  "ansatz": "G11=exp(2a phi)g4+exp(2b phi)h7 with 2a+7b=0",
+  "flux_convention": "Fixed coordinate harmonic F4=f vol(h7), as required for a fixed flux class; orthonormal F4 components scale with the internal metric",
+  "basis_input": "Verified product polynomial reduction of the 30-term partial R3F2 basis",
+  "interpretation": "Scaling and source-normalization ledger only; no coefficient is inferred from the literature"
+}

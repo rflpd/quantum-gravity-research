@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "scope": "Exact local inventory of the partial R3F2 basis on an S2 x S2 x T3 product",
+  "geometry": "M4(X) x S2(Y1) x S2(Y2) x T3 with F4=f vol(S2) wedge vol(S2)",
+  "basis": "Hyakutake's 30 B21 contractions of schematic type R^3 F^2",
+  "polynomial_basis": [
+    "X^3 f^2", "X^2 Y1 f^2", "X^2 Y2 f^2", "X Y1^2 f^2",
+    "X Y1 Y2 f^2", "X Y2^2 f^2", "Y1^3 f^2", "Y1^2 Y2 f^2",
+    "Y1 Y2^2 f^2", "Y2^3 f^2"
+  ],
+  "controls": [
+    [1, 0, 0], [0, 1, 0], [0, 0, 1], [1, 1, 0], [1, -1, 0],
+    [1, 0, 1], [1, 0, -1], [0, 1, 1], [0, 1, -1], [1, 1, 1]
+  ],
+  "interpretation": "A local tensor-shape control only; it does not impose flux quantization, solve backreaction or provide the missing supersymmetric coefficients"
+}

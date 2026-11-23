@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "scope": "Official-version and independent static master-equation sign audit, not new physics",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "scripts/geometry_bridge_benchmark.py": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+    "scripts/audit_discovery_sources.py": "63e51b70b9a7ec7fc415fac5590d2d4d2892abb75339c73379a512afd1cdfc8f",
+    "scripts/eikonal_hierarchy.py": "048ad24bc3a908caedfae90a4d1792f6a57b3abbe1540df2e1b665c75d7a2119",
+    "data/index/eikonal_hierarchy_matching_v1.json": "0ddab75274e156e5fb4606eb4694970382f833c3f801246c405142f149900633",
+    "docs/eikonal_hierarchy_results_20260918.md": "123f44e7d76e72076c54f7516b141a1af6e50fe622a29112b3a279b628c9691f"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2177037652,
+    "new_stored_source_bytes_max": 6000000,
+    "additional_metadata_reserve_bytes": 1000000,
+    "source_bytes_including_receipts_max": 7000000,
+    "selected_papers_max": 3,
+    "http_concurrency": 1,
+    "workers": 1,
+    "numerical_wall_seconds_max": 120,
+    "derived_bytes_max": 1000000,
+    "new_QNM_solves": false,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "sources": [
+    {"name":"cano_david_prl134191401.pdf", "arxiv_version":null, "doi":"10.1103/PhysRevLett.134.191401", "document":"Official published main article, retrieval-time content hash", "url":"https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.134.191401", "maximum_bytes":2000000},
+    {"name":"cano_david_prl134191401_supplement.pdf", "arxiv_version":null, "doi":"10.1103/PhysRevLett.134.191401", "document":"Official supplemental file named Isospectrality_supplemental_v2.pdf", "url":"https://journals.aps.org/prl/supplemental/10.1103/PhysRevLett.134.191401/Isospectrality_supplemental_v2.pdf", "maximum_bytes":2000000},
+    {"name":"cardoso_1808.08962v3.pdf", "arxiv_version":"1808.08962v3", "url":"https://arxiv.org/pdf/1808.08962v3", "maximum_bytes":2000000}
+  ],
+  "calculation": {
+    "ell": [2,3,10,30,100],
+    "like_for_like_sign_resolution": null,
+    "combined_physical_QNM_shift": null,
+    "full_causal_response": null,
+    "novelty_claim": false
+  }
+}

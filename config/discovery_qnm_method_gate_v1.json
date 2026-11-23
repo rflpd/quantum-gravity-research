@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "scope": "Primary-source method applicability gate for perturbative gravitational QNM shifts",
+  "sources": [
+    {
+      "id": "hatsuda_kimura_2307.16626v2",
+      "title": "Perturbative quasinormal mode frequencies",
+      "pdf": "data/raw/physics-bridge-references/qnm-method-v1/hatsuda_kimura_2307.16626v2.pdf",
+      "receipt": "data/raw/physics-bridge-references/qnm-method-v1/hatsuda_kimura_2307.16626v2.pdf.receipt.json",
+      "sha256": "5f6f792e55a9c4f509912e73bec8e327b84b7a768792b96d277d0483c18368c4",
+      "arxiv_version": "2307.16626v2",
+      "markers": [
+        "perturbative deformation of a black hole",
+        "radial master equation",
+        "QNM boundary condition",
+        "inhomogeneous differential equation",
+        "tortoise coordinate",
+        "analytically continue"
+      ]
+    },
+    {
+      "id": "green_2210.15935v3",
+      "title": "Conserved currents for Kerr and orthogonality of quasinormal modes",
+      "pdf": "data/raw/physics-bridge-references/qnm-method-v1/green_2210.15935v3.pdf",
+      "receipt": "data/raw/physics-bridge-references/qnm-method-v1/green_2210.15935v3.pdf.receipt.json",
+      "sha256": "7e0f64d13c7be18d35428a355075cb4a7464242b8a1a1a400a36d032846f2fca",
+      "arxiv_version": "2210.15935v3",
+      "markers": [
+        "diverges exponentially",
+        "analytic con-",
+        "snake shaped contour",
+        "complex integration contour",
+        "Schwarzschild limit"
+      ]
+    }
+  ],
+  "local_gate_inputs": [
+    {
+      "path": "data/derived/curved-heavy-kernel-v1/evidence.json",
+      "checks": {
+        "decision.local_static_large_mass_stress_tensor_available": true,
+        "decision.specified_retarded_black_hole_stress_kernel_available": false,
+        "decision.physical_gravitational_QNM_shift_available": false
+      }
+    },
+    {
+      "path": "data/derived/matyjasek-photon-sphere-m4-v1/report.json",
+      "checks": {
+        "decision.published_m4_background_geometric_benchmark": true,
+        "decision.retarded_gravitational_kernel_available": false,
+        "decision.physical_gravitational_QNM_shift": null
+      }
+    },
+    {
+      "path": "data/derived/matyjasek-scalar-wkb-v1/report.json",
+      "checks": {
+        "decision.physical_gravitational_QNM_shift": null,
+        "decision.new_physics_claim": false
+      }
+    }
+  ],
+  "new_QNM_solve": false,
+  "new_physics_claim": false
+}

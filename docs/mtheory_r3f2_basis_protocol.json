@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "scope": "Sparse exact inventory and product reduction of Hyakutake's B21 R3F2 basis",
+  "source": "https://arxiv.org/abs/hep-th/0703154, section 3, equation (15)",
+  "basis": "30 independent bosonic B21 terms of schematic type R^3 F^2",
+  "geometry": "Euclidean 4+7 direct product with external sectional curvature X, internal S4 curvature Y, flat T3, and F4=f vol(S4)",
+  "contractions": "All repeated local-frame labels are contracted with the Euclidean metric; sparse support is used instead of exhaustive einsum path search",
+  "controls": ["(X,Y)=(1,0)", "(0,1)", "(1,1)", "(1,-1)", "(2,3)"],
+  "interpretation": "On the flat-internal control only B21[29] and B21[30] carry external X^3 f^2 dependence; with curved S4, B21[5] adds the mixed X^2 Y f^2 shape. Coefficients and metric variation remain unresolved."
+}

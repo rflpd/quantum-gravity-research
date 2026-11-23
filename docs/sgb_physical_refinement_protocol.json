@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "source_fit": "data/derived/sgb-physical-qr-v1/baseline/corrected-0/solve.npz",
+  "design": "data/derived/sgb-native-paired-design-v1/design.npz",
+  "rhs": "data/derived/sgb-physical-weight-audit-v1/rhs.npz",
+  "iterations": 3,
+  "residual": "longdouble y-Az; binary64 scipy.linalg.lstsq correction with gelsy and cutoff1e-11; longdouble accumulation",
+  "retention": "Keep initial state and all three corrected states; no best-iterate selection",
+  "checks": "Retain full residual, gradient, correction and high-precision spot-error records; compare fresh physical diagnostics after recovery",
+  "interpretation": "Frozen matrix stationarity experiment only. No new fit, resolution, weighting, continuum convergence or physical qualification."
+}

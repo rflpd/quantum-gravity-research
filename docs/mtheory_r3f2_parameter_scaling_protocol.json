@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "scope": "Independent internal-curvature and flux-amplitude scaling control for the R3F2-to-GB4 alignment",
+  "geometry": "fixed Kerr exterior with S4 x T3 internal factor",
+  "controls": "Three saved Kerr probes, S4 curvature K in {0.5,1,2}, flux amplitude f in {0.7,1,1.3}",
+  "prediction": "After internal-only subtraction, B21[5]/GB4 scales as 48 K f^2 and the external B21[29] shape scales as f^2",
+  "interpretation": "Robustness check of a local tensor-shape relation; no coefficient or field equation"
+}

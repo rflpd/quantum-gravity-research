@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "scope": "Product-reduction flux scaling and omitted-radion control",
+  "geometry": "4D external product 7D internal space with constant breathing field",
+  "einstein_frame": "2a+7b=0",
+  "fluxes": [
+    "internal closed/co-closed 4-form with fixed coordinate flux: q_in exp((4a-b) phi)",
+    "external Freund-Rubin-type 4-form with fixed coordinate flux: q_ext exp((-4a+7b) phi)"
+  ],
+  "convention": "q_in and q_ext are signed reduced Lagrangian densities at phi=0; their signs are not assumed",
+  "points": [0, 864, 1727, 1989, 2204, 2312],
+  "diagnostic": "Check whether constant flux amplitudes can cancel a varying external Kerr GB4 radion source",
+  "interpretation": "Scaling and source-difference control only; flux quantization, explicit internal forms and full 11D equations are not constructed."
+}

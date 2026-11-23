@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "scope": "Full separated stress bitensor, both endpoint Ward identities and legitimate mode projection; not black-hole prediction",
+  "protocol_sha256": "ad3b5b3b23b043369e072920ee943b2cc84a2bda12965df975f77fadac0dfc8e",
+  "dependencies": {
+    "scripts/geometry_bridge_benchmark.py": "4c60374be74729367dae6d22e95ea1d6ae59cfd45955c56bfa50e2eed8799c27",
+    "scripts/separated_stress_response.py": "cbc6a8a87370a0d8c5f5e5bfabaadfe9d19a2fc5c6366f2165932d6489d919d7",
+    "scripts/audit_separated_response_sources.py": "e1327b7f2a9c19760ce63d12a67958d74e24226cb94c09e769771b73b37344ae",
+    "scripts/scalar_loop_normalization.py": "d77f964e19af603fbb21981d0c368447eb2e62df3346b98e0782646c71551e16",
+    "scripts/plane_wave_vertex.py": "f1ec64af542686b3acede296e9847015e788f507a7466cb063e5b743b85f50dd",
+    "scripts/retarded_response_calibration.py": "044308fd13c7cf4be61cbe0501808510ac9621882256a3473fc0169b018c3310",
+    "docs/separated_response_results_20260918.md": "024e11ff0082418cd193ea832b66e2f485a23e17cbbabed19cfa6238364a4fea",
+    "data/raw/physics-bridge-references/curved-response-v1/hu_gr-qc_0402029v1.pdf": "e75a4c223066842447282313bb234bea5c7a89f8f5ee61697a97d61be8f25dc2"
+  },
+  "resources": {
+    "previous_counted_acquisition_bytes": 2178390914,
+    "new_stored_source_bytes_max": 0,
+    "additional_metadata_reserve_bytes": 2000000,
+    "workers": 5,
+    "threads_per_worker": 1,
+    "numerical_wall_seconds_max": 600,
+    "derived_bytes_max": 2000000,
+    "paid_services": false,
+    "automatic_deletion": false
+  },
+  "calculation": {
+    "dps": 70,
+    "ward_steps": ["1e-8", "5e-9"],
+    "ward_scaled_tolerance": "1e-26",
+    "jet_scaled_tolerance": "1e-45",
+    "double_scaled_tolerance": "1e-11",
+    "negative_control_floor": "1e-10",
+    "observer": ["3/4", "-2/3", "1/5", "-1/7"],
+    "source": ["-1/10", "1/8", "-1/9", "1/11"],
+    "settings": [
+      {"h":"0", "mass":"1", "separation":"timelike"},
+      {"h":"1", "mass":"1", "separation":"timelike"},
+      {"h":"1", "mass":"0", "separation":"timelike"},
+      {"h":"1", "mass":"3", "separation":"timelike"},
+      {"h":"1", "mass":"1", "separation":"spacelike", "observer_v":"2/3"}
+    ],
+    "jet_entries": [[0,0],[0,2],[2,0],[2,3]],
+    "omega": "2",
+    "spectral_s_mass1": ["3", "4", "401/100", "5", "10", "100"],
+    "spectral_massless_s": "1",
+    "sphere_rules": [[8,16],[16,32]],
+    "full_contact_terms": null,
+    "full_metric_convolution": null,
+    "black_hole_QNM_shift": null,
+    "novelty_claim": false
+  }
+}

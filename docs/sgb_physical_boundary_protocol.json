@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "scope": "Fixed physical baseline boundary diagnostic; frozen before evaluation",
+  "angles_decimal": ["-1", "-.731", "0", ".119", ".9917", "1"],
+  "precision_digits": [100, 120],
+  "saved_digits": 80,
+  "cross_precision_gate": "abs(value100-value120)/(1+abs(value120)) < 1e-70",
+  "structural_gate": "Corrected null below1e-70; corrected kappa/omega within1e-70 of each pre-correction field's own u=0 reference",
+  "zero_handling": "Retain signed near-zero quantities without clipping",
+  "reference_control": "Compare contracted profile reference to directly evaluated field jets at u=0 within1e-70",
+  "interpretation": "Outputs c,kappa,omega are not target constraints or certified physical charges. Preserve all repetitions. No physical accuracy gate, no refits, no reserved24 use."
+}

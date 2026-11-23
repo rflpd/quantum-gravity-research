@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "scope": "Sourced linear-in-F Noether shape gate for the partial R3F2 rescue",
+  "inputs": "Verified Kerr x S4 x T3 shape rows, the radion-matching c5/lambda=7/144 ratio, and Hyakutake's c29=-b30/2, c30=b30 relations",
+  "target": "10*(7/144)*B21[5]",
+  "legal_shape_basis": "constant only, because -B21[29]/2+B21[30] cancels on the Kerr rows",
+  "comparison": "The earlier over-permissive 8*B21[29]+constant fit is retained as a diagnostic but is not part of the sourced family",
+  "interpretation": "Restricted provenance-constrained consistency test; failure does not rule out the completed 11D theory"
+}

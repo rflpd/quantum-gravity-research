@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "scope": "Local 11D Gauss-Bonnet Lovelock-tensor audit on Kerr radion jets",
+  "geometry": "Same warped 4D Kerr x flat T7 jet as the Kerr radion audit",
+  "tensor": "H_AB=2(R R_AB-2 R_AC R^C_B-2 R^CD R_ACBD+R_A^CDE R_BCDE)-1/2 G_AB GB11",
+  "checks": [
+    "zero scalar jets give vanishing external 4D Lovelock block",
+    "zero scalar jets retain the internal omitted-field GB source",
+    "saved scalar jets give the local external metric correction directly from H_AB"
+  ],
+  "normalization": "b=0, 0.1, 1/sqrt(63), 1 controls; no physical coupling is fitted",
+  "interpretation": "Local pure-GB metric-variation control only; not the complete 11D action or a rotating solution."
+}
