@@ -1,5 +1,19 @@
 # Research State: Start Here
 
+## November23 P=4 primal moment candidates
+
+scripts/modular_bootstrap_primal_p4.py solves four vacuum-normalized
+Laguerre moment equations for two levels and positive rescaled weights.
+At60/100 decimal digits c=4,12,64 candidates agree beyond35 digits;
+scaled residuals below1e-40. Gaps:1.0403887557,2.2305476303,10.2788390857.
+Report: data/derived/modular-bootstrap/primal-p4.json.
+These are positive truncated primal solutions, not certified upper bounds:
+dual positivity/global optimality and full crossing remain unchecked.
+Next reconstruct the dual polynomial, check its double-zero pattern and
+positivity over the whole allowed interval; then implement continuation.
+No central-result replication or novelty claimed. Prior baseline turn was
+progress. Meter07:03:02UTC11%, stop10%. No background work remains.
+
 ## November23 P=2 baseline implemented and checked
 
 scripts/modular_bootstrap_low_order.py constructs the vacuum-null cubic

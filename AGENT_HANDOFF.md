@@ -1,5 +1,12 @@
 # Agent Handoff: JWST Cosmic Cycle Study
 
+## November23 P=4 primal candidates saved
+
+See RESEARCH_STATE: positive moment solutions pass two-precision checks;
+dual positivity is still OPEN. Do not call the candidate gaps upper bounds.
+Next reconstruct/check dual polynomial before higher-order continuation.
+All goal milestones incomplete. Latest meter07:03:02UTC11%, stop10%.
+
 ## November23 low-order bootstrap baseline
 
 P=2 implementation and two-precision checks pass; see RESEARCH_STATE.
