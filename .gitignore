@@ -17,6 +17,7 @@
 !/data/derived/modular-bootstrap/
 /data/derived/modular-bootstrap/*
 !/data/derived/modular-bootstrap/input-checks.json
+!/data/derived/modular-bootstrap/low-order.json
 __pycache__/
 *.py[cod]
 .env

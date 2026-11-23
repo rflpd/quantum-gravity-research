@@ -1,5 +1,22 @@
 # Research State: Start Here
 
+## November23 P=2 baseline implemented and checked
+
+scripts/modular_bootstrap_low_order.py constructs the vacuum-null cubic
+and a strict-vacuum-positive perturbation. Five central charges pass at60
+and100 decimal digits; roots and direct vacuum evaluation are checked.
+Report: data/derived/modular-bootstrap/low-order.json. Atc=64, the limiting
+cubic gives gap11.1393204957. This is a baseline, not the8.086588 target.
+The exact infinite-order anchors atc=4,12 are NOT reproduced by this
+truncation; its gaps are1.1280811713 and2.4685748967 respectively.
+Source conventions: https://hexagonmath.org/pdf/2611.00174v1 section2.2.
+No interval certification or full main-result reproduction claimed.
+
+Next implement higher-order continuation, verify nonnegative weights and
+functional positivity, and demonstrate convergence at the exact anchors
+before comparison atc=64. Keep the extension audit pending. Last meter
+07:01:11UTC11%, stopping threshold10%. No agents or background jobs.
+
 ## November23 numerical-method audit and first executable diagnostic
 
 Progress: scripts/modular_bootstrap_input_checks.py passes independent
