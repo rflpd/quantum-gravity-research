@@ -1,5 +1,12 @@
 # Agent Handoff: JWST Cosmic Cycle Study
 
+## November23 analytic Jacobian checkpoint
+
+Faster derivative implementation validated independently and against the
+old solver route; ~1.77x in one timing pair. See RESEARCH_STATE and retained
+report. Next extend higher-order convergence. Meter07:12:32UTC11%, stop10%.
+Owned monitor stopped; no ongoing agents/calculations. Goal incomplete.
+
 ## November23 P=12 checkpoint
 
 Three two-precision continuation chains and30 numerical dual checks pass.

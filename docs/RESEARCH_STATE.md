@@ -1,5 +1,19 @@
 # Research State: Start Here
 
+## November23 analytic Jacobian validated
+
+Continuation now defaults to an analytic derivative recurrence and Jacobian;
+chain(...,analytic_jacobian=False) retains the numerical-derivative route.
+scripts/modular_bootstrap_jacobian_check.py checks derivatives independently
+against explicit polynomial differentiation, error below1e-50, then compares
+both full c=64/P<=12 chains beyond30-digit agreement. One timing pair:
+18.917s numerical versus10.665s analytic (~1.77x), not a statistical benchmark.
+Report: data/derived/modular-bootstrap/jacobian-check.json. Earlier P12
+reports unchanged. Next extend order with the faster Jacobian, retain
+precision/dual checks, and address certification and convergence.
+Prior turn was progress. All goal milestones incomplete. Guard07:12:32UTC
+11%, stop10%. Watcher51880 stopped; no calculation or agent remains active.
+
 ## November23 P=12 continuation and numerical dual audit
 
 Both continuation and dual-audit scripts now accept --max-order12, writing
@@ -9,9 +23,8 @@ P=12 gap candidates:1.0016846077,2.0350381803,9.0491143610 respectively.
 They remain above exact anchors1,2 and target8.086588. No extrapolation
 or replication claim. Reports: continuation-p12.json and
 dual-continuation-p12.json under data/derived/modular-bootstrap/.
-Commands: python scripts/modular_bootstrap_continuation.py --max-order12
-and python scripts/modular_bootstrap_dual_audit.py --max-order12
-(Use a space between --max-order and12.)
+Commands: python scripts/modular_bootstrap_continuation.py --max-order 12
+and python scripts/modular_bootstrap_dual_audit.py --max-order 12.
 Next increase order and assess computational scaling; interval/strict
 positivity, full benchmark reproduction, proof audit and extension remain
 open. Previous audit turn was progress. Meter07:10:05UTC11%, stop10%.
