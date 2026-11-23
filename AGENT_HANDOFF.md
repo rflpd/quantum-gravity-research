@@ -1,5 +1,11 @@
 # Agent Handoff: JWST Cosmic Cycle Study
 
+## November23 numerical dual audit through P=8
+
+All18 cases pass shifted-coefficient positivity and precision comparisons.
+See RESEARCH_STATE; still numerical, not interval certificates. Next extend
+orders toward the benchmark, retaining full goal. Meter07:08:24UTC11%.
+
 ## November23 P=8 continuation checkpoint
 
 Successful two-precision primal chains saved; failed zero-weight seeding

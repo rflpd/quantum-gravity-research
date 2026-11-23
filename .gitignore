@@ -20,6 +20,7 @@
 !/data/derived/modular-bootstrap/low-order.json
 !/data/derived/modular-bootstrap/primal-p4.json
 !/data/derived/modular-bootstrap/dual-p4.json
+!/data/derived/modular-bootstrap/dual-continuation.json
 !/data/derived/modular-bootstrap/continuation.json
 !/data/derived/modular-bootstrap/continuation-failed-zero-seed.json
 __pycache__/

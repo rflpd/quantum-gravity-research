@@ -1,5 +1,21 @@
 # Research State: Start Here
 
+## November23 dual numerical checks extend through P=8
+
+scripts/modular_bootstrap_dual_audit.py passes18 cases (P=4,6,8;
+c=4,12,64;60/100 digits). Reconstructs dual coefficients, removes expected
+simple/double roots, and finds every coefficient of the remaining polynomial
+positive after shifting to the first root. This sufficient half-line test
+avoids a finite grid; scaled division/vacuum residuals below1e-30 and
+shifted coefficients agree beyond25 digits. Input hash recorded in
+data/derived/modular-bootstrap/dual-continuation.json.
+These remain numerical candidates: residuals near double roots are not
+controlled by interval arithmetic. No strict bound or full replication.
+Next extend continuation orders and retain independent precision checks;
+consider rigorous rounding/positivity certification before making claims.
+Previous continuation turn was progress. Meter07:08:24UTC11%, stop10%.
+No agents or background processes active. All goal milestones incomplete.
+
 ## November23 continuation reaches P=8
 
 scripts/modular_bootstrap_continuation.py solves P=4,6,8 atc=4,12,64
