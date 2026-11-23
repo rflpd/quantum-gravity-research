@@ -1,5 +1,25 @@
 # Research State: Start Here
 
+## November23 continuation reaches P=8
+
+scripts/modular_bootstrap_continuation.py solves P=4,6,8 atc=4,12,64
+with60/100-digit agreement beyond30 digits, ordered levels, positive weights,
+and scaled moment residuals below1e-35. AtP=8 gap candidates are1.0069956892,
+2.0811133957,9.4643304520. These approach the exact anchors1,2 and the
+c=64 target8.086588 but do not yet reproduce them. P>4 dual positivity
+is not checked; do not report these as certified upper bounds.
+
+The first seed strategy failed: matching lower moments admits the old
+spectrum with zero new weight, making the new-position Jacobian column
+singular. Preserved continuation-failed-zero-seed.json. A positive starting
+weight (one tenth the previous last weight) permits Newton continuation;
+the equations and acceptance tolerances were unchanged. Successful report:
+data/derived/modular-bootstrap/continuation.json. Both reports tracked.
+Next generalize the dual audit and extend orders with precision checks.
+Full reproduction, proof audit and extension assessment remain incomplete.
+Prior turn was progress. Meter07:07:15UTC11%, stop10%. Watcher46794 stopped
+at checkpoint; no solver or agent remains running.
+
 ## November23 P=4 dual numerical checks pass
 
 scripts/modular_bootstrap_dual_p4.py reconstructs the dual polynomial

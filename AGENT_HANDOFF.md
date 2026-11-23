@@ -1,5 +1,12 @@
 # Agent Handoff: JWST Cosmic Cycle Study
 
+## November23 P=8 continuation checkpoint
+
+Successful two-precision primal chains saved; failed zero-weight seeding
+also preserved. See RESEARCH_STATE. Higher-order dual positivity remains
+unchecked, central benchmark not reproduced. Next generalize dual audit.
+Latest guard07:07:15UTC11%, stop10%; watcher stopped, no ongoing jobs.
+
 ## November23 P=4 dual numerical audit saved
 
 Dual quartic half-line minima positive at two precisions for all three cases.
