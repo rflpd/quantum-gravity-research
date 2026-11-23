@@ -1,5 +1,20 @@
 # Research State: Start Here
 
+## November23 P=4 dual numerical checks pass
+
+scripts/modular_bootstrap_dual_p4.py reconstructs the dual polynomial
+from the primal levels. Removes the simple first root and double second
+root; checks the remaining quartic at its half-line boundary and every
+real stationary point, plus its positive leading coefficient. Atc=4,12,64
+the minima are positive and agree at60/100 digits; scaled division and
+vacuum residuals below1e-35. Report: data/derived/modular-bootstrap/dual-p4.json.
+This supplies numerical primal/dual consistency, NOT interval certification:
+small division errors near a double zero still preclude an exact sign proof.
+No strict-vacuum perturbation has been certified for P=4. Next generalize
+continuation and certify positivity before calling results rigorous bounds.
+Main benchmark and extension feasibility remain open. Prior turn was progress.
+Meter07:04:21UTC11%; stop10%. No agents or background processes.
+
 ## November23 P=4 primal moment candidates
 
 scripts/modular_bootstrap_primal_p4.py solves four vacuum-normalized
