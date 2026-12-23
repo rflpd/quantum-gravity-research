@@ -466,3 +466,18 @@ from full crossing is required to go finer. If it fails, identify
 the missing error and attack that scale. Independent adversarial
 review. No paid compute or contact. Same 1800-second cumulative
 solver ceiling and live quota checks.
+
+### E20 — can the sparse tails survive the second cusp?
+
+A leading vacuum moment error might hide a compulsory signed
+correction. With c₀=πa, D=√(2j/a) and fixed r=8, change the left
+temperature to d=1/(2D). Project on an individual spin, subtract
+the exact full-line S vacuum, and isolate the two arcs next to
+±1/2 by a determinant-one modular map. Predict an alternating
+residual for the trace stripped of exp(−pdj), of order exp(c₀D)/D,
+with coefficient exp(c₀/(4r))(1+exp(−2π/(4r)))/(2√(ar)). Check
+the normalization, infinite remainders and any threshold atom.
+If proved, test whether either E19 discretization can supply it
+without changing high spins. If it fails, identify the obstructing
+term. Seek a fresh referee and prior work on the second image. Keep
+this separate from positivity on an exponentially small twist window.
