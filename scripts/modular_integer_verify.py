@@ -17,9 +17,9 @@ def decimal(value):
     return R(f.numerator)/f.denominator
 
 
-def parse(packet):
+def parse(packet,size=N):
     r = decimal(packet['radius'])
-    if not r.is_finite() or not r>0 or len(packet['points'])!=N:
+    if not r.is_finite() or not r>0 or len(packet['points'])!=size:
         raise ValueError('invalid radius or size')
     points = []
     for s,j,n in packet['points']:
@@ -60,17 +60,17 @@ def norm(a):
     return max(sum(x.abs_upper() for x in row).upper() for row in a.tolist())
 
 
-def verify(packet):
+def verify(packet,size=N,evaluate_column=column):
     ctx.dps = 820
-    pts,r = parse(packet)
+    pts,r = parse(packet,size)
     box = R(0,r.upper())
     basis = [(a,f,f.derivative()) for a,f in tests(80)]
-    terms = [column(R(l+k),l-k,(-1)**(l+k),basis) for l in (0,1) for k in (0,1)]
-    terms.extend(column(d,j,n,basis) for d,j,n in pts)
-    residual = M(N,1,[sum(row) for row in zip(*terms,strict=True)])
-    jac = M([column(d+box,j,n,basis,True) for d,j,n in pts]).transpose()
-    ident = M(N,N)
-    for i in range(N):
+    terms = [evaluate_column(R(l+k),l-k,(-1)**(l+k),basis) for l in (0,1) for k in (0,1)]
+    terms.extend(evaluate_column(d,j,n,basis) for d,j,n in pts)
+    residual = M(size,1,[sum(row) for row in zip(*terms,strict=True)])
+    jac = M([evaluate_column(d+box,j,n,basis,True) for d,j,n in pts]).transpose()
+    ident = M(size,size)
+    for i in range(size):
         ident[i,i] = 1
     pre = jac.mid().solve(ident,algorithm='approx').mid()
     contraction = norm(ident-pre*jac)
