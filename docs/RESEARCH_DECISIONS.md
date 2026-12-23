@@ -481,3 +481,39 @@ If proved, test whether either E19 discretization can supply it
 without changing high spins. If it fails, identify the obstructing
 term. Seek a fresh referee and prior work on the second image. Keep
 this separate from positivity on an exponentially small twist window.
+
+### E20 extension — multiple rational images
+
+Generalize the second-cusp test to a fixed positive Laplace
+parameter B in the spin trace. Preserve B by taking d=1/((K+1)D)
+and r=B−d. For reduced fractions with denominator q≤K use
+neighboring Farey mediants as arc boundaries. Check whether the
+direct trace minus the first K full-line vacuum images admits an
+error polynomial in D,K times exp[c₀(2D/(K+1)+BK²)] for 1≤K≤D.
+Challenge conditional Fourier inversion and the growing-cutoff
+case in particular. Compare with the proposal in Benjamin et al.
+(1906.04184) and the discussion of further modular images in Pal,
+Qiao and van Rees. No pointwise spectral inversion from a fixed
+positive-temperature estimate.
+
+### Review at twenty experiments
+
+E18 forces many distinct levels for jW→∞ but the E19 examples
+show the limits of that comparison at 1/j. Both integer towers
+fail the second-image test. E20 derives controlled rational images
+for each fixed positive Laplace parameter. Discontinue leading-only
+constructions. Pursue exact crossing in both orders of limits and
+seek independent mathematical challenge before promoting the result.
+
+### E21 — rational-image midpoint discretization and hot test
+
+Use a half-step lattice in sqrt(v) with h=1/(bD), b=2 or 3, and
+include every reduced vacuum image through floor(D) before rounding.
+Check positivity, thermal convergence, agreement for B in compact
+positive intervals and all E20 orders, including the sign of the
+second term. Do not infer full modularity. Test a different order
+of limits at fixed j=68891 and B→0. Here the first omitted
+denominator is 163. Can a forced exponential term in the thermal
+trace exclude this entire high-spin row regardless of the other
+rows? If so, investigate retaining an infinite regularized image sum
+in a future batch. Keep E21 distinct from E20, with the same cap.
