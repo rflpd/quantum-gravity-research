@@ -1,5 +1,19 @@
 # Physics research decisions
 
+## 23 December 2026 — Project Einstein, E31–E37
+
+See the early strategy review in docs/project_einstein.md and
+docs/einstein_wide_20261223.md. The wide first scalar cell passes
+the moment condition at 64. Its explicit selector violates the
+thermal budget. With this CLM initialization every positive
+replacement requires a large exterior change, even for all 31
+initial spin rows jointly. At cutoff 6148 the intermediate
+exterior must go negative. General existence is open. Next test
+threshold-preserving changes to the starting anchor and retain
+the independent all-support exclusion route. The permanent goal
+remains active. Check quota and start a fresh watcher before
+further long work.
+
 ## 23 December 2026 — Project Einstein, E27–E30
 
 Read the thirty-experiment review in docs/project_einstein.md and
@@ -718,3 +732,92 @@ promoting a result to the full band. Do not infer this from a
 sample. If any first-level allocation repairs one probe, test
 the others before drawing a conclusion. Keep stage-zero tests
 separate from what is required of the full CLM recursion.
+
+### E31–33 — the published first cell and what its selector does
+
+Previous turn made progress. Test CLM v2 at c=64, B=3 using the
+entire scalar interval through V in [3072,3073], degree 126 in √t.
+E31 aims to prove the mass condition and (4.6) by bounding the
+signed correction via E28, retaining the m=1 scalar term on
+45≤√t≤55 and comparing polynomial norms. Use an isolated Δ=8
+scalar count 166000000000000000000, then generalize if possible.
+E32 tests the lexicographically least rule (4.8). Can one prescribe
+10^370 copies at the normalized lower bound h, reapply Proposition
+4.1 to the rest, and contradict thermal modularity with positivity?
+Check its smaller-cell bound h' and later protection carefully.
+E33 uses the vacuum-free derivative identity at y=1 to bound the
+exterior correction required above cutoff 6148 for that actual
+choice. Compare to CLM (5.3). If there is a contradiction, retire
+the selector at this charge and seek a compatible alternative.
+This is a fixed-charge test, not a refutation of the asymptotic
+paper. No conclusion about all moment solutions unless proved.
+Stay within 1800 cumulative local solver seconds.
+
+### E34 — all scalar choices, independent of the selector
+
+Can *any* positive replacement inside the first scalar cell have a
+small exterior repair? For a modular correction supported in one
+scalar cell and t>6148, compare heights y=12,...,20 to the same S
+image height 1/20 by choosing the original real part. The scalar
+part is independent of that real part. Test whether its nine
+scaled Laplace moments can simultaneously equal the signed measure
+moments plus one constant (before scaling) with exponentially small
+error. Seek a nonnegative polynomial of exp(−2π(t−3)) annihilating
+that constant. Use the enclosed E28 inverse, separate direct anchor
+and integrated Taylor tails. This could exclude all first choices
+satisfying (5.3) with small ε at this charge, but cannot by itself
+exclude all modular spectra or all initializations. Start with the
+isolated scalar and then test the full retained band.
+
+### E34 preliminary result and E35 — change the protection cutoff
+
+The first difference of scaled moments at heights 12 and 13 is
+negative even with the full count cap. Use y=14 for the small
+positive annihilating term, mapping all three to 1/14. The previous
+height 20 is unnecessary. Validate with the exact slope polynomials,
+direct anchor bound, and integrated tails. E35 asks if reducing the
+protection cutoff alone can rescue the published first replacement.
+Test the worst permitted cutoff 3072 instead of 6148 in the tail
+integral. If successful, check whether the reasoning gives a
+necessary cost curve vs endpoint length and supports a qualitatively
+different construction, not repeated attempts to tune the selector.
+
+### E36 — simultaneous low-spin repairs
+
+The single-row argument leaves a loophole for changing several
+spins together. Try the full CLM initial spin range |J|≤15. Use
+even projection and a rectangular array of modular comparisons at
+heights y_i and 1/q_l, q_l>y_i. Real part √(y_i(q_l−y_i))
+maps them under S. Solve the transposed incidence equations by
+interval arithmetic to isolate the same 12,13,14 scalar functional
+while eliminating all other uncertain low-spin rows and the
+constant mode. Use a Schur complement and distinct node tests.
+Reject uncertified matrix solves. If successful test the actual
+6148 cutoff and bounds for lower cutoffs. This concerns small
+exterior errors under protection, not the full existence
+question. Keep this batch under 1800 cumulative solver seconds.
+
+### E37 — does allowing a large but positive exterior rescue the step?
+
+Test whether the signed correction must be negative at a scale
+larger than even exp(4π√(at)), the full leading density envelope.
+Use real S at y=.03 to control positive mass by negative mass for
+a vacuum-free change. Use the three-height contrast to force a
+minimum absolute tail. Derive explicit bounds on the initial
+spin-even density via effective estimates for the even continued
+zeta using CLM Appendix A and the E28 height argument. Try both
+scalar and joint rows with the actual cutoff 6148. For the joint
+version tighten the comparison angles to q<14.1 and register
+denominator 9001, then check interval solvability. Do not infer
+that a finite negative continuum prevents all later signed repairs.
+
+### E31–37 decision
+
+Proceed to the changed-initialization test in the E37 strategy
+review. The local moment proof succeeded. The protected selector,
+all-choice small-error extension and joint positive exterior
+failed at 64. See docs/einstein_wide_20261223.md for exact
+hypotheses, numerical enclosures, shared assumptions and replay.
+The three-height contrast was selected after examining the nine
+responses. Its sign follows by an interval inequality, with no
+statistical significance assigned to the choice.

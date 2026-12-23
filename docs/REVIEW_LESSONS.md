@@ -150,3 +150,18 @@ quotient errors. For the CLM procedure a signed subinterval is
 permitted. Test the mass of the whole selected cell before rejecting
 an integer replacement. See tests/test_einstein_repair.py and
 einstein_repair_20261223.md.
+
+## 23 December 2026 — A successful moment fit can still violate modularity
+
+Evaluate simple global tests before constructing the nodes. A
+lexicographic tie breaker can waste the entire thermal budget at
+one low energy. For arbitrary choices, compare several modular
+images at equal heights to eliminate unknown contributions. Keep
+the same band atom across signed probes before taking the maximum.
+For additional spin rows use exact cancellation equations. A
+small floating-point residual is inadequate with unbounded row
+mass. A verified solve establishes existence, while substitution
+including the redundant equation checks indexing. Finally use
+the real S equation to distinguish large absolute variation from
+forced negativity. Always state which layers must stay fixed.
+See einstein_wide_20261223.md and tests/test_einstein_wide.py.

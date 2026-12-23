@@ -118,7 +118,7 @@ def local_polynomial(values, spin, norm):
     return out
 
 
-def run(filename,n):
+def run(filename,n, probe_family=probes, collect=None):
     assert n == 225
     tab = coefficients(filename,n)
     print("coefficients ready",flush=True)
@@ -172,7 +172,7 @@ def run(filename,n):
     ze = 4-(c*Le)[0,0]
     cU = (c*U).entries()
     zs = [local_polynomial(cU[i*n:(i+1)*n],i,norms[i]) for i in range(3)]
-    for name,obs in probes(n):
+    for name,obs in probe_family(n):
         Y = M(1,3*n,[norms[i][k]*diags[i][0][k]*obs[k] for i in range(3) for k in range(n)])
         assert sum(abs(v) for v in Y.entries()) < R("1e21")
         direct = M(1,n,[obs[k]*diags[0][0][k]*outer[k] for k in range(n)])
@@ -194,13 +194,17 @@ def run(filename,n):
         ed = edge_b-ze*H+shift
         print("spin 3 at 3",ed.str(12))
         cols = (Y-T*U).entries()
+        polys = []
         for i in range(3):
             b = local_polynomial(cols[i*n:(i+1)*n],i,norms[i])
             slope = b-([ -1,2,4 ][i]-zs[i])*H
+            polys.append(slope+shift)
             val = slope(R(-1))+shift
             intervals = [slope(R((2*q+1)/256-1,1/256))+shift for q in range(256)]
             print("spin",i,"slope",val.str(12),"band upper",max(x.upper() for x in intervals).str(12),
                   "high count",(base+238092118394845613385*val).str(10))
+        if collect is not None:
+            collect(name, base, ed, polys)
         for count in (0,143515137983883399729,238092118394845613385):
             full = raw+R(0,"1e-28")+count*(bg+R(0,"1e-28"))+(6-(t0+eps)-count*(zg+eps))*cross/norm
             print(count, full.str(18))

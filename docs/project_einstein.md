@@ -334,3 +334,48 @@ replacement at repair cutoff 6148 before scaling to further spins.
 A bound on the initial signed measure alone cannot control that
 update. Seek independent challenge. Retain the general exclusion
 route and the separate requirement for gravitational dynamics.
+
+## Early strategy review after E37, 23 December 2026
+
+[Proof and replay for E31–37](einstein_wide_20261223.md).
+The fixed-charge trial of the CLM first cell passed its local
+moment test. Its lexicographic selection would permanently retain
+too many low-energy copies for positive modularity. A separate
+three-temperature test rules out a small protected repair for
+**every** positive scalar selection with this initialization.
+Even changing all 31 starting spin rows together forces negative
+thermal mass above the protection cutoff. This is enough to change
+strategy before the next ten-experiment review.
+
+Retire this initialization with the wide protected update at 64.
+Also retire a search over alternative tie breakers or a lower
+protection cutoff alone for that same cell. The asymptotic CLM
+theorem and the frozen milestone both survive. A general positive
+spectrum need not arise from any such protected difference.
+
+1. Next test a different initialization. Keep the exact clearing
+   and low band, vary the external scalar seed on [6,9] by a
+   function orthogonal to the threshold response ζ. Include its
+   direct term and inverse response. Start with the projection of
+   the E34 response onto that orthogonal complement. Bound the
+   minimum variation needed to reverse the deficit, including the
+   10⁻³² scale normalization. Compare against the exterior budget.
+   If impossible within a justified budget, stop this route.
+2. If feasible, use separate heights and all low spins to challenge
+   positivity before attempting any node construction. Treat
+   passing fitted contrasts only as a necessary test. A trial
+   changing the direct anchor may shift the deficit to another
+   channel or energy. Preserve the full error bounds.
+3. In parallel with that direction, formulate a test directly on
+   a hypothetical positive spectrum. To count as an exclusion
+   it must control the vacuum, the entire allowed support and
+   the infinite tail without a frozen intermediate density.
+4. Keep the gravity check separate. The energy weighting here is
+   an auxiliary modular probe. No counted states have been
+   identified with black-hole microstates, and no real-time
+   dynamics, entanglement law or prediction follows from this
+   obstruction. Revisit the state-to-geometry map before advancing
+   beyond the spectrum milestone.
+
+Keep Project Einstein active. The original research, review,
+resource and private sharing limits still apply.

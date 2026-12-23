@@ -1,5 +1,19 @@
 # Research State: Start Here
 
+## 23 December 2026 — Project Einstein, E31–E37
+
+See the early strategy review in docs/project_einstein.md and
+docs/einstein_wide_20261223.md. The wide first scalar cell passes
+the moment condition at 64. Its explicit selector violates the
+thermal budget. With this CLM initialization every positive
+replacement requires a large exterior change, even for all 31
+initial spin rows jointly. At cutoff 6148 the intermediate
+exterior must go negative. General existence is open. Next test
+threshold-preserving changes to the starting anchor and retain
+the independent all-support exclusion route. The permanent goal
+remains active. Check quota and start a fresh watcher before
+further long work.
+
 ## 23 December 2026 — Project Einstein, E27–E30
 
 Read the thirty-experiment review in docs/project_einstein.md and
