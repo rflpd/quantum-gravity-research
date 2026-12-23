@@ -365,3 +365,21 @@ with independent integrations and check the 60 E11 inequalities.
 No integrality or infinite extension claim. If successful retire the
 167 rows as a source of linear exclusion and return to the construction
 question in the E10 strategy review. No wider scan in this experiment.
+
+### E14–E15 — audit clearing and the required low mass
+
+Prior turn made progress. E13 stops the tested linear exclusion.
+Read Chang, Liu and Ma, arXiv:2609.39930, equations 2.18–2.22,
+3.4–3.7 and Appendix D.1. For a=21/4 evaluate the uncorrected
+positive-energy MWK scalar integral through 11/4 and 3. Retain the
+threshold atom separately. Check whether a large integral forbids
+a cleared band under the stated initialization. Independently seek
+a lower bound on *any* completed spectrum's total primary count
+in [8,8.25) and hence on the multiplicity of a single prescribed
+first level at 8 with B=3. Use the old thermal basis with a new
+simple zero at 3 and prove signs on the entire domain. Test whether
+one copy is ruled out and whether a multiplicity of 10^18 is ruled
+out. Compare to an upper bound before claiming incompatibility.
+A failure for one initialization does not exclude the milestone.
+Use a fresh independent challenge for the strongest result, preserve
+the first verdict, and keep solver time below 1800 seconds cumulative.
