@@ -1,10 +1,11 @@
 # Quantum Gravity Research
 
-[23 December 2026 research checkpoint](docs/modular_bootstrap_december_20261223.md)
-covers the publication timeline, strict finite-order upper bounds through
-P = 100 at c = 64, and a spin consistency test for fixed spectra. The
-full replication remains open. No new physics is claimed. Internal AI
-reviews recorded here are not external peer review.
+[23 December 2026 replication report](docs/modular_bootstrap_replication_20261223.md)
+contains the derivation, code, rerun commands and limits. We recovered
+the published leading constant and the displayed c = 64 gap estimate,
+and certified a finite upper bound. Alternative extrapolation models
+vary by more than the last displayed digit. We recommend stopping the
+tested spin extension. No new physics is claimed.
 
 Start with [Research State](docs/RESEARCH_STATE.md) and
 [Agent Handoff](AGENT_HANDOFF.md). These contain dated progress, failures,

@@ -51,3 +51,6 @@ __pycache__/
 !/data/derived/modular-bootstrap/anchors-p80.json
 !/data/derived/modular-bootstrap/holdout-320.json
 !/data/derived/modular-bootstrap/forecast-score.json
+!/data/derived/modular-bootstrap/long-320.json
+!/data/derived/modular-bootstrap/long-480.json
+!/data/derived/modular-bootstrap/long-check.json

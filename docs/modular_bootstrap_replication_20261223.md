@@ -210,3 +210,145 @@ same-order gain. Our improvement of 1.25e−16 leaves the upper limit above
 if the precise number were unpublished, the broad phenomenon is known.
 Reopen for a quantitative advantage over stronger comparable results
 or a new uniform bound supported by a separate literature check.
+
+## Numerical convergence and prospective test
+
+The exact [c = 4 and c = 12 calibration cases](https://arxiv.org/pdf/1905.01319)
+have limiting gaps 1 and 2. Two continuations at 130 and 200 digits
+agreed within 1e−30 on gaps from P = 14 through 80. At orders 20,40,60,80
+both excesses decreased monotonically. At 80 they were 2.87e−9 and
+1.13e−5 respectively. These are convergence diagnostics.
+
+Our c = 64 target in [Table 2](https://hexagonmath.org/pdf/2611.00174v1#page=25)
+is **8.086588**, an extrapolation through P = 1024. The following attempts
+use only our own finite-order results as fit inputs. The target was
+known during method selection. No comparison here estimates the probability
+that the true answer lies in an interval.
+
+### Short test failed at the requested precision
+
+Commit 7bf4a86 froze forecasts before computing P = 202 through 240.
+We used six orders ten apart and fitted D + A exp(−k(P/64)^s) by unweighted
+least squares with s free. The paper uses a distinct procedure for
+short runs. We tested forecasts and stability separately.
+
+| Check | Absolute error | Limit 5e−7 |
+| --- | ---: | --- |
+| Predict P = 220 | 7.29e−8 | Pass |
+| Predict P = 240 | 2.37e−7 | Pass |
+| Change in D at 220 vs 240 | 6.99e−7 | Fail |
+| D at 240 vs Table 2 | 1.03e−6 | Fail |
+
+The three 240 limits were 8.086589029 (free s), 8.086578896 (s = 1/2)
+and 8.086655144 (s = 1). The forecast result is preserved verbatim.
+The short run does not support quoting six decimals.
+
+### Longer test
+
+[Appendix H.2](https://hexagonmath.org/pdf/2611.00174v1#page=121)
+switches to at most six top levels at P/c ≥ 6. Commit 00ef330 records
+the predeclared comparison, six orders spaced 24 apart ending at P = 384
+and 408. Require both free fits to round to the display and their change
+to be below 5e−7. Report the spread including fixed exponents 1/2 and 1.
+This is a different input grid from the preprint. Agreement at displayed
+precision does not reproduce its quoted uncertainty of 2.5e−8.
+
+The order jump uses local polynomial interpolation in node rank, holding
+ranks fixed near each end, then linear extrapolation in the number of
+nodes. This only supplies a Newton seed. A direct 200 to 224 jump recovered
+the gap from consecutive continuation within 1e−30. The 320 and 480 digit
+chains both start from the stored P = 238,240 pair. They test roundoff
+after this common seed. They share the equations and solver. Larger orders
+are numerical and have no interval certificate here.
+
+We eliminated the linear fit parameters analytically. A simultaneous
+Newton fit failed on synthetic long-tail data. For the long series we
+solve the same stationarity equations by first finding k at each s and
+then solving for s, rescaling gradients by a positive factor. Four exact
+synthetic limits were recovered in regression tests. Neither successful
+fitting nor a small residual establishes the asymptotic error law.
+
+| Last P | Free limit | Fixed 1/2 | Fixed 1 | Spread |
+| ---: | ---: | ---: | ---: | ---: |
+| 384 | 8.0865882282 | 8.0865875080 | 8.0865942631 | 6.76e−6 |
+| 408 | 8.0865882056 | 8.0865877920 | 8.0865918688 | 4.08e−6 |
+
+**Pass at the published display precision.** Both free estimates round
+to 8.086588. Their change is 2.26e−8. The seven paired gaps agreed within
+1e−30 and all levels and weights at P = 384,408 agreed to better than
+1e−30 relatively. The raw P = 408 estimate is 8.0866050771. The free
+exponent at P = 408 was 0.54639, below the 0.57–0.58 range described
+for the paper's broader fits. The two windows overlap. The model spread
+exceeds one unit in the last printed digit. Matching the paper's display
+is a successful numerical reproduction, with significant remaining
+model sensitivity. The infinite-order value remains uncertified.
+
+## Decision against the three milestones
+
+1. Reproduced the selected display without using it in the estimator.
+   Also recovered the leading constant from boundary data without a
+   fitted model and proved a published finite-order inequality.
+2. Audited the hypotheses, proof dependencies, numerical robustness,
+   exposed targets and failures above. Only the listed checks were run.
+   The finite, central and spin reports reproduced byte for byte in an
+   isolated checkout of their committed inputs using the same environment.
+3. Tested spin as the extra ingredient. The finite gain is demonstrable,
+   but a genuinely new competitive constraint is unestablished. Stop
+   this particular search. No claim of new physics or external review.
+
+## Running the work
+
+From a checkout with Python 3.14 (tested with 3.14.4) and the committed
+data, create an isolated environment. Follow the project allowance rules
+for research here. External readers only need the two pinned packages.
+
+```sh
+python -m venv .venv-bootstrap
+. .venv-bootstrap/bin/activate
+python -m pip install -r requirements-bootstrap.txt
+python tests/test_modular_bootstrap_replication.py
+python scripts/modular_bootstrap_tip.py
+python scripts/modular_bootstrap_tail_check.py
+python scripts/modular_bootstrap_finite.py
+python scripts/modular_bootstrap_mixed.py
+python scripts/modular_bootstrap_forecast.py --score
+python scripts/modular_bootstrap_long_check.py
+```
+
+The regression tests check the finite record hash and arithmetic.
+The separate finite script rebuilds the high-precision sign certificate,
+which takes longer. See [earlier reproduction instructions](modular_bootstrap_december_20261223.md#reproduction-from-the-repository-root)
+for the initial continuation, spin separation and interval checks.
+Early failures, history, assumptions and commands are retained there.
+
+To rebuild the high-order numerical results instead of reading saved
+checkpoints, use a scratch directory, starting from the committed
+November seeds and the frozen forecast. The saved forecast is only
+read for comparison. From the repository root after activation run
+
+```sh
+work=$(mktemp -d)
+mkdir -p "$work/data/derived/modular-bootstrap"
+cp -r scripts "$work/"
+cp data/derived/modular-bootstrap/continuation-p12.json "$work/data/derived/modular-bootstrap/"
+cp data/derived/modular-bootstrap/forecast-p200.json "$work/data/derived/modular-bootstrap/"
+cd "$work"
+python scripts/modular_bootstrap_anchors.py
+python scripts/modular_bootstrap_high.py 100
+python scripts/modular_bootstrap_tail.py 200 240
+python scripts/modular_bootstrap_tail.py 200 320
+python scripts/modular_bootstrap_tail_check.py
+python scripts/modular_bootstrap_finite.py
+python scripts/modular_bootstrap_mixed.py
+python scripts/modular_bootstrap_forecast.py
+python scripts/modular_bootstrap_tail.py 240 320 --holdout
+python scripts/modular_bootstrap_forecast.py --score
+python scripts/modular_bootstrap_jump.py 300 --validate
+python scripts/modular_bootstrap_jump.py 320
+python scripts/modular_bootstrap_jump.py 480
+python scripts/modular_bootstrap_long_check.py
+```
+
+Outputs are in data/derived/modular-bootstrap under the working
+directory. Two precision chains can run concurrently at each stage.
+To resume, use the same directory and rerun the interrupted command.

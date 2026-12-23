@@ -1,5 +1,18 @@
 # Research State: Start Here
 
+## 23 December 2026 — replication and extension decision
+
+Read docs/modular_bootstrap_replication_20261223.md for evidence and
+commands. We recovered Λ = 9.126634 from a boundary integral and the
+c = 64 display 8.086588 from paired runs through P = 408. The frozen
+short test failed. The long test passed, with model spread 4.08e−6 at
+408. The extrapolation has no certified error. We proved Δ₁ < 8.0877188851640
+at P = 200 under the stated thermal assumptions. The spin extension
+improves the same-order example but loses to the higher-order thermal
+bound. Stop tuning it. Novelty unestablished. No external review or
+new physics. Older continuation instructions below are historical.
+Check the live allowance before future research.
+
 ## 23 December 2026 — active goal, decision review
 
 See docs/RESEARCH_DECISIONS.md first. The previous turn progressed to

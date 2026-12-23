@@ -10,9 +10,9 @@ FUTURE = ROOT/'holdout-320.json'
 FIRST = ROOT/'forecast-p200.json'
 
 
-def fit(rows, end, fixed=None):
-    x = [mp.mpf(p)/64 for p in range(end-50,end+1,10)]
-    y = [mp.mpf(rows[p]) for p in range(end-50,end+1,10)]
+def fit(rows, end, fixed=None, spacing=10):
+    x = [mp.mpf(p)/64 for p in range(end-5*spacing,end+1,spacing)]
+    y = [mp.mpf(rows[p]) for p in range(end-5*spacing,end+1,spacing)]
 
     def model(k,s):
         z = [mp.exp(-k*t**s) for t in x]
@@ -26,7 +26,21 @@ def fit(rows, end, fixed=None):
     k0 = mp.log((y[0]-y[1])/(y[-2]-y[-1]))
     def init(s):
         return k0/(x[-2]**s-x[0]**s)
-    if fixed is None:
+    if fixed is None and spacing>10:
+        # Solve the same least squares equations in two scalar steps.
+        # Normalize by the first exponential to avoid a spurious small
+        # gradient as k tends to infinity on a long tail.
+        def opt(s):
+            def g(k):
+                return model(k,s)[2]*mp.exp(k*x[0]**s)
+            return mp.findroot(g,(init(s)*mp.mpf('0.6'),init(s)*mp.mpf('1.5')),
+                               solver='anderson',maxsteps=70)
+        def g2(s):
+            k=opt(s)
+            return model(k,s)[3]*mp.exp(k*x[0]**s)
+        s=mp.findroot(g2,(mp.mpf('0.45'),mp.mpf('0.75')),solver='anderson',maxsteps=70)
+        k=opt(s)
+    elif fixed is None:
         s0 = mp.mpf('0.57')
         k,s = mp.findroot(lambda k,s: model(k,s)[2:],(init(s0),s0),maxsteps=80)
     else:
@@ -37,9 +51,11 @@ def fit(rows, end, fixed=None):
         raise ArithmeticError(('unphysical fit',end,k,s))
     def pred(p):
         return d+a*mp.exp(-k*(mp.mpf(p)/64)**s)
-    return {key:mp.nstr(val,28) for key,val in dict(
-        D=d,k=k,s=s,A=a,at220=pred(220),at240=pred(240),
-        rms=mp.sqrt(sum((v-pred(64*t))**2 for t,v in zip(x,y))/6)).items()}
+    result = dict(D=d,k=k,s=s,A=a)
+    if spacing==10:
+        result.update(at220=pred(220),at240=pred(240))
+    result['rms'] = mp.sqrt(sum((v-pred(64*t))**2 for t,v in zip(x,y))/6)
+    return {key:mp.nstr(val,28) for key,val in result.items()}
 
 
 def estimates(rows,end):
