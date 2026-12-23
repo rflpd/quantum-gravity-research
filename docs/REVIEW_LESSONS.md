@@ -121,3 +121,18 @@ uniformity domain and test support with positive local probes before
 optimizing weights. Compare signed spin with absolute spin and convert
 frequency and interval units using Δ=j+a+2V. Preserve the strict
 frequency and interval inequalities. See einstein_farey_20261223.md.
+
+## 23 December 2026 — Weights cannot always repair a join
+
+Keep the periodization exact. Moving endpoints of an unsmoothed
+period can leave large vertical integrals. An entire Gaussian
+convolution of a unit indicator has translate sum one and can
+suppress those vertical ends. Control its complex growth as well.
+In widely separated limits require suppression in 1/d, or retain
+the narrow peak's integrated prefactor before normalizing. A bound
+in 1/B alone can lose to arbitrary growth of spin. Local level
+spacing on each side of a join can pass while a half-line Fourier
+test fails. Check the simpler obstruction first. In the b=6 case
+the lower step already fails by itself. See the controls in
+tests/test_einstein_resolution.py and the proofs in
+einstein_resolution_20261223.md.

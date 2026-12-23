@@ -1,5 +1,19 @@
 # Physics research decisions
 
+## 23 December 2026 — Project Einstein, E23–E26
+
+Read the seventh decision in docs/project_einstein.md and the proof
+in docs/einstein_resolution_20261223.md. Joint high-energy and spin
+bounds exclude the proposed abrupt changes of spacing. A new thermal
+phase constraint tests candidate microscopic counts. This is
+conditional mathematics, with 54 regression checks and internal
+reviews. Existence, originality and gravitational interpretation
+remain unresolved. Next reconstruct the c=64 modular band repair,
+varying the scalar count allowed by E15. See
+docs/einstein_clear_20261223.md. No further arbitrary grid tuning.
+Check the weekly guard before research and start a fresh monitor
+for derivations. Retain the permanent goal.
+
 ## 23 December 2026 — Project Einstein, E18–E22
 
 Read docs/project_einstein.md (sixth decision),
@@ -600,3 +614,39 @@ gap. Check the contribution of Lebesgue measure and the frequency
 shift explicitly. A counterexample should preserve exactly the
 limiting Fourier band. If a case survives, require a positive
 construction or a stronger test before excluding it. Same solver cap.
+
+### E23 and E25 update before the final test
+
+The isolated fixed-spin referee proposed Gaussian smoothing of the
+period indicator. Its translates still sum to one. On an extended
+period the Gaussian suppresses the vertical ends, resolving the
+unsmoothed contour problem. Test the stronger joint statement,
+Λ up to 2 for all ratios and strictly beyond 2 for fixed 0<w<1/2.
+Use convexity in the horizontal coordinate and real split together.
+At X=j the preliminary left and right endpoints (−.94,.39) and
+(.08,.03) fit Λ=2.01. These constants are exposed. If confirmed,
+even the b=12, s=1/4 case crosses the half-line rigidity threshold.
+Check that case under the new hypothesis and keep its weaker-test
+status separate. Check an ordinary comb and compatible joins as controls.
+
+### E26 — a physical discriminator for candidate spectra
+
+Use the E23 margin at X=j to test for a spin-resolved primary
+thermal revival at t=2πℓ in AdS3 units. Compare an exactly spaced
+primary dimension comb, perturbations of it, and an arbitrary
+completion. Keep descendant phases and fixed-spin projection
+separate. Require an exponential upper bound, identify the possible
+weight of a coherent subset by positivity, and check consistency
+against a simple control. This is a corollary of E23 with a distinct
+physical falsifier. No numerical bulk or observational claim.
+
+### E26 extension
+
+Extend the phase test to j/X→∞ and θ=2,4,… up to ρ√F
+with 0<ρ<1. Estimate the full transformed vacuum near x=0 by
+integrating the narrow left peak rather than bounding its height,
+to avoid j-dependent losses. Use a nonnegative Fejér kernel to
+bound thermal mass in a single dimension class mod one. This would
+test whether adding arbitrary levels while retaining a macroscopic
+fraction of one comb could reopen that route. No implicit uniform
+limit obtained by exchanging the order of j and X.

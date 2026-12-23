@@ -252,3 +252,46 @@ with the best published fixed-spin and joint bounds, and check which
 black-hole observables would distinguish any survivors. Seek fresh
 challenge on the strongest claim. Count a new substantive experiment
 only after it changes what is known or tests a recorded alternative.
+
+## Seventh batch decision, 23 December 2026 — E23–E26
+
+[Joint bound, junction test, phase observable and replay](einstein_resolution_20261223.md).
+The previous turn made progress. Twenty-six substantive experiments
+are recorded. Review now because the joint estimate changes which
+discrete constructions can work. The local solver cap was respected.
+The 49 earlier tests and five new ones passed. Independent internal
+reviews covered the fixed-spin deformation, both joint regimes,
+junction obstruction and phase bound. No external review or priority
+claim. The statement about a fixed-spin gap of one already appears
+in Perlmutter §7. Its relationship to the assumptions here warrants
+a closer comparison.
+
+| Experiment | Change in understanding |
+|---|---|
+| E23 | The asymptotic primary dimension gap at each signed spin is at most one under our strong support assumptions. The sufficient length shrinks as 2(X/j)^(1/4) when both the shifted energy X and j/X grow. |
+| E24 | The proposed b=2,3 change of spacing occurs too late, irrespective of multiplicities. |
+| E25 | Of 21 more choices, 9 fail spacing and another 12 fail only when the two halves are tested together at this bandwidth. |
+| E26 | At X=j the primary thermal phases cannot substantially realign after one circle time. When j/X and X both diverge, even a single dimension residue class can carry only a vanishing fraction of that thermal weight. |
+
+**Decision.** No more blind tuning of lattice steps. Tests that rule
+out arbitrary weights on a given support leave many possible supports
+untouched. A finer example b=14, s=1/5 survives these particular
+checks. Neither a physical spectrum nor a bulk dual has been found.
+A primary trace gives a necessary test of a proposed state count
+without deciding black-hole information recovery or four-dimensional
+gravity.
+
+**Next move.** Attack the actual c=64 construction. Return to the
+published band repair in E3 and E14–16 with cutoff B=3 in t=Δ−a
+(this B is not temperature). Use the allowed scalar count from E15.
+Derive the response to one inserted scalar and to removing the
+continuum, with every arithmetic term, before any numerical scan.
+Test whether a positive exterior is even possible near its first
+endpoint, varying the scalar count over the full permitted range.
+If it can work, bound the exterior uniformly and check the cost of
+integer discretization with nonuniform cells against E23–26. If it
+fails, identify whether the contradiction is specific to a seed,
+to a prescription, or to every positive completion. Do not recycle
+a failure of the published sufficient estimates as an exclusion.
+Retain the separate all-support route and compare any stronger
+result with current primary sources. Keep the long-term goal active.
