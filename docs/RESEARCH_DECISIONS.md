@@ -211,3 +211,16 @@ exclusion by this joint set. Test the resulting box separately at
 Challenge the result independently. One 1800-second local solver batch
 including review. Keep the universal existence question open unless a
 proof addresses all modular constraints.
+
+### E6 — can a single integer spin be forced within E4's range?
+
+The joint E5 box passes the targeted equations and fails both probes.
+Its low-twist sector is concentrated at one absolute spin, 720. Use
+full T periodicity to project onto another spin within E4's dimension
+cutoff. First target J=±948 near (21/8)×19², with left temperature
+1/19 and right temperatures 27/2 and 10. Bound the S-dual primary
+error by the positive trace at componentwise minimal temperatures.
+Require a rigorous Fourier integral including the vacuum subtractions
+and complex phases. Seek a positive lower count in the same twist strip
+or record why the estimate fails. Stop on first certified target. No
+optimization or inference of full existence. Within E5 batch cap.
