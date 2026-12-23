@@ -410,3 +410,24 @@ in 1/(12j)<τ−a<26000/j at each signed j≥67200 in magnitude, with
 a lower bound exp(2πaD)/(200D^4). Test all error terms, the entire
 spin tail and approach to the endpoint. Seek independent challenge
 and compare with the literature before any priority claim.
+
+### E17 extension — upper count and physical interpretation
+
+Before running the constants checker, ask whether the inverse-spin
+count also has an upper bound of the same order. Test K_m² at
+m=max(1,floor(n/20)), covering all twists up to 26000/j including
+the threshold. If both hold this fixes two orders of the primary
+log count in this particular window. Keep a separate review of
+the upper bound. Check the shifted and classical horizons, earlier
+fixed-spin results and possible overlapping work. No novelty claim.
+
+### E17 scope check and review trigger
+
+Both count challenges passed. Since the c=64 hypothesis might be
+empty, test whether the same asymptotic estimate survives at every
+fixed a>2 under maximal twist gap, removing the separate dimension
+floor by keeping the finite trace as a spectrum-dependent constant.
+Seek a nonvacuous application to known modular spectra and check the
+precise meaning of the hypotheses. Treat the possible improvement in
+window resolution as a major review trigger. No publication or claim
+of priority. Preserve the c=64 target and finite onset independently.
