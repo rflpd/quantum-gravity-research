@@ -4,6 +4,7 @@ import sys
 import unittest
 from flint import arb as R,ctx
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
+from einstein_rational import certificate
 from einstein_tail import mass,cutoff,bound
 from einstein_threshold import validate,ROOT,paired,grid
 from modular_integer_verify import CASE,parse
@@ -42,6 +43,7 @@ class Threshold(unittest.TestCase):
 
     def test_tail(self):
         ctx.dps = 100
+        self.assertGreater(certificate(),55489*10**116)
         result = bound()
         self.assertTrue(R(result['remaining'])>R('5.5e120'))
         self.assertTrue(R(result['bulk_ratio'])<R('.818'))

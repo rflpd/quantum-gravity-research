@@ -60,3 +60,27 @@ additional hypothesis motivated by the shifted BTZ threshold.
 
 Previous checkpoints and failure history are in RESEARCH_DECISIONS.md
 and REVIEW_LESSONS.md. Both old thermal probes 2/3 and 4/5 are exposed.
+
+## First batch decision, 23 December 2026
+
+[Result, proof and replay](einstein_threshold_20261223.md). The ten
+planned activities yielded four substantive tests. Neither completing
+the activities nor the conditional theorem resolves milestone 1.
+
+| Experiment | Change in understanding |
+|---|---|
+| E1. Apply shifted support to prior controls | 37 old integer entries fail. Retire the old box for this hypothesis. |
+| E2. Search with shifted support and opposite-spin pairs | All 122 rows still admit integer counts. Retire exclusion by those rows alone. |
+| E3. Transfer a published construction | Its fixed-cutoff sufficient estimate fails at this charge. A new estimate is needed. |
+| E4. Apply full asymmetric crossing with a rigorous tail | Mandatory low-twist states below a finite cutoff for each spin sign. Finite examples lacking them cannot extend unchanged to full solutions by adding only states above that cutoff. |
+
+Consecutive scientifically uninformative experiments 0. The main
+uncertainty is existence at this charge. The threshold changes the
+physical interpretation of the finite controls. Continue the analytic
+route. Prioritize whether the mandatory near-threshold sector can
+coexist with the low-spin floors in the full spectrum. Seek a
+quantitative compatibility bound combining the asymmetric temperatures
+with the low-spin restrictions, or a controlled construction covering
+this charge. Do not spend another batch refitting the old rows alone.
+Test the conditional result against published explicit finite bounds
+before any novelty claim. The programme remains active.

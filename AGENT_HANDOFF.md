@@ -1,5 +1,17 @@
 # Agent Handoff: JWST Cosmic Cycle Study
 
+## 23 December 2026 — Project Einstein, continuing goal
+
+Read docs/project_einstein.md and docs/einstein_threshold_20261223.md.
+Keep the permanent goal across milestones. Under the specified c=64
+assumptions a full spectrum needs >5 × 10^120 primary states per spin
+sign counting multiplicity with Δ<1024 and 21/4≤twist<16/3.
+Both arithmetic checks passed. The paired 122-row integer example
+misses this strip and fails S at b=1/2. No full spectrum or CFT
+established. See E1–E4 and the decision for next work. Three new
+skills live in docs/skills and link into local Codex discovery.
+Respect AGENTS.md and check the live allowance before research.
+
 ## 23 December 2026 — integer counts with movable dimensions
 
 Read docs/integer_pilot_20261223.md. Candidate 72caa07 has an exact

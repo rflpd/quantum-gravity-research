@@ -33,7 +33,7 @@ def bound():
     lower = vacuum(1/d,1/right)/(d*right).sqrt()-vacuum(d,right)
     bulk = (-p*(right-mid)/24).exp()*upper(d,mid)
     tail = (-p*(d-h)*(cap-R(21)/4)).exp()*upper(h,mid)
-    if not (right-mid>=d-h>0 and lower>0 and bulk+tail<lower):
+    if not (right-mid>=d-h>0 and lower>0 and lower-bulk-tail>55489*10**116):
         raise ArithmeticError((lower.str(10),(bulk/lower).str(10),(tail/lower).str(10)))
     return dict(lower=lower.str(15),bulk_ratio=(bulk/lower).str(15),
                 tail_ratio=(tail/lower).str(15),remaining=(lower-bulk-tail).str(15))
