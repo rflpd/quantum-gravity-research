@@ -5,15 +5,24 @@ from flint import arb, ctx
 from modular_bootstrap_fast import ROOT, predict, refine
 
 
-def run(limit, digits):
+def run(limit, digits, holdout=False):
     if limit % 2 or limit < 102:
         raise ValueError('expected even order above 100')
     ctx.dps = digits + 30
     path = ROOT / f'tail-{digits}.json'
+    if holdout:
+        if (digits,limit)!=(320,240) or not (ROOT/'forecast-p200.json').is_file():
+            raise ValueError('expected frozen forecast and registered run')
+        path = ROOT/'holdout-320.json'
     if path.exists():
         report = json.loads(path.read_text())
         if report['digits'] != digits or report['c'] != 64:
             raise ValueError('unexpected checkpoint')
+    elif holdout:
+        report = json.loads((ROOT/'tail-320.json').read_text())
+        if report['adjacent'][-1]['P']!=200:
+            raise ValueError('expected P200')
+        report['history'] = []
     else:
         pair = json.loads((ROOT/'high-p100.json').read_text())['selected'][-1]
         # P98 is absent from the stored sparse series. Rebuild the adjacent seeds.
@@ -40,4 +49,4 @@ def run(limit, digits):
 
 
 if __name__=='__main__':
-    run(*map(int,sys.argv[1:]))
+    run(int(sys.argv[1]),int(sys.argv[2]),sys.argv[3:]==['--holdout'])

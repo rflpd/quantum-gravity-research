@@ -67,3 +67,18 @@ it fails reject that short-tail inference, keep the direct replications
 and do not retune. Cap at one 20-step continuation from the saved 320
 digit run. This sensitivity study does not reproduce the much longer
 original fit protocol.
+
+### Independent longer-run decision
+
+The frozen short-tail test failed. Preserve it without retuning. The
+primary P = 200 bound and the tangency constant both replicated. To
+resolve whether the originally selected Table 2 value is reproducible
+at its displayed precision, use the published Appendix H.2 long-tail
+regime P/c ≥ 6. Use six equally spaced orders, spacing 24, ending at
+384 and 408. Keep the same free and two fixed exponents. Require both
+successive free limits to round to 8.086588 with drift below 0.5e−6.
+Report their full spread and do not claim the source's uncertainty.
+Before scaling, validate a jump from 200 to 224 against stored results.
+Use the same numerical convergence criteria and paired precision
+checks. Allow at most two chains through 408 and one smaller step
+fallback for failed seeding. No change to the P = 240 verdict.

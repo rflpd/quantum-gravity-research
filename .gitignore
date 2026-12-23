@@ -48,3 +48,6 @@ __pycache__/
 !/data/derived/modular-bootstrap/forecast-p200.json
 !/data/derived/modular-bootstrap/slit-tip.json
 !/data/derived/modular-bootstrap/strict-p200.json
+!/data/derived/modular-bootstrap/anchors-p80.json
+!/data/derived/modular-bootstrap/holdout-320.json
+!/data/derived/modular-bootstrap/forecast-score.json
