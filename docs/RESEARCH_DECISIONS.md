@@ -383,3 +383,16 @@ out. Compare to an upper bound before claiming incompatibility.
 A failure for one initialization does not exclude the milestone.
 Use a fresh independent challenge for the strongest result, preserve
 the first verdict, and keep solver time below 1800 seconds cumulative.
+
+### E16 — does any scalar multiplicity work with B=3?
+
+The preliminary E15 lower and upper count estimates overlap. For a
+prescribed first level at Δ=8 with a scalar only and no further states
+through Δ=8.25, test the two spin endpoints J=0 and floor(t) at
+higher dimensions using P=80 thermal and angular crossing. If primal
+certify a square solve, compare the implied first count with E15 and
+test the same physical model with parity-sensitive ST rows. If dual
+seek a continuous certificate including the tail, refining near missed
+signs. If scalar-only fails, test allowing |J|≤2 at Δ=8. Finite
+feasibility has no implication for the full modular repair. No grid
+failure counts as evidence. Retain the original 1800-second cap.
