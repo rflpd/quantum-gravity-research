@@ -37,7 +37,7 @@ def certify(packet,ks):
         ratios.append(abs(sum(x*y for x,y in zip(delta,KERNEL,strict=True)))/f)
     if not all(x<1 for x in ratios):
         raise ArithmeticError('Fourier band')
-    return dict(**proof,bands=len(ratios),max_ratio=max(ratios).str(9))
+    return dict(**proof,bands=len(ratios),max_ratio=max(x.upper() for x in ratios).str(9))
 
 
 if __name__=='__main__':

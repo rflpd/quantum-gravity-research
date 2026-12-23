@@ -341,3 +341,16 @@ those fixed sets for these equations. If positive, check the E11 bands
 again. Do not search other supports in this experiment. Count actual
 solver time including failed runs and internal challenge against the
 same 1800 seconds.
+
+### E13 — local stability of the E12 failure
+
+Both independent challenges passed. Before considering a functional
+over all support, test whether the negative entries survive replacing
+a few levels. Keep the *full* set of 167 projected and older equations.
+Add trial levels at ±1/12 from each rational level without changing
+that level's spin, respecting the gaps. First seek a single exchange,
+then solve for as few new atoms as practical. Verify a positive basis
+with independent integrations and check the 60 E11 inequalities.
+No integrality or infinite extension claim. If successful retire the
+167 rows as a source of linear exclusion and return to the construction
+question in the E10 strategy review. No wider scan in this experiment.

@@ -8,7 +8,7 @@ from modular_spin_verify import tests,evaluate
 from modular_gap_verify import extra
 
 
-def check(data,ks):
+def system(data,ks):
     if tuple(data['ks'])!=ks or ks not in (SHORT,LONG):
         raise ValueError('temperature mismatch')
     size = 122+3*len(ks)
@@ -36,6 +36,12 @@ def check(data,ks):
                                   for k in ks for s in range(3)])
     mat = M(cols).transpose()
     rhs = M([[-v for v in vac]+targets(ks)]).transpose()
+    return mat,rhs,pts
+
+
+def check(data,ks):
+    mat,rhs,pts = system(data,ks)
+    size = len(pts)
     w = mat.solve(rhs)
     if not all(x.is_finite() and x>0 for x in w.entries()):
         raise ArithmeticError('unverified positivity')
@@ -51,7 +57,7 @@ def check(data,ks):
     if not all(r<1 for r in ratios):
         raise ArithmeticError('outside Fourier bands')
     return dict(atoms=size,minimum_weight=min(w.entries()).str(10),
-                maximum_fraction=max(ratios).str(10),bands=len(ratios))
+                maximum_fraction=max(x.upper() for x in ratios).str(10),bands=len(ratios))
 
 
 if __name__=='__main__':
