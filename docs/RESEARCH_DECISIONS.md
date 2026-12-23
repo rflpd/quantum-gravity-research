@@ -1,5 +1,31 @@
 # Physics research decisions
 
+## 23 December 2026 — approved gap consistency test
+
+Follow [6c5421e](proposed_goal_gap_consistency_20261223.md). Can the
+premise behind our conditional spin result survive additional necessary
+conditions? Compare the earlier positive S controls at P=20,40,80 to
+the same system plus one thermal relation and then two ST conditions.
+Strongest possible overlap is Tierz Thm 3.6, applicability under review.
+The previous thermal ceiling 8.087719 leaves room. Stop on verified
+exclusion, decisive prior work or after P=80. Cap all solver work at 1800
+local seconds. Verification failure is inconclusive. Even positive finite
+controls cannot imply existence. No additional scaling in this pilot.
+
+Frozen before new solver results. Same S rows and unit vacuum as in
+the spin pilot. For every signed character term, t=Δ−21/4, absorb
+exp(−2πΔ) into its multiplicity. Add the difference
+exp(2π(1−b)t) − exp(2π(1−1/b)t)/b with b=3/4.
+At the ST fixed point y=√3/2, the invariant sqrt(y) Z has zero
+gradient and isotropic Hessian by 120-degree rotation. Use 2y ∂y
+and 4y²(∂yy−∂xx), the even-in-spin rows. Set z=4πyt.
+Remove common positive constants to give (1−z) and
+(z²−2z−1+(4πyJ)²), each times (−1)^J exp(2π(1−y)t).
+Include signed vacuum levels (0,0),(1,0),(0,1),(1,1). Check a
+self-dual compact boson lattice independently. Test the old support
+before seeking new positive real weights and integer spins with |J|<Δ.
+An exclusion would require the entire domain and a tail proof.
+
 ## 23 December 2026 — finite spin certificate and review baseline
 
 Read docs/finite_spin_pilot_20261223.md and, for leads only,
