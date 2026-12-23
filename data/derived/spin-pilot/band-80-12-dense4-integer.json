@@ -1,0 +1,13 @@
+{
+  "sha256": "61434a615e473341197aa42617d1c41c75d67a89a629a79828f619063eaccd00",
+  "pieces": 813,
+  "tail": 128,
+  "continuous_cap_pieces": 457,
+  "continuous_B": 37,
+  "continuous_strict_lower_W": "0.0000227",
+  "continuous_strict_lower_count": "153000000000000000",
+  "vacuum": "[0.000843089238276887 +/- 3.17e-19]",
+  "B": 175,
+  "strict_lower_W": "0.0000048",
+  "strict_lower_count": "32000000000000000"
+}

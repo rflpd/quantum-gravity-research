@@ -1,0 +1,3 @@
+interface:
+  display_name: "Physics Certificate Review"
+  short_description: "Challenge bootstrap bounds and verify their limits"

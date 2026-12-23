@@ -1,5 +1,34 @@
 # Physics research decisions
 
+## 23 December 2026 — finite spin certificate and review baseline
+
+Read docs/finite_spin_pilot_20261223.md and, for leads only,
+docs/REVIEW_LESSONS.md. Under the registered c = 64 and gap assumptions,
+W > 0.0000227. The finite unrestricted control passes at P = 80.
+Full consistency of the premise and novelty remain open. Stop searching
+for this witness. Retain the coarse failure and refined certificate.
+The next scientific decision needs an independent assessment of prior
+art and the physical premise. No outside contact is authorized here.
+Read the live quota before additional research. The new certificate
+review skill and anonymous trial are documented in the review record.
+
+## 23 December 2026 — approved finite spin-count pilot
+
+Commit 4652258 fixes the question and stopping rules. Unlike the retired
+same-order gap improvement, the observable is the nonzero-spin weight W
+in [8,9) at c = 64 given a non-vacuum primary gap ≥ 8. Our thermal upper
+bound alone says nothing about this weight. Test the gap-only control
+first. Then test the scalar-only band at the same order. Include the
+normalized vacuum in both, with positive real weights, thermal odd
+indices through 2P−1 and angular odd radial indices through P−3.
+Use |J| < Δ for positive atoms and allow |J| ≤ Δ for a sufficient dual
+proof. Integer spins are required for the finite controls. Require
+interval-checked primal weights or full half-line and spin positivity
+for a dual. No inference from grids alone. Test P = 20,40,80 at most,
+stop on a verified exclusion or decisive prior art, keep failed runs.
+Total solver cap 30 minutes. A finite spectrum only diagnoses the tests.
+No paid work, external job or publication.
+
 ## 23 December 2026 — replication and extension decision
 
 Read docs/modular_bootstrap_replication_20261223.md for evidence and

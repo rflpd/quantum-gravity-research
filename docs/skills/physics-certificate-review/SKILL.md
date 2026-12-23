@@ -1,0 +1,43 @@
+---
+name: physics-certificate-review
+description: Independently challenge modular bootstrap inequalities or spectra in the jwst physics project. Use for mathematical sign certificates, claimed gap or spin bounds and adversarial validation of finite crossing calculations.
+---
+
+# Challenge a bootstrap claim
+
+Observe the weekly guard in AGENTS.md before any review. For isolated
+assessment read only the quota rules, neutral brief and allowed inputs.
+The coordinating lead handles history. Record any other exposure.
+Save the first verdict before consulting another review, previous
+conclusions or the author's solver. Treat reused evidence as shared.
+
+## Decide which claim is being made
+
+* A primal example needs exact quantum numbers, positive weights, a
+  normalized vacuum and a verified solve of every stated equation.
+  Specify the cutoff. Finite consistency cannot establish a full theory.
+* For an exclusion, independently rebuild the vacuum from the four
+  chiral terms with levels 0 and 1 and signs +, −, −, +. Check the
+  factor absorbed into weights and verify the angular basis belongs to
+  the odd crossing sector. Challenge the sign convention with a direct
+  recurrence or product expansion independent of the solver.
+* Try to disprove each required inequality. Check domain boundaries,
+  one-sided limits at integer spins, spaces between sample points, and
+  the infinite tail. An explicit violation should give the quantum numbers
+  and a sign enclosure. A negative point inside the counted sector may
+  require a different normalization. A negative point in an uncounted
+  sector cannot be repaired by positive rescaling.
+* Reduction to endpoint spins needs a reason such as affinity in J².
+  For proof, enclose every remaining interval and the tail with
+  validated arithmetic. Explain how the domains join. Reject missing
+  intervals even when point samples or leading terms look convincing.
+  Derive the multiplicity conversion explicitly. Distinguish states
+  counted with multiplicity from distinct dimensions.
+* Report the most specific verdict supported, including any unresolved
+  issue. Distinguish a defective witness, an excluded premise, a conditional
+  bound and a counterexample to the physical statement. A failed witness
+  says nothing decisive about the physical statement.
+
+When an alternative check strengthens a result, send the exact test back
+to the lead for a separate replay. Keep arithmetic verification and
+interpretation of the physical assumptions separate.

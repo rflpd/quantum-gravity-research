@@ -33,7 +33,9 @@ It concerns the weekly allowance, not context size, lifetime tokens, or credits.
   Shared-account activity and delayed/rounded telemetry prevent an exact
   real-time guarantee. Keep batches short near the threshold.
 
-Read `AGENT_HANDOFF.md` and `docs/RESEARCH_STATE.md` for the research checkpoint.
+The lead reads `AGENT_HANDOFF.md` and `docs/RESEARCH_STATE.md` for the research
+checkpoint. An isolated referee observes the same quota rules and uses
+only the neutral brief and permitted inputs until the first verdict.
 
 ## Choosing research work
 
@@ -42,3 +44,9 @@ For strategy reviews, costly new branches and claims of discovery, use
 and the short [decision record](docs/RESEARCH_DECISIONS.md). Keep the
 current user request first. Separate implementation evidence from changes
 to physical conclusions. Keep reviews bounded and preserve prior exposure.
+
+For a bootstrap claim, use the
+[certificate review skill](docs/skills/physics-certificate-review/SKILL.md).
+Consult [review lessons](docs/REVIEW_LESSONS.md) as lead. Use a fresh
+reviewer when delegated review is requested. Keep answer keys, optimizer
+metadata and the review history out of the first brief.

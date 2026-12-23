@@ -1,5 +1,17 @@
 # Agent Handoff: JWST Cosmic Cycle Study
 
+## 23 December 2026 — finite spin certificate and review baseline
+
+Read docs/finite_spin_pilot_20261223.md and, for leads only,
+docs/REVIEW_LESSONS.md. Under the registered c = 64 and gap assumptions,
+W > 0.0000227. The finite unrestricted control passes at P = 80.
+Full consistency of the premise and novelty remain open. Stop searching
+for this witness. Retain the coarse failure and refined certificate.
+The next scientific decision needs an independent assessment of prior
+art and the physical premise. No outside contact is authorized here.
+Read the live quota before additional research. The new certificate
+review skill and anonymous trial are documented in the review record.
+
 ## 23 December 2026 — replication and extension decision
 
 Read docs/modular_bootstrap_replication_20261223.md for evidence and

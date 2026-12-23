@@ -1,5 +1,10 @@
 # Quantum Gravity Research
 
+[Finite spin pilot](docs/finite_spin_pilot_20261223.md) and
+[internal review record](docs/REVIEW_LESSONS.md). We obtained a
+conditional lower bound on spinning primary states in a specified
+dimension band. Existence of a full theory and novelty remain open.
+
 [23 December 2026 replication report](docs/modular_bootstrap_replication_20261223.md)
 contains the derivation, code, rerun commands and limits. We recovered
 the published leading constant and the displayed c = 64 gap estimate,

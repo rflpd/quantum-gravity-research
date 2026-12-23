@@ -6,7 +6,8 @@ description: Choose, challenge or retire research directions in the jwst quantum
 # Decide what evidence would change our mind
 
 Follow the project AGENTS.md quota check before physics, including reviews.
-Confirm the live goal and read the latest handoff, research state and
+For isolated review the coordinating lead handles project history and
+supplies only the permitted brief to the referee. As lead, confirm the live goal and read the latest handoff, research state and
 docs/RESEARCH_DECISIONS.md in the project. Search older entries for the
 same question before reopening it. Use primary papers and saved outputs
 to resolve conflicts.
@@ -45,3 +46,19 @@ Report two separate verdicts in plain language. What calculation worked?
 What scientific conclusion changed against the strongest relevant result?
 “None yet” is an acceptable second answer. State if the main goal is
 still open and which one uncertainty now matters most.
+
+
+## Learn from a mistake
+
+Before the next related calculation, check docs/REVIEW_LESSONS.md for
+the relevant failure and run its regression. For a bootstrap certificate
+give a fresh reviewer the physics-certificate-review skill and only the
+claim, conventions and raw coefficients. Strip file names, optimizer
+statuses, margin, answers and prior discussion. For the P = 80 pilot use
+scripts/modular_spin_review_case.py. The lead retains provenance.
+
+When a mistake changes a decision, save a minimized failing example
+and a valid control. Record the first verdict before feedback. Repeat
+with unseen cases and track missed failures, false rejections and
+unresolved cases separately. Report learning only when comparable
+fresh trials improve. A familiar replay measures regression protection.
