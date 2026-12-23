@@ -1,5 +1,16 @@
 # Research State: Start Here
 
+## 23 December 2026 — Project Einstein, E14–E17
+
+Read docs/project_einstein.md, docs/einstein_clear_20261223.md and
+docs/einstein_inverse_20261223.md. Thermal crossing rules out our E3
+one-copy initialization. A conditional 1/j window count at each
+signed spin passes internal review, including a fixed-c>25 extension.
+No priority claim, general exclusion, existence proof at c=64, full
+CFT or gravity dual. Continue from the fifth batch review. Keep the
+permanent goal and run the live weekly guard before research, plus
+a fresh monitor for derivations.
+
 ## 23 December 2026 — Project Einstein, E11–E13
 
 Read docs/project_einstein.md and docs/einstein_image_20261223.md.

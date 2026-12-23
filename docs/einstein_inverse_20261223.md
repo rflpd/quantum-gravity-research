@@ -316,6 +316,8 @@ in AGENTS.md. The analytic inputs and proof are all above.
 
 ```sh
 python scripts/research_quota_guard.py
+export PYTHONPATH="$PWD/.venv-bootstrap/lib/python3.14/site-packages:$PWD/scripts"
+export OPENBLAS_NUM_THREADS=1
 python scripts/einstein_inverse.py
 python scripts/einstein_inverse_check.py
 python tests/test_einstein_inverse.py -v

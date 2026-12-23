@@ -168,3 +168,43 @@ failure of a particular seed or atom selection rule from a general
 obstruction. Compare any candidate against E7 and the exact projected
 equations. Do not assume that a successful finite fit supplies an
 infinite completion. Keep the permanent goal active.
+
+## Fifth batch decision and early review, 23 December 2026
+
+[Low band and repair](einstein_clear_20261223.md) and
+[inverse-spin count](einstein_inverse_20261223.md). Seventeen
+substantive experiments overall, zero consecutive uninformative.
+Review early because the inverse-spin result changes the precision
+at which we can test a construction. The full goal stays active.
+
+| Experiment | Scientific decision |
+|---|---|
+| E14. Integrate the original scalar continuum | The MWK starting density is large. Clearing explicitly replaces it, so its mass alone gives no obstruction. |
+| E15. Bound the low band by thermal crossing | At least 143,515,137,983,883,399,729 copies in [8,8.25). The E3 initialization with one scalar copy and B=3 can never lead to a positive modular completion preserving its band. |
+| E16. Allow a large scalar multiplicity | Positive real solutions of the two finite tests exist in the allowed range. No inference of integral or infinite feasibility. |
+| E17. Resolve the edge at each spin | A conditional two-sided bound on a 1/j window gives log count 2π√(2aj)−2 log j+O(1). It also has an asymptotic version at every fixed c>25 under the maximal twist gap. |
+
+**Review.** The best new route is to exploit the exponential accuracy
+of the modular image before applying polynomial tests. The lower and
+upper estimates use different tests on the same positive measure.
+The first application rules out a specific construction and the
+second constrains every possible high-spin completion. Separate
+internal challenges passed for the thermal result, lower and upper
+inverse-spin bounds, and asymptotic extension. The literature check
+makes E17 a candidate for a research note. Priority and external
+review are unresolved. At c=64 there is no full spectrum in hand.
+There is no CFT construction, black-hole information result, recovery
+of spacetime or distinctive experimental prediction from this batch.
+
+**Next move.** Keep the milestone. Do a skeptical reconstruction
+of E17 from the physical torus variable, including the threshold atom,
+a competing positive spectrum and the exact limits of polynomial
+localization. Seek prior results on the hard edge of the moment
+problem as well as in modular bootstrap. Test whether positivity
+forces many *distinct* near-threshold levels at each spin, or permits
+a sparse discretization. Compare those requirements with unit-weight
+quadrature and the complete repair response. For a c=64 construction
+use the new E15 range if retaining B=3 and an isolated first scalar.
+Do not assume the earlier sufficient bounds apply. Preserve the
+separate question of how any such spectrum could give bulk dynamics.
+Do not send drafts, contact anyone or publish without authorization.
