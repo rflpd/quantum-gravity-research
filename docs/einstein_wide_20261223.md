@@ -145,7 +145,7 @@ Thus ε>10¹⁶⁵⁰⁰ for the lexicographic step.
 Let X=exp(−p(t−3)), v=exp(−6π), and define
 
     η = v√(14/13) − v²√(14/12) > 0,
-    W(t) = X¹² − X¹³ + ηX¹⁴ = X¹²(1−X+η).
+    W(t) = X¹² − X¹³ + ηX¹⁴ = X¹²(1−X+ηX²).
 
 On the whole cell W>0. The initialized signed scalar measure μ₀
 satisfies **∫cell W dμ₀ < −4·10²⁰** uniformly over the band inputs

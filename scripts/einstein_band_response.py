@@ -118,7 +118,7 @@ def local_polynomial(values, spin, norm):
     return out
 
 
-def run(filename,n, probe_family=probes, collect=None):
+def run(filename,n, probe_family=probes, collect=None, inspect=None, observe=None):
     assert n == 225
     tab = coefficients(filename,n)
     print("coefficients ready",flush=True)
@@ -172,6 +172,8 @@ def run(filename,n, probe_family=probes, collect=None):
     ze = 4-(c*Le)[0,0]
     cU = (c*U).entries()
     zs = [local_polynomial(cU[i*n:(i+1)*n],i,norms[i]) for i in range(3)]
+    if inspect is not None:
+        inspect(Z, norm, t0, zg, l, L, g, norms)
     for name,obs in probe_family(n):
         Y = M(1,3*n,[norms[i][k]*diags[i][0][k]*obs[k] for i in range(3) for k in range(n)])
         assert sum(abs(v) for v in Y.entries()) < R("1e21")
@@ -182,6 +184,8 @@ def run(filename,n, probe_family=probes, collect=None):
         resp = direct-T*L
         bg = (resp*g)[0,0]
         P = extend(resp,0)
+        if observe is not None:
+            observe(name, raw, P)
         cross = (Z*J*P.transpose())[0,0]
         b2 = (P*J*P.transpose())[0,0]
         print(name,"raw",raw.str(16),"bg",bg.str(16),"cross",cross.str(16),"b2",b2.str(10))

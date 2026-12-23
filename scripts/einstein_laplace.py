@@ -6,8 +6,8 @@ from flint import arb as R,ctx
 from einstein_band_response import run
 
 
-def probes(n):
-    for y in range(12,21):
+def probes(n, stop=21):
+    for y in range(12,stop):
         p = 2*R.pi()*y
         # ∫_3^∞ exp(-p(t-3)) b_{0,n}(t) dt/t
         obs = [(R.pi()/p).sqrt()*(3*p).sqrt().erfc()*(3*p).exp(), 1/p]

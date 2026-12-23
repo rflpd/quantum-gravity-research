@@ -9,6 +9,24 @@ testable prediction and independent validation before claiming success.
 Maintain this objective across milestones. A fit, a mathematical proof
 or a successful toy theory does not complete it.
 
+## Current decision · 23 December 2026
+
+**Milestone 1 remains open.** Stop tuning the single projected
+anchor direction. E38–40 rule it out in the protected schedule.
+A further multi-parameter fit could pass chosen tests and still
+leave us without control of the rest of the spectrum.
+
+**Next decision.** Can we reject a whole class of spectra without
+assuming an initialization? Compare a positive thermal weight
+from E15 with angular S constraints on the same allowed support.
+First test whether the proposed constraints go beyond the finite
+controls in E2 and E5. A positive control satisfying them rules
+out a separating linear combination of those rows. In that case
+drop that set. For a candidate exclusion require a vacuum sign,
+all spins and a controlled infinite tail. Reopen anchor fitting
+if a justified upper budget or constructive estimate would let
+the outcome decide feasibility.
+
 ## Progression and decision rule
 
 1. Certify consistency or exclusions for exactly stated mathematical models.
@@ -379,3 +397,18 @@ spectrum need not arise from any such protected difference.
 
 Keep Project Einstein active. The original research, review,
 resource and private sharing limits still apply.
+
+## Review at forty experiment labels, 23 December 2026
+
+[E38–40 proof and replay](einstein_anchor_20261223.md).
+One decision changed. E38 found a minimum norm repair of one
+condition. E39 excluded the entire direction using another
+positive test. E40 verified that simultaneous changes to the
+other initial spin rows cannot rescue it within the exterior
+budget. These checks serve the same conclusion. Consecutive
+uninformative decisions 0. Seventeen related tests passed.
+
+The milestone still needs an infinite construction or a general
+exclusion. There is no new evidence of a full CFT, gravitational
+dynamics or an empirical prediction. Prioritize the direct test
+in Current decision. Keep independent review of E39–40 open.

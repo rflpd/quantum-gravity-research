@@ -1,5 +1,15 @@
 # Agent Handoff: JWST Cosmic Cycle Study
 
+## 23 December 2026 — Project Einstein, E38–40
+
+Read Current decision in docs/project_einstein.md. Retire the
+projected W₁ anchor direction under the protected schedule.
+See docs/einstein_anchor_20261223.md for the competing W₅ test,
+all-band extension and limits. Alternative seeds remain open.
+Prioritize a direct crossing test applicable independently of
+initialization. Keep the goal active. Check the guard and start
+a fresh watcher for long work.
+
 ## 23 December 2026 — Project Einstein, E31–E37
 
 See the early strategy review in docs/project_einstein.md and

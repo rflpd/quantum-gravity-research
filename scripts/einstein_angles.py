@@ -13,19 +13,25 @@ def cosine_modes(x, size):
     return out
 
 
-def eliminate(spins=15, denominator=1031):
+def eliminate(spins=15, denominator=1031, order=1):
     # y nodes include the three temperatures. All entries are dimensionless.
     s = spins+1
     n = 2*s
     assert 4<=s<=16 and denominator>=1024
-    y = [R(14)-R(i)/4 for i in range(n)]
+    assert order in (1,3,5)
+    top = 14 if order==1 else 18
+    y = [R(top)-R(i)/4 for i in range(n)]
     if s==4:
         y[-1] = R(12)
-    q = [14+R(27*l+5)/denominator for l in range(n)]
-    assert all(14<z<15 for z in q)
-    p = 6*R.pi()
-    c12,c13 = (-p).exp()*(R(13)/12).sqrt(), R(-1)
-    g = {12:c12,13:c13,14:-c12-c13}
+    q = [top+R(27*l+5)/denominator for l in range(n)]
+    assert all(top<z<top+1 for z in q)
+    from math import comb
+    end = 12+order
+    v = (-6*R.pi()).exp()
+    g = {t:(-1)**(t-12)*comb(order,t-12)*v**(end-t)*(R(end)/t).sqrt()
+         for t in range(12,end+1)}
+    g[end+1] = -sum(g.values())
+    assert all(any(t==z for t in y) for z in g)
     d = [next((v for z,v in g.items() if t==z),R(0)) for t in y]
     # Solve the first s columns in each high row in terms of the other s.
     low = []
@@ -84,7 +90,10 @@ if __name__ == '__main__':
     if not __debug__:
         raise RuntimeError("Enable assertions")
     denominator = int(sys.argv[3]) if len(sys.argv)>3 else 1031
-    result = eliminate(int(sys.argv[1]),denominator)
-    if int(sys.argv[1])==15 and denominator in (1031,9001):
+    order = int(sys.argv[4]) if len(sys.argv)>4 else 1
+    result = eliminate(int(sys.argv[1]),denominator,order)
+    if int(sys.argv[1])==15 and order>1:
+        assert result < R("1e140")
+    elif int(sys.argv[1])==15 and denominator in (1031,9001):
         assert result < R("2e67" if denominator==1031 else "2e98")
     print("weight one-norm", result.str(14))

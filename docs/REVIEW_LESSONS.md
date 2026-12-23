@@ -165,3 +165,13 @@ including the redundant equation checks indexing. Finally use
 the real S equation to distinguish large absolute variation from
 forced negativity. Always state which layers must stay fixed.
 See einstein_wide_20261223.md and tests/test_einstein_wide.py.
+
+## 23 December 2026 — Check the whole repair direction
+
+E38 overcorrected the target and passed unseen first differences,
+but E39 found a negative fifth-order response getting worse with
+every positive amplitude. Test the intersection of admissible
+amplitudes before another fit. Reuse existing linear responses.
+Check powers after factoring out X¹², including the ηX² term.
+See tests/test_einstein_anchor.py. This is regression protection.
+A prospective comparison of agent decisions remains outstanding.

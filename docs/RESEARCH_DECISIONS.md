@@ -1,5 +1,15 @@
 # Physics research decisions
 
+## 23 December 2026 — Project Einstein, E38–40
+
+Read Current decision in docs/project_einstein.md. Retire the
+projected W₁ anchor direction under the protected schedule.
+See docs/einstein_anchor_20261223.md for the competing W₅ test,
+all-band extension and limits. Alternative seeds remain open.
+Prioritize a direct crossing test applicable independently of
+initialization. Keep the goal active. Check the guard and start
+a fresh watcher for long work.
+
 ## 23 December 2026 — Project Einstein, E31–E37
 
 See the early strategy review in docs/project_einstein.md and
@@ -821,3 +831,59 @@ hypotheses, numerical enclosures, shared assumptions and replay.
 The three-height contrast was selected after examining the nine
 responses. Its sign follows by an interval inequality, with no
 statistical significance assigned to the choice.
+
+### E38 — change the starting measure, 23 December 2026
+
+Previous goal turn made progress (48ab27b). Freeze the CLM
+initialization of E31 at c=64 with the example 166·10^18 scalar
+copies at 11/4. Keep the gap, band, threshold and exterior direct
+support [6,9]. Test a signed seed perturbation orthogonal to ζ
+against the exact E34 contrast. Use the minimum L² direction,
+bound direct and projection errors, and bound required variation
+also for arbitrary retained band populations. First target 110%
+of the example deficit. Challenge it on additional necessary
+positive moments before further construction, including X^12
+times (1−X)^k, k=2,...,6, with the constant from S removed,
+and positive-point tests for the other low rows. The heights
+12–20 were previously exposed. Hold 21–24 out for a separate
+challenge. If the direction fails, test combinations of probes
+before spending on more cells. No universal conclusion from
+failing this restricted test. Compare with the large-charge
+construction and its 5.2 and 5.4 conditions at this charge.
+Cap the local solver batch at 1800 cumulative seconds.
+
+### E38 first result, E39 challenge
+
+At 110% of the E34 deficit W12.1 turns positive. Spin one just
+above the band turns negative. The positive cubic and fifth-order
+tests stay negative. The fifth moves in the wrong direction.
+Test whether that rules out the entire projected line for this
+band, then for all retained populations via E30. First challenge
+at heights 21–24 uses W21.1, W22.1 and unadjusted second
+differences. Bound all competing seeds by Cauchy using a positive
+combination of failed probes. Keep positivity of a signed density
+separate from costs of its eventual replacement. No further full
+inverse solve unless necessary.
+
+### E39 refinement, E40
+
+The held-out first differences pass for both original and changed
+spectra. Both raw second differences at starts 21 and 22 change
+from negative to positive. They have no S cancellation. The loose
+total count alone fails to establish a fifth-order deficit across
+the band. Its input slope peaks at the lower endpoint. Use the
+weighted E15 h bound across eight subintervals instead. For E40
+use the projected Gram matrix to lower-bound the size of any
+successful threshold-preserving seed, using at least the cubic
+and fifth contrasts. A lower bound alone is no exclusion without
+an upper bound.
+
+### E40 joint test
+
+With the E39 scalar comparison in hand, check the full 31 rows.
+Reuse E36 with y=18−i/4, q=18+(27ℓ+5)/1031 and high RHS
+normalized at height 17. Seek weight norm <10^140 for cubic
+and fifth probes. Require the exact interval solve and all
+substitutions. For a fixed cutoff 6148 this would extend the
+direction obstruction to joint steps. Use 240 decimal digits
+initially, increasing only for interval overestimation.

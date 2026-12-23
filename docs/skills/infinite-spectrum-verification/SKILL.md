@@ -22,3 +22,23 @@ extensions, and convergence of a subsequence of increasingly accurate
 solutions. State the quantifiers over cutoffs and errors. Test the
 argument on a positive control and a sequence losing mass. Name the
 first unjustified inequality if an argument fails.
+
+## Testing a proposed repair
+
+When varying a spectrum to satisfy a failed linear test, separate
+the direction of the change from its amplitude. With a protected
+linear constraint, project responses onto its null space first.
+For a positive test with response b+sα and allowed error δ, intersect
+the necessary half-lines b+sα≥−δ across tests. If one deficit
+requires α>0 while another already fails and has s≤0, retire that
+whole direction. Keep the other directions open. A slope interval
+containing zero cannot justify division.
+
+Before another large solve, check whether saved response
+coefficients give the new test by linearity. Combine weights on
+the same input before maximizing. Keep one challenge separate
+from optimization. For scalar temperature comparisons a useful
+family is X^m(1−X)^k on 0≤X≤1. Check the exact polynomial after
+adding the term that cancels the S image. A raw positive test can
+diagnose a signed density without constraining its modular repair.
+The example and controls are in tests/test_einstein_anchor.py.
