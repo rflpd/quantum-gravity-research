@@ -11,21 +11,21 @@ or a successful toy theory does not complete it.
 
 ## Current decision · 23 December 2026
 
-**Milestone 1 remains open.** Stop tuning the single projected
-anchor direction. E38–40 rule it out in the protected schedule.
-A further multi-parameter fit could pass chosen tests and still
-leave us without control of the rest of the spectrum.
+**Milestone 1 remains open.** E41–43 bound an observable on the
+whole support. The endpoint-spin reduction cannot work for full
+crossing. Preserve the E40 decision to stop tuning the projected
+anchor. Neither conclusion determines whether a spectrum exists.
 
-**Next decision.** Can we reject a whole class of spectra without
-assuming an initialization? Compare a positive thermal weight
-from E15 with angular S constraints on the same allowed support.
-First test whether the proposed constraints go beyond the finite
-controls in E2 and E5. A positive control satisfying them rules
-out a separating linear combination of those rows. In that case
-drop that set. For a candidate exclusion require a vacuum sign,
-all spins and a controlled infinite tail. Reopen anchor fitting
-if a justified upper budget or constructive estimate would let
-the outcome decide feasibility.
+**Next decision.** Can the first band be purely scalar? Test
+the fourth and higher angular rows together with thermal
+constraints against E16's isolated scalar premise, allowing
+every integer spin above the band. Check the complementary
+case of a first band without scalars. A positive finite control
+retires exclusion by those particular rows. An exclusion needs
+the vacuum and entire allowed support, including both sides
+of the jump. If both classes survive, compare stronger angular
+tests with a different construction before scaling. More digits
+on the spin variance alone would leave that decision unchanged.
 
 ## Progression and decision rule
 
@@ -412,3 +412,19 @@ The milestone still needs an infinite construction or a general
 exclusion. There is no new evidence of a full CFT, gravitational
 dynamics or an empirical prediction. Prioritize the direct test
 in Current decision. Keep independent review of E39–40 open.
+
+## Early review after E43 · 23 December 2026
+
+[Angular bounds and replay](einstein_rotation_20261223.md).
+E41 rules out concentration on the endpoint spins and forces
+over 82% of primary rotational weight into the interior.
+E42 puts over 94% in Δ<15 above the classical horizon threshold.
+E43 turns the angular tests into a conditional prediction for
+the full torus trace. Its self-dual spin variance must be in
+(0.8427,0.8568). The two classification tests and the conversion
+to a full observable change the model comparison, with zero
+consecutive uninformative decisions. The independent internal
+challenges covered 80% for E41 and 94% for E42. No external
+confirmation. This does not establish any spectrum, CFT or
+gravity dual. The next test targets the structure of the first
+levels rather than continuing to tune the response.

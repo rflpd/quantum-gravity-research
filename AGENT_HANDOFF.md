@@ -1,5 +1,16 @@
 # Agent Handoff: JWST Cosmic Cycle Study
 
+## 23 December 2026 — Project Einstein, E41–43
+
+Read Current decision in docs/project_einstein.md and the proof
+in docs/einstein_rotation_20261223.md. New higher angular rows
+exclude the endpoint-only reduction and bound full self-dual
+spin variance between 0.8427 and 0.8568. These are necessary
+conditions on the hypothetical boundary theory. Next test the
+spin content of the E15 band on the full domain. No solution
+or universal exclusion yet. Check quota on resume and start a
+new watcher before long work.
+
 ## 23 December 2026 — Project Einstein, E38–40
 
 Read Current decision in docs/project_einstein.md. Retire the

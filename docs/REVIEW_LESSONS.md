@@ -175,3 +175,15 @@ amplitudes before another fit. Reuse existing linear responses.
 Check powers after factoring out X¹², including the ηX² term.
 See tests/test_einstein_anchor.py. This is regression protection.
 A prospective comparison of agent decisions remains outstanding.
+
+## 23 December 2026 — Failure just beyond the angular grid
+
+The first proposed lower bound on spin fluctuations passed sampled
+constraints and failed at the allowed point t=J=25. For a harmonic
+polynomial, shift energy at the tail join and certify each
+coefficient on z=J²/t² in [0,1]. A failed coefficient means the
+certificate needs further work. Check the actual polynomial for
+a counterexample. See the failing control and corrected packet in
+tests/test_einstein_rotation.py. The two replay methods use
+different joins. Do not reduce to two endpoint spins once J⁴
+terms are present.

@@ -1,5 +1,16 @@
 # Physics research decisions
 
+## 23 December 2026 — Project Einstein, E41–43
+
+Read Current decision in docs/project_einstein.md and the proof
+in docs/einstein_rotation_20261223.md. New higher angular rows
+exclude the endpoint-only reduction and bound full self-dual
+spin variance between 0.8427 and 0.8568. These are necessary
+conditions on the hypothetical boundary theory. Next test the
+spin content of the E15 band on the full domain. No solution
+or universal exclusion yet. Check quota on resume and start a
+new watcher before long work.
+
 ## 23 December 2026 — Project Einstein, E38–40
 
 Read Current decision in docs/project_einstein.md. Retire the
@@ -887,3 +898,72 @@ and fifth probes. Require the exact interval solve and all
 substitutions. For a fixed cutoff 6148 this would extend the
 direction obstruction to joint steps. Use 240 decimal digits
 initially, increasing only for interval overestimation.
+
+### E41 — direct angular test at the self-dual point
+
+Previous turn made progress. Use a fourth angular harmonic of
+modular S in addition to thermal and quadratic angular moments.
+Ask whether any positive spectrum can concentrate each row at
+spin zero or the largest allowed |J|=floor(t), an exact reduction
+for the old S rows. Test E2, E5 and E16 controls before solving.
+Aim for an all-support bound on how much thermal weight must be
+at interior spins. For a dual require sign on every spin over
+the entire energy ray, with interval verification or analytic
+majorants. If a finite positive control for the reduced class
+survives the proposed rows, drop that combination. A result about
+one finite support alone does not justify scaling. Compare with
+E9 which forces some interior spins unconditionally. Require
+a new quantitative restriction on the full class. No subsequent
+fit of the old rows. Local solver budget 1800 cumulative seconds.
+
+E41 observable fixed after the E2/E5 check and before search.
+The first quartic S row gives a vacuum-normalized residual around
+9179 for E2/E5, around −8.33 for the shared 15-height witness.
+Target the fraction of primary thermal rotational susceptibility
+at y=1, weighted by J² exp(−2πΔ), carried by spins with t−|J|≥1.
+The pure endpoint model has fraction zero. E9 already excludes
+zero, so require a substantial quantitative result. Treat both
+sides at equality conservatively. Search low-degree polynomial
+duals, then certify on whole spin rays and a continuous tail.
+
+### E42 — classical threshold and low energy support
+
+E41's order 21 packet passed the lead 4/5 test. Freeze that
+conclusion and challenge separately. Does the classically
+admissible region t−|J|≥1/12 already have to supply 90% or more
+of the primary J² sum at self-duality, even counting only
+Δ<15? E4 and E7 require infinitely many copies outside this
+region, so a bound would distinguish counts from response.
+Attempt order 21 and 23 with a stricter sign on both interfaces.
+Keep the previously requested threshold distinct from primary
+unitarity and from an actual assignment of a bulk geometry.
+
+E42 lead passed 94% with degree 21 modes through m=8. Both
+E2 and E5 pass the coarse ratios despite failing the quartic
+equality. E16 S-only uses only endpoint spins, ruled out by E41.
+An independent sign challenge is pending. No exclusion of all
+models yet.
+
+### E43 — physical observable with descendants
+
+Do the implications survive including the vacuum and descendants?
+At self-duality mean spin vanishes by angular S. Bound full
+dimensionless spin variance and the fraction due to E42 primary
+spins in their full families. Evaluate the descendant contribution
+using the exact oscillator product and prove the positive tail
+allowance. Seek two-sided bounds by the same degree 21 angular
+basis. Require a nontrivial interval distinguishing candidate
+thermal traces before treating as a physical check. No bulk or
+nature claim. Use the previous local batch cap.
+
+### E41–43 outcome
+
+See docs/einstein_rotation_20261223.md. Four sign certificates
+passed both local checkers. For E41 the first independent review
+accepted 80%, then the lead verified 82%. For E42 the first
+independent review accepted 94%. E43 includes the vacuum and
+descendants and still gives a 93.57% family contribution.
+The first lower-bound proposal was invalid at t=J=25. The
+corrected one and that failure are both exercised in the tests.
+Full solver time stayed below the 1800-second batch cap. The
+current priority is the structure of the first band.
