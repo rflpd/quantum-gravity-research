@@ -299,3 +299,20 @@ a uniform dual error. First check for an exclusion at 8, then seek
 a strict bound below 12 or retain the best valid bound. No claims of
 optimality. Retain failure to exclude as unresolved. Review strategy
 after this tenth experiment. Same local batch limits.
+
+### E11 — shared low-spin inequalities and angular correlations
+
+Previous turn made progress. E8 fails E9, but that is not an all-support
+argument. At b=3/4 and 4/5 combine the six separate E9 signed-spin
+bounds with the 122 E2 equations. Separately require the correlated
+error inequality from the nonnegative kernel (1+cos 2πx)^2. Compare
+to independent error bars before solving. Keep actual intervals in
+the feasibility test. A solution at their centers would suffice.
+Use the parity average as a relaxation, preserving the normalized
+vacuum, integral spins, shifted twist and dimension floors. Seek either
+a separating functional certified on the entire domain, or a positive
+example with validated inequalities. Grid failure is inconclusive.
+If feasible, test E10's 14 previously exposed temperatures jointly
+before deciding whether this route has exclusion power. Do not infer
+integer feasibility from real weights. One 1800-second cumulative
+local solver batch including validation. No paid or external jobs.
