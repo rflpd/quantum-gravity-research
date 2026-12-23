@@ -1,5 +1,18 @@
 # Agent Handoff: JWST Cosmic Cycle Study
 
+## 23 December 2026 — finite bounds and spin test
+
+See docs/modular_bootstrap_december_20261223.md for literature, derivation,
+reproduction and limitations. November P = 20 interruption resolved.
+At c = 64 the P = 100 upper bound is 8.1044993313141. The earlier paper
+extrapolates 8.086588. Full replication remains open. Fixed numerical
+spectra fail a necessary spin test at P = 40,60,80,100. A second calculation
+confirmed this after correcting an exploratory sign error. No new physics
+or priority claimed. Next enclose the P = 40 thermal root and test stability
+of the separation under perturbations and extra levels. Keep the existing
+goal and 10% reserve. This was a manual checkpoint, goal still paused.
+Run the guard before further research.
+
 ## November23 STOP:10% weekly remaining, goal paused
 
 Guard07:19:02UTC reached the user's10% threshold. Solver54236 and

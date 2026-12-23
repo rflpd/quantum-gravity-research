@@ -36,3 +36,9 @@ __pycache__/
 *.token
 *.sqlite*
 *.db
+!/data/derived/modular-bootstrap/continuation-p20.json
+!/data/derived/modular-bootstrap/dual-continuation-p20.json
+!/data/derived/modular-bootstrap/strict-p20.json
+!/data/derived/modular-bootstrap/high-p100.json
+!/data/derived/modular-bootstrap/spin-p100.json
+!/data/derived/modular-bootstrap/spin-separation-p100.json

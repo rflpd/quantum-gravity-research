@@ -1,8 +1,9 @@
 # Quantum Gravity Research
 
-Current checkpoint (23 November 2026): independently reproduce and audit a
-recent modular-bootstrap result, then assess a tractable extension. The full
-result has not yet been reproduced and no new physics is claimed. Internal AI
+[23 December 2026 research checkpoint](docs/modular_bootstrap_december_20261223.md)
+covers the publication timeline, strict finite-order upper bounds through
+P = 100 at c = 64, and a spin consistency test for fixed spectra. The
+full replication remains open. No new physics is claimed. Internal AI
 reviews recorded here are not external peer review.
 
 Start with [Research State](docs/RESEARCH_STATE.md) and
@@ -16,7 +17,7 @@ local. Historical scripts may require excluded inputs and additional dependencie
 this snapshot does not make every past analysis runnable from a clean clone.
 Existing provenance records and source URLs describe those inputs where recorded.
 
-The current small diagnostic can be run independently with Python 3 and
+The original small diagnostic can be run independently with Python 3 and
 `mpmath==1.2.1`:
 
 ```sh
@@ -31,7 +32,7 @@ theorem. Its output is retained in
 
 The repository is maintained at `rflpd/quantum-gravity-research` on GitHub.
 Account quota scripts require the local Codex environment. Current research
-stops at10% weekly allowance remaining, as documented in AGENTS.md.
+stops at 10% weekly allowance remaining, as documented in AGENTS.md.
 
 ## Historical project log
 

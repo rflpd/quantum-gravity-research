@@ -1,0 +1,248 @@
+{
+  "input_sha256": "fc11ec38183ab4fabb1f3097124d661076f4edd125f5f0d742f5fbe140f27c9a",
+  "cases": [
+    {
+      "c": 4,
+      "P": 4,
+      "upper_numerator": "10403887557023",
+      "denominator": 10000000000000,
+      "vacuum": "[9.55292061368e-9 +/- 3.37e-21]",
+      "minimum_coefficient_lower": "[9818.35004839 +/- 1.86e-9]",
+      "digits": 240
+    },
+    {
+      "c": 4,
+      "P": 6,
+      "upper_numerator": "10158511490805",
+      "denominator": 10000000000000,
+      "vacuum": "[2.55226084670e-7 +/- 3.36e-20]",
+      "minimum_coefficient_lower": "[30913.8279973 +/- 3.35e-8]",
+      "digits": 240
+    },
+    {
+      "c": 4,
+      "P": 8,
+      "upper_numerator": "10069956892492",
+      "denominator": 10000000000000,
+      "vacuum": "[3.98867889033e-6 +/- 1.30e-18]",
+      "minimum_coefficient_lower": "[23531.4315847 +/- 2.21e-8]",
+      "digits": 240
+    },
+    {
+      "c": 4,
+      "P": 10,
+      "upper_numerator": "10033343667871",
+      "denominator": 10000000000000,
+      "vacuum": "[4.46298620625e-5 +/- 1.09e-17]",
+      "minimum_coefficient_lower": "[6308.01613042 +/- 2.54e-9]",
+      "digits": 240
+    },
+    {
+      "c": 4,
+      "P": 12,
+      "upper_numerator": "10016846077026",
+      "denominator": 10000000000000,
+      "vacuum": "[0.000395496817656 +/- 2.72e-16]",
+      "minimum_coefficient_lower": "[740.171645389 +/- 2.14e-10]",
+      "digits": 240
+    },
+    {
+      "c": 4,
+      "P": 14,
+      "upper_numerator": "10008911077193",
+      "denominator": 10000000000000,
+      "vacuum": "[0.00293475981216 +/- 4.77e-15]",
+      "minimum_coefficient_lower": "[43.8211264951 +/- 3.37e-12]",
+      "digits": 240
+    },
+    {
+      "c": 4,
+      "P": 16,
+      "upper_numerator": "10004893715289",
+      "denominator": 10000000000000,
+      "vacuum": "[0.0189344377442 +/- 1.04e-14]",
+      "minimum_coefficient_lower": "[1.44705159383 +/- 4.60e-12]",
+      "digits": 240
+    },
+    {
+      "c": 4,
+      "P": 18,
+      "upper_numerator": "10002773499241",
+      "denominator": 10000000000000,
+      "vacuum": "[0.108976977406 +/- 3.44e-13]",
+      "minimum_coefficient_lower": "[0.0287152493881 +/- 2.38e-16]",
+      "digits": 240
+    },
+    {
+      "c": 4,
+      "P": 20,
+      "upper_numerator": "10001614718868",
+      "denominator": 10000000000000,
+      "vacuum": "[0.569993955534 +/- 3.55e-13]",
+      "minimum_coefficient_lower": "[0.000362743484110 +/- 4.48e-16]",
+      "digits": 240
+    },
+    {
+      "c": 12,
+      "P": 4,
+      "upper_numerator": "22305476302831",
+      "denominator": 10000000000000,
+      "vacuum": "[3.41804823624e-7 +/- 3.42e-19]",
+      "minimum_coefficient_lower": "[9818.35004839 +/- 1.86e-9]",
+      "digits": 240
+    },
+    {
+      "c": 12,
+      "P": 6,
+      "upper_numerator": "21317077922574",
+      "denominator": 10000000000000,
+      "vacuum": "[3.51278186983e-5 +/- 4.62e-17]",
+      "minimum_coefficient_lower": "[30913.8279973 +/- 3.35e-8]",
+      "digits": 240
+    },
+    {
+      "c": 12,
+      "P": 8,
+      "upper_numerator": "20811133956698",
+      "denominator": 10000000000000,
+      "vacuum": "[0.00173646833677 +/- 1.84e-15]",
+      "minimum_coefficient_lower": "[23531.4315847 +/- 2.21e-8]",
+      "digits": 240
+    },
+    {
+      "c": 12,
+      "P": 10,
+      "upper_numerator": "20524040148643",
+      "denominator": 10000000000000,
+      "vacuum": "[0.0538577982918 +/- 3.95e-14]",
+      "minimum_coefficient_lower": "[6308.01613042 +/- 2.54e-9]",
+      "digits": 240
+    },
+    {
+      "c": 12,
+      "P": 12,
+      "upper_numerator": "20350381802669",
+      "denominator": 10000000000000,
+      "vacuum": "[1.20102012051 +/- 7.85e-13]",
+      "minimum_coefficient_lower": "[740.171645389 +/- 2.14e-10]",
+      "digits": 240
+    },
+    {
+      "c": 12,
+      "P": 14,
+      "upper_numerator": "20240538921835",
+      "denominator": 10000000000000,
+      "vacuum": "[20.8720527137 +/- 4.03e-12]",
+      "minimum_coefficient_lower": "[43.8211264951 +/- 3.37e-12]",
+      "digits": 240
+    },
+    {
+      "c": 12,
+      "P": 16,
+      "upper_numerator": "20168682168944",
+      "denominator": 10000000000000,
+      "vacuum": "[297.844585696 +/- 7.76e-11]",
+      "minimum_coefficient_lower": "[1.44705159383 +/- 4.60e-12]",
+      "digits": 240
+    },
+    {
+      "c": 12,
+      "P": 18,
+      "upper_numerator": "20120404550682",
+      "denominator": 10000000000000,
+      "vacuum": "[3618.49536828 +/- 4.58e-9]",
+      "minimum_coefficient_lower": "[0.0287152493881 +/- 2.38e-16]",
+      "digits": 240
+    },
+    {
+      "c": 12,
+      "P": 20,
+      "upper_numerator": "20087250774494",
+      "denominator": 10000000000000,
+      "vacuum": "[38422.0840352 +/- 4.70e-8]",
+      "minimum_coefficient_lower": "[0.000362743484110 +/- 4.48e-16]",
+      "digits": 240
+    },
+    {
+      "c": 64,
+      "P": 4,
+      "upper_numerator": "102788390856932",
+      "denominator": 10000000000000,
+      "vacuum": "[0.000388851885610 +/- 3.17e-16]",
+      "minimum_coefficient_lower": "[9818.35004839 +/- 1.86e-9]",
+      "digits": 240
+    },
+    {
+      "c": 64,
+      "P": 6,
+      "upper_numerator": "97906425129010",
+      "denominator": 10000000000000,
+      "vacuum": "[1.35342538678 +/- 2.57e-12]",
+      "minimum_coefficient_lower": "[30913.8279973 +/- 3.35e-8]",
+      "digits": 240
+    },
+    {
+      "c": 64,
+      "P": 8,
+      "upper_numerator": "94643304520026",
+      "denominator": 10000000000000,
+      "vacuum": "[1717.65973181 +/- 1.27e-10]",
+      "minimum_coefficient_lower": "[23531.4315847 +/- 2.21e-8]",
+      "digits": 240
+    },
+    {
+      "c": 64,
+      "P": 10,
+      "upper_numerator": "92282701978337",
+      "denominator": 10000000000000,
+      "vacuum": "[1089681.24170 +/- 3.88e-8]",
+      "minimum_coefficient_lower": "[6308.01613042 +/- 2.54e-9]",
+      "digits": 240
+    },
+    {
+      "c": 64,
+      "P": 12,
+      "upper_numerator": "90491143610228",
+      "denominator": 10000000000000,
+      "vacuum": "[411526217.335 +/- 1.47e-4]",
+      "minimum_coefficient_lower": "[740.171645389 +/- 2.14e-10]",
+      "digits": 240
+    },
+    {
+      "c": 64,
+      "P": 14,
+      "upper_numerator": "89086374536531",
+      "denominator": 10000000000000,
+      "vacuum": "[1.03289290840e+11 +/- 0.467]",
+      "minimum_coefficient_lower": "[43.8211264951 +/- 3.37e-12]",
+      "digits": 240
+    },
+    {
+      "c": 64,
+      "P": 16,
+      "upper_numerator": "87958317368607",
+      "denominator": 10000000000000,
+      "vacuum": "[1.85754900496e+13 +/- 3.20]",
+      "minimum_coefficient_lower": "[1.44705159383 +/- 4.60e-12]",
+      "digits": 240
+    },
+    {
+      "c": 64,
+      "P": 18,
+      "upper_numerator": "87035746326484",
+      "denominator": 10000000000000,
+      "vacuum": "[2.52717690481e+15 +/- 8.62e+2]",
+      "minimum_coefficient_lower": "[0.0287152493881 +/- 2.38e-16]",
+      "digits": 240
+    },
+    {
+      "c": 64,
+      "P": 20,
+      "upper_numerator": "86270181202771",
+      "denominator": 10000000000000,
+      "vacuum": "[2.70938852803e+17 +/- 1.15e+5]",
+      "minimum_coefficient_lower": "[0.000362743484110 +/- 4.48e-16]",
+      "digits": 240
+    }
+  ]
+}
