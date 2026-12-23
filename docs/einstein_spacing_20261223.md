@@ -127,3 +127,82 @@ assumptions. Their estimates are a close starting point. The stronger
 support assumption allows moments at growing real temperatures to
 be used here. Combining existing ingredients might independently
 yield these results. No priority conclusion follows.
+
+## E19. A positive integer counterexample to stronger inference from E17 alone
+
+Here c=64 again. For every j≥67200, separately for both signs, use
+one of b=2 or b=3 for the entire construction. Put h=1/(bD) and
+for each positive integer m take
+
+    x=mh,   v=x²,   Δ=a+j+2v,
+    N=ceil(2 h x k(j+v) k(v)).
+
+These are candidate high-spin tails. The thermal and support
+conditions do not require any rounding of the real dimensions.
+The shifted gap and positivity hold by inspection. The tail is
+locally finite since j≤Δ and m≤bD√Δ. At a dimension cutoff X
+there are O(X²) levels with individual counts bounded by a
+polynomial times exp(O(√X)) from the two cosh kernels. This
+proves convergence for all positive temperatures. Arbitrary
+finitely many low-spin states with the right support and the
+vacuum may be included for this particular comparison.
+
+### Why the leading test accepts both
+
+For B=d+r with d=1/D, 8≤r≤0.55D, define the unweighted-in-spin
+trace T_j(B)=Σ N exp(−pBv) on the chosen row. Let I₁(B) denote
+the integral against k(j+v)k(v) at that same B. Then
+
+    D exp(−2c₀D) |T_j(B)−I₁(B)| ≤ 3D² exp(−3D).
+
+Thus both examples meet the E17 comparison for *all* those real
+temperatures, including every polynomial moment used there. Here
+is a direct uniform estimate. Extend the normalized integrand in
+x to an even function with factors
+
+    D exp(−2c₀D) k(j+x²) · [2√2 (cosh(αx)−cosh(βx))] · exp(−pBx²).
+
+It vanishes at zero. The first factor is holomorphic up to heights
+σ=1,2 since j>σ². At z=x+iσ use |√(j+z²)|≥√(j−σ²) and
+Re √(j+z²)≤√(j+x²), by the triangle inequality. At B≥8
+the absolute line integral is at most
+
+    32 √(π/(7p)) exp(α²/(28p)) exp(pBσ²) < 128 exp(pBσ²).
+
+Indeed concavity supplies exp(p x²/D) on the left, and cosh on
+the right contributes at most exp(α|x|) apart from constants.
+The Gaussian also bounds the vertical sides on each fixed strip.
+Poisson summation is applicable to the smooth rapidly decreasing
+real integrand. Shift the Fourier contour up or down according
+to frequency. Sum the geometric bound for the nonzero multiples
+of 1/h and take half for the positive line. The error is at most
+
+    128 exp(pBσ²)/(exp(pσ/h)−1).
+
+Ceiling errors cost at most 3D² exp(−2c₀D) by comparison of a
+decreasing Gaussian sum to its integral. For σ=1 the two bounds
+together are within the claimed error at D=160. Dividing by the
+allowed error gives decreasing bounds thereafter. For B=8 and
+σ=2 their sum is below 10⁻¹⁰⁰ exp(−c₀D). These last constants
+are checked by [the tower script](../scripts/einstein_tower.py).
+
+### What the leading test misses
+
+In the E17 window jδ=a m²/b². The b=2 example has exactly 140
+distinct levels per spin, the b=3 example has 211. For fixed m,
+the small-v and large-j limits in E18 give
+
+    lim D⁴ exp(−2c₀D) N_j(window)
+       = 4p² √(2/a) Σ_{m=1}^{L_b} m² / b³.
+
+The rational factors are 462245/4 and 1051202/9 respectively.
+The scaled counts disagree. A smaller region, 1/2<jδ<3/4,
+contains a level only in the second tower. Thus neither distinct
+level growth in the 1/j window nor an exact universal coefficient
+there follows from this approximation alone.
+
+The [separate referee](einstein_tower_referee.md) reproduced these
+conclusions. The exact modular test in [E20](einstein_farey_20261223.md)
+rejects each high-spin row by its missing parity-dependent correction.
+The examples are counterexamples to a proposed inference from the
+weaker tests alone.

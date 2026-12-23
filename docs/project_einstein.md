@@ -208,3 +208,47 @@ use the new E15 range if retaining B=3 and an isolated first scalar.
 Do not assume the earlier sufficient bounds apply. Preserve the
 separate question of how any such spectrum could give bulk dynamics.
 Do not send drafts, contact anyone or publish without authorization.
+
+## Sixth batch decision, 23 December 2026 — E18–E22
+
+**Review at twenty experiments.** [E18–E19](einstein_spacing_20261223.md)
+separate distinct levels from copies of one level. For a shrinking
+twist window W with jW→∞ there must be at least a constant times
+√(jW) distinct levels. At W proportional to 1/j two explicit integer
+towers give different answers while passing the leading moment tests.
+[E20](einstein_farey_20261223.md) rejects both with the next term,
+which changes sign between even and odd spin. It also bounds the
+error after retaining multiple rational vacuum images. Retire
+leading-only searches.
+
+**Early review after two further experiments.** E21 repairs every
+fixed image order at large spin, but fails at fixed spin as temperature
+rises. E22 shows why varying counts cannot suffice. At fixed |J|>1,
+separately for each sign, sufficiently high primary dimension gaps
+have limsup at most 2/√3. A finite union of grids equally spaced in
+the square root of shifted energy eventually has arbitrarily large
+gaps. Close this entire family. The analytic arguments have separate
+internal challenges including a second evaluation of the E22 saddle.
+The literature includes closely related fixed-spin estimates. A claim
+of novelty would require a deeper comparison.
+
+**Physical reading.** Any proposed microscopic account in this class
+must provide many different energy levels even with angular momentum
+held fixed. Entropy estimates based on total counts can hide a wrong
+level distribution. These are conditional constraints on the boundary
+theory. They give neither the interactions of a full CFT nor a reason
+that a gravitational dual exists. No inference about observed black
+holes, information recovery or quantum gravity in nature follows.
+
+**Next decision.** Keep the c=64 milestone. Derive a bound uniform
+as both spin and shifted energy grow, including their crossover.
+Use it to test a grid that is fine in √V near threshold and becomes
+fine in V at high energy. In particular compare lattice recurrences
+at nonzero Fourier frequencies to the complex-temperature bound.
+Reject support before spending effort on integer weights. If it
+survives, require a controlled remainder including the fixed-spin hot
+limit before investing in an infinite image prescription. Compare
+with the best published fixed-spin and joint bounds, and check which
+black-hole observables would distinguish any survivors. Seek fresh
+challenge on the strongest claim. Count a new substantive experiment
+only after it changes what is known or tests a recorded alternative.

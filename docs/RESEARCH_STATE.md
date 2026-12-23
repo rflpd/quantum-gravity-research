@@ -1,5 +1,18 @@
 # Research State: Start Here
 
+## 23 December 2026 — Project Einstein, E18–E22
+
+Read docs/project_einstein.md (sixth decision),
+docs/einstein_spacing_20261223.md and docs/einstein_farey_20261223.md.
+The first two integer towers and the repaired midpoint examples fail.
+At fixed signed |J|>1 the asymptotic primary dimension gap is bounded
+above by 2/√3 in the limsup sense. Retire grids with fixed step in
+√V at high V regardless of weights. Next derive joint bounds and test
+variable spacing. The c=64 existence question remains open. Internal
+checks passed, including 49 regression tests. No priority claim or
+gravity dual. Run the live weekly guard on resumption and start a
+fresh monitor for derivations. Keep the permanent goal.
+
 ## 23 December 2026 — Project Einstein, E14–E17
 
 Read docs/project_einstein.md, docs/einstein_clear_20261223.md and

@@ -109,3 +109,15 @@ vacuum or a bad tail. Give feedback after saving first responses.
   In E17 a direct angular integral and a convolution of two Laplace
   kernels cross-check a potentially consequential normalization.
   Two numerical examples do not prove an asymptotic theorem.
+
+## 23 December 2026 — Test both orders of limits
+
+E19 integer towers survive the leading moments and fail the second
+rational image. E21 matches each fixed image order at large spin yet
+misses an exponentially growing term at high temperature at fixed
+spin. E22 excludes the positions of the levels even with free counts.
+For the next proposal, state which variables are fixed, identify the
+uniformity domain and test support with positive local probes before
+optimizing weights. Compare signed spin with absolute spin and convert
+frequency and interval units using Δ=j+a+2V. Preserve the strict
+frequency and interval inequalities. See einstein_farey_20261223.md.

@@ -1,5 +1,18 @@
 # Physics research decisions
 
+## 23 December 2026 — Project Einstein, E18–E22
+
+Read docs/project_einstein.md (sixth decision),
+docs/einstein_spacing_20261223.md and docs/einstein_farey_20261223.md.
+The first two integer towers and the repaired midpoint examples fail.
+At fixed signed |J|>1 the asymptotic primary dimension gap is bounded
+above by 2/√3 in the limsup sense. Retire grids with fixed step in
+√V at high V regardless of weights. Next derive joint bounds and test
+variable spacing. The c=64 existence question remains open. Internal
+checks passed, including 49 regression tests. No priority claim or
+gravity dual. Run the live weekly guard on resumption and start a
+fresh monitor for derivations. Keep the permanent goal.
+
 ## 23 December 2026 — Project Einstein, E14–E17
 
 Read docs/project_einstein.md, docs/einstein_clear_20261223.md and
@@ -517,3 +530,29 @@ denominator is 163. Can a forced exponential term in the thermal
 trace exclude this entire high-spin row regardless of the other
 rows? If so, investigate retaining an infinite regularized image sum
 in a future batch. Keep E21 distinct from E20, with the same cap.
+
+### E22 — is the square lattice itself an obstruction?
+
+E21 hot failure confirmed independently. Before trying an infinite
+regularized sum, test whether any multiplicities could save the
+support. At one fixed signed spin continue the physical temperature
+B to B+iθ for 0<|θ|≤1. Project on an angular period centered at
+−θ/2, bound the dual primary by S twice, and control the vacuum
+peaks. Try to exclude any single row confined eventually to
+v=h²(m+η)² with fixed h>0 and rational offset η by finite Fourier
+moments at small frequencies. Also try a quantitative single-atom
+bound by integrated triangular weighting and compare with existing
+fixed-spin Cardy bounds. Do not misidentify a known Tauberian
+theorem as new. Stop work on square grids if confirmed.
+
+### E22 strengthening
+
+Before finalizing E22, test all compact Fourier bands |θ|≤Λ<√3.
+At fixed spin the projected dual contribution is exponentially small
+compared to the real high-temperature trace if (1+Λ²)/2<2. Compare
+to the full-line S vacuum for complex B+iθ and use a band-limited
+minorant (1−x²/R²)|ψ(x)|², where the Fourier transform of ψ is
+cos(πθ/Λ) on [−Λ/2,Λ/2]. Aim to prove a limsup dimension gap
+≤2/√3 via the exact energy saddle. Compare with Mukhametzhanov
+and Pal (2003.14316, Eq. 129). This would exclude all sparse rows
+regardless of how the multiplicities are repaired.
