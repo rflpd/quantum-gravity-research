@@ -1,5 +1,16 @@
 # Physics research decisions
 
+## 23 December 2026 — integer counts with movable dimensions
+
+Read docs/integer_pilot_20261223.md. Candidate 72caa07 has an exact
+root for all 122 equations with integer multiplicities and gap >8.
+Moving each dimension by less than 7.38e−21 suffices. The original
+fixed support remains impossible. The b=2/3 and 4/5 held-out equations
+both fail throughout the new box. These temperatures are now exposed.
+Keep the spin theorem conditional. No full CFT or gravity conclusion.
+Stop this pilot. Reopen on a separate decision about all-support
+bounds or a controlled infinite construction. Check live quota first.
+
 ## 23 December 2026 — gap survives the finite ST pilot
 
 Read docs/gap_consistency_20261223.md. The original 119-point control
