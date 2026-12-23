@@ -328,3 +328,16 @@ S image in place of the universal E9 error envelope. A disjoint interval
 rejects only that candidate. If it fails, measure how far the allowed
 Fourier bands still are from enforcing the actual image equation.
 Keep all work in the same 1800-second budget.
+
+### E12 — close the Fourier equations on the fixed supports
+
+E11's integer solution passes 60 bands, but the scalar image at 3/4
+misses by about 2.31 parts per million of the signal. Replace every
+approximate Fourier center equation with the actual integrated S
+equation on the two registered E11 rational supports, allowing positive
+real reweighting. First test the 128-level set, then 167. Certify the
+signs by a validated linear solve. Negative weights would reject only
+those fixed sets for these equations. If positive, check the E11 bands
+again. Do not search other supports in this experiment. Count actual
+solver time including failed runs and internal challenge against the
+same 1800 seconds.
