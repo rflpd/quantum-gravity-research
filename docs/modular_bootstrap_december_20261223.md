@@ -156,3 +156,55 @@ python scripts/modular_bootstrap_high.py 100
 
 Reports live in data/derived/modular-bootstrap. The high-order midpoint
 solver uses two worker processes. All interval checks use python-flint.
+
+## Follow-up at orders 40 and 200
+
+This supersedes the earlier fixed-node limitation for the P = 40 test.
+Run the following with the same environment. The tail commands reuse
+existing checkpoints. Start from the November and P = 100 seeds in a
+clean temporary checkout without the two tail files to recompute.
+
+```sh
+python scripts/modular_bootstrap_mixed.py
+python scripts/modular_bootstrap_tail.py 200 240
+python scripts/modular_bootstrap_tail.py 200 320
+python scripts/modular_bootstrap_tail_check.py
+```
+
+At P = 40, interval Newton encloses an exact root of the 40 thermal
+equations. Four midpoint corrections give the center. A validated solve
+over the relative 1e−220 box maps the Newton image strictly inside it.
+All weights are positive, levels ordered. The interpolating thermal
+polynomial has zero values at every node and zero derivatives except
+at the first node, where its derivative is the reciprocal weight.
+Factoring as above proves positivity above the first node except at the
+other prescribed nodes. The primal equations force the thermal vacuum
+value to vanish. The first node can be shifted up arbitrarily slightly
+while preserving quotient positivity and the double zeros elsewhere.
+The interpolation system stays nonsingular by continuity. The original
+first-node value becomes negative, so the exact primal equations give a
+positive vacuum. This sandwiches the finite thermal optimum.
+
+The angular polynomial B from the separation check has positive margin
+M after minimizing each node over spins. Add ε times the angular test
+H B/M and a thermal correction with zero derivatives at the nodes and
+values −min(H B)/M + 1/(2 n w_i), where n = 20. The combined vacuum
+is ε/2. We rejected ε = 1e−12 after a negative endpoint evaluation.
+For ε = 1e−14 the code verifies both endpoint polynomials for J² = 0
+and J² = Δ² on the entire permitted half-line. Affinity in J² covers
+all intermediate spins. On each interval [a,b] positive coefficients
+after multiplying p(a+(b−a)/(1+u)) by (1+u)^79 suffice for u ≥ 0.
+Subdivision and a final shifted positive tail cover all dimensions.
+This mixed upper bound applies to arbitrary positive spectra satisfying
+the stated equations, including additional levels. The gap improvement
+is at least 1.25e−16 over the P = 40 thermal value, about 8.267225.
+This is a finite comparison under shared assumptions. A much stronger
+thermal upper bound is already available at P = 100. See mixed-p40.json.
+
+Two continuations at 240 and 320 digits with 30 guard digits agreed
+to within 1e−30 on 50 gaps through P = 200. They used the same seed
+procedure and solver. The final gap estimate 8.08771888516 is about
+0.014% above the November extrapolation. It remains a numerical estimate
+without an interval certificate at this order. The paper's benchmark
+was known before this work. The [decision record](RESEARCH_DECISIONS.md)
+sets out what remains open.

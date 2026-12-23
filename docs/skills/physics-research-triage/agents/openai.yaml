@@ -1,0 +1,3 @@
+interface:
+  display_name: "Physics Research Triage"
+  short_description: "Decide which physics test can change our conclusion"

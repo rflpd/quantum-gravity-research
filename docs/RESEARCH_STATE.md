@@ -1,5 +1,15 @@
 # Research State: Start Here
 
+## 23 December 2026 — active goal, decision review
+
+See docs/RESEARCH_DECISIONS.md first. The previous turn progressed to
+P = 100. We now have a strict finite P = 40 mixed improvement, even for
+extra positive levels, and paired numerical P = 200 estimates. The mixed
+bound is weaker than the existing P = 100 thermal bound. Retire tuning
+that witness. Replication and literature comparison remain open. See the
+addendum to docs/modular_bootstrap_december_20261223.md. Prior pause and
+next-step entries are historical. Check the live guard before resuming.
+
 ## 23 December 2026 — finite bounds and spin test
 
 See docs/modular_bootstrap_december_20261223.md for literature, derivation,

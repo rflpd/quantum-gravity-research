@@ -34,3 +34,11 @@ It concerns the weekly allowance, not context size, lifetime tokens, or credits.
   real-time guarantee. Keep batches short near the threshold.
 
 Read `AGENT_HANDOFF.md` and `docs/RESEARCH_STATE.md` for the research checkpoint.
+
+## Choosing research work
+
+For strategy reviews, costly new branches and claims of discovery, use
+[physics-research-triage](docs/skills/physics-research-triage/SKILL.md)
+and the short [decision record](docs/RESEARCH_DECISIONS.md). Keep the
+current user request first. Separate implementation evidence from changes
+to physical conclusions. Keep reviews bounded and preserve prior exposure.

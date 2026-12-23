@@ -42,3 +42,6 @@ __pycache__/
 !/data/derived/modular-bootstrap/high-p100.json
 !/data/derived/modular-bootstrap/spin-p100.json
 !/data/derived/modular-bootstrap/spin-separation-p100.json
+!/data/derived/modular-bootstrap/mixed-p40.json
+!/data/derived/modular-bootstrap/tail-240.json
+!/data/derived/modular-bootstrap/tail-320.json

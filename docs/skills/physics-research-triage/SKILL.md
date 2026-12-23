@@ -1,0 +1,47 @@
+---
+name: physics-research-triage
+description: Choose, challenge or retire research directions in the jwst quantum-gravity project. Use at a new goal, handoff, costly calculation, claimed discovery or repeated refinement. Skip routine implementation within an agreed test.
+---
+
+# Decide what evidence would change our mind
+
+Follow the project AGENTS.md quota check before physics, including reviews.
+Confirm the live goal and read the latest handoff, research state and
+docs/RESEARCH_DECISIONS.md in the project. Search older entries for the
+same question before reopening it. Use primary papers and saved outputs
+to resolve conflicts.
+
+Before scaling work, write one short decision in the current record.
+
+* State the physical question and which live milestone it serves. Name
+  the strongest comparable result and what would remain unknown if the
+  computation succeeded. Hold assumptions, observable, precision and
+  truncation fixed for a fair method comparison. Also compare against
+  the best available result at any order for scientific significance.
+* Specify one discriminating test, its cost limit, what failure would
+  change, and what evidence could reopen a retired route. Distinguish
+  an exact theorem, finite certificate, numerical extrapolation,
+  internal check and observational evidence. A repeated solver can
+  diagnose arithmetic instability while sharing a wrong equation.
+* Prefer the cheapest test that could reverse the decision. If every
+  outcome leads to the same next calculation, explain the dependency
+  or choose a different test. Keep a necessary replication on its own
+  track with the published number withheld from the solver. Record
+  exposure to the target and proposed explanation. Freeze inputs, rules
+  for comparison, and the first result before opening a held-out case.
+  A fresh implementation of a known result can count as replication.
+  Reserve blind validation for genuinely unseen outcomes.
+* When delegation is requested and useful, give a referee raw inputs to
+  find a counterexample, or a literature reviewer the exact claim to
+  look for prior art. Keep their assignments separate and bounded.
+  Ask for evidence that could falsify the proposed conclusion. Check
+  it yourself. Agreement among AI agents is internal review.
+* Record the outcome, changed decision and restart condition in a few
+  lines, linking the code or source. Update this skill only when a
+  recurring error changes the workflow. Retire branches that can
+  improve a metric without advancing the physical question.
+
+Report two separate verdicts in plain language. What calculation worked?
+What scientific conclusion changed against the strongest relevant result?
+“None yet” is an acceptable second answer. State if the main goal is
+still open and which one uncertainty now matters most.
