@@ -556,3 +556,47 @@ cos(πθ/Λ) on [−Λ/2,Λ/2]. Aim to prove a limsup dimension gap
 ≤2/√3 via the exact energy saddle. Compare with Mukhametzhanov
 and Pal (2003.14316, Eq. 129). This would exclude all sparse rows
 regardless of how the multiplicities are repaired.
+
+### E23 — a uniform angular resolution test
+
+Test the E22 signed-spin gap estimate in the joint limit X=V→∞
+and j≥2 arbitrary, taking d=√(a/(2(X+j))), r=√(a/(2X)).
+Compare Mukhametzhanov–Pal Eq. 129 and E22. With ρ=d/r the
+straight-period estimate predicts a frequency cutoff
+(√3/2)(1+ρ)/√ρ. Test contour deformation at comparable saddles
+to reach any fixed cutoff below 2 at ρ=1. Seek a uniform
+improvement and test whether the bound eliminates grids that refine
+too slowly. A failure near the endpoints would keep only the
+straight-period theorem. Keep the c=64 assumptions, record any
+extensions, and keep construction and physical correspondence open.
+Under 1800 cumulative local solver seconds. No new finite fits.
+
+### E23 extension and E24 — shift the split and test grids
+
+Before the estimates, register a different real split u=w/2 for
+w=d/(d+r)≤1/3, keeping B=d+r fixed. Shift the period center to
+−uθ. Compare the resulting frequency bound with the straight
+u=w bound. Control exterior rays, in particular if j grows faster
+than exp(√X). Do not assume vanishing vertical endpoint contributions
+in the curved proposal. Independently challenge the uniform claim.
+
+For E24 test a concrete family V≤j with √V step 1/(bD), followed
+by knots at V=j+m s for integer m≥1. Freeze b=2,3 and s=1/2,1/3,1/4.
+Test spacing in the crossover and recurrence of the trace near the
+edges, allowing arbitrary positive integer counts. A passed necessary
+test is not existence. A failed support is closed. Keep solver work
+within the same cap.
+
+### E25 — can passing the local spacing test hide a bad join?
+
+The E24 b=2,3 grids are too widely spaced near V=j from below.
+Keep the same join and upper lattice. Pre-register b=6,…,12 and
+s=1/2,1/3,1/4. Test whether an abrupt change between incommensurate
+lattices can survive *even when both spacings are individually small*.
+Use the E23 complex trace and take a local weak limit at X=j.
+Try multiplying the measure by a sine killing one half-lattice,
+then using uniqueness of a half-line distribution with a Fourier
+gap. Check the contribution of Lebesgue measure and the frequency
+shift explicitly. A counterexample should preserve exactly the
+limiting Fourier band. If a case survives, require a positive
+construction or a stronger test before excluding it. Same solver cap.
