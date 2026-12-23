@@ -246,3 +246,20 @@ right temperatures. Normalize by D exp(−πaD). First bound the core
 Require positive scaled lower mass, a valid unbounded tail and a fresh
 challenge. A failed enclosure is inconclusive. Stop at the first
 verified uniform constant. Continue within the current solver budget.
+
+### E8 — quantify feedback from the infinite high-spin requirement
+
+E5–E7 were progress. Bound the entire |J|≥948 contribution to the
+122 low rows under full modular invariance using the diagonal trace.
+Compare against the validated E2 box. Directly test whether the E4,
+E6 and E7 multiplicity requirements can coexist with the 126 equations
+of E5, including the asymmetric rows. Supply a concrete infinite series,
+paired at j≥948 with smaller shifted energy v=1/√j, count per sign
+ceil(exp(2πaD)/(64D)), a=21/4, D=√(2j/a). If that misses E6 raise
+the first count to at least 2 × 10^269. Freeze any proposal before
+testing previously unused diagonal temperature b=1/16. Require a
+validated nonlinear solve with all tails covered and fresh challenge.
+Failure of a particular tail is inconclusive. No tuning of probes.
+Cap local solver work at 1800 cumulative seconds. Switch to a more
+physical tail or joint low-spin argument if these conditions leave
+room. No inference from these rows alone to full existence.
