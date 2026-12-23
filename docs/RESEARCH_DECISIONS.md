@@ -442,3 +442,27 @@ Seek a nonvacuous application to known modular spectra and check the
 precise meaning of the hypotheses. Treat the possible improvement in
 window resolution as a major review trigger. No publication or claim
 of priority. Preserve the c=64 target and finite onset independently.
+
+### E18–E19 — distinct levels and the limit of E17
+
+Previous turn made progress. Keep the full c=64 objective. E17
+controls copies, not distinct dimensions. For fixed c>25 under its
+maximal-gap hypotheses, test a local discrepancy of order
+(angle + 1/D)^2 / D on every compact angular range using the even
+lift of u=1−exp(−2πv)=sin²(angle/2). Check whether sharp leading
+counts follow for widths w→0 with jw→∞ and whether the scale
+forces arbitrarily many distinct levels. Compare to Pal–Qiao,
+Pal–Qiao–van Rees, Dey and hard-edge approximation theory.
+
+In parallel try to defeat any stronger inference from the E17
+moment estimates themselves. Discretize the full-line vacuum in
+sqrt(v) with grid step 1/(2D), round to positive integer copies and
+bound the uniform error for every real 8≤r≤0.55D at c=64, including
+all omitted levels. Test whether a different step gives different
+normalized counts for the same 1/j window. Require local finiteness
+and positive-temperature convergence. This comparison does not
+assume the examples satisfy S. If it succeeds, additional information
+from full crossing is required to go finer. If it fails, identify
+the missing error and attack that scale. Independent adversarial
+review. No paid compute or contact. Same 1800-second cumulative
+solver ceiling and live quota checks.
