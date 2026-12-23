@@ -224,3 +224,14 @@ Require a rigorous Fourier integral including the vacuum subtractions
 and complex phases. Seek a positive lower count in the same twist strip
 or record why the estimate fails. Stop on first certified target. No
 optimization or inference of full existence. Within E5 batch cap.
+
+### E7 — uniform high-spin consequence of E6
+
+The first E6 test certified the target, subject to independent review.
+Test whether a single scaled integration argument suffices for every
+integer |J|≥948. Use D=√(2|J|/a), s=1/√D, x=s³w, and the same two
+right temperatures. Normalize by D exp(−πaD). First bound the core
+|w|≤2 uniformly on s∈[0,1/√19], bound the complement analytically.
+Require positive scaled lower mass, a valid unbounded tail and a fresh
+challenge. A failed enclosure is inconclusive. Stop at the first
+verified uniform constant. Continue within the current solver budget.
