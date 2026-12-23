@@ -22,7 +22,7 @@ def channels(d,j):
     return f,g
 
 
-def initial():
+def initial(tail=None):
     old,_ = parse(json.loads((ROOT/'paired.json').read_text()))
     # Shifted energy 336 for the diagonal. Bracket the other moments
     # in both spin J and distance v above the chiral threshold.
@@ -34,6 +34,8 @@ def initial():
         return [sum(row) for row in zip(*[[n*x for x in channels(d,j)[0]]
                     for d,j,n in points],strict=True)]
     rhs = M(4,1,total(terms+old))
+    if tail is not None:
+        rhs += M(4,1,tail).mid()
     mat = M([channels(d,j)[0] for d,j in extra]).transpose()
     counts = mat.solve(-rhs).entries()
     print('initial counts',[x.str(8) for x in counts],flush=True)
@@ -44,12 +46,15 @@ def initial():
         if value is None or value<=0:
             raise ArithmeticError('no positive rounded high counts')
         pts.append((d,j,unit*int(value)))
-    return pts,M(126,1,vacuum().entries()+total(terms))
+    vec = M(126,1,vacuum().entries()+total(terms))
+    if tail is not None:
+        vec += M(126,1,[0]*122+tail).mid()
+    return pts,vec
 
 
-def solve(path):
+def solve(path,tail=None):
     ctx.dps = 820
-    pts,vac = initial()
+    pts,vac = initial(tail)
     centers = [d for d,j,n in pts]
     for k in range(10):
         rows,ders = [],[]
@@ -67,8 +72,10 @@ def solve(path):
         pts = [((d+s).mid(),j,n) for (d,j,n),s in zip(pts,step,strict=True)]
         if not all(abs(d-c)<R('0.001') for c,(d,j,n) in zip(centers,pts)):
             raise ArithmeticError('large step')
-        if mx<R('1e-500'):
-            data = dict(radius='1e-350',points=[[d.str(480,radius=False),j,n] for d,j,n in pts])
+        if mx<R('1e-500' if tail is None else '1e-210'):
+            data = dict(radius='1e-350' if tail is None else '1e-160',points=[[d.str(480,radius=False),j,n] for d,j,n in pts])
+            if tail is not None:
+                data['extension'] = 'paired-ceil-64-v1'
             with path.open('x') as fp:
                 json.dump(data,fp,indent=2)
                 fp.write('\n')

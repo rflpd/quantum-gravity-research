@@ -60,7 +60,7 @@ def norm(a):
     return max(sum(x.abs_upper() for x in row).upper() for row in a.tolist())
 
 
-def verify(packet,size=N,evaluate_column=column):
+def verify(packet,size=N,evaluate_column=column,constant=None):
     ctx.dps = 820
     pts,r = parse(packet,size)
     box = R(0,r.upper())
@@ -68,6 +68,8 @@ def verify(packet,size=N,evaluate_column=column):
     terms = [evaluate_column(R(l+k),l-k,(-1)**(l+k),basis) for l in (0,1) for k in (0,1)]
     terms.extend(evaluate_column(d,j,n,basis) for d,j,n in pts)
     residual = M(size,1,[sum(row) for row in zip(*terms,strict=True)])
+    if constant is not None:
+        residual += M(size,1,constant)
     jac = M([evaluate_column(d+box,j,n,basis,True) for d,j,n in pts]).transpose()
     ident = M(size,size)
     for i in range(size):
