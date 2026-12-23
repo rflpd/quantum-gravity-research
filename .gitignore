@@ -45,3 +45,6 @@ __pycache__/
 !/data/derived/modular-bootstrap/mixed-p40.json
 !/data/derived/modular-bootstrap/tail-240.json
 !/data/derived/modular-bootstrap/tail-320.json
+!/data/derived/modular-bootstrap/forecast-p200.json
+!/data/derived/modular-bootstrap/slit-tip.json
+!/data/derived/modular-bootstrap/strict-p200.json

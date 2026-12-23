@@ -1,0 +1,23 @@
+{
+  "c": 64,
+  "P": 200,
+  "upper_numerator": "80877188851640",
+  "denominator": 10000000000000,
+  "vacuum": "[1.41958901938e+106 +/- 3.01e+94]",
+  "method": "positive transformed coefficients",
+  "tail_start": 2,
+  "leaves": 1,
+  "negative_coefficients": [
+    185,
+    187,
+    189,
+    191,
+    193,
+    195,
+    197,
+    199
+  ],
+  "digits": 2000,
+  "source_sha256": "641b4c233e78cd02a4ba9f840112a1870df1cdb48e2ec4accc27a2b620e7398d",
+  "implies_table_1_ceiling": true
+}

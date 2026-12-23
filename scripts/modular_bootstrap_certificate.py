@@ -11,6 +11,36 @@ import hashlib
 import json
 
 
+def cover_halfline(poly):
+    """Certify strict positivity in x>=0 by interval transformations."""
+    degree = poly.degree()
+    end = 1
+    while end <= 2**20:
+        tail = poly(arb_poly([end,1]))
+        if tail.degree()==degree and all(tail[k]>0 for k in range(degree+1)):
+            break
+        end *= 2
+    else:
+        raise ArithmeticError('no positive tail')
+    todo = [(arb(0),arb(end),0)]
+    leaves = 0
+    while todo:
+        a,b,d = todo.pop()
+        # (1+u)^degree p(a+(b-a)/(1+u)) for u>=0
+        scaled = poly(arb_poly([a,b-a]))
+        if scaled.degree()!=degree:
+            raise ArithmeticError('degree')
+        test = arb_poly(scaled.coeffs()[::-1])(arb_poly([1,1]))
+        if all(test[k]>0 for k in range(degree+1)):
+            leaves += 1
+            continue
+        mid = (a+b)/2
+        if d>=60 or poly(mid)<0:
+            raise ArithmeticError(('failed interval',d,mid.str(8),poly(mid).str(8)))
+        todo.extend([(a,mid,d+1),(mid,b,d+1)])
+    return dict(method='positive transformed coefficients',tail_start=end,leaves=leaves)
+
+
 def certify(c, row, digits=240):
     ctx.dps = digits
     p = row['P']
@@ -37,14 +67,19 @@ def certify(c, row, digits=240):
         if not rem[0].contains(0):
             raise ArithmeticError('inconsistent root')
     shifted = quotient(arb_poly([ts[0],1]))
-    if shifted.degree()!=p or not all(shifted[k]>0 for k in range(p+1)):
-        raise ArithmeticError(('unresolved quotient',c,p))
+    if shifted.degree()!=p:
+        raise ArithmeticError('quotient degree')
+    if all(shifted[k]>0 for k in range(p+1)):
+        evidence = dict(minimum_coefficient_lower=str(min(
+            shifted[k].lower() for k in range(p+1)).str(12)))
+    else:
+        evidence = cover_halfline(shifted)
+        evidence['negative_coefficients'] = [k for k in range(p+1) if shifted[k]<0]
     upper = ((a+ts[0])*10**13).ceil().unique_fmpz()
     if upper is None or not a+ts[0] < arb(upper)/10**13:
         raise ArithmeticError('rounding')
     return dict(c=c,P=p,upper_numerator=str(upper),denominator=10**13,
-                vacuum=str(vacuum.str(12)),minimum_coefficient_lower=str(min(
-                    shifted[k].lower() for k in range(p+1)).str(12)),digits=digits)
+                vacuum=str(vacuum.str(12)),**evidence,digits=digits)
 
 
 if __name__=='__main__':

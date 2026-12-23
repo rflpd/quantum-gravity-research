@@ -2,6 +2,17 @@
 
 Keep the active choice first. Link the full evidence instead of duplicating it.
 
+## 23 December 2026 — finite comparison before extrapolation
+
+Our c = 64 P = 200 data were frozen in 7ebf51c before finding the
+[aiXiv abstract](https://aixiv.online/abs/2611.03386) reporting a finite
+upper bound of 8.087719. We know both numbers. Compare without changing
+any saved levels. Run one direct interval certificate using the existing
+shift and precision rule, and check whether it implies the stated strict
+upper bound with the same assumptions. If proof fails inspect arithmetic
+and source conventions. Do not report numerical rounding as certification.
+Even success leaves the original infinite-order benchmark open.
+
 ## 23 December 2026 — keep replication, retire tuning the order 40 example
 
 **What worked.** [Calculations and assumptions](modular_bootstrap_december_20261223.md#follow-up-at-orders-40-and-200)
@@ -40,3 +51,19 @@ The coordination review borrowed two practices from local project guidance.
 Cyber separates implementation checks from performance. Pokémon records
 prior exposure and preserves the first independent estimate. Fresh advisers
 read their guidance. We did not reach the original project conversations.
+
+### Frozen c = 64 forecast, 23 December, before orders above 200
+
+Keep the known 8.086588 extrapolation distinct from two direct replication
+checks. Test whether short tails alone identify this number. Use the last
+six multiples of ten ending at 200, 220 and 240. At each endpoint fit
+D+A exp(−k(P/64)^s) by unweighted least squares with s free and with
+s = 1/2 and 1, motivated by Appendix H.2. No paper value enters the fit.
+Store all three. For a useful six-decimal reproduction require the free
+estimate within 0.5e−6 of the published display, last two free estimates
+within 0.5e−6 of each other and the 200 free forecast within 0.5e−6 on
+both 220 and 240. Report the full spread even if the checks pass. If
+it fails reject that short-tail inference, keep the direct replications
+and do not retune. Cap at one 20-step continuation from the saved 320
+digit run. This sensitivity study does not reproduce the much longer
+original fit protocol.
