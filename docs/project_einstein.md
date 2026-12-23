@@ -107,3 +107,39 @@ size relative to known bounds before scaling. If negligible, switch
 to controlling a constructive infinite completion or to a direct joint
 low-spin exclusion. Both E5 diagnostic temperatures are now exposed.
 Keep the permanent goal active.
+
+## Review at ten experiments, 23 December 2026
+
+[Feedback, proof and commands](einstein_feedback_20261223.md). The
+previous turn made progress. The third batch passed 30 related tests
+and stayed under the cumulative 1800-second local solver cap. No
+outside contacts, paid work, remote compute or release. The quota
+monitor exited by signal during final documentation. Direct live
+checks remained available and above the reserve.
+
+| Experiment | Scientific change |
+|---|---|
+| E8. Infinite high-spin series | Explicit compatibility with 126 rows. The example fails the reserved probe. High spins cannot supply appreciable weight in the 122 low rows. |
+| E9. Low-spin projection | In all five signed sectors 0, ±1, ±2 more than 10²² copies are required in [8,15). Spin 0 and ±1 are overfilled in E8. Adding positive states cannot fix that core. |
+| E10. Moment bounds | Each sector must start below 12.82. The sharper target below 12 failed. None of these upper bounds reaches 8. |
+
+**Programme review.** E1–E10 replace some numerical intuitions by
+certificates. Exact integer matching on a finite set is possible even
+with infinitely many states, so it cannot establish full symmetry.
+The asymptotic high-spin literature is already strong. Additional
+onset tuning has little value. Three independent challenges in this
+batch passed. No external confirmation or observation. The main
+unresolved issue is whether *any* choice of low data can satisfy the
+entire orbit together with the high spectrum. Ten experiments total,
+zero consecutive uninformative experiments. Retire E8 as a candidate
+for physical completion and stop fitting isolated rows.
+
+**Next move.** Use the E9 Fourier enclosures jointly with the
+thermal and angular S conditions. Keep intervals as inequalities,
+with a shared spectrum for every signed spin and all temperatures.
+Seek a single separating functional with a proof over continuous
+dimensions and all spins. First measure how much interval correlations
+matter. If the direct route stalls, compare a construction enforcing
+modular covariance from the outset against the failed finite-row
+approach. Preserve the distinction between a full torus spectrum,
+a complete CFT and observable gravity. Keep the long-term goal active.

@@ -1,5 +1,15 @@
 # Agent Handoff: JWST Cosmic Cycle Study
 
+## 23 December 2026 — Project Einstein, ten-experiment review
+
+Read docs/project_einstein.md and docs/einstein_feedback_20261223.md.
+E8 constructs an infinite integer spectrum passing the 126 selected
+equations. It fails diagonal b=1/16 and necessarily overfills the
+J=0,±1 sectors. No additive repair. E9–E10 give sector constraints
+for any full solution. No general exclusion or existence proof.
+Use the next move in the review. The permanent goal remains active.
+Check the live weekly guard and start a fresh monitor for derivations.
+
 ## 23 December 2026 — Project Einstein, E5–E7
 
 Read docs/project_einstein.md and docs/einstein_spin_20261223.md.
