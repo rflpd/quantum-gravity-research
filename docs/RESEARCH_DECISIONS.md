@@ -196,3 +196,18 @@ two gravity conventions. Compare to the asymptotic accumulation theorem.
 Use the first 30-minute budget. Stop at a verified finite cutoff or
 identified gap. No optimization claim. Independently test compactness
 of a hierarchy of approximate S equations with thermal controls.
+
+### E5 — can the low spin floors coexist with all equations used in E4?
+
+Previous goal turn made progress, establishing an explicit necessary
+condition. E2 omits the E4 temperatures. Keep all 122 rows, add exact S
+at (1/17,16), (1/17,8), (1/18,8) and (1/8,1/8), and enforce E1's
+support and the integer pairing convention of E2. Try a scalar near
+t=336 and three high spins bracketing the required weighted moments.
+Adjust all dimensions, validate the full nonlinear box and count the
+strip. No positive solve means unresolved. A certified example retires
+exclusion by this joint set. Test the resulting box separately at
+(1/17,12) and (1/10,1/10) after freezing it. No fitting these probes.
+Challenge the result independently. One 1800-second local solver batch
+including review. Keep the universal existence question open unless a
+proof addresses all modular constraints.
