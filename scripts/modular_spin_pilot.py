@@ -73,9 +73,9 @@ def grid(p,den,restricted,relax):
     return coords
 
 
-def trial(p,den,restricted,relax=False,dense=1):
+def trial(p,den,restricted,relax=False,dense=1,grid_fn=grid):
     ctx.dps=5*p+80
-    coords=grid(p,den,restricted,relax)
+    coords=grid_fn(p,den,restricted,relax)
     if dense>1:
         if relax:
             raise ValueError('integer refinement only')

@@ -173,3 +173,14 @@ Before scaling, validate a jump from 200 to 224 against stored results.
 Use the same numerical convergence criteria and paired precision
 checks. Allow at most two chains through 408 and one smaller step
 fallback for failed seeding. No change to the P = 240 verdict.
+
+### Project Einstein first batch — analytic follow-up frozen before evaluation
+
+If the finite system permits a larger twist gap than 5.25, use asymmetric
+left and right temperatures and positivity to seek an explicit finite
+dimension by which a primary below classical twist 16/3 must occur
+under full modular invariance. This tests the difference between the
+two gravity conventions. Compare to the asymptotic accumulation theorem.
+Use the first 30-minute budget. Stop at a verified finite cutoff or
+identified gap. No optimization claim. Independently test compactness
+of a hierarchy of approximate S equations with thermal controls.

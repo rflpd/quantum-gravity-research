@@ -42,24 +42,25 @@ def vacuum():
             features(R(1),1)[0],features(R(2),0)[0],strict=True)])
 
 
-def initial():
-    data = json.loads((DEST/'full-80.json').read_text())
+def initial(source=DEST/'full-80.json',paired=False):
+    data = json.loads(source.read_text())
     ds = [R(i)/data['den'] for i,j in data['support']]
     js = [j//data['den'] for i,j in data['support']]
     table = M([features(d,j)[0] for d,j in zip(ds,js)]).transpose()
     weights = table.solve(-vacuum()).entries()
     counts = []
-    for w,d in zip(weights,ds):
-        k = (w*(2*R.pi()*d).exp()+R(1)/2).floor().unique_fmpz()
+    for w,d,j in zip(weights,ds,js):
+        unit = 2 if paired and j else 1
+        k = (w*(2*R.pi()*d).exp()/unit+R(1)/2).floor().unique_fmpz()
         if k is None or k<1:
             raise ArithmeticError('rounding not resolved')
-        counts.append(int(k))
+        counts.append(unit*int(k))
     return ds,js,counts
 
 
-def solve(out):
+def solve(out,source=DEST/'full-80.json',paired=False):
     ctx.dps = 700
-    ds,js,counts = initial()
+    ds,js,counts = initial(source,paired)
     start = ds[:]
     v = vacuum()
     for it in range(12):

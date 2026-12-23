@@ -21,7 +21,7 @@ def vector(d,j,p,full):
     return row
 
 
-def propose(p,full,den=12):
+def propose(p,full,den=12,twist=False):
     ctx.dps = 6*p+100
     q = (-2*arb.pi()).exp()
     rows = [[u-2*q*v+q*q*w for u,v,w in zip(
@@ -30,7 +30,7 @@ def propose(p,full,den=12):
     support = []
     for i in range(8*den,(p+16)*den+1):
         d = arb(i)/den
-        cap = (i-1)//den
+        cap = (4*i-21*den)//(4*den) if twist else (i-1)//den
         dist = (d-arb(21)/4).sqrt()-(arb(21)/4).sqrt()
         scale = (-2*arb.pi()*dist*dist).exp()
         # Affine in J² within parity. Keep both endpoints of each parity.
