@@ -316,3 +316,15 @@ If feasible, test E10's 14 previously exposed temperatures jointly
 before deciding whether this route has exclusion power. Do not infer
 integer feasibility from real weights. One 1800-second cumulative
 local solver batch including validation. No paid or external jobs.
+
+### E11 integer follow-up and withheld test
+
+Two temperatures passed the real relaxation. The larger solve is
+pending. Take the strongest shared positive solution and ask whether
+paired integer counts and small displacements retain all inequalities.
+Freeze the integer packet before evaluating the *signed image correction*
+to the scalar projection at 3/4. This uses the candidate itself on the
+S image in place of the universal E9 error envelope. A disjoint interval
+rejects only that candidate. If it fails, measure how far the allowed
+Fourier bands still are from enforcing the actual image equation.
+Keep all work in the same 1800-second budget.

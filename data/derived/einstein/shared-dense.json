@@ -1,0 +1,8 @@
+{
+  "ks": [
+    30,
+    32
+  ],
+  "status": "The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Infeasible)",
+  "grid": 7315
+}
