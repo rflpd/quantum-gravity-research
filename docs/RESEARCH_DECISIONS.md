@@ -1,5 +1,17 @@
 # Physics research decisions
 
+## 23 December 2026 — gap survives the finite ST pilot
+
+Read docs/gap_consistency_20261223.md. The original 119-point control
+fails the new rows. A different 122-point example passes all 122
+equations at P=80, including b=3/4 and both even ST derivative tests.
+Its first dimension is 97/12. This rules out exclusion using these
+linear tests with real weights. No full spectrum or CFT was found.
+Keep the previous spin result conditional. Stop here. Reopen with
+a distinct constraint, a controlled construction or decisive prior
+work, after a separate decision. No external review or scaling began.
+Check the live weekly allowance first.
+
 ## 23 December 2026 — approved gap consistency test
 
 Follow [6c5421e](proposed_goal_gap_consistency_20261223.md). Can the

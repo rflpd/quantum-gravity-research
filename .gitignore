@@ -54,6 +54,9 @@ __pycache__/
 !/data/derived/modular-bootstrap/long-320.json
 !/data/derived/modular-bootstrap/long-480.json
 !/data/derived/modular-bootstrap/long-check.json
+!/data/derived/gap-consistency/
+/data/derived/gap-consistency/*
+!/data/derived/gap-consistency/*.json
 !/data/derived/spin-pilot/
 /data/derived/spin-pilot/*
 !/data/derived/spin-pilot/band-20-12-verified.json
