@@ -84,3 +84,26 @@ with the low-spin restrictions, or a controlled construction covering
 this charge. Do not spend another batch refitting the old rows alone.
 Test the conditional result against published explicit finite bounds
 before any novelty claim. The programme remains active.
+
+## Second batch decision, 23 December 2026
+
+[Fixed-spin result, proof and replays](einstein_spin_20261223.md).
+Previous turn made progress. E5–E7 used under five minutes cumulative
+local solver and verification time. All 25 related tests passed.
+
+| Experiment | Scientific change |
+|---|---|
+| E5. Joint low-spin and asymmetric crossing | The 126 equations can coexist with integer counts. The example concentrates its near-threshold sector at one absolute spin. It fails both new probes. |
+| E6. Fixed spin | More than 10^269 primary copies at each of J=±948 in the narrow twist strip are necessary under full modularity. |
+| E7. Uniform projection | A single explicit lower envelope applies separately at every signed spin of magnitude at least 948. A second proof uses Gaussian moments. |
+
+Seven experiments, zero consecutive uninformative. Review now given
+the stronger result. The high-spin requirement agrees in growth with
+known asymptotics. No priority claim. Do not tune the onset alone.
+The hypothesis of a full spectrum remains unresolved. Test whether
+the high-spin envelope places an effective constraint on the low
+sector through positivity at intermediate temperatures. Quantify its
+size relative to known bounds before scaling. If negligible, switch
+to controlling a constructive infinite completion or to a direct joint
+low-spin exclusion. Both E5 diagnostic temperatures are now exposed.
+Keep the permanent goal active.

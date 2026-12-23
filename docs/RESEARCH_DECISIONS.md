@@ -1,5 +1,16 @@
 # Physics research decisions
 
+## 23 December 2026 — Project Einstein, E5–E7
+
+Read docs/project_einstein.md and docs/einstein_spin_20261223.md.
+The 126 equations admit an integer spectrum, which fails two probes.
+Full modular invariance under the stated gaps requires primaries at
+every signed integer spin with magnitude ≥948 in the narrow twist
+strip. Two uniform arguments passed internal review. The explicit
+finite onset is sufficient only. No full spectrum or dual established.
+E8 should measure the possible feedback of the high-spin requirements
+on the low sector. Preserve the active goal and run the live guard.
+
 ## 23 December 2026 — Project Einstein, continuing goal
 
 Read docs/project_einstein.md and docs/einstein_threshold_20261223.md.
