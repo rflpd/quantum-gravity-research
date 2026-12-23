@@ -19,8 +19,9 @@ def image(b,m,d,j,w):
     return 2*C.integral(integrand,0,R(1)/2,abs_tol=R('1e-37'),rel_tol=R('1e-51')).real
 
 
-def check(ks):
-    data = json.loads((ROOT/f'shared-{len(ks)}.json').read_text())
+def check(ks,data=None):
+    if data is None:
+        data = json.loads((ROOT/f'shared-{len(ks)}.json').read_text())
     mat,rhs,pts = system(data,ks)
     size = len(pts)
     nf = 3*len(ks)
@@ -28,7 +29,7 @@ def check(ks):
     rhs_all = M([[rhs[i,0]]+[int(i==122+h) for h in range(nf)] for i in range(size)])
     basis = mat.solve(rhs_all)
     ws = [basis[i,0] for i in range(size)]
-    if not all(w>0 for w in ws):
+    if not all(w>0 or w<0 for w in ws):
         raise ArithmeticError('direct system')
     ctx.dps = 95
     r = M([[basis[i,1+h]/ws[i] for h in range(nf)] for i in range(size)])
@@ -57,7 +58,8 @@ def check(ks):
     z = M(size,1,[x+R(0,error.upper()) for x in z.entries()])
     if not all(x>0 or x<0 for x in z.entries()):
         raise ArithmeticError(('uncertain sign',error.str(8)))
-    negative = [i for i,x in enumerate(z.entries()) if x<0]
+    physical = [x*w for x,w in zip(z.entries(),ws,strict=True)]
+    negative = [i for i,x in enumerate(physical) if x<0]
     out = dict(size=size,negative=len(negative),norm=norm.str(7),error=error.str(7),
                min_ratio=min(z.entries()).str(9),max_ratio=max(z.entries()).str(9))
     if negative:
@@ -65,6 +67,7 @@ def check(ks):
         out["negative_levels"] = [data["points"][idx] for idx in negative]
         out.update(first_negative=data['points'][i],weight=(ws[i]*z[i,0]).str(10))
     else:
+        out['minimum_weight'] = min(x.lower() for x in physical).str(10)
         delta = (h*z).entries()
         ratios = []
         for i,k in enumerate(ks):
@@ -78,4 +81,7 @@ def check(ks):
 
 if __name__=='__main__':
     for n in sys.argv[1:] or ['2','15']:
-        print(check({'2':SHORT,'15':LONG}[n]),flush=True)
+        if n=='exchange':
+            print(check(LONG,json.loads((ROOT/'exchange.json').read_text())),flush=True)
+        else:
+            print(check({'2':SHORT,'15':LONG}[n]),flush=True)

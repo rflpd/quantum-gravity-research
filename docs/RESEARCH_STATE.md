@@ -1,5 +1,16 @@
 # Research State: Start Here
 
+## 23 December 2026 — Project Einstein, E11–E13
+
+Read docs/project_einstein.md and docs/einstein_image_20261223.md.
+The integer fit passes the bounds but fails its own projected signal.
+The original rational levels force three negative counts. Replacing
+three levels restores positive real weights on all 167 chosen equations.
+No full solution, general exclusion or physical discovery. Retire
+linear exclusion by this set alone. Resume with the E3 construction
+audit in the fourth batch decision. Check the live quota and restart
+the monitor before a long derivation. The permanent goal remains active.
+
 ## 23 December 2026 — Project Einstein, ten-experiment review
 
 Read docs/project_einstein.md and docs/einstein_feedback_20261223.md.

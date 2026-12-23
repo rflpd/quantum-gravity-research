@@ -1,4 +1,4 @@
-# Project Einstein E11–E12, 23 December 2026
+# Project Einstein E11–E13, 23 December 2026
 
 ## What changed
 
@@ -144,3 +144,90 @@ entries. The referee used a full uneliminated matrix, 350-digit Arb,
 a verified inverse defect below 1.801 × 10⁻²²¹. The independent signs
 also agreed at 768 nodes. The two codes share an arithmetic library.
 Neither is external peer review.
+
+## E13. Three replacements remove the sign obstruction
+
+Keep all 167 exact equations. Form the 294 additional levels obtained
+by changing an existing numerator i by ±1 at its original spin, keeping
+the gaps and removing duplicates. A floating point search in the old
+basis proposed no single exchange. A linear program minimizing the sum
+of rescaled added coefficients proposed the following replacement.
+There is no proof of minimality. Entries are (12Δ,|J|). New levels
+are neighbors of retained or original nodes, without a prescribed
+pairing to the removed nodes.
+
+| Removed set | Added set |
+|---|---|
+| (189,4), (234,0), (338,21) | (163,3), (176,4), (289,17) |
+
+The [new support](../data/derived/einstein/exchange.json) gives
+**167 strictly positive real multiplicities**. In particular, the
+previously negative (178,9) becomes positive. Multiplicities depend on
+all the levels simultaneously. Two verification paths agree.
+
+* The lead reused the E12 referee quadrature with 896 nodes and
+  verified a full inverse defect below 3.08 × 10⁻²²¹. Total real
+  multiplicities N exceed 1.40 × 10²⁰ at each level.
+* Separately the lead recomputed all image integrals by complex
+  quadrature and the reduced system. Here the preliminary diagonal D
+  can be signed. Check the *product* Dz. Every final normalized weight
+  exceeds 2.67 × 10⁻⁸⁹. The inverse defect is below 6.66 × 10⁻⁴⁷.
+  All 60 bounds hold with less than 27.3% of each allowance used.
+
+These are separate numerical methods applied by the lead to E13.
+The blind referee verdicts concern E11 and E12. Independent review of
+the replacement itself remains open. With strict positivity, invertible
+matrix, strict gaps and strict bands, the positive real solution persists
+for sufficiently small dimension changes by continuity. Integrals are
+continuous in dimension on these compact x intervals. No explicit
+perturbation radius is claimed. The support ranges from Δ=97/12
+to 69 with maximum |J|=40 and minimum twist 70/12. It lacks the E7
+high-spin tower. It cannot be a full solution.
+
+**Decision.** Any linear exclusion using only these equations, these
+bands, the specified support restrictions and nonnegative real weights
+would contradict this example. Do not fit more isolated temperatures
+as evidence of gravitational physics. The integer spectrum passed the
+bounds but failed an image equation. The corrected real spectrum passes
+the 167 equations but has no integrality certificate. Neither example
+implements full modular invariance.
+
+## Replay
+
+Use the same Python 3.14 environment and python-flint 0.9.0 as E10.
+Run with assertions and follow AGENTS.md throughout. NumPy and SciPy
+are needed only for the proposal searches. The repository stores all
+necessary inputs. An unknown or low allowance stops further calculations.
+
+```sh
+python scripts/research_quota_guard.py
+python scripts/einstein_shared_verify.py
+python scripts/einstein_shared_check.py data/derived/einstein/shared-integer-15.json
+python scripts/einstein_shared_referee.py
+python scripts/einstein_shared_probe.py
+python scripts/einstein_image.py 2 15 exchange
+python scripts/einstein_image_referee.py
+python scripts/einstein_exchange.py
+python tests/test_einstein_shared.py -v
+```
+
+Optional proposal reproduction, writing only to a new directory.
+Integer refinement below starts from the frozen rational support.
+
+```sh
+work=$(mktemp -d)
+python scripts/einstein_correlated.py short "$work/shared-2.json"
+python scripts/einstein_correlated.py long "$work/shared-15.json"
+python scripts/einstein_shared_integer.py 15 "$work/integer.json"
+python scripts/einstein_shared_check.py "$work/integer.json"
+python scripts/einstein_exchange.py "$work/exchange.json"
+```
+
+The final seven shared-spectrum tests and 30 earlier related tests
+passed. The local batch stayed within 1800 cumulative solver seconds,
+including failed searches, replays and referee computations. Replay
+the earlier tests with the same environment.
+
+```sh
+python -m unittest tests/test_{einstein_feedback,einstein_joint,einstein,modular_integer,modular_gap,modular_spin_pilot}.py
+```

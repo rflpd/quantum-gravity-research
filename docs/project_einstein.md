@@ -143,3 +143,28 @@ matter. If the direct route stalls, compare a construction enforcing
 modular covariance from the outset against the failed finite-row
 approach. Preserve the distinction between a full torus spectrum,
 a complete CFT and observable gravity. Keep the long-term goal active.
+
+## Fourth batch decision, 23 December 2026
+
+[Shared spectrum, exact projections and replay](einstein_image_20261223.md).
+Three substantive experiments since the review. Thirteen total, zero
+consecutive uninformative. Two independent internal referees reviewed
+the integer equations and the original fixed-support obstruction.
+The replacement passed two numerical methods. It has no blind review
+of its own. No outside contact or paid work.
+
+| Experiment | Change in understanding |
+|---|---|
+| E11. Correlated Fourier inequalities | Integer counts satisfy 122 equations and 60 bands at 15 temperatures. A reserved exact scalar projection still fails by 2.31 parts per million. |
+| E12. Include the candidate's transformed primaries | The 128-level two-temperature support admits positive real reweighting. The 167-level 15-temperature support forces three negative multiplicities. |
+| E13. Test sensitivity to level choice | Replacing three levels permits strictly positive real weights for all 167 equations and all bands. This eliminates a linear exclusion from this set of constraints alone. |
+
+**Next decision.** Return to a construction that imposes modular
+invariance from the outset. Start with the E3 scalar-density question.
+Recheck the original source, isolate which conditions are identities
+and which are sufficient estimates, then test the scalar mass available
+below the first allowed dimension with a controlled integral. Distinguish
+failure of a particular seed or atom selection rule from a general
+obstruction. Compare any candidate against E7 and the exact projected
+equations. Do not assume that a successful finite fit supplies an
+infinite completion. Keep the permanent goal active.

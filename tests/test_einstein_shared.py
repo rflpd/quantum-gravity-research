@@ -58,6 +58,20 @@ class Shared(unittest.TestCase):
             with self.assertRaises(ValueError):
                 real.check(data,ks)
 
+    def test_exchange(self):
+        data = json.loads((ROOT/'exchange.json').read_text())
+        original = json.loads((ROOT/'shared-15.json').read_text())
+        old = set(map(tuple,original['points']))
+        new = set(map(tuple,data['points']))
+        self.assertEqual(old-new,{(189,4),(234,0),(338,21)})
+        self.assertEqual(new-old,{(163,3),(176,4),(289,17)})
+        out = image.check(LONG,data)
+        self.assertEqual(out['negative'],0)
+        self.assertTrue(R(out['minimum_weight'])>0)
+        self.assertTrue(R(out['max_band_ratio'])<R('0.273'))
+        # The reference normalization can be signed on a new support.
+        self.assertTrue(R(out['min_ratio'])<0)
+
     def test_image(self):
         short = image.check(SHORT)
         self.assertEqual(short['negative'],0)
