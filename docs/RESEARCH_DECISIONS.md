@@ -275,3 +275,17 @@ and b'=3/4 first. If successful, stress-test the actual E8 core against
 the same projected equations. No additional temperature fit. Require
 rigorous integration, tail, spin signs and vacuum subtraction, with an
 independent challenge. Keep the E8 budget and existing limits.
+
+### E10 — use moment inequalities to force low levels
+
+E9 gives a lower count in [8,15) separately at spins 0, ±1, ±2 and
+rejects even positive additions to the frozen E8 low spectrum. Test
+a direct all-support upper bound on the first dimension of each spin.
+Use equally spaced temperatures, y=exp(−2π step t) and polynomial
+positivity (y−Y)q(y)^2≤0 for y≤Y. Propose q by generalized eigenvectors
+from at most 15 consecutive samples on [0.35,0.95] at spacings 0.025
+or 0.05. Recheck rational coefficients using validated quadrature and
+a uniform dual error. First check for an exclusion at 8, then seek
+a strict bound below 12 or retain the best valid bound. No claims of
+optimality. Retain failure to exclude as unresolved. Review strategy
+after this tenth experiment. Same local batch limits.
