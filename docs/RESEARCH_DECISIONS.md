@@ -263,3 +263,15 @@ Failure of a particular tail is inconclusive. No tuning of probes.
 Cap local solver work at 1800 cumulative seconds. Switch to a more
 physical tail or joint low-spin argument if these conditions leave
 room. No inference from these rows alone to full existence.
+
+### E9 — direct low-spin consequence using the full angular orbit
+
+The E8 infinite example passes the registered system, but its frozen
+1/16 test shows a large deficit. Stop adding only near-threshold states.
+Use positivity at the self-dual derivative to bound the dual-primary
+remainder of the full Fourier projections at signed spins 0, ±1, ±2.
+Target a necessary count in [8,15) in each separate sector with b=4/5
+and b'=3/4 first. If successful, stress-test the actual E8 core against
+the same projected equations. No additional temperature fit. Require
+rigorous integration, tail, spin signs and vacuum subtraction, with an
+independent challenge. Keep the E8 budget and existing limits.

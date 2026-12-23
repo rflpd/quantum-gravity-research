@@ -40,7 +40,7 @@ def beyond(cut):
     slope = growth/(2*cut)-2*R.pi()*55555/1000000
     if not slope<0:
         raise ValueError('summation cutoff too early')
-    return (growth-2*R.pi()*cut/18).exp()/(1-slope.exp())
+    return (growth-2*R.pi()*cut*55555/1000000).exp()/(1-slope.exp())
 
 
 def temps():
