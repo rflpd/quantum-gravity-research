@@ -1,5 +1,17 @@
 # Agent Handoff: JWST Cosmic Cycle Study
 
+## 23 December 2026 — Project Einstein, E27–E30
+
+Read the thirty-experiment review in docs/project_einstein.md and
+docs/einstein_repair_20261223.md. Enclosed CLM initialization at
+c=64, B=3 gives negative scalar mass through both 3.05 and 3.08
+even allowing arbitrary retained band data consistent with E15.
+These exact narrow cells fail. CLM's much wider first cell is
+untested. Next check (4.3) and (4.6) for U=3072 using full-cell
+estimates. Do not mistake an intermediate signed density for
+a general exclusion. The permanent goal is active. Check quota
+and start a new watch before further long derivations.
+
 ## 23 December 2026 — Project Einstein, E23–E26
 
 Read the seventh decision in docs/project_einstein.md and the proof

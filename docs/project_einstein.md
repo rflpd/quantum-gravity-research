@@ -295,3 +295,42 @@ to a prescription, or to every positive completion. Do not recycle
 a failure of the published sufficient estimates as an exclusion.
 Retain the separate all-support route and compare any stronger
 result with current primary sources. Keep the long-term goal active.
+
+## Review at thirty experiments, 23 December 2026
+
+[Repair derivation, interval bounds and replay](einstein_repair_20261223.md).
+Previous turn made progress. The new results change a specific
+construction at c=64. The first milestone and permanent goal are
+still open. All local solver work stayed inside the batch cap. The
+arithmetic table was reproduced byte for byte. There were 62
+distinct passing regression tests plus separate operator solves.
+
+| Experiment | Outcome |
+|---|---|
+| E27 | Reconstructed the missing arithmetic kernel using even Niebur Fourier modes. Corrected the scalar-pair factor. |
+| E28 | Exact moments and interval error propagation give negative scalar density at Δ=8.30 for every E15 count at the isolated scalar. Corrected the sign of the threshold in the separate quadrature method. |
+| E29 | Total masses and first square-root moments over the two narrow starting cells are negative. Neither exact endpoint allows a positive replacement. |
+| E30 | Varying the spin and moving the levels throughout the entire retained band still cannot restore either mass, using the E15 upper bound including the edge. |
+
+**Scientific decision.** Stop trying to rescue those two narrow
+first cells by changing the band spectrum alone. Do not extrapolate
+from them to every endpoint or to positivity after later repairs.
+No spacing model, gravitational prediction, modular existence theorem
+or universal exclusion was established by this batch. The corrected
+calculation matters because it distinguishes the starting procedure
+from any putative final positive spectrum.
+
+**Next test.** Go directly to the first cell in CLM Table 1 with
+B=3, U=3072, degree 126 and endpoint in [3072,3073]. For a concrete
+first scalar count in E15, bound the total correction from the
+certified inverse and the anchor. Use the scalar vacuum term and an
+explicit polynomial inequality on an upper subinterval in √t to
+test the whole-cell variation requirement (4.6), including negative
+regions and endpoint selection (4.3). Do not extrapolate the
+225-term kernel series to those energies. Use the original bounded
+cosines for the repair and a separate vacuum lower bound. If it
+passes, isolate the remaining cost of controlling the first
+replacement at repair cutoff 6148 before scaling to further spins.
+A bound on the initial signed measure alone cannot control that
+update. Seek independent challenge. Retain the general exclusion
+route and the separate requirement for gravitational dynamics.

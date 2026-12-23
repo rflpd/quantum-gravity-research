@@ -136,3 +136,17 @@ test fails. Check the simpler obstruction first. In the b=6 case
 the lower step already fails by itself. See the controls in
 tests/test_einstein_resolution.py and the proofs in
 einstein_resolution_20261223.md.
+
+## 23 December 2026 — Why agreement between grid sizes was insufficient
+
+Both diagnostic solves shared two sign and normalization conventions.
+Check the scalar kernel directly using 2(cos²x−1)=cos(2x)−1.
+Record whether the solved column already includes the source minus
+sign before forming the threshold. A threshold norm near 10⁻³²
+changes the exterior correction materially. The exact moment solve
+and the corrected quadrature now agree. Keep the arithmetic alias
+and Bessel tail allowances separate from the band inverse and anchor
+quotient errors. For the CLM procedure a signed subinterval is
+permitted. Test the mass of the whole selected cell before rejecting
+an integer replacement. See tests/test_einstein_repair.py and
+einstein_repair_20261223.md.

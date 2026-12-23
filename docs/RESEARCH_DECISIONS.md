@@ -1,5 +1,17 @@
 # Physics research decisions
 
+## 23 December 2026 — Project Einstein, E27–E30
+
+Read the thirty-experiment review in docs/project_einstein.md and
+docs/einstein_repair_20261223.md. Enclosed CLM initialization at
+c=64, B=3 gives negative scalar mass through both 3.05 and 3.08
+even allowing arbitrary retained band data consistent with E15.
+These exact narrow cells fail. CLM's much wider first cell is
+untested. Next check (4.3) and (4.6) for U=3072 using full-cell
+estimates. Do not mistake an intermediate signed density for
+a general exclusion. The permanent goal is active. Check quota
+and start a new watch before further long derivations.
+
 ## 23 December 2026 — Project Einstein, E23–E26
 
 Read the seventh decision in docs/project_einstein.md and the proof
@@ -650,3 +662,59 @@ bound thermal mass in a single dimension class mod one. This would
 test whether adding arbitrary levels while retaining a macroscopic
 fraction of one comb could reopen that route. No implicit uniform
 limit obtained by exchanging the order of j and X.
+
+### E27 — recover the actual arithmetic part of band repair
+
+Previous turn made progress. Test the Chang–Liu–Ma (CLM) v2
+initialization at c=64, B=3, isolated first scalar g=11/4 with
+multiplicity in E15. The unknown continued term in (3.7) cannot
+be estimated by a raw truncated Dirichlet sum. Use Niebur series
+with source spin 1 and Bessel moments to recover the low-spin
+kernel. Check scalar, mixed, edge and same/opposite-spin signs
+against direct convergent sums, modular equations and two numerical
+resolutions. Reject if disagreement or unstable inverse. Record
+numerical findings separately from certified statements. Preserve
+all threshold and anchor terms. Only attempt positivity after
+deriving the complete response. If the band inverse amplifies the
+error beyond the numerical resolution, change methods. Use at most
+1800 cumulative local solver seconds, no external jobs.
+
+### E28 — certify or retract the first negative density
+
+Parity review found an extra factor of two in our scalar-scalar
+implementation. Corrected before interpreting the two stable solves.
+At spin zero t=3.05 the corrected numerical density is negative
+throughout E15. Register this one exposed witness. Enclose the Niebur
+arithmetic at y=.5, 94 modes, 188 positive nodes, 230 digits using
+trapezoid tails, aliases and exact S. Replace quadrature by a finite
+rank integral inverse with exact moments and a controlled remainder.
+If enclosures fail retain only a numerical diagnosis. This tests
+CLM's specific initialization at B=3, not all spectra and not the
+paper's large-central-charge theorem. Include the anchor.
+
+### E29 — distinguish a negative density from a failed cell
+
+The first rank-225 run disagreed with the quadrature anchor norm.
+The latter used minus rather than plus on the already negated inverse
+column. Corrected the quadrature before accepting any response.
+Both routes now agree. Test the scalar mass and first square-root
+moment on (3,3.05] and (3,3.08] for E15 endpoints. A negative
+result can rule out positive replacements at those endpoints only,
+or wider ranges with separate monotonicity bounds. CLM explicitly
+permits signed cells. Its first fixed-B endpoint is in [3072,3073],
+far outside these tests. No general exclusion follows. Replay the
+marked point and validate the entire inverse perturbation bound
+in the same solve. Remain under the existing solver cap.
+
+### E30 — can changing the spin or moving the first levels help?
+
+Test all first-level spins 0,±1,±2 at Δ=8. For a scalar exterior
+probe parity averaging is exact, even if counts are asymmetric.
+Use the enclosed inverse and probe family of E28/29. Require
+uniform results at the E15 count endpoints. As an exploratory
+extension measure the maximum single-atom response over the entire
+band 11/4≤t≤3 at these same spins. Include the endpoint ±3 if
+promoting a result to the full band. Do not infer this from a
+sample. If any first-level allocation repairs one probe, test
+the others before drawing a conclusion. Keep stage-zero tests
+separate from what is required of the full CLM recursion.
