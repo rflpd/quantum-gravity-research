@@ -15,7 +15,7 @@ def check(data,ks):
     raw = data['points']
     if len(raw)!=size:
         raise ValueError('not square')
-    ctx.dps = 980
+    ctx.dps = 1450
     pts = []
     for i,j in raw:
         if (type(i)!=int or type(j)!=int or j<0 or i<96 or i<63+12*j):
