@@ -396,3 +396,17 @@ seek a continuous certificate including the tail, refining near missed
 signs. If scalar-only fails, test allowing |J|≤2 at Δ=8. Finite
 feasibility has no implication for the full modular repair. No grid
 failure counts as evidence. Retain the original 1800-second cap.
+
+### E17 — compulsory inverse-spin windows
+
+E15 passed independent review with a stronger band upper bound, now
+replayed. E16 admits positive real scalar-only first levels for the
+finite tests. Test a structural condition on all infinite completions.
+Use the full-line S vacuum projection and the E7 absolute error
+argument at 8≤r≤0.55D. With D=√(2j/a), n=floor(D/10), y=exp(−2πv)
+and u=1−y, try the polynomial (u−0.001/n²)(128/n²−u) times the fifth
+power of the normalized Fejér kernel in 2y−1. Aim for a positive count
+in 1/(12j)<τ−a<26000/j at each signed j≥67200 in magnitude, with
+a lower bound exp(2πaD)/(200D^4). Test all error terms, the entire
+spin tail and approach to the endpoint. Seek independent challenge
+and compare with the literature before any priority claim.

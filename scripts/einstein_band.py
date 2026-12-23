@@ -67,6 +67,32 @@ def bound(order,lower=True,cut='3'):
     return count(g),None if lower else count(b)
 
 
+def combined():
+    """Replay the referee's two-moment upper bound in the lead normalization."""
+    ctx.dps = 1120
+    b,g,p = R(3),R(11)/4,2*R.pi()
+    f,v = functional(100,b)
+    h,w = functional(100)
+    A,B = -v*(8*p).exp()/f(g),-w*(8*p).exp()/h(g)
+    f,h = f*(1/f(g)),h*(1/h(g))
+    if not (0<A<B and positive_interval(p*f-f.derivative(),g,b) and
+            positive_interval(p*h-h.derivative(),g,b)):
+        raise ArithmeticError('normalized signs')
+    e = h(b)*(-p*(b-g)).exp()
+    if not 0<e<1:
+        raise ArithmeticError('edge')
+    z = f+(h-f)*(1/e)
+    # Reverse the band. Negative to positive in u gives a peak in t.
+    d = z.derivative()-p*z
+    r = d(Poly([g,b-g]))
+    c = Poly(r.coeffs()[::-1])(Poly([1,1]))
+    signs = [1 if x>0 else -1 if x<0 else 0 for x in c.coeffs()]
+    if (len(signs)!=d.degree()+1 or 0 in signs or signs!=sorted(signs)
+            or signs[0]!=-1 or signs[-1]!=1):
+        raise ArithmeticError('Descartes signs')
+    return A,B,A+(B-A)/e
+
+
 if __name__=='__main__':
     for order in (60,80,100):
         for lower in (True,False):
