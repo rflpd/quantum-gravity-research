@@ -1,5 +1,16 @@
 # Agent Handoff: JWST Cosmic Cycle Study
 
+## 25 December 2026 — Project Einstein, E44–45
+
+Read Current decision in docs/project_einstein.md and the proof
+in docs/einstein_first_20261225.md. A complete spectrum requires
+at least 9,978,214,448,848,909,795 primary copies of spin zero
+or absolute spin one in 8≤Δ<8.25. Both isolated alternatives
+separately admit integer solutions of 157 tests. Neither packet
+passes the unused tenth angular harmonic. Retire these rows
+alone for distinguishing the two alternatives. Keep the goal
+active. Check quota and start a new watcher for long work.
+
 ## 23 December 2026 — Project Einstein, E41–43
 
 Read Current decision in docs/project_einstein.md and the proof

@@ -1,5 +1,16 @@
 # Physics research decisions
 
+## 25 December 2026 — Project Einstein, E44–45
+
+Read Current decision in docs/project_einstein.md and the proof
+in docs/einstein_first_20261225.md. A complete spectrum requires
+at least 9,978,214,448,848,909,795 primary copies of spin zero
+or absolute spin one in 8≤Δ<8.25. Both isolated alternatives
+separately admit integer solutions of 157 tests. Neither packet
+passes the unused tenth angular harmonic. Retire these rows
+alone for distinguishing the two alternatives. Keep the goal
+active. Check quota and start a new watcher for long work.
+
 ## 23 December 2026 — Project Einstein, E41–43
 
 Read Current decision in docs/project_einstein.md and the proof
@@ -967,3 +978,66 @@ The first lower-bound proposal was invalid at t=J=25. The
 corrected one and that failure are both exercised in the tests.
 Full solver time stayed below the 1800-second batch cap. The
 current priority is the structure of the first band.
+
+### 25 December 2026 · E44 — what can the combined rows decide?
+
+The preceding goal turn made progress (ff3e48c). Retain all
+100 thermal rows through degree 199 including E15, all E16
+angular and extra rows, and all additional E41–43 angular
+rows, 157 in total. Test a single band energy exactly Δ=8,
+separately with spin zero, paired spin one, paired spin two.
+Require every other dimension above 8.25, with t≥|J|. These
+are special cases of the scalar-only and scalar-free hypotheses.
+Start with real multiplicities, verify positive solves over
+the exact support, then try integer copies with the isolated
+energy held fixed. For a separating result require all support
+including the infinite exterior. No conclusion from a grid
+failure. If both classes pass, retire exclusion by these rows
+and compare the next independent route with changing the
+construction before scaling. Do not count precision changes as
+new experiments. Cap at 1800 cumulative local solver seconds.
+
+E44 initial search. A square support exists for spin zero.
+A first attempt at discrete search failed numerically at the
+zero square root difference. Multiplying the difference by
+itself resolves that interval issue. The coarse dual-simplex
+run was inconclusive on the spinning cases. Using finer nodes
+above 3 and interior-point proposals gave a candidate spin-one
+support and a strict *grid* separator for spin two at 8. Need
+independent integer box verification for the first two.
+
+### E45 — does the spin-two obstruction survive on the entire domain?
+
+A new polynomial sign test is justified by a prospective way to
+decide spin composition where the old controls did not. Compare
+a different initialization, which could fit a few temperatures
+and would still need all-support checks. First drop the three
+non-polynomial rows, then try thermal polynomials and the known
+angular modes for |J|=2 throughout [11/4,3] with all other spins
+admitted at t≥3, including every equality. Seek positive vacuum
+and nonnegative support including the infinite tail. If verified,
+derive what is forced for spins zero and one. A positive control
+or inadequate margin retires this test, with no automatic order
+scan. Keep the same cumulative 1800s solver budget.
+
+### E44–45 verification choices
+
+Both integer boxes passed local and isolated checks. Verify a
+separate necessary equation on those frozen boxes before comparing
+next directions. Select m=10, n=1, absent from the search.
+The degree-159 E45 proposal passed all-support checks. A different
+199 proposal failed between samples despite the grid margin. Keep
+this counterexample as a regression. The order 79 grid result was
+inconclusive. Bound multiplicity using monotonicity in both low
+rows. No statement about a general no-scalar exclusion unless an
+independent sign argument warrants it.
+
+E44–45 outcome. The 157-equation scalar and vector packets
+passed two contraction checks. The additional m=10,n=1 equation
+rejects both. A 134-equation polynomial certificate proves
+the combined lower bound in the handoff, excluding a first
+band of spin two alone. The sign challenge and both box
+challenges passed on first review. These are internal checks.
+All three saved packets regenerated identically. Local solver
+work stayed within the 1800-second batch cap. See the decision
+and comparison of alternatives in docs/project_einstein.md.

@@ -187,3 +187,16 @@ a counterexample. See the failing control and corrected packet in
 tests/test_einstein_rotation.py. The two replay methods use
 different joins. Do not reduce to two endpoint spins once J⁴
 terms are present.
+
+## 25 December 2026 — Hold a prescribed level exactly fixed
+
+When the first level must stay at Δ=8, add one movable atom
+before integer rounding. Vary weights along the solution of a
+single extra column until the fixed count is integral. Round the
+remaining counts to paired integers and solve only for the
+unfixed energies. Require a contraction and strict margins from
+all excluded boundaries. The E44 controls show that a coarse
+LP failure on a spinning band can reverse on a finer grid. E45
+also gave a higher-order proposal with an unsafe dip between grid
+points. See tests/test_einstein_first.py. No grid status settles
+a sign over all support.

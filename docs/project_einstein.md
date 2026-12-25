@@ -9,23 +9,29 @@ testable prediction and independent validation before claiming success.
 Maintain this objective across milestones. A fit, a mathematical proof
 or a successful toy theory does not complete it.
 
-## Current decision · 23 December 2026
+## Current decision · 25 December 2026
 
-**Milestone 1 remains open.** E41–43 bound an observable on the
-whole support. The endpoint-spin reduction cannot work for full
-crossing. Preserve the E40 decision to stop tuning the projected
-anchor. Neither conclusion determines whether a spectrum exists.
+**Milestone 1 remains open.** [E44–45](einstein_first_20261225.md)
+exclude spin two alone in the first band. Spin zero alone and
+spin one alone each satisfy the combined 157 equations. Retire
+exclusion by those rows for either of these two hypotheses.
 
-**Next decision.** Can the first band be purely scalar? Test
-the fourth and higher angular rows together with thermal
-constraints against E16's isolated scalar premise, allowing
-every integer spin above the band. Check the complementary
-case of a first band without scalars. A positive finite control
-retires exclusion by those particular rows. An exclusion needs
-the vacuum and entire allowed support, including both sides
-of the jump. If both classes survive, compare stronger angular
-tests with a different construction before scaling. More digits
-on the spin variance alone would leave that decision unchanged.
+**Next decision.** Can exact angular crossing discriminate between
+the surviving alternatives? The unused m=10,n=1 equation fails for
+both packets. Test whether a linear combination of spin
+constraints and thermal tests can force either spin zero or spin
+one separately with the other allowed throughout the first band.
+Require the entire gap domain including every higher spin. Use
+the frozen packets to identify absent constraints, never as
+evidence against all spectra. If the new tests still cannot
+distinguish the classes, change the question before enlarging
+the system again.
+
+A different construction would have to control its infinite
+exterior and address the E37 sign obstruction. Reopen it when a
+bound or new mechanism makes that feasible. The angular route
+takes priority because a valid sign certificate constrains every
+initialization and can eliminate a class directly.
 
 ## Progression and decision rule
 
@@ -428,3 +434,15 @@ challenges covered 80% for E41 and 94% for E42. No external
 confirmation. This does not establish any spectrum, CFT or
 gravity dual. The next test targets the structure of the first
 levels rather than continuing to tune the response.
+
+## Early review after E45 · 25 December 2026
+
+The previous goal turn made progress. E44 and E45 are two
+complementary tests of one decision on spin composition.
+A conditional all-support exclusion and two finite controls
+change the admissible first-band choices. Consecutive
+uninformative decisions 0. Two internal challenges passed.
+No general solution or exclusion, gravity dual, or new evidence
+about nature. Further work must improve on the combined 157
+rows or pursue a distinct construction. See the [proof and
+reproduction commands](einstein_first_20261225.md).
