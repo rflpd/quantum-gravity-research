@@ -14,3 +14,10 @@ Name the most promising counterexample or the least certain step. -->
 ## Who or what checked it?
 
 <!-- Say what was independent, which inputs were shared, and where to find the first verdict. -->
+
+## Sources, permissions and credit
+
+- [ ] I have the right to contribute my original work under the applicable [project terms](https://github.com/rflpd/quantum-gravity-research/blob/main/LICENSE.md). I identified external material, its sources and any restrictions.
+- [ ] I described any agent assistance and what I personally checked.
+
+<!-- Give preferred credit and roles, including independent checks. For datasets, include version, checksum, transformations and reuse terms. -->

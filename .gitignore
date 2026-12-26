@@ -1,6 +1,10 @@
 # Track research sources explicitly; keep datasets and local runtime state out.
 /*
 !/.gitignore
+!/LICENSE.md
+!/LICENSES/
+!/REUSE.toml
+!/CITATION.cff
 !/README.md
 !/AGENTS.md
 !/CLAUDE.md

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the project and record the commit you used. Credit the relevant authors, papers and datasets separately."
+title: "Project Einstein — Quantum Gravity Research"
+type: software
+authors:
+  - name: "Project Einstein contributors"
+repository-code: "https://github.com/rflpd/quantum-gravity-research"
+license-url: "https://github.com/rflpd/quantum-gravity-research/blob/main/LICENSE.md"
+keywords:
+  - quantum gravity
+  - modular bootstrap
+  - conformal field theory
+  - reproducible research
