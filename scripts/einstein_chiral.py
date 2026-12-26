@@ -6,6 +6,17 @@ from einstein_mixed import ROOT, SHIFT, column, high, low, vacuum
 from einstein_chiral_cap import budget
 
 
+def grid():
+    for i in range(88, 160*32+1):
+        step = 1 if i <= 320 else 4 if i <= 512 else 8 if i <= 864 else 16 if i <= 1536 else 32
+        if i%step:
+            continue
+        k = i//32
+        spins = range(k+1) if k <= 13 else sorted({0, 1, 2, 3, 4, 6, k//3, k//2, 3*k//4, k-1, k})
+        for j in spins:
+            yield i, j
+
+
 def samples():
     a, b, x = R(11)/16, R(3)/4, R(1)/2
     return [(R(7)/20, R(17)/10, 0), (R(7)/40, R(9)/4, 0),

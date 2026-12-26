@@ -5,17 +5,7 @@ from scipy.optimize import linprog
 from flint import arb as R, ctx
 from einstein_mixed import SHIFT, high, low, vacuum, harmonics
 from modular_spin_pilot import whiten
-
-
-def grid():
-    for i in range(88, 160*32+1):
-        step = 1 if i <= 320 else 4 if i <= 512 else 8 if i <= 864 else 16 if i <= 1536 else 32
-        if i%step:
-            continue
-        k = i//32
-        spins = range(k+1) if k <= 13 else sorted({0, 1, 2, 3, 4, 6, k//3, k//2, 3*k//4, k-1, k})
-        for j in spins:
-            yield i, j
+from einstein_chiral import grid
 
 
 def table(rows):

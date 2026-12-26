@@ -11,36 +11,38 @@ or a successful toy theory does not complete it.
 
 ## Current decision · 26 December 2026
 
-**Milestone 1 remains open.** [E57](einstein_prefix_20261226.md)
-reduces the problem to integer feasibility with polynomially many
-cells and rows per order. There is no proof of feasibility at
-unbounded orders. The [temperature checks](einstein_chiral_20261226.md)
-exclude all five recent integer examples by large factors.
-Three new positive real-weight controls pass the 118 E56 equations
-and seven additional S tests. In every case the spin-42 group alone
-exceeds the primary trace budget at (1/4,2) by a factor above 3,698.
+**Milestone 1 remains open.** [E58](einstein_strip_20261226.md)
+found a required population excluded by the old grid and a
+new integer control with 125 equations plus 205 trace ceilings.
+[E59](einstein_twist_20261226.md) gives two-sided bounds at
+each signed spin from 161 in the strip between the shifted and
+classical rotating thresholds. The prior lower guarantee started
+at 948. The tighter finite onset and multiplicity calculation
+are lead results. A fresh reviewer confirmed distinct-dimension
+bounds at 45–129 and 170–947. No full spectrum follows.
 
-**Strategy review after E57.** Keep the theorem and the
-counterexamples. Avoid adding one temperature at a time to the
-same controls. The immediate problem is concentration at high
-spin in a narrow energy range. Use the cumulative chiral ceiling
-across the entire search support to limit such concentrations
-during discovery. Compare with the same 125 equations and record
-which spin and energy are responsible if the obstruction moves.
-This still concerns boundary spectra. Neither gravity dynamics nor
-evidence for a physical model follows from the reduction.
+**Strategy review.** Retire the E57 support and the E58 plan
+of keeping these 128 groups while adding missing copies. The
+E58 example underfills one held-out chiral trace by 96.7% of
+its ceiling, yet already leaves insufficient room for spins
+23–82. Requiring one representative per spin is insufficient.
+At 45–129 at least five different offsets are necessary.
+Shift effort to construction. Further small improvements of
+the numerical spin onset alone would not decide existence.
 
-**Next decision.** Can the 125 equations coexist with a family
-of bounds on all high-spin populations? Start with the analytic
-cost at each grid point, then enforce shared budgets on groups,
-including the two signs separately in exclusions. Preserve the
-candidate grid for comparison and add an unseen chiral challenge.
-A failure of this grid alone cannot settle the continuum. For a
-negative result require an all-support certificate with a tail
-proof. For a positive result verify the constraints and test
-integer counts if the support permits motion. If concentration
-moves again, switch to a continuous bound in both temperatures
-or a controlled infinite construction.
+**Next decision.** Can positive discrete measures at each
+signed spin reproduce multiple E59 projected moments while
+leaving a viable low spectrum? Construct candidate quadrature
+rules in exp(−πhδ) starting with spins 23–99. Preserve the two
+required intervals and integer counts. Reserve different
+temperatures for an independent test. First verify the predicted
+fractions of the E58 held-out trace and measure errors in the
+unseen moments. Compare at fixed E58 equalities and ceilings.
+Derive a uniform tail estimate before claiming any infinite
+extension. If the residual low equations fail, distinguish
+the chosen high-spin measures from all admissible measures by
+a separating inequality. Reassess the gravitational dictionary
+and competing constructions before a large search.
 
 ## Progression and decision rule
 

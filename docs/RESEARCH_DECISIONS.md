@@ -1,5 +1,19 @@
 # Physics research decisions
 
+## 26 December 2026 — Project Einstein, E58–59
+
+The E6 multiplicity formula now holds from |J|=161, with
+a matching upper scale. Every signed spin 45–129 requires
+at least five distinct dimensions in two open intervals.
+A new integer control passes 125 equalities and 205 budgets.
+It cannot be repaired by adding levels. Its missing spins
+23–82 must carry about 98.902% of one chiral trace.
+See docs/einstein_strip_20261226.md, docs/einstein_twist_20261226.md
+and docs/project_einstein.md. Existence remains open. Next
+construct a distributed high-spin contribution from projected
+moments. Check the guard and start a fresh watcher for long
+work. The VM has not been provisioned.
+
 ## 26 December 2026 — Project Einstein, E57
 
 Proved a polynomial-size finite integer hierarchy equivalent
@@ -1527,3 +1541,76 @@ real fits. Each still exceeds the held-out budget by >3698 from
 the spin-42 pair alone. Next use uniform population constraints.
 See einstein_prefix_20261226.md and einstein_chiral_20261226.md.
 No solution, general exclusion or physical discovery is claimed.
+
+E58 · 26 December 2026. E57 advanced the reduction and found a
+common failure. Keep 125 equalities and the old candidate grid.
+Use the E57 analytic cost across all columns and bound shared
+populations using real chiral samples covering and extending the
+failed pairs. Test the first survivors at the unused pair
+(21/100,19/10). Verify positive solutions with intervals and
+check integer feasibility if interior motion permits. If the
+failure moves, test whether a discrete high-spin grid misses
+required twist intervals using chiral Laplace moments and a
+continuum argument. A grid failure alone proves no exclusion.
+Budget 1800 cumulative solver seconds.
+
+E58 interim. The optimizer returned single-cell fits and rejected
+the 205 shared tests on the mode-88 grid. Check a restricted
+hypothesis using only one of the fitted S differences and four
+shared ceilings. Target a mandatory interval 1<t−J<7/2 with
+44<J<130. If proved, add the missing strip only and compare
+against exactly the same grid and tests before further changes.
+
+E58 first solve. Adding 85 points at t−|J|=2 returned a
+numerical solution, but the 127-column interval solve had
+negative weights. The scaled matrix condition was about
+4.7 × 10^9. Retain this false positive and test preconditioning.
+Extend the strip proof using a positive moment matrix in
+exp(−πh(t−J)). Remove low and high J by tilting both inverse
+temperatures in opposite directions. Compare ordinary diagonal
+and intermediate (1,1/r) bounds on the dual. Try to force
+multiple distinct twist values on moderate spin intervals.
+
+E58 extension. Reconditioning and shifting movable nodes produced
+a candidate integer control. The aggregated moment pilot suggested
+multiple offsets in each strip. Try a signed Fourier projection
+with unequal real temperatures and an improved dual estimate via
+one intermediate temperature. Target multiple distinct offsets
+in 0<δ<1 and 1<δ<7/2 at each signed spin 45 to 129.
+Compare E47's four distinct dimensions at δ<18.75 and E6's
+classical strip guarantee for |J|≥948. Bound all aliases before
+drawing a conclusion. Retain a cleanly replayable finite range.
+
+E59 · The E58 projection pilot indicates a possible improvement
+of the E6 onset. Test 45–129 for two plus three distinct levels
+and 170–947 for strict membership between the shifted and
+classical thresholds, all per signed spin. Use the E6 theorem
+unchanged above 947. Certify the full ranges, seek an independent
+reconstruction and record any failing endpoint. Same joint solver
+budget as E58. No change to the multiplicity theorem at 948.
+
+E59 secondary. The spin-by-spin projection gave positive index
+on 170–947. Convert existence to multiplicity using an explicit
+positive direction of the localizing matrix and a uniform bound
+on the polynomial over its positive interval. Test fixed directions
+over each spin range. Check direct moment sums with Arb before
+stating any quantitative bound. Compare to E6 at its own onset.
+
+E59 quantitative extension. Fixed polynomial directions passed the
+E6 lower target for 161–947 but fell short at 160. Pair the lower
+test with the highest moment upper bound and the E6 r=10 upper
+estimate. Replay the finite inequalities using the reviewer's
+different alias and vacuum estimates and a second polynomial
+enclosure. This is lead follow-up on shared inputs, not an
+independent verdict on the strengthening.
+
+E58–59 outcome. The lower spin endpoint of the empty-grid
+obstruction was corrected to 48 after enumerating two half-step
+exceptions. The real and integer refits survived all stated
+equalities and budgets. A held-out deficit plus a bound on the
+missing spin fraction excludes append-only repair of the integer
+control. The signed dimension tests passed independent challenge.
+The count extension to 161 and the upper bound passed two lead
+calculations with different tail estimates. See both new reports.
+Next try construction with projected measures. No milestone
+closure, external validation or physical discovery.

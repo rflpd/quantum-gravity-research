@@ -1,5 +1,19 @@
 # Research State: Start Here
 
+## 26 December 2026 — Project Einstein, E58–59
+
+The E6 multiplicity formula now holds from |J|=161, with
+a matching upper scale. Every signed spin 45–129 requires
+at least five distinct dimensions in two open intervals.
+A new integer control passes 125 equalities and 205 budgets.
+It cannot be repaired by adding levels. Its missing spins
+23–82 must carry about 98.902% of one chiral trace.
+See docs/einstein_strip_20261226.md, docs/einstein_twist_20261226.md
+and docs/project_einstein.md. Existence remains open. Next
+construct a distributed high-spin contribution from projected
+moments. Check the guard and start a fresh watcher for long
+work. The VM has not been provisioned.
+
 ## 26 December 2026 — Project Einstein, E57
 
 Proved a polynomial-size finite integer hierarchy equivalent

@@ -325,3 +325,16 @@ For finite fits, compare each spin group to the whole chiral
 primary budget. Record the largest contribution and a held-out
 temperature pair. Sparse positive supports can put almost the
 entire trace on a single rotating group at an unused pair.
+
+## E58–59 · audit the actual grid and thermal weights
+
+Enumerate support on both sides of every mesh change. Two
+half-step exceptions at 46.5 and 47.5 defeated the first
+description of an empty strip. Removing spins up through 47
+preserves the analytic obstruction. A numerical fit with residual
+under 6 × 10⁻¹⁰ had nine negative weights. Keep the failed
+support and the preconditioned positive control. Retain the
+right chiral normalization when reprojecting individual spins.
+A deficit can preclude extensions by positive additions if the
+missing spin groups have independent lower bounds. Report
+reviewer coverage separately from later quantitative refinements.
