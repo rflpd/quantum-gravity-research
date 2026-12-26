@@ -1,0 +1,16 @@
+## What question did you try to settle?
+
+<!-- State the claim, the assumptions and the outcome that would have changed your mind. -->
+
+## What changed?
+
+<!-- Distinguish an example, a numerical observation, a proof and a refutation. Include the part still open. -->
+
+## How can someone challenge it?
+
+<!-- Give a short argument or the exact commands, input version, precision and cutoffs.
+Name the most promising counterexample or the least certain step. -->
+
+## Who or what checked it?
+
+<!-- Say what was independent, which inputs were shared, and where to find the first verdict. -->

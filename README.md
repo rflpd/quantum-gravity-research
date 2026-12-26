@@ -1,7 +1,8 @@
 # Quantum Gravity Research
 
-**Joining the project?** [Pick an open problem](CLAUDE.md) or read
-[the current research decision](docs/project_einstein.md).
+**Joining the project?** [Pick an open problem](CLAUDE.md), read
+[the current decision](docs/project_einstein.md) and follow the
+[branching and review guide](CONTRIBUTING.md).
 
 [Finite spin pilot](docs/finite_spin_pilot_20261223.md) and
 [internal review record](docs/REVIEW_LESSONS.md). We obtained a

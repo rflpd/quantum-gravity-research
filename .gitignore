@@ -4,6 +4,10 @@
 !/README.md
 !/AGENTS.md
 !/CLAUDE.md
+!/CONTRIBUTING.md
+!/.github/
+/.github/*
+!/.github/pull_request_template.md
 !/AGENT_HANDOFF.md
 !/requirements*.txt
 !/docs/

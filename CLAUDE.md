@@ -75,8 +75,8 @@ assumptions. An exclusion using either has narrower scope.
 * Use a short issue or draft pull request to stake out a question and
   name the observation that would change your mind. Check existing work
   before a long run. A fresh idea can go straight to a derivation.
-* Work on separate branches. Keep main available for the shared
-  checkpoints. Let the other person see the equations and raw inputs
+* Follow the [branching and review guide](CONTRIBUTING.md). Give each
+  idea its own branch and leave shared numbering to the maintainer. Let the other person see the equations and raw inputs
   before the claimed answer when an independent prediction is possible.
 * Put the proof or counterexample, exact rerun command, dependencies,
   cutoffs and largest unresolved assumption together. Include the
