@@ -1990,3 +1990,90 @@ through 5e17 can pass 133 rows and 205 caps, yet two further
 rows separately eliminate this family. Use both next and test
 whether a separating inequality works without a spin cutoff.
 See einstein_two_20261226.md for assumptions, limitations and replay.
+
+E82 · 26 December 2026. For milestone 1 combine the E79
+equality with the previously unused (0.2,1.8) S row, keeping
+the E80 equations and 205 bounds fixed. Test zero spin two
+through t=3. A certified positive solution would retire any
+separation by this finite set of rows. Seek integer counts too.
+If the search fails, test a separating combination over full
+support. Neither outcome alone proves a full theory. Assess
+the required high-spin response independently of the grid.
+Local batch cap 1800 aggregate solver CPU seconds.
+
+E83 · 26 December 2026. The joint E82 numerical search found
+a positive basis. Can it absorb an arbitrary paired infinite tail
+above an explicit cutoff, including the dense E65 prescription?
+Use one common chiral trace norm, verify domination of every test
+including polynomial growth and dual rows, and check a nonzero
+modular defect uniform over the resulting completions. Attempt
+t≥1024 first, then lower that only if useful. This tests whether
+combining exact finite constraints with asymptotic behavior of
+both sectors can close the problem. Reassess the programme after
+this experiment. Share the E82 batch and cap.
+
+E82–83 outcome and strategy review · 26 December 2026.
+The E80 family was too restrictive. All 135 tests and 205 caps
+admit new integer examples with no spin two in the band and an
+arbitrary paired tail at t≥1024 under the stated trace bound.
+A further S check rejects the entire constructed family. This
+includes the E65 tail and would even work with the high-energy
+portion of a hypothetical paired solution. E74–77 furnished
+local filters requiring unknown amplitudes. E78–81 supplied an
+upper count and a finite ambiguity. E82–83 show why adding a
+correct asymptotic sector to these tests still cannot certify a
+completion. Ten experiments reviewed. No consecutive uninformative
+results. Retire incremental finite fits absent a uniform exhaustiveness
+argument. The main alternative of reconstructing from cusp
+amplitudes needs their values. Prefer a condition that can be
+tested directly on a candidate tail without Maass data.
+
+E84 · 26 December 2026. Compare against E68 uniqueness from
+high spins. Seek an error-controlled reconstruction of individual
+integer populations below an energy cutoff from only the trace
+above that cutoff, using modular images approaching rational
+points and finite Fourier inversion. Test on a square lattice
+without supplying its low counts to the estimator. Require an
+integer inconsistency after a controlled corruption. Stop if
+the error needs unknown low counts without any way to bound
+them. Preserve a criterion for full modularity separately from
+the count test. Local analytic batch, 1800 aggregate CPU seconds.
+
+E84 pilot · 26 December 2026. Exact signed recovery on a
+lattice and failure on its integer half-tail. The n² growth
+in absolute trace precision near the rational cusp is prohibitive
+at c=64. E85 tests a different inverse. Use finite, ordinary
+S samples at moderate heights and a dual Taylor approximation to
+the counts over 11/4≤t<3. Require an explicit finite cutoff,
+whole-domain uncertainty <1/2 per signed spin including input
+error, and compare the direct approach to E84. If this works
+we can test proposals on ordinary data without supplying any
+low counts. Otherwise retain the limit only. Share E84 cap.
+
+E85 comparison freeze. Use 234 S pairs at x=k/16, y=1/2+3i/100
+for i=0,…,25 and k=0,…,8. Use degree 22, weights frozen in
+census-weights.json, known primary interval 3≤t<120 and absolute
+input errors ≤1e−21 per component of each difference. A fresh
+reviewer receives only weights, conventions and claim. Try the
+previously rejected E58 spectrum as a stronger adverse check.
+Does its middle portion alone already force an inconsistency
+independent of all choices of levels outside the interval?
+
+E85 additional control. E58 middle alone is excluded. Test if
+the entire E82–83 family can be excluded using only its middle,
+allowing arbitrary replacements at t<3 and t≥120. If interval
+uncertainty dominates, record the failure without narrowing the
+family. Reuse the same frozen weights and E84–85 batch.
+
+E84–85 outcome · 26 December 2026. E84 recovers signed counts
+from the complementary trace using a common sequence of modular
+images. The square lattice succeeds and its integer half-tail
+fails. E85 replaces the limit with 234 differences from a finite
+middle interval and explicit tail bounds. A separate internal
+checker established total error below 0.079 for each projection.
+E58 and the entire E82–83 family fail even allowing arbitrary
+low and high replacements while keeping the middle. See
+einstein_census_20261226.md. Use integrality or a certified
+inequality to constrain possible middles next. Do not count
+linear recombinations as new independent equations. Two
+experiments since strategy review, zero consecutive uninformative.

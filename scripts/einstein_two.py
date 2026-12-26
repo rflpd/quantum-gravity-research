@@ -135,10 +135,11 @@ def budgets(data,rat,ids):
     return slacks,held
 
 
-def contraction(rows,data):
-    extra,p=tests(),2*R.pi()
-    free=[item for i,item in enumerate(data) if i not in LOCKED]
-    if len(free)!=133 or not {0,1}.issubset(LOCKED):
+def contraction(rows,data,*,extra=None,locked=LOCKED,polynomial=None,initial_limit="4e-18"):
+    extra,p=tests() if extra is None else extra,2*R.pi()
+    free=[item for i,item in enumerate(data) if i not in locked]
+    n=len(rows)+len(extra)+int(polynomial is not None)
+    if len(free)!=n or not {0,1}.issubset(locked):
         raise ArithmeticError('movable anchors')
     def jacobian(t,j,w,moving):
         h=R(0,R('1e-16')) if moving else R(0)
@@ -156,16 +157,22 @@ def contraction(rows,data):
                 u,v=f(t),f.derivative()(t)
             values.append(v*a+u*(b-p*a))
         values.extend(derivative(t+h,j,s) for s in extra)
+        if polynomial is not None:
+            g=polynomial(j)(arg)
+            values.append(g.derivative()(h)-p*g(h))
         scale=w*(-p*h).exp()
         return [x*scale for x in values]
     J=M([jacobian(t,j,w,False) for t,j,w in free]).transpose()
     inv=J.inv()
     def error(t,j):
         unit=(-p*(t+SHIFT)).exp()
-        return [unit*x for x in column(rows,t,j)+[equation(t,j,s) for s in extra]]
+        values=column(rows,t,j)+[equation(t,j,s) for s in extra]
+        if polynomial is not None:
+            values.append(polynomial(j)(t))
+        return [unit*x for x in values]
     err=row_norm(inv*M([error(t,j) for t,j,_ in data]).transpose())
     print('initial error',err.str(7),flush=True)
-    if not err<R('4e-18'):
+    if not err<R(initial_limit):
         raise ArithmeticError('initial error')
     with ctx.workdps(210):
         H=M([jacobian(t,j,w,True) for t,j,w in free]).transpose()

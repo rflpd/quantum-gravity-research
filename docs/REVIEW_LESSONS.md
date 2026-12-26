@@ -425,3 +425,18 @@ An aggregate cancellation bound does not apply to individual modes.
 * Reject a whole family with a uniform residual when possible.
   Record the distinction between checking the contraction argument
   and independently verifying the input bounds.
+
+## E82–85 · What a finite inverse establishes
+
+* A uniform tail cap must cover both chiral orientations. Equal
+  spin populations after summing over energies are insufficient.
+  Use the adverse sign test in test_einstein_graft.py.
+* Recover counts with the actual decimal coefficients. In the
+  proof sum weighted Taylor coefficients before taking absolute
+  values. Include remainder, all high states and adversarial
+  trace errors separately. Verify the imaginary angular sign
+  with an asymmetric input. Keep a failing coefficient change.
+* A negative inferred count outside the error bounds excludes
+  the specified middle of the spectrum. It does not exclude all
+  middles. An exactly rounded count still needs actual levels,
+  a consistent tail and the full modular identity.

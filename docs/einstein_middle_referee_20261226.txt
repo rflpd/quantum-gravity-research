@@ -1,0 +1,80 @@
+FIRST VERDICT | Isolated internal referee | 2026-12-26
+
+PASS conditional on the brief. I found no counterexample. The supplied
+decimal weights certify unique nearest-integer reconstruction of the five
+multiplicity projections. This establishes neither existence of a spectrum
+nor recovery of individual dimensions or of distinct-level counts.
+
+Exposure before verdict
+Only the supplied instructions and claim, the installed physics-certificate-review
+skill, quota guard and watcher readings, the permitted weights85.json, Python
+and python-flint, my process checks and my own computations. No other project
+materials, prior results, outside sources, feedback or delegation.
+
+Strict upper bounds on absolute errors
+Projection        low         t>=120       input       combined
+N0                .002311     3.075e-9     .076170     .078481
+N+1 + N-1         .004117     8.788e-10    .044419     .048536
+N+2 + N-2         .007069     7.337e-10    .022828     .029896
+N+1 - N-1         .006990     2.918e-9     .022713     .029702
+N+2 - N-2         .005814     4.270e-9     .030460     .036273
+The combined bounds use unrounded enclosures. Each signed error lies
+between minus and plus the last entry. N_J counts all nonvacuum primaries
+of signed spin J in [11/4,3), with multiplicity. All other spins there
+vanish. Round the five estimates first. For j=1,2 take (sum+difference)/2
+for +j and (sum-difference)/2 for -j. Parity follows from the hypothesis.
+
+Proof and checks
+Write p=2*pi, a=11/4, g=21/4. On the imaginary axis the four signed
+vacuum terms give V(y)=sqrt(y) exp(p*g*y) (1-exp(-p*y))^2. The checker
+sums the four terms directly. At general x the last factor is the product
+of the two conjugate factors with phases +/-p*x. For F=K+L+H, where L
+is the low band and H starts at 120, S invariance gives exactly
+  K(Sz)-K(z) = L(z)-L(Sz) + H(z)-H(Sz).
+S sends (x,y) to (-x/d,y/d), d=x^2+y^2. In particular the minus on
+the transformed x matters for imaginary components. I evaluated all five
+signed spins separately using phases exp(i*p*J*x) with no factor of two.
+The point order uses i outermost and k innermost with real y increments .03.
+
+S implies dF(iy)/dy at y=1 is zero. Convergence at smaller positive y
+dominates the differentiated sum locally, by absorbing the linear t
+factor in exponential decay. Thus
+  B=V'(1)=sum_nonvac N D(t),   D(t)=(p*t-1/2) exp(-p*t).
+D is positive and decreasing on [a,infinity), so the entire low multiplicity
+is at most B/D(3) < 5.918e22. This single budget covers all spins together.
+
+For each column and signed spin set t=23/8+u/8, |u|<=1. At each original
+or transformed point of height v the exponential in u is exp(w*u) with
+w=-p*v/8. I summed the weighted coefficients including the phase, sign,
+sqrt(v) and central exponential through degree 49, subtracted the integer
+target from the constant term, and added absolute coefficient bounds.
+For each term the additional exponential remainder is at most
+exp(|w|)*|w|^50/50! times the absolute prefactor, bounding angular
+magnitude by one. This covers both endpoints and every interior point.
+Multiply the maximum across signed spins by B/D(3). The estimate at 3
+is only a continuity bound. Terms at 3 belong to K.
+
+For q=sqrt(g/120), Y=1/q, positivity at zero phase and S give
+  F(iq)=F(iY) <= V(Y)+sqrt(Y)*B*exp(-p*(Y-1)*a)/(p*a-1/2).
+This follows by dividing each nonvacuum exponential at Y by D(t).
+For each height v>=1/2>q the full omitted tail in either component
+is at most sqrt(v/q)*exp(-p*(v-q)*120)*F(iq), since V(q)>=0.
+This includes t=120 and arbitrarily high spins. I added both heights'
+bounds with absolute weights. Input error costs 1e-21 times the column
+one-norm even for adversarial simultaneous errors.
+
+Assumptions and implementation
+No additional physical or spectral assumption is needed. The known band
+must supply the stated component accuracy on the differences, including
+vacuum and correct band membership. These are errors on each difference,
+not on each state. No statistical cancellation or spin symmetry is used.
+Weights are the literal supplied decimals. Weighted sums are mathematical
+ones. An implementation must control any additional rounding, e.g. by
+interval arithmetic with error below 0.42 per final projection. Ordinary
+floating point precision is not presumed sufficient. No particular K data
+or numerical evaluation of K was provided or certified.
+
+Replay from the specified working directory
+PYTHONPATH=$PWD/.venv-bootstrap/lib/python3.14/site-packages python /tmp/verify85.py
+The standalone checker uses 320-bit Arb enclosures and asserts every entry
+of the table, with no fitted parameters needed from any prior calculation.

@@ -1,5 +1,19 @@
 # Research State: Start Here
 
+## 26 December 2026 — Project Einstein, E82–85
+
+Read docs/einstein_census_20261226.md and the current decision in
+docs/project_einstein.md. Signed counts at 8≤Δ<8.25 would follow
+from 234 middle trace differences on 8.25≤Δ<125.25. The frozen
+inverse was checked by an isolated internal reviewer. The middle
+of E58 and all examples in docs/einstein_graft_20261226.md fail,
+even allowing both ends to change arbitrarily. No full spectrum
+or actual counts found. E83 strategy review retired incremental
+finite fits. Next constrain the middle using integer information
+or an all-support inequality. Two experiments since review.
+31 tests passed. Run the live guard before resuming and start
+a new watcher for long work. No VM or outside work launched.
+
 ## 26 December 2026 — Project Einstein, E78–81
 
 Read docs/einstein_two_20261226.md. The new spin-two count

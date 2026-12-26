@@ -11,22 +11,30 @@ or a successful toy theory does not complete it.
 
 ## Current decision · 26 December 2026
 
-**Milestone 1 remains open.** [E78–81](einstein_two_20261226.md)
-bound the spin-two count in the [E77](einstein_local_wave_20261226.md)
-interval 11/4≤t≤3 from above. The lower bound remains zero.
-An entire family with integer multiplicities satisfies 133
-equations and 205 inequalities. Two new constraints each reject
-every member. This is a limitation of these finite checks.
+**Milestone 1 remains open.** [E82–83](einstein_graft_20261226.md)
+let almost arbitrary paired tails above t=1024 pass 135 equations
+and 205 inequalities. [E84–85](einstein_census_20261226.md) go
+in the opposite direction. Every full solution's t in [3,120)
+determines its five signed primary counts below 3 by an explicit
+finite linear estimator and rounding. Even arbitrary changes at
+both ends cannot repair the middle of the examples. The inverse
+was checked independently inside the project. There is no known
+admissible middle and no evidence yet for a full CFT or bulk dual.
 
-**Decision.** Combine the E79 equality with the unused S equation
-at (0.2,1.8). Seek a separating inequality valid on the entire
-support with zero spin two in that band. If a new finite control
-survives, identify what the high-spin sector must contribute
-jointly to these two equations. Do not iterate adding individual
-rows without a route to uniform tail control. Compare with an
-analytic construction of the [E73](einstein_radius_20261226.md)
-cusp response tied to primary levels. Review after E83 or sooner
-under the decision rule below.
+**Decision.** Retire row-by-row finite fits. Use the E85 equations
+to constrain the middle directly. Seek a signed linear combination
+whose middle response and infinite remainder are certifiable on
+the full support, including rays approaching the twist boundary.
+First test the alternative of zero spin two over 11/4≤t<3.
+The point t=3 belongs to the middle. Compare against E81 and
+general constraints from the angular and thermal rows. Check if
+integrality supplies information beyond the span of the sampled
+S equations. An estimator built from the same equations cannot
+add independent linear information by itself. If no separation
+appears, test the alternative of constructing a cusp contribution
+with the required low counts and a controlled modular residual.
+Two experiments since the E83 review. Review again by E93 or
+sooner under the standing decision rule.
 
 ## Progression and decision rule
 
