@@ -1,5 +1,17 @@
 # Physics research decisions
 
+## 26 December 2026 — Project Einstein, E63–65
+
+E62 fails individual spins and has insufficient distinct support
+at all sufficiently large spins. Conditional E64 lower density
+in s=√((Δ−|J|−21/4)/2) is one per 1/√|J| in fixed intervals.
+See docs/einstein_laguerre_20261226.md, including the correction
+to the internal review. E65 raises order and passes the moving
+circle and finite checks. See docs/einstein_dense_20261226.md.
+Existence remains open. Next check prior art, physical meaning
+and matching across spins. Check quota on resume and start a
+fresh watcher for long work. No guest has been provisioned.
+
 ## 26 December 2026 — Project Einstein, E61–62
 
 No change below any fixed spin can complete the E60 sharp tower.
@@ -1692,3 +1704,42 @@ the filtered growth and off-resonant bound. See einstein_edge_20261226.md
 and einstein_delay_20261226.md. Exact S remains open. Seek flat
 matching against analytic bounded-spin data or an obstruction
 independent of rounding before new finite fits.
+
+E63 · 26 December 2026. Try to falsify E62 at a single spin
+where the right temperature grows with √j. Use E59 angular
+projection on the full support, and include all rounding errors
+of two copies per node. Test j=1023 then 4095 at l=1/(2D)
+and r near D/4. Reserve j=2047 for independent challenge. If
+excluded, isolate node support vs weights, then seek a uniform
+joint estimate for a changed rule. Otherwise return to boundary
+matching. No conclusion about unrelated spectra. Local 1800
+cumulative solver seconds, no outside work.
+
+E64 · 26 December 2026. The single-spin trial found a discrepancy.
+Test whether any weights can save the E62 nodes. Extend E20 to a
+complex B circle and transfer polynomials to a Laguerre reference
+measure with a logarithmic chord. Aim for a uniform lower density
+of distinct dimensions in every fixed interval of √V, V=(Δ−a−j)/2.
+Compare against Legendre support, independent of quadrature weights.
+If the constant is insufficient, retain the finite E63 exclusion
+and measure the limiting obstruction. Same local budget.
+
+E65 · 26 December 2026. E64 rules out reweighting the E62 support.
+Use 32+8 floor(√(2^(k+1)))+m² common nodes. Radius-one Cauchy
+error predicts margin for the E64 moving complex contour.
+Recheck 1023, 2047 and 4095 at r=D/4, the added D/8 at 1023
+and reserve 3071 at D/5. Test all allowed rounding errors and
+tails at these spins. Retain E62 smoothing and joint rounding.
+No low solve. Same solver cap. A failure redirects the proposed
+repair to nonuniform rules. Passing leaves exact S open.
+
+E63–65 outcome. The prescribed E62 weights fail three selected
+spins and a reserved point. An independent calculation at 2047 by
+an isolated reviewer confirms incompatibility. E64 gives a
+conditional unit lower density per √j in s, plus an explicit
+obstruction to all reweightings of the old support at j≥672000000.
+Keep the zero-count correction with the first review. E65 raises
+the quadrature order, controls the moving circle and passes all
+five finite challenges, 3424 earlier projections and 205 upper
+budgets. Full modular existence unresolved. See the Laguerre
+and dense reports. Reassess prior work before a novelty claim.

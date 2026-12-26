@@ -101,12 +101,12 @@ def samples(j, m, n):
         yield 2*s*s, total*4*w/x
 
 
-def example(k=4, m=0):
+def example(k=4, m=0, factor=1):
     """A finite dyadic block, with rational approximations checked by balls."""
-    if k < 4 or m < 0:
+    if k < 4 or m < 0 or factor not in (1, 8):
         raise ValueError('index')
     first, end = max(23, 2**k), 2**(k+1)
-    h, n = end-first, 32+isqrt(end)+m*m
+    h, n = end-first, 32+factor*isqrt(end)+m*m
     with ctx.workprec(700+end+m*m+40*(isqrt(end)+m)):
         pts = [p for j in range(first, end) for p in samples(j, m, n)]
         scale = 2**(end+m*m+2)

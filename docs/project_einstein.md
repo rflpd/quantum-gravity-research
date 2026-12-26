@@ -11,32 +11,31 @@ or a successful toy theory does not complete it.
 
 ## Current decision · 26 December 2026
 
-**Milestone 1 remains open.** [E61](einstein_edge_20261226.md)
-excludes the E60 high sector under arbitrary bounded-spin repairs,
-including infinite real-weight ones. A sharp denominator switch
-creates an exponential excess in a two-temperature comparison.
-[E62](einstein_delay_20261226.md) spreads out each switch and
-rounds copies jointly. The new sector preserves both single-spin
-limits and has only a polylogarithmic absolute remainder after
-vacuum subtraction at each fixed rational angle. The two main
-analytic estimates received independent internal challenges.
+**Milestone 1 remains open.** [E63–64](einstein_laguerre_20261226.md)
+exclude the E62 weights at specific spins, then the entire support
+at sufficiently large spins. The conditional lower density is
+one per 1/√j in s=√((Δ−j−21/4)/2) on fixed intervals. This
+forces at least (1/√24−o(1))√j distinct dimensions between the
+shifted and classical rotating thresholds per sign. Independent
+internal work checked the 2047 interval, moment transfer and complex
+temperature projection. The first root-count argument needed a
+correction. The explicit onset and gap refinements are lead work.
 
-**Strategy review.** Stop fitting low levels to E60. Thousands
-of projections and both single-spin tests missed the defect.
-Do not transfer the E60 low fit to E62. The milestone still tests
-a shifted rotating threshold in three-dimensional gravity. A
-particular regularization of the vacuum images failing does not
-invalidate that threshold or exclude a different theory.
+**Strategy review.** Retire reweighting E62. [E65](einstein_dense_20261226.md)
+has sufficient resolution for the moving-circle estimate and
+passes the five new finite probes. No low spectrum is attached.
+The lower density could be of independent interest even if this
+construction fails. Check it against the strongest available
+literature and against the gravitational threshold dictionary.
+Keep any priority claim pending external validation.
 
-**Next decision.** For E62 exact S would force the regular high
-remainder at fixed r to match analytic low data up to a flat error
-of order exp(−c l^(−1/3)) times the prefactor. Can one isolate
-a contradiction independent of allowed integer adjustments, or
-construct bounded errors with compatible boundary values? Compare
-rational twists together, keeping the positive opposite temperature
-fixed. A successful bound for one angle alone cannot decide S.
-Check other constructions and the physical correspondence before
-expanding a numerical search.
+**Next decision.** Move from individual spin accuracy to controlling
+the sum. At fixed positive r the E65 regular remainder after
+vacuum subtraction must match analytic bounded-spin contributions
+up to a flat error. Separate the effect of rounding from the
+unrounded regularization. Seek an all-rounding obstruction or
+a construction with compatible boundary data. Do not spend a
+batch refitting low levels to individual E63 probes.
 
 ## Progression and decision rule
 

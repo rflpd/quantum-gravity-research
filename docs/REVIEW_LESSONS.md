@@ -359,3 +359,15 @@ shift that reverses the sign and a half average that cancels it.
 In E62 the delay distribution is averaged before rounding or taking
 absolute values. An individual random realization lacks that bound.
 Obtain a prefix discrepancy certificate for the actual rounding.
+
+## E63–65 · test coupled limits and track the oscillator frequency
+
+A high sector can meet both single-variable expansions and a
+rational-angle estimate yet miss a single-spin trace by orders
+of magnitude when the other temperature grows with the spin.
+Include all allowed integer changes before blaming support. In a
+root count check the square of the scaled coordinate relative to
+the squared frequency. The first Laguerre reviewer dropped a
+nonvanishing relative correction at fixed circle radius. Preserve
+the correction, or prove a uniform estimate on moving circles.
+The finite onset calculation keeps the entire correction.

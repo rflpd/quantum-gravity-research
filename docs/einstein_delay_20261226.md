@@ -191,3 +191,9 @@ omission bounds all 3,424 E60 spin projections pass, with worst
 distance below 9.36×10⁻⁹ of an interval radius. All 205 upper
 budgets pass with minimum relative slack about 7.63128×10⁻²⁵
 at (1/8,9/4). The 125-equation low fit has not been transferred.
+
+## Subsequent test
+
+[E63–64](einstein_laguerre_20261226.md) excludes this candidate
+including any reweighting of its nodes at sufficiently large spins.
+See [E65](einstein_dense_20261226.md) for the revised construction.
