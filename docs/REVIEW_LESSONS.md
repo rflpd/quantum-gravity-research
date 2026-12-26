@@ -347,3 +347,15 @@ entire high trace in interval arithmetic. A slack of order 10⁻²⁵
 vanishes in binary64 around one. The first proposed support had
 two negative weights after exact refitting. Preserve it as a
 regression case. Recheck the held equation after any repair.
+
+## E61–62 · test the sum after the per-spin limits
+
+A sharp denominator threshold can pass both single-spin limits
+and thousands of interval checks yet produce an exponential
+error in the total trace. Compare two temperatures before taking
+absolute errors. In E61 a ray error at s=0 is shared between tests.
+Treating it twice as independent misses the sign. Test a unit
+shift that reverses the sign and a half average that cancels it.
+In E62 the delay distribution is averaged before rounding or taking
+absolute values. An individual random realization lacks that bound.
+Obtain a prefix discrepancy certificate for the actual rounding.

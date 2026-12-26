@@ -11,23 +11,32 @@ or a successful toy theory does not complete it.
 
 ## Current decision · 26 December 2026
 
-**Milestone 1 remains open.** [E60](einstein_packet_20261226.md)
-constructed a positive integer spectrum for every spin magnitude
-from 23 up. It reproduces both limiting expansions and passes all
-tested E59 projections. The specific real-weight low completion
-passes 125 equalities and 205 ceilings yet fails at the held E58
-temperature pair. Its finite low part also omits required hot tails.
-Independent internal review covered the analytic high limits only.
+**Milestone 1 remains open.** [E61](einstein_edge_20261226.md)
+excludes the E60 high sector under arbitrary bounded-spin repairs,
+including infinite real-weight ones. A sharp denominator switch
+creates an exponential excess in a two-temperature comparison.
+[E62](einstein_delay_20261226.md) spreads out each switch and
+rounds copies jointly. The new sector preserves both single-spin
+limits and has only a polylogarithmic absolute remainder after
+vacuum subtraction at each fixed rational angle. The two main
+analytic estimates received independent internal challenges.
 
-**Next decision.** At fixed l+r, isolate the bounded-spin Laurent
-polynomial that remains after high subtraction. Test if any low
-completion can work, with the entire unbounded energy range allowed.
-Use a rigorous dual remainder. If incompatible, identify the
-specific high-choice dependence and compare with other quadratures.
-If viable, develop infinite low tails and address integer counts.
-Keep the physical correspondence and alternatives under review.
-The E58–59 [strategy](einstein_twist_20261226.md) and [E60
-construction](einstein_packet_20261226.md) document the change.
+**Strategy review.** Stop fitting low levels to E60. Thousands
+of projections and both single-spin tests missed the defect.
+Do not transfer the E60 low fit to E62. The milestone still tests
+a shifted rotating threshold in three-dimensional gravity. A
+particular regularization of the vacuum images failing does not
+invalidate that threshold or exclude a different theory.
+
+**Next decision.** For E62 exact S would force the regular high
+remainder at fixed r to match analytic low data up to a flat error
+of order exp(−c l^(−1/3)) times the prefactor. Can one isolate
+a contradiction independent of allowed integer adjustments, or
+construct bounded errors with compatible boundary values? Compare
+rational twists together, keeping the positive opposite temperature
+fixed. A successful bound for one angle alone cannot decide S.
+Check other constructions and the physical correspondence before
+expanding a numerical search.
 
 ## Progression and decision rule
 

@@ -1,5 +1,18 @@
 # Research State: Start Here
 
+## 26 December 2026 — Project Einstein, E61–62
+
+No change below any fixed spin can complete the E60 sharp tower.
+Its filtered residual grows exponentially. The E62 replacement
+uses distributed cutoffs and joint integer rounding. It passes
+the same 3,424 projections, 205 high budgets and two asymptotic
+tests, with an absolute polylog bound after vacuum subtraction
+at each fixed rational angle. See docs/einstein_edge_20261226.md
+and docs/einstein_delay_20261226.md for proofs and review scope.
+Next test flat matching of the regular remainder to low-spin data.
+Existence remains open. Check quota on resume and start a fresh
+watcher for long work. No guest has been provisioned.
+
 ## 26 December 2026 — Project Einstein, E60
 
 An explicit integer high spectrum for |J|≥23 passes both E20–21

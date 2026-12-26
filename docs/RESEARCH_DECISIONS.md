@@ -1,5 +1,18 @@
 # Physics research decisions
 
+## 26 December 2026 — Project Einstein, E61–62
+
+No change below any fixed spin can complete the E60 sharp tower.
+Its filtered residual grows exponentially. The E62 replacement
+uses distributed cutoffs and joint integer rounding. It passes
+the same 3,424 projections, 205 high budgets and two asymptotic
+tests, with an absolute polylog bound after vacuum subtraction
+at each fixed rational angle. See docs/einstein_edge_20261226.md
+and docs/einstein_delay_20261226.md for proofs and review scope.
+Next test flat matching of the regular remainder to low-spin data.
+Existence remains open. Check quota on resume and start a fresh
+watcher for long work. No guest has been provisioned.
+
 ## 26 December 2026 — Project Einstein, E60
 
 An explicit integer high spectrum for |J|≥23 passes both E20–21
@@ -1648,3 +1661,34 @@ passed. The repaired low solution is positive with real weights.
 It fails the E58 held equation by about −8.544×10⁻⁷ of the budget.
 The next question concerns every low completion of this high
 choice. Retire this specific fit. See einstein_packet_20261226.md.
+
+E61 · 26 December 2026. Test every low completion of the E60 tower
+in the first milestone. Its best previous fit fails just one held
+pair. Subtract the full first image in the one-sided hot limit,
+bound the dual trace and isolate the effect of sharp q cutoffs at
+j=q⁴−m². Compare two slowly growing total inverse temperatures.
+Try to prove a sign after cancelling the phase-dependent leading
+part. If unresolved, test a bounded-spin Laurent constraint at finite
+temperatures. A sharp-cutoff obstruction would redirect construction
+toward controlled smoothing. Neither outcome decides all spectra.
+Budget 1800 cumulative local solver seconds.
+
+E62 · 26 December 2026. Test a constructive alternative if E61
+succeeds. Replace the abrupt q entry by averaging over q² independent
+uniform delays 0 through q−1. Use common quadrature on dyadic spin
+blocks and round jointly on residue classes. Seek the vacuum coefficient
+with remainder o(l^−1/2) at every fixed rational angle and fixed
+positive opposite inverse temperature as l tends to zero. Retain the
+two E60 limits. If this fails, identify the earliest broken estimate.
+This would leave exact S, joint limits and low completion open. Same
+local batch budget.
+
+E61–62 outcome. Retire E60 and all fixed shifts of its sharp
+cutoff. An exponential residual precludes every bounded-spin
+repair. A delay average plus joint integer rounding survives
+both earlier limits and gives a polylogarithmic absolute remainder
+at every fixed rational angle. Separate internal reviews verified
+the filtered growth and off-resonant bound. See einstein_edge_20261226.md
+and einstein_delay_20261226.md. Exact S remains open. Seek flat
+matching against analytic bounded-spin data or an obstruction
+independent of rounding before new finite fits.
