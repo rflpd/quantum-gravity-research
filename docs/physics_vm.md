@@ -122,3 +122,31 @@ working checkout took 122.0 and 134.7 seconds elapsed, with 121.6 and
 the reported bounds and residual signs from a fresh guest installation
 before making this routine. Keep provisioning on hold until the host
 and competing reservations are known. No guest was created.
+
+## E91 clean replay
+
+26 December 2026. An on-demand guest is useful to check a fresh OS
+or isolate long computations. We can already rerun the quick checks
+without a VM. A 43 MiB Git export passed on this host in a fresh
+Python 3.14.4 environment with the two pinned dependencies. No Git
+metadata, user site, archive or original environments were needed.
+25 tests and two independent numerical replays took 7.34 seconds
+elapsed, 7.20 seconds user CPU and 51,588 KiB peak RSS per GNU time.
+This is a host baseline. Guest performance and stop control remain
+untested. No guest was provisioned.
+
+After checking the guard and starting the host watcher per AGENTS.md,
+export an identified commit with git archive. In the extracted tree
+with a fresh virtual environment and requirements-bootstrap.txt
+installed, run the following under the host controller.
+
+```sh
+bash scripts/einstein_replay.sh
+```
+
+Expect 25 passing tests and both replays inside the frozen E91
+tolerance. The script uses a temporary directory for the referee
+logs. Capture stdout and stderr with the commit ID. The script
+does not have account access or police the reserve. Keep that
+responsibility with the host. Before provisioning, confirm host
+reservations for other workloads. No access to other guests is needed.

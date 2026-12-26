@@ -21,21 +21,21 @@ leave the scalar sector unchanged and need not be positive.
 [E90](einstein_scalar_compare_20261226.md) shows that two solutions
 differing in scalar counts must have differences of both signs
 at infinitely many levels in total. An extra first-band scalar
-requires a loss below t=15000. That finite extension awaits review.
+requires a loss below t=15000. An isolated
+reviewer accepted the cutoff conditional on the angular identity.
+[E91](einstein_scalar_reference_20261226.md) gives an absolute
+constraint with an independently reproduced integral. A single
+high level can mask the first band in this constraint while
+respecting every thermal upper bound.
 
-**Decision.** Seek an absolute test for one spectrum. Apply the
-E90 Gaussian identity to F minus the E69 modular reference M+6Θ
-with the same vacuum and bounded difference. First bound the
-difference uniformly by modular reduction. Control the small-height
-piece before splitting any scalar sums. Verify both signs of the
-reference weight and all continuum and threshold contributions.
-Compare the resulting scalar constraint with E53. If dominated
-by the truncation error, use a kernel with smaller omitted cost
-or switch to an independent scalar construction. Seek isolated
-challenge on the E90 cutoff argument. Keep the E89 norm and
-positivity tests when restoring rotating sectors. Seven experiments
-since the E83 strategy review. Review again by E93 or sooner under
-the standing rule.
+**Decision.** Test whether changing the radial Schwartz kernel can
+overcome the high-energy convergence barrier for direct scalar
+unfolding. Compare the mandatory growth from the modular vacuum
+with Fourier uncertainty after summing all multiples. Distinguish
+absolute convergence from cancellations after subtraction. If the
+class fails, redirect to coupled angular constraints or a construction
+that controls all spins. Challenge the E91 application and ambiguity.
+Eight experiments since E83. Review by E93 or sooner on a major result.
 
 ## Progression and decision rule
 

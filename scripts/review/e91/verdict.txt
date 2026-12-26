@@ -1,0 +1,143 @@
+FIRST VERDICT  |  isolated integral review  |  2026-12-26
+
+I obtain a strictly negative value. The decimal below has absolute
+error < 5.01e-13 including rounding. The certified line gives a tighter
+enclosure from the split-domain evaluation.
+certified [-1651962415306216548994779971350199872402143489517437604343125918399938193744388456935337367137957465998676354057187670021705924908963962688784689863003571949051807864668219514008086307110110515797507264234429008450754880669630983977320777763211705481167602962962767889859879421055305959852229715336855574039391939134797353288092.4116332684685733202792 +/- 4.44e-23]
+decimal -1651962415306216548994779971350199872402143489517437604343125918399938193744388456935337367137957465998676354057187670021705924908963962688784689863003571949051807864668219514008086307110110515797507264234429008450754880669630983977320777763211705481167602962962767889859879421055305959852229715336855574039391939134797353288092.411633268469
+
+Exposure before this verdict
+Only the question, supplied operating instructions (quota section used),
+infinite-spectrum-verification skill, quota guard and watcher, permitted
+Python/Flint environment including built-in API help and my own computations.
+No answer, feedback, external sources, other project inputs or agents.
+My own preliminary run used a wrong negative-copy inversion, preserved
+only as discarded-before-inversion-fix.log. The derivation below corrects
+it. The verdict is for the given integral alone.
+
+Reproduce from this directory with the designated Python and PYTHONPATH
+pointing to the supplied site-packages directory.
+  python referee.py > corrected.log
+  python cross.py > cross.log
+Short printed component mantissas are for orientation only. The sum
+is formed before formatting. Arb intervals include arithmetic error.
+No empirical convergence estimate is needed.
+
+1. Continuous part
+Write s=1/y. The measure becomes ds/sqrt(s) after reversing endpoints.
+Call the transformed Laplace term C(s). Expanding cosh after using
+2 cosh^2 a = 1+cosh(2a), 2 cosh a cosh b = cosh(a+b)+cosh(a-b),
+the constant terms cancel. With b±=34±2 sqrt(273) I get
+ C(s) = sum_{n>=1} c_n s^n,
+ c_n = Gamma(n) (pi/2)^n / (2n)! *
+       [(84^n+52^n) zeta(2n) - 2(b+^n+b-^n)] / zeta(2n+1).
+Indeed each power t^n integrates against the stated dt/t with
+factor Gamma(n)(s/(2pi))^n. The q exponent is 2n+1. The two Dirichlet
+sums follow from phi = id * mu (Dirichlet convolution) and the inverse
+of zeta. The minus and factor 2 on the Mobius part both survive.
+Positivity also follows before expanding since phi>=|mu| and
+c^2+d^2-2 >= 2(cd-1) >= 0 in the question's notation.
+
+Absolute convergence including before summing q follows by majorizing
+the square bracket with its denominator included by
+ 84^n [2 zeta(2n)+4 zeta(2n+1)] <= 9*84^n.
+Here phi(q)<=q, |mu(q)|<=1 and integral comparison gives zeta(2)<=2,
+zeta(3)<=5/4. Also 4^n/(n binom(2n,n)) starts at 2 and decreases.
+Thus the absolute nth contribution is <=18 (33s)^n/n! since
+10.5 pi < 33. This is summable uniformly on 0<=s<=25 after integration
+(and on every bounded s interval). It controls both interchanges and
+the lower t endpoint. For zeta arguments r>=1500 the code can use
+1 +/- 3*2^-r, by the first term plus integral test.
+
+2. Inversion and finite moments
+Use H(u)=sum_{d>=1} exp(-pi d^2 u), D=u d/du, L=4D(2D+1)(D+1).
+Then L H(s) gives G(y), with polynomial p(x)=-24x+36x^2-8x^3.
+Poisson summation gives 1+2H(s)=s^(-1/2)(1+2H(1/s)).
+L annihilates 1 and s^(-1/2), and acts on the remaining factor as
+ L(-D-1/2)=-8D^3+2D
+in the reciprocal variable. Therefore G(y)=sqrt(y) B(y), with B using
+the polynomial r(x)=6x-24x^2+8x^3. Simply negating p would be wrong.
+Gaussian sums and the required derivatives converge uniformly on
+u>=epsilon>0 by absorbing polynomial powers in half the exponential.
+Direct finite checks at 1,2,1/2,5,1/5 agree with inversion.
+
+Let A(u)=L H(u). The two integrals added by referee.py are
+ int_1^25 A(u)[C(u)+12(sqrt(u)-1)+24 sqrt(u) H(u)] du/sqrt(u)
+ int_1^inf B(u)[C(1/u)+24 H(u)] du/u.
+In the first u=s, in the second u=y. For a=pi d^2 the first uses
+ T_m=int_1^25 u^(m-1/2) exp(-au) du,
+ (m+1/2)T_m=a T_(m+1)+5*25^m exp(-25a)-exp(-a).
+For d<=3 the recurrence runs backwards from |T_3900|<=10*25^3900,
+with this uncertainty propagated. For d>=4 it runs forward from
+the erfc difference divided by d. The second uses
+ W_m=int_1^inf u^(-m) exp(-au) du,
+ m W_(m+1)=exp(-a)-a W_m, with W_1=E_1(a).
+Integer moments in the theta terms follow by integration by parts.
+No huge moment has been replaced with a floating point midpoint.
+
+3. Absolute remainders
+For u>=1, x=pi d^2 u, both polynomials are bounded in magnitude by
+68 x^3. Hence after multiplication by exp(-x) each is bounded by
+15000 exp(-x/2) using the maximum at x=6 for x^3 exp(-x/2).
+Summing from d=m gives <=30000 exp(-1.5 m^2 u) by geometric comparison.
+This also supplies an integrable majorant on the infinite domain.
+The raw theta part 24 H(1/s) <= 12 sqrt(s) by integral comparison.
+Together with C this gives a bound 30 exp(33u) on either P factor.
+
+Omit d>=8 first. With both integration weights <=1 the cost is
+<=2*30000*30 exp(-63)/63. Then omit k>=7. The sqrt(u) cancels in
+the first weight, giving cost <=2*30000*48 exp(-147)/147.
+For n>N bound the omitted C by 36 X^(N+1)/(N+1)! with X=825,N=2600
+or X=33,N=180 respectively, since successive majorants have ratio
+below 1/2. Multiply each by 30000 since int_1^inf exp(-1.5u)du<1.
+tails [1.2456028571608802781780356616824170e-23 +/- 4.08e-58] [2.8234903855622971433006623309271867e-60 +/- 3.29e-95] [2.7756281162903822228958199846980326e-164 +/- 4.43e-199] [2.1076421423818159230127044650760411e-51 +/- 9.00e-87]
+
+4. Independent integration check (same C expansion)
+The check in cross.py stays in s throughout. For d<=3 use normalized
+lower gamma moments P_m=gamma(m+1/2,25a)/Gamma(m+1/2), starting with
+erf(sqrt(25a)) and subtracting the boundary term at each step. This
+forward subtraction needs high precision (9900 bits here). The factor
+multiplying the polynomial moments is
+ a_n/d^(2n+1),  a_n=c_n Gamma(n+1/2)/pi^(n+1/2).
+The duplication formula gives the bases 21/2,13/2,(17±sqrt(273))/4
+and a divisor n. With v=2n+1 the multiplier from p is
+ v[-12 P_(n+1)+9(v+2)P_(n+2)-(v+2)(v+4)P_(n+3)].
+These three modes cost <=3*10*15000 times the same C remainder at
+X=825 since int_0^25 ds/sqrt(s)=10, and the 15000 bound holds even
+for x<1 by maximizing each monomial times exp(-x/2).
+
+For d>=4 extend the continuous integral to infinity. On s>=25 use
+68 x^3 exp(-x) <= 68*30^3 exp(-0.9x), sum geometrically, and apply
+0.9*3*16-33>10. The added magnitude is <=2*68*30^3*18 exp(-250)/10.
+Full moments now have all P_m=1, giving -2n(4n^2-1). The d sum is
+zeta(v)-1-2^(-v)-3^(-v). The interchange is absolute since
+ |a_n| <= 6*(10.5)^n/n
+by the zeta formula using b+^n+b-^n <= 68^n, and the sum of
+absolute polynomial moments relative to the base moment
+is O(n^3), and sum_{d>=4} d^(-v) <= 4^(-v)(1+2/n).
+For n>=221 the signed moment magnitude after integration is thus
+<=48 n^2 (0.66)^n, with successive bound ratio <0.70. The code
+allows an extra factor two in this tail.
+
+For the pure theta term put f=sqrt(s)(1+2H(s)), primes denoting
+d/d log s. In log s the integrand is 6(f-1)(8f'''-2f'). Hence the
+integral is the endpoint difference of
+ 6[8(f-1)f''-4(f')^2-f^2+2f].
+At zero the bracket tends to 1 by Poisson and Gaussian decay. At
+25 only the constant mode and d=1 are retained. For d>=2, x=25 pi d^2,
+each omitted term of f,f',f'' is <=20 x^2 exp(-x) <=
+20*20^2 exp(-0.9x), because x>=300. Summing gives <2e-113 per
+quantity. The three partial derivatives of the endpoint expression
+are each <1000 on |f|,|f'|,|f''|<=6. The 1e-105 allowance suffices.
+theta [-5.99999999999999999999999999909551453770121823596663904459776 +/- 4.81e-61]
+total truncation allowance [2.05657e-33 +/- 3.72e-39]
+check with tails [-1651962415306216548994779971350199872402143489517437604343125918399938193744388456935337367137957465998676354057187670021705924908963962688784689863003571949051807864668219514008086307110110515797507264234429008450754880669630983977320777763211705481167602962962767889859879421055305959852229715336855574039391939134797353288092.41163326846857332027916807520915 +/- 3.19e-33]
+inside first enclosure
+
+The certified and check lines above are ball enclosures. The independent integration
+check does share the initial analytic reduction of M0 and Arb with
+the first evaluation. It checks inversion, endpoints and the moment
+recurrences, without testing an alternative definition of M0.
+
+A repeat at 1900 bits (repeat.log) returned the same rounded decimal.
+Total solver CPU time was under 3 seconds across attempts.

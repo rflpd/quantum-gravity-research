@@ -2159,3 +2159,22 @@ finite bound, see einstein_scalar_compare_20261226.md. Four
 isolated verdicts distinguish the checked parts. Next try the
 known signed reference in place of a second solution. Seven
 experiments since E83, zero consecutive uninformative results.
+
+E91 · 26 December 2026. Convert the E90 comparison into a
+scalar-only constraint on one unknown spectrum at c=64. Use
+M+6Θ, control the bounded difference by E75, cancel threshold
+atoms and integrate the continuum and remaining lattice with
+the same height and energy cutoffs as E90. Require absolute
+precision better than a first-band copy, and compare the actual
+sensitivity to E53 before extending. Preserve a failed approach
+if the error or a middle-level ambiguity dominates. Request
+independent checks on E90 and the new reference. Cumulative
+solver CPU cap 1800 seconds for the local batch.
+
+E91 outcome · The absolute test resolves an individual low scalar
+but an integer population at t=3281.25 can mask every count from
+zero through 10²⁰ at the gap, even with all E47 thermal upper bounds.
+Retire precision-only extensions. Read einstein_scalar_reference_20261226.md
+for the independent checks and their scope. Next assess whether
+changing the radial test can give absolute convergence without
+subtraction. Eight experiments since E83. No consecutive null results.

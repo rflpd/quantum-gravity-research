@@ -1,4 +1,13 @@
 # Agent Handoff: JWST Cosmic Cycle Study
+## 26 December 2026 — Project Einstein, E91
+
+Read docs/einstein_scalar_reference_20261226.md and docs/project_einstein.md.
+The conditional scalar sum is precise but cannot recover the low count
+alone. Isolated reviewers checked the E90 cutoff given the identity
+and the E91 reference integral. The ambiguity proof awaits challenge.
+No full spectrum or physical discovery. Eight experiments since E83.
+The clean host replay in docs/physics_vm.md passed 25 tests. No VM
+created. Recheck quota and start a fresh watcher for long work.
 
 ## 26 December 2026 — Project Einstein, E86–90
 

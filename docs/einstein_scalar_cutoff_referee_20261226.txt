@@ -1,0 +1,90 @@
+FIRST VERDICT — PASS, conditional on the supplied angular identity.
+
+There must be another scalar mass parameter t in [11/4,15000) at
+which A has strictly smaller multiplicity than B. This concerns the
+scalar measure. It need not give a deficit after summing all spins.
+
+Exposure before verdict
+Only the assigned statement, its suggested splits and identity, the
+supplied AGENTS quota instructions, the infinite-spectrum-verification
+skill and quota tooling. No earlier project results or other project
+files consulted, no feedback, network research or delegation. I used
+local python-flint Arb at 100 bits to check numerical inequalities below.
+I take the stated identity as input and do not certify its derivation.
+
+Setup and bounds on each trace
+Let g=11/4, a=1/25, b=1/50, T=15000, D=A-B. H(h) denotes the sum of
+N exp(-2 pi h t) over ALL nonvacuum spins in one trace. The positive
+locally finite integer counting measure on (t,J) has integer J and
+t >= max(g,|J|), with equality allowed. Combine all coincident atoms.
+H(h) is finite for every h>0. On the imaginary axis the four vacuum
+terms inside the square root prefactor sum to
+ V(h)=exp(21 pi h/2)(1-exp(-2 pi h))^2.
+S invariance gives H(h)+V(h)=(H(1/h)+V(1/h))/h. For h<1 positivity
+and the gap yield
+ q=exp(-2 pi g (1/h-h))/h,
+ H(h) <= exp(21 pi/(2h))/(h(1-q))   if q<1.
+At h=4/5 and b, q<0.001 and the log upper bounds are respectively
+<41.46 and <1653.25. Use H(4/5)<exp(43), H(b)<exp(1655).
+
+Small y
+Reduce any x+iy to X+iY in the closed modular fundamental region,
+Y>=sqrt(3)/2. In D the identical vacua cancel at this image. Bounding
+all phases absolutely gives
+ |D(x+iy)| <= sqrt(Y) [H_A(Y)+H_B(Y)] <= 2 exp(43),
+since sqrt(Y) exp(-2 pi g (Y-4/5)) decreases from Y=4/5 onward.
+This bound also holds for the unit-period angular mean D_0. The
+expansions converge uniformly on the reduced region by the same
+majorant applied to each atom at 4/5.
+
+Write P(u)=-24u+36u^2-8u^3. For y<=a, u=pi d^2/y>=25 pi>78,
+so |P(u)|<=8u^3. Integrate the absolute d-series using dy/y^2
+in magnitude du/(pi d^2) and sum d^(-2)<2. Thus
+ |integral_0^a G D_0 dy/y^2|
+ <= (32/pi) exp(43-78) (78^3+3*78^2+6*78+6) < 4e-9.
+Only the already summed difference is used here.
+
+Large y and high t
+By maximizing u^j exp(-u/2) for j=1,2,3, the sum of the absolute
+coefficient bounds is 24(2/e)+36(4/e)^2+8(6/e)^3 <182.
+Therefore for all y>0
+ sum_d |P(u)| exp(-u) <= 200 sum_d exp(-pi d^2/(2y))
+ <= 200 sqrt(y/2) <= 200 sqrt(y)
+by the decreasing Gaussian integral. On y>=a, absolute spectral sums
+inside the prefactor are bounded by 2 exp(1655-2 pi g(y-b)), an
+integrable majorant after multiplying by 200/y. Tails above any
+cutoff L>=g satisfy this same estimate with g replaced by L, hence
+vanish uniformly and in the weighted integral as L grows. This
+justifies angular projection to J=0 and integration term by term.
+In particular the entire absolute contribution at t>=T is at most
+ (400/(a*2 pi T)) exp(1655-2 pi T(a-b)) < exp(-229).
+The equality t=T is included, even for arbitrarily large degeneracy
+consistent with the trace bounds.
+
+Strict sign of K(t)=integral_a^infinity y^(-3/2) G(y) exp(-2 pi t y) dy
+For a<=y<=4/5 every u>=5 pi/4>(9+sqrt(33))/4, the largest
+root of P. Hence G<0. On [8/25,11/25] the first u exceeds 7,
+so -P(u)=u(8u^2-36u+24)>1000, and y^(-3/2)>3.
+For g<=t<=3 we have pi/y+2 pi t y <= pi/y+6 pi y <16 by
+convexity and the two endpoint values (<15.85 and <15.44).
+This interval alone gives negative magnitude >360 exp(-16)>4e-5.
+On y>=4/5 the absolute integral is bounded by
+ (250/17) exp(-68/5)<2e-5, since 2 pi g>17.
+Consequently K(t)<-2e-5 throughout [g,3]. For t>3 put
+ c=exp(-2 pi (t-3)*4/5). The extra exponential multiplying the
+integrand at 3 is >=c on the negative region up to 4/5 and <=c
+thereafter. Using the absolute upper bound on the latter region gives
+ K(t)<-2e-5 c<0.
+No assertion about a unique sign change of G is needed.
+
+Conclusion and checks
+If all scalar differences below T were nonnegative, the specified
+unit surplus would force their finite weighted sum below -2e-5.
+Neither excluded integral can compensate, contradicting the given
+zero. This works for every pair satisfying the hypotheses and puts
+no ordering on changes in any other spin. For identical traces all
+signed terms vanish as required. As a tail stress test, even a packet
+moving to L with multiplicity as large as exp(1655+2 pi b L) has
+integrated response at most 200 exp(1655-2 pi (a-b)L)/(a*2 pi L),
+tending to zero. These are checks of the bounds. No limiting spectrum
+or existence claim is involved.
