@@ -15,8 +15,8 @@ def packet(n):
     return json.loads((ROOT/f'mixed-{n}.json').read_text())
 
 
-def domain(src, n):
-    if n not in (88, 89, 90) or len(src) != 107:
+def domain(src, n, size=105):
+    if n not in (88, 89, 90) or len(src) != size+2:
         raise ValueError('support')
     points = []
     for i, (x, j, copies) in enumerate(src):
@@ -33,7 +33,7 @@ def domain(src, n):
 
 
 def inclusion(rows, points):
-    """Freeze the first two groups and all counts. Vary the 105 exterior energies."""
+    """Freeze the first two groups and all counts. Vary one exterior energy per row."""
     p = 2*R.pi()
     steps = []
     residual = M([[v] for v in vacuum(rows)])
@@ -45,7 +45,7 @@ def inclusion(rows, points):
             continue
         box = t+R(0, radius)
         weight = n*(-p*(box+SHIFT)).exp()
-        h = harmonics(box, j, 11)
+        h = harmonics(box, j, max(m for m, _ in rows)//2)
         steps.append([weight*(d(box)*h[m//2][0]+f(box)*h[m//2][1])
                       for (m, f), d in zip(rows, deriv, strict=True)])
     correction = M(steps).transpose().solve(-residual).entries()
@@ -54,11 +54,11 @@ def inclusion(rows, points):
     return max(map(abs, correction))
 
 
-def replay(src):
+def replay(src, last=25):
     """Use decimal centers as proposals. Check every integer constraint directly."""
     prev = None
     scores = []
-    for n in range(1, 26):
+    for n in range(1, last+1):
         cut, grid, _, _ = sizes(n)
         atoms = Counter()
         for x, j, copies in src:
@@ -80,21 +80,24 @@ def replay(src):
     return max(scores[:-1]), scores[-2], scores[-1]
 
 
-def challenge(points):
-    """Two degree-25 modes with a nonnegative exterior above Δ=22."""
-    p, cut = 2*R.pi(), 22-SHIFT
-    f = low(25)[12][1]  # L_25
-    h = 49-2*p*T         # L_1^(48)
-    if not h(cut) < 0:
-        raise ArithmeticError('angular sign')
-    sign(-f+h*T**24*R('0.5'), cut)
+def challenge(points, degree=25, cutoff='22', scale='0.5', tolerance='0.0008'):
+    """Thermal mode d and angular mode d−1, with an independent exterior proof."""
+    if type(degree) is not int or degree < 3 or degree%2 == 0:
+        raise ValueError('odd crossing degree')
+    p, cut = 2*R.pi(), decimal(cutoff)-SHIFT
+    alpha, relative = decimal(scale), decimal(tolerance)
+    m = degree-1
+    f = low(degree)[degree//2][1]
+    h = 2*m+1-2*p*T
+    if not (0 <= relative < 1 and alpha > 0 and h(cut) < 0):
+        raise ArithmeticError('angular sign or tolerance')
+    sign(-f+h*T**m*alpha, cut)
 
     def witness(j):
-        return R('0.5')*h*harmonics(T, j, 12)[12][0]-f
+        return alpha*h*harmonics(T, j, m//2)[-1][0]-f
 
     v = sum((-1)**(u+w)*(-p*(u+w)).exp()*witness(u-w)(R(u+w)-SHIFT)
             for u in (0, 1) for w in (0, 1))
-    relative = R('0.0008')
     delta = relative+R('1e-220')
     err = R(0)
     for t, j, n in points:
@@ -109,8 +112,8 @@ def challenge(points):
         cap = sum(abs(c)*delta**k for k, c in enumerate(slope.coeffs()))
         err += weight*(relative*abs(a[0])+(1+relative)*delta*(p*delta).exp()*cap)
     # E51 change of basis bound. The sign convention has no effect on the norm.
-    norm = 2**25 + 4**24*factorial(25)/(4*R.pi())**24
-    allowed = norm*R(5)/2**27
+    norm = 2**degree + 2*alpha*4**m*factorial(degree)/(4*R.pi())**m
+    allowed = norm*R(5)/2**(degree+2)
     if not v-err > allowed:
         raise ArithmeticError('continuation')
     return v, err, allowed

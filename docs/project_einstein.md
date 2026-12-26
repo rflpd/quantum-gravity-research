@@ -11,37 +11,41 @@ or a successful toy theory does not complete it.
 
 ## Current decision · 26 December 2026
 
-**Milestone 1 remains open.** [E55](einstein_mixed_20261226.md)
-forces unit spin in the first band, in addition to the
-[E53](einstein_common_20261226.md) scalar. Spin two cannot replace
-it. Both signs are included in the unit-spin count. Three exact
-integer controls place the entire band at one dimension and pass
-the joint 105 equations including every derivative through degree
-23. They reach order 24 of the [E51 hierarchy](einstein_jet_20261226.md).
-None of their first cells can reach 25. No result yet decides
-whether any full spectrum can satisfy these conditions.
+**Milestone 1 remains open.** [E56](einstein_oriented_20261226.md)
+requires both signs of unit spin separately in the first band.
+Two new controls reach [E51](einstein_jet_20261226.md) order 26.
+Even arbitrary changes at high energy cannot repair their low
+populations. Both exceed independent parity and spin-three bounds.
 
-**Strategy review after E55.** Retire the scalar plus spin-two
-branch without unit spin. The joint low and high derivative test
-worked. A single first dimension can pass these tests. The new
-two-term obstruction U weighs the angular distribution at degree
-25 against the thermal distribution. It excludes large variations
-of the three examples below Δ=22. It leaves different low spectra
-open. Continuing to fit one more derivative to the same three
-low cores cannot resolve existence.
+**Strategy review after E56.** Stop advancing one derivative at a
+time on this family. The general tail comparison suggests a different
+route to the infinite problem. Test whether polynomially many bins
+and one-sided linear inequalities suffice at each order. Challenge
+both directions of the proposed reduction before scaling a solver.
+Its proof would still leave feasibility open.
 
-**Next decision.** Can the required angular distribution be
-realized with freely movable low levels? Impose the full E55
-system and U, separating the thermal and angular degree-25 rows.
-First allow the entire mixed band. Seek a whole-support dual or
-a positive control with independently checked counts. If feasible,
-test whether a single common dimension still works. Compare with
-all degree-25 rows and identify the first additional obstruction.
-For a surviving control measure how much the population below 22
-must move, and test a crossing equation at a different modular
-point. Avoid treating isolated finite paths as evidence for an
-infinite completion. If this does not distinguish a mechanism,
-redirect to controlled construction or a uniform analytic bound.
+**E57 proposal, unverified.** For integer N≥3, bin g≤t<N at width
+1/N, trimming the first bin at g and respecting integer signed |J|≤t.
+Use a common nonnegative integer count per cell, at most 2^(16(N+6))
+in total (check via the degree-one mass bound). For every odd d≤N
+require R(P_0d,N)≥0. For d≥3 and m+n=d−2 also require
+
+    R(P_0d,N)/λ ± R(P_mn,N) ≥ 0
+
+for both signs using the E56 endpoint ratio. For each inequality
+bound each whole weighted summand above over its cell. Round these
+bounds and the vacuum upwards at scale 2^(32N). Prove polynomial
+encoding size and total rounding error tending to zero. For fixed d,
+a derivative bound should cost O_d((1+t)^d exp(−2πΔ)/N) per copy.
+
+Truncation should give necessity. For sufficiency first control
+weighted mass from d=1, then absorb bin errors into the negative
+leading thermal term at large t to bound every fixed moment. Check
+that λ grows quadratically for fixed d and the two signs force every
+fixed residual to zero. Test integer compactness, control of escaping
+moments and the E51 continuation argument on the limiting measure.
+Challenge this independently and try the E56 controls as finite
+checks. No claim of polynomial solving time or existence follows.
 
 ## Progression and decision rule
 

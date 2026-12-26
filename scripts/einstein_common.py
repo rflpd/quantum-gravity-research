@@ -28,14 +28,14 @@ def roots(size):
 
 
 def interpolate(ts,m,modes=None):
-    """Eliminate the first 2*len(ts) radial modes via value and slope rows."""
+    """Eliminate 2*len(ts) modes by value and slope. Keep n+m odd."""
     if modes is None:
         modes = 2 if m==0 else 1
     size = 2*len(ts) + modes
     x = -4*R.pi()
     powers = [x**i/factorial(i) for i in range(2*size)]
     basis = [P([comb(n+2*m,n-i)*powers[i] for i in range(n+1)])
-             for n in range(1,2*size,2)]
+             for n in range(1-m%2,2*size,2)]
     rows = [[f(t) for f in block] for block in (basis,[p.derivative() for p in basis])
             for t in ts]
     k=2*len(ts)

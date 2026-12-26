@@ -77,3 +77,22 @@ bounds in 111.94 seconds. All 14 common, population and jet tests
 passed in 13.36 seconds. Python ran with -S and PYTHONPATH set
 only to the host bootstrap site-packages. A fresh installation
 and guest interruption test are still outstanding.
+
+## E56 checkpoint · 26 December 2026
+
+The recommendation remains an on-demand local guest with 4 vCPUs,
+8 GiB RAM and 40 GiB thin provisioned. The host currently reports
+47 GiB available RAM, 337 GiB free storage and writable /dev/kvm.
+The other projects have separate VMs per the user. Their location
+and reservations remain unverified. Confirm shared capacity before
+provisioning. No guest or host packages were installed.
+
+For a short acceptance run export the tracked checkout and follow
+the [E56 replay](einstein_oriented_20261226.md#replay) instructions.
+Start with the independent verifier and the balance check. Compare
+the exact signed lower bound, both failing controls and the
+17 targeted tests. Record peak resident memory as well as CPU and
+elapsed time. The balance check used 123.9 user CPU seconds in
+124.4 seconds elapsed on the host. This suggests running independent
+checks concurrently when the budget allows. A guest will not give
+the team a separate weekly allowance or survive a host reboot.

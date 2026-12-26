@@ -300,3 +300,13 @@ they occupy the charged window. Test the rounded hierarchy by
 direct integer replay and transfer every obstruction using a
 change-of-basis error budget. A failed next node alone gives no
 proof about its siblings.
+
+## E56 · signed support and alternatives to fitting one more derivative
+
+Symmetric examples can conceal an unjustified symmetry assumption.
+Challenge one signed window using odd angular modes and reflect the
+certificate itself. Preserve the first isolated reconstruction. Check
+lower total degrees separately when padding Jacobi matrices since a
+power of x enters the determinant. Test partial populations against
+positive off-axis bounds. Record which probes were chosen after seeing
+the examples. Keep unverified infinite-limit arguments separate.

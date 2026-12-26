@@ -1,5 +1,16 @@
 # Physics research decisions
 
+## 26 December 2026 — Project Einstein, E56
+
+Both signs of unit spin are required separately, each with at least
+560,981,058,062,066,097 copies in 8≤Δ<8.25. Internal isolated replay
+passed. Two replacement low spectra reach E51 order 26 but fail a
+degree-27 comparison, a parity bound and a spin-three window test.
+Existence remains open. See docs/einstein_oriented_20261226.md and
+docs/project_einstein.md for the next test of coarse integer bins.
+Check the guard on resume and start a fresh watcher for long work.
+No guest has been provisioned. See docs/physics_vm.md.
+
 ## 26 December 2026 — Project Einstein, E55
 
 Unit spin is compulsory. The verified lower bound is
@@ -1440,3 +1451,14 @@ ceiling. Integer controls with one first dimension survived at
 first cell by the same two-term inequality. The new path depth
 is 24. Keep all low levels free in the next test. No full spectrum
 or corresponding gravity theory has been shown.
+
+E56 · 26 December 2026. E55 was progress. Free all levels and
+test E55 plus both degree-25 terms separately, then the complete
+degree-25 rows. Check the real modular equation at τ=1/2+3i/4
+and the next angular obstruction. If a single dimension survives
+with integer counts, measure the necessary rearrangement below
+22 and identify a constraint that is independent of the paired
+controls. Test whether the sign of the required unit spin can
+be resolved by crossing. Seek an all-support proof or a positive
+control with protected held-out tests. No extrapolation to a
+CFT or gravity dual. Cap 1800 solver seconds.
