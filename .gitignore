@@ -13,6 +13,9 @@
 /.github/*
 !/.github/pull_request_template.md
 !/.github/ISSUE_TEMPLATE/
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/evidence.yml
 !/AGENT_HANDOFF.md
 !/requirements*.txt
 !/docs/

@@ -1,0 +1,64 @@
+name: Evidence notes
+on:
+  pull_request:
+    branches: [main]
+permissions: {}
+concurrency:
+  group: evidence-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  notes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Read the two revisions without checking out a submission
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -eu
+          git init -q
+          git fetch -q --no-tags --depth=2 "https://github.com/$GITHUB_REPOSITORY.git" "refs/pull/$PR_NUMBER/merge"
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          test "$(git rev-parse FETCH_HEAD^1)" = "$BASE_SHA"
+          git show "$BASE_SHA:scripts/contribute.py" > "$RUNNER_TEMP/base_contribute.py"
+      - name: Check changed evidence notes with the base revision's validator
+        shell: python
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          import os, re, runpy, subprocess
+          from pathlib import Path
+
+          def git(*args):
+              return subprocess.check_output(["git", *args])
+
+          base, merge = os.environ["BASE_SHA"], os.environ["GITHUB_SHA"]
+          missing = runpy.run_path(str(Path(os.environ["RUNNER_TEMP"]) / "base_contribute.py"))["missing"]
+          changed = git("diff", "--no-ext-diff", "--no-renames", "--name-only",
+                        "--diff-filter=AMT", "-z", base, merge, "--", "docs/experiments/").split(b"\0")
+          failed = count = 0
+          for raw in changed:
+              if not raw.lower().endswith(b".md"):
+                  continue
+              count += 1
+              if not re.fullmatch(rb"docs/experiments/[A-Za-z0-9_-]+/[A-Za-z0-9_.-]+\.md", raw):
+                  print("Use docs/experiments/handle/short-name.md with a simple filename.")
+                  failed += 1
+                  continue
+              path = raw.decode("ascii")
+              entry = git("ls-tree", "-z", merge, "--", path).split(b"\t", 1)[0].split()
+              if entry[0] != b"100644" or int(git("cat-file", "-s", entry[2])) > 1048576:
+                  print(path, "Use a regular Markdown note up to 1 MiB. Link large evidence separately.")
+                  failed += 1
+                  continue
+              try:
+                  errors = missing(git("cat-file", "blob", entry[2]).decode("utf-8"))
+              except UnicodeDecodeError:
+                  errors = ["Expected UTF-8 text"]
+              if errors:
+                  failed += 1
+                  print(path, "Check these sections", *errors, sep="\n  ")
+          print(f"Checked {count} evidence notes. Human review is still required for claims.")
+          if failed:
+              raise SystemExit(1)

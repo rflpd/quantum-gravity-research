@@ -4,7 +4,7 @@ version = 1
 # Keep data/ and raw execution logs out of these mappings.
 [[annotations]]
 path = [
-  ".gitignore", "requirements*.txt", "config/**", "native/**",
+  ".gitignore", ".github/workflows/evidence.yml", "requirements*.txt", "config/**", "native/**",
   "scripts/**/*.py", "scripts/**/*.jl", "scripts/**/*.cpp",
   "scripts/**/*.c", "scripts/**/*.inc", "scripts/**/*.sh",
   "tests/**/*.py", "docs/**/*.json", "docs/**/*.yaml"

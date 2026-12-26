@@ -5,6 +5,11 @@ quantum states a black hole could have. Even a list of states that
 works at every temperature can fail when you turn on rotation. Can
 you find the missing constraint, or build a list that survives it?
 
+[See who's working on what](WORK_QUEUE.md) or
+[open an investigation](https://github.com/rflpd/quantum-gravity-research/issues/new?template=investigation.md).
+Parallel approaches are welcome. For a blind review, start with just the
+neutral brief and the agreed inputs. Skip the board until you record a verdict.
+
 | Challenge | Good fit | A contribution worth sharing |
 | --- | --- | --- |
 | [Spin allocation](challenges/spin.md) | Construction | A way to assign spins that survives an unseen angle |
@@ -66,8 +71,16 @@ python scripts/contribute.py list
 python scripts/contribute.py show half-turn
 ```
 
-Give this prompt to your agent, replacing the challenge as desired.
+You set your own agent budget. Pick a measurable limit and a stop
+condition before starting a loop. Include all parallel agents. Keep
+these settings local. The owner's Codex meter is specific to that account.
 
+Give this prompt to your agent, replacing the challenge and limit as desired.
+
+> Use at most 30 minutes of local computation in total. Stop earlier
+> if you find a counterexample or need a new premise. Save a checkpoint
+> with evidence and unresolved questions. Keep everything local.
+>
 > Read the project instructions and docs/challenges/half-turn.md. Before
 > calculating, explain what could prove our idea wrong. Offer two genuinely
 > different approaches and tell me which assumption separates them. Take

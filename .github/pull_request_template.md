@@ -1,3 +1,7 @@
+<!-- Start the title with [challenge-id], e.g. [spin], when relevant.
+Link the tracking issue and related PRs here. Keep blind verdicts separate.
+State which commit a reviewer should reproduce. -->
+
 ## What question did you try to settle?
 
 <!-- State the claim, the assumptions and the outcome that would have changed your mind. -->

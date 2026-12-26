@@ -13,6 +13,16 @@ check the [open work](https://github.com/rflpd/quantum-gravity-research/pulls).
 For a longer investigation, open a draft pull request or an issue saying
 what you want to test and what result would surprise you.
 
+## Coordinate in parallel
+
+Check the [work queue](docs/WORK_QUEUE.md) or start an investigation.
+Choose your own account limit and stopping rule. For an isolated review,
+read only the neutral brief and permitted inputs until your first verdict.
+Use your own note path and link related issues in your PR. A note under
+`docs/experiments/` uses the six sections in the contribution tool.
+The [automatic check](docs/WORK_QUEUE.md#what-the-check-covers) verifies
+the sections. Human reviewers evaluate the research.
+
 ## One branch per idea
 
 Anyone can [fork and contribute](docs/JOIN.md#get-access). These commands
@@ -30,14 +40,14 @@ git fetch upstream
 git switch --no-track -c research/alex/angular-gap upstream/main
 ```
 
-Give the experiment its own note, for example
-`docs/experiments/alex/angular-gap.md`. Keep any new scripts and tests
+Generate a note with `python scripts/contribute.py start spin alex angular-gap`
+and fill in the six sections. Keep any new scripts and tests
 under `scripts/` and `tests/`. Use descriptive file names. The root
 ignore rules deliberately exclude most other paths. Check the staged
 files before sharing. Keep local data, credentials and chat logs out.
 
 ```sh
-git add docs/experiments/alex/angular-gap.md
+git add docs/experiments/alex/spin-angular-gap.md
 git diff --cached --check
 git diff --cached --stat
 git commit -m "Test the angular gap near the first allowed spin"
