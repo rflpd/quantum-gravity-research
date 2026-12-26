@@ -28,11 +28,8 @@ If two teams take the same question, consider using different methods.
 
 ## Get access
 
-Sign in with the GitHub account that was invited. Open the
-[repository invitation](https://github.com/rflpd/quantum-gravity-research/invitations)
-and accept it. If the link is unavailable, check which account is active
-and look for the invitation in your GitHub notifications. The owner
-can check the invitation status if you still cannot open the repo.
+Reading is open to everyone. Sign in to GitHub to discuss, fork or
+submit changes. No collaborator invitation is required.
 
 **From your phone or browser**, choose a question above. Open a
 [challenge](https://github.com/rflpd/quantum-gravity-research/issues/new?template=challenge.md),
@@ -41,23 +38,21 @@ or [share a counterexample](https://github.com/rflpd/quantum-gravity-research/is
 A precise argument in an issue can be a complete contribution.
 No local installation is required for this route.
 
-**From a computer**, clone the private repository with your own account.
-If you use GitHub CLI, the first two commands check your login and
-repository permission. Look for WRITE or ADMIN. Neither command pushes
-a change. The clone command uses your GitHub CLI login over HTTPS for
-this checkout only. This helps when SSH uses a different account.
-Without GitHub CLI, use the HTTPS clone URL in the Code menu.
+**From a computer**, [fork the repository](https://github.com/rflpd/quantum-gravity-research/fork).
+Clone your fork using your GitHub handle in place of YOUR-HANDLE.
+The remote named `origin` is your fork. The shared project is `upstream`.
 
 ```sh
-gh api user --jq .login
-gh repo view rflpd/quantum-gravity-research --json viewerPermission
-git clone --config 'credential.https://github.com.helper=!gh auth git-credential' https://github.com/rflpd/quantum-gravity-research.git
+git clone https://github.com/YOUR-HANDLE/quantum-gravity-research.git
 cd quantum-gravity-research
+git remote add upstream https://github.com/rflpd/quantum-gravity-research.git
+git fetch upstream
 ```
 
-Your agent can read the local checkout without its own GitHub account.
-Keep the repository private. Share only the material you are authorized
-to use with your agent. Use your own account for commits and reviews.
+You can also read and run the examples without a GitHub account.
+For read-only use, clone the upstream URL directly. A local agent
+does not need GitHub access to work in your checkout. Inspect its
+changes before publishing them and keep private inputs local.
 
 ## First five minutes
 
@@ -95,8 +90,8 @@ Follow the [branching guide](../CONTRIBUTING.md). Replace `alex` and
 local commit and never commits, switches branches or posts anything.
 
 ```sh
-git fetch origin
-git switch --no-track -c research/alex/parity origin/main
+git fetch upstream
+git switch --no-track -c research/alex/parity upstream/main
 python scripts/contribute.py start half-turn alex parity
 python scripts/contribute.py check docs/experiments/alex/half-turn-parity.md
 ```
@@ -127,5 +122,4 @@ and tool assistance separately. Keep authorship decisions with people.
 
 We track useful corrections, independent checks and newly answerable
 questions. There are no points for token volume, commits or passing
-someone else's tests. The repository remains private. Discuss further
-invitations or any public release with the owner.
+someone else's tests.

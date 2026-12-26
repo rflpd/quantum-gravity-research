@@ -29,9 +29,12 @@ consistency beyond the torus to give a CFT. A gravity interpretation and
 experimental evidence are further questions.
 
 Start with [the current decision](docs/project_einstein.md), then the
-[latest calculation](docs/einstein_diagonal_20261226.md). For the
+[diagonal study](docs/einstein_diagonal_20261226.md). For the
 full record see [research state](docs/RESEARCH_STATE.md). Check the
 latest entries before taking a direction. E numbers label experiments.
+
+[The temperature example and its proposed obstruction](https://github.com/rflpd/quantum-gravity-research/pull/1)
+are under review. For a blind review, use only the agreed inputs.
 
 ## Choose among the [twelve research challenges](docs/JOIN.md)
 
@@ -89,8 +92,8 @@ assumptions. An exclusion using either has narrower scope.
   smallest example that breaks your own earlier attempt. Record which
   results came from a calculation, a proof or a conjecture.
 * Offer a reviewable change. Your collaborator decides when to push
-  or open a pull request. Keep everything private. No paid runs, public
-  releases, outside jobs or contacting others without permission.
+  or open a pull request. Treat pushes as public. Keep sensitive inputs
+  local. No paid runs, outside jobs or contacting others without permission.
   Credit contributors by agreement. Do not commit credentials or local
   chat logs. Keep disagreements visible until a check resolves them.
 
