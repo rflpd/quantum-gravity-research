@@ -1,0 +1,59 @@
+First independent verdict for E69
+
+Proved for fixed K. For b nonzero, Ky -> 0 is the sharp growth condition guaranteeing the claimed limit under the stated hypotheses, uniformly on each bounded lambda interval. Necessity here means a guarantee for the class, already tested at lambda = 0. For b = 0 the sharp class condition is sqrt(y) log(2K+1) -> 0. Individual functions or individual nonzero offsets can behave better.
+
+Quantitative result
+
+Write r = a/q, x = r + lambda y, |lambda| <= L, N = 2K+1, t = pi N y and f(v) = (1+v^2)^(-1/2). Use the period-one Fourier projection P_K with Lebesgue measure, so H = D - P_K D. For sufficiently small y, simultaneously for all K,
+
+  sqrt(y) H(x,y) = (b/q) [f(lambda) - I(t,lambda)]
+                    + O_{D,q,L}(sqrt(y) log N),
+  I(t,lambda) = integral_R f(lambda+v) sin(tv)/(pi v) dv.
+
+This integral is absolutely convergent. As t -> 0,
+
+  I(t,lambda) = (2/pi) t log(1/t) + O_L(t).
+
+In particular the error in the proposed limit for Ny small is at most a constant times sqrt(y) log N + |b| Ny log(e/(Ny)). The explicit integral retains the full cutoff dependence. If Ky -> c in (0,infinity), replace t by 2 pi c in the formula for the limit. If Ky -> infinity and sqrt(y) log N -> 0, the scaled H tends to zero.
+
+Derivation
+
+Let M(z) be the largest height of a modular image. Its candidates are y and
+  Y_{p/s} = y / [s^2 ((Re z - p/s)^2 + y^2)]
+for reduced p/s with s positive, by completing primitive bottom rows. The maximum is continuous and invariant. Locally only finitely many candidates can exceed any fixed positive threshold, by the denominator formula. Translate a maximizing representative into |Re z| <= 1/2. Inversion cannot raise it, so its modulus is at least one and M >= sqrt(3)/2. Compact boundedness and the uniform cusp estimate therefore give D = b sqrt(M) + O(1) globally. Two distinct reduced fractions cannot both give heights above one. Indeed for primitive rows (c,d),(c',d') the product |cz+d| |c'z+d'| is at least y times the absolute determinant. At x the r height is 1/[q^2 y(1+lambda^2)] > 1 for small y, proving the pointwise main term.
+
+On -1/2 <= u <= 1/2 put
+  R(u) = D(x+u,y) - b sqrt(Y_r(x+u+iy)).
+I claim integral_{|u|<=h} |R(u)| du <= C h for every 0 < h <= 1/2. It suffices to control the maximum of the other square roots of heights above one, since when Y_r > 1 the remainder is bounded. For T >= 1 an offending p/s distinct from r must have
+  s <= 1/(T sqrt(y)),  |x+u-p/s| < sqrt(y)/(s T).
+Consequently 1/q <= s |p/s-r| <= sh + (L+1) sqrt(y)/T, forcing sh >= 1/(2q) for y small. For each such s there are O_{q,L}(sh) possible numerators by counting integers in this interval enlarged over |u| <= h. Each contributes length at most 2 sqrt(y)/(s T). Summing gives measure O_{q,L}(h/T^2). Integration in T proves the claim.
+
+The projection kernel is sin(pi N u)/sin(pi u), bounded by C min(N,1/|u|). The central interval of radius 1/N and successive doubled shells now give integral |kernel R| = O(log N). For the main term after multiplying by sqrt(y), the integrand is (b/q) f(lambda+u/y) times the kernel. Replacing 1/sin(pi u) by 1/(pi u) costs O_L(y) apart from the prefactor, since their difference is O(|u|) and f(lambda+u/y) <= C_L min(1,y/|u|). Extending this new integral to the real line also costs O_L(y) by the same decay. Substituting u = yv proves the formula. The small-t expansion follows by replacing sin(tv)/v by t on |v| <= 1/t with error bounded by C t^3 v^2, integrating f there to obtain 2 log(1/t) + O_L(1), and bounding the exterior by O_L(t).
+
+Profile and necessity for b nonzero
+
+For an explicit check on cancellation, define
+  rho(s) = (1/(2 pi)) integral_0^infinity exp(-a-s^2/(4a)) da/a.
+Then f(lambda) = integral_R exp(i s lambda) rho(s) ds and I is this same integral restricted to |s| <= t. Indeed use the Gaussian mixture
+  f(w) = integral_0^infinity exp(-a-a w^2) da/sqrt(pi a).
+For I, first interchange with the v integral by absolute convergence against the absolute sinc kernel. At each a > 0 insert sin(tv)/(pi v) = integral_{-t}^t exp(-i s v) ds/(2 pi), then integrate the Gaussian in v. The resulting density has total mass one by positive integration, justifying the final interchange and also the unrestricted formula by the Gaussian identity. Thus 0 < I(t,0) < 1 for every finite t > 0 and it increases to one. The tail is even O(exp(-t)/sqrt(t)) for t >= 1, since a = |s| exp(w)/2 gives exponent -|s| cosh(w) <= -|s|(1+w^2/2).
+
+Take D_0 = b sqrt(M), which has the required cusp behavior since M = y for y > 1. For this function R vanishes on |u| <= c_q sqrt(y) for small y, for instance c_q = 1/(3q). The shell argument starting there costs only O(log(1/y)) regardless of N. Hence the profile error tends to zero for D_0 even at arbitrarily large cutoff. Any subsequence with Ny bounded away from zero violates the proposed limit at lambda = 0 when b is nonzero. Conversely Ky -> 0 makes both errors vanish. At a prescribed nonzero offset and with sqrt(y) log N -> 0, the exact criterion is b I(t,lambda) -> 0, allowing oscillatory cancellation.
+
+Necessity for b = 0
+
+Suppose along a sequence y_n -> 0 we have sqrt(y_n) log N_n >= epsilon > 0. Fix r and use lambda = 0. Pass to a subsequence for which the intervals
+  [1/(2 q^2 y_n), 1/(q^2 y_n)]
+are disjoint, escape to infinity and lie above one. On the nth interval define
+  v = sqrt(y_n/(q^2 M) - y_n^2),
+  B(M) = chi(v/y_n) sin(pi N_n v),
+where chi is continuous, equals one on [0,1/2], decreases linearly to zero at one, and is zero thereafter. Set B zero off these intervals. Both endpoints match, so D = B(M(z)) is continuous, invariant and bounded by one. At z = r + i y_n it vanishes. For |u| <= y_n the maximizing height is Y_r and v = |u|. Thus the projected integral over this interval is nonnegative and at least
+  (2/pi) integral_0^{y_n/2} sin^2(pi N_n u) du/u
+  = (1/pi) log(N_n y_n) + O(1).
+The equality follows by integrating the doubled-frequency cosine by parts above unit scaled distance. The entire exterior costs O(log(1/y_n)) by boundedness. After scaling, the projection stays bounded away from zero, disproving the zero limit. This uses one fixed D for the whole subsequence.
+
+Sharpness of the general error
+
+The logarithm in the remainder is optimal uniformly over bounded continuous invariant perturbations. At fixed y the period circle maps into the modular quotient injectively except at finitely many parameters. A nontranslation identification at equal height requires |cz+d| = 1 with c nonzero, so |c| <= 1/y, d is bounded on a period and each row gives at most two points. Translations give only the period identification. Remove tiny neighborhoods of those parameters, the evaluation point and all kernel zeros. On the remaining compact pieces prescribe the sign of the kernel and at the evaluation point prescribe zero. Their positive, negative and zero images are disjoint compact sets in the metric quotient, so this prescription extends continuously with absolute value at most one (for example by distance functions). The omitted kernel mass can be arbitrarily small. Thus the norm of H on this unit ball is at least the kernel L1 norm, of order log N by integrating |sin(pi N u)|/u over successive half waves. The same argument applies to differences at fixed b. Even allowing function-dependent constants, a universal smaller order O(g_n) with g_n = o(sqrt(y_n) log N_n) along a chosen sequence would contradict uniform boundedness applied to sqrt(y_n) H/g_n on the Banach space of bounded continuous invariant functions.
+
+Only the supplied assumptions and a finite Fourier projection were used. No convergence of an infinite Fourier series, positivity or differentiability is required. There was no other research exposure, solver use or feedback before this verdict.

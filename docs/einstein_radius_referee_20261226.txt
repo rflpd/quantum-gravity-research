@@ -1,0 +1,23 @@
+Independent first verdict | Project Einstein | before feedback
+
+Simultaneous vanishing is impossible for every allowed pair of continua and every shared locally finite signed radius measure. In fact, cancellation in any open spin-one neighborhood of t=5/4 forces a strictly negative spin-two residual on some interval immediately above t=2.
+
+Write x=2 log R, a=log 2, and let nu be the image of the radius measure in x. In each sector t=j cosh y gives dt/sqrt(t^2-j^2)=dy for y>0. For spin one the two equal-sign pairs give t=cosh x twice. Since this is injective on x>=0 and cosh a=5/4, local spin-one cancellation fixes the entire measure near a as
+    2 nu(dx) = -f(x) dx,   f(x)=M_1(cosh x).
+This excludes any extra singular part there.
+
+For spin two, (2,1) and its negative give t=2 cosh(x-a), while (1,2) and its negative give t=2 cosh(x+a). For 0<y<a the second map contributes nothing. The first has exactly two preimages a-y and a+y, each with absolute inverse derivative one in the y coordinate, each counted twice. Thus for all sufficiently small y>0 the combined spin-two measure is H(y) dy with
+    H(y)=M_2(2 cosh y)-f(a-y)-f(a+y).
+No distant mass or atom at x=0 can affect this interval. Vanishing as measures would imply H=0 almost everywhere there, hence H(0+)=0 by continuity. This uses no condition on a threshold atom.
+
+In fact 2 M_1(5/4)-M_2(2)>5 times 10^10. Put E=exp(alpha/sqrt(2))=exp(pi sqrt(21)). At (j,t)=(1,5/4) the two arguments are X=3/(2 sqrt(2)), s=1/(2 sqrt(2)). At (2,2) they are sqrt(2), 0. Both error exponentials equal E and the second main term is zero. For either v=X,s of the first pair,
+    (alpha-beta)v >= (pi/2)(sqrt(21)-sqrt(13)) > 6/5,
+so exp((alpha-beta)v)>3 and L(v)>exp(alpha v)/6 by the elementary bounds on cosh. Consequently
+    2 M_1(5/4)-M_2(2)
+    > E^2/9 - 36 alpha^2 E - 16000 - 8000 sqrt(2)
+    > E(E/9-18000)-28000 > 5 times 10^10.
+Here alpha^2=42 pi^2<500 and pi sqrt(21)>14, so E>7^7>800000 using exp(2)>7. The envelope at t=2 follows by the one-sided limit. Thus H is strictly negative on a nonempty open interval above threshold.
+
+For a common upper endpoint T the same impossibility holds for every T>2. This is sharp for these two open intervals alone. At T=2 the spin-two test is empty and setting nu=-f dx/2 on 0<x<arcosh 2 and zero elsewhere cancels spin one. No conclusion about other sectors or corrections outside the stated class is required.
+
+Exposure before verdict was limited to the user brief and supplied session instructions, AGENTS.md, the two requested SKILL.md files and quota guard output. No history, other research files, feedback, networking, agents, outside jobs or solver runs. The envelope was assumed as supplied. Short direct derivation, no watcher started.

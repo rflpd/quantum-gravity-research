@@ -1,5 +1,18 @@
 # Physics research decisions
 
+## 26 December 2026 — Project Einstein, E69–73
+
+Read docs/einstein_cusp_20261226.md and docs/einstein_radius_20261226.md.
+Direct full-kernel discretization with the previous joint rounding
+fails at rational cusps. Signed circle mixtures cannot repair both
+low spinning continua. A solution would require infinitely many
+even Maass cusp frequencies in a specific remainder. Next bound
+the finite-height version of the E73 spin-one ratio, including
+heavy levels and the spectral tail. Milestone 1 stays open.
+Fourteen tests passed. Three internal first verdicts preserved.
+Recheck the weekly guard on resume and start a new watcher for
+long work. No VM created.
+
 ## 26 December 2026 — Project Einstein, E66–68
 
 The E65 prescription and a six-parameter family of image repairs
@@ -1804,3 +1817,54 @@ quadrature, quantify the changes introduced by its discretization,
 and preserve the new crossing constraints in the construction.
 See the linked reports and literature comparison. No full
 spectrum, gravity dual or physical discovery follows.
+
+E69–70 · 26 December 2026. Can the full continued MWK vacuum
+completion replace the missing images in E65? First verify the
+E66 first direction on an exact Poisson lattice, then repeat with
+the reserved offset and a changed normalization as a failure
+control. Test the full kernel against the same directions and
+bound continuum replacement and E62 rounding separately. Compare
+to E68 and the threshold cancellation in CLM. If modular symmetry
+forces a specific nonzero high-spin change at a cusp, reject any
+rule missing it regardless of bounded-spin repairs. Reopen with
+a compensating modular component. This tests a construction for
+milestone 1 only. Local 1800 aggregate solver seconds per batch,
+no new external jobs. First check R=1 then hold R=3/2 at offset 1.
+
+E71 · 26 December 2026. After cancelling the threshold with six
+Poisson lattices, test whether a uniformly accurate high-spin
+replacement is still possible. Use the next scalar cusp coefficient
+and a mean square over angles to test a full moving spin band. A
+positive lower bound would retire repairs with vanishing RMS in
+that band, even if the E69–70 leading test passes. Check the
+coefficient from both kernel and divisor forms. Analytic test with
+small local controls. Preserve the distinction between necessity
+and construction.
+
+E72 · 26 December 2026. Test the entire signed radius mixture of
+one-dimensional Poisson lattices added to M. It preserves modularity
+and can change the scalar continuum, unlike a single lattice.
+Use empty spin-one and spin-two intervals below g and the exact
+Jacobian at the spin-two edge. If incompatible, retire the whole
+family independently of its weights and threshold normalization.
+Compare both limiting densities using the explicit E69 arithmetic
+bound. Reserve a direct interior comparison as a control. A small
+local interval calculation and a fresh internal challenge only.
+
+E73 · 26 December 2026. Is the E72 incompatibility present for
+every correction lacking a large cusp-form component? Check the
+level-one Hecke minus wave operator on the L² remainder after
+subtracting M and 6Θ. Compare its spin-one measure near log 2
+against the predicted finite sum of cusp frequencies. Check
+published spectral methods first. A proof requiring infinitely
+many cusp frequencies would redirect the next construction,
+without deciding existence or novelty. Analytic work only,
+within the existing local batch cap.
+
+E69–73 outcome. Retire the direct E69 joint rounding and all
+signed one-dimensional lattice mixtures as standalone continuous
+repairs. E71 still allows biased rounding. The E73 necessary
+condition redirects work to the full smoothed spectral response.
+Do not treat the divergent absolute sum of stripped amplitudes
+as a failure of the trace. See the reports for the checks,
+independent challenges and the limits of the result.

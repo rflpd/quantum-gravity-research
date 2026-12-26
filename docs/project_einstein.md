@@ -11,30 +11,36 @@ or a successful toy theory does not complete it.
 
 ## Current decision · 26 December 2026
 
-**Milestone 1 remains open.** [E66–67](einstein_links_20261226.md)
-exclude E65 under all bounded-spin repairs through 22 and six
-independent uniform changes to the specified image weights.
-The null directions cancel every low coefficient by exact linear
-algebra. Internal independent challenge confirms the first E66
-direction. The family result and [E68](einstein_reconstruct_20261226.md)
-interpolation formula are lead work. A compatible high spectrum
-can have at most one low completion for this vacuum.
+**Milestone 1 remains open.** [E69–71](einstein_cusp_20261226.md)
+separate the missing images in [E66–67](einstein_links_20261226.md)
+from discretization error. The full signed MWK continuum is an
+exact comparison trace. Discretizing its high spins directly
+with E65 nodes and E62 joint rounding fails the required rational
+cusp response. Adding six square lattices restores that leading
+response, but an additional nonvanishing mean square is necessary.
 
-**Strategy review.** Keep the [E64 density bound](einstein_laguerre_20261226.md).
-See [prior work and physical interpretation](einstein_comparison_20261226.md).
-Retire E65. Neither better quadrature alone nor further searches
-for its missing low levels can address a discrepancy across spins.
-Do not mistake this result for an exclusion of the milestone.
+**Strategy review after E73.** [E72–73](einstein_radius_20261226.md)
+rule out all signed mixtures of circle lattices as the sole
+continuous correction. In the even square-integrable remainder
+any solution needs infinitely many Maass cusp frequencies.
+After applying the specified Hecke and wave operators, the
+first Fourier amplitudes with the Bessel kernels removed cannot
+be absolutely summable. This does not rule out convergence of
+the modular expansion. Internal referees separately challenged
+the cusp limit, radius argument and spectral implication under
+supplied assumptions. The arithmetic and large-rapidity estimates
+remain lead work. No priority, full CFT or gravity result.
 
-**Next decision.** Start from an exactly modular comparison trace.
-Verify the E66 null directions on it before changing any levels.
-Separate the effects of missing high image terms, continuum-to-node
-replacement and integerization. Look for repairs that preserve the
-crossing identities by construction. Compare the fixed c=64 costs
-to the existing large-c repair analysis. Test unused heights before
-drawing conclusions from any finite set of directions. The
-reconstruction limit is cancellation-sensitive and should first
-be exercised on inputs with explicit analytic tail control.
+**Next decision.** Use the E73 large-height ratio as a target.
+First derive finite-height errors using gap suppression and
+the strongest available bounds on spin one and two. Compare
+with a smoothed sum of cusp modes with a proved omitted tail.
+Keep the Bessel factors until a justified limit. Test on an
+exact lattice and a known nonzero cusp response. If the spectral
+tail dominates, pursue an analytic bound or revert to direct
+crossing with the exact shifted-spin relation. Avoid a catalogue
+of modes without control of both tails. Continue to require
+all spins and the full infinite spectrum.
 
 ## Progression and decision rule
 

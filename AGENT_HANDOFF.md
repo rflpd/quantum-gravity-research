@@ -1,5 +1,18 @@
 # Agent Handoff: JWST Cosmic Cycle Study
 
+## 26 December 2026 — Project Einstein, E69–73
+
+Read docs/einstein_cusp_20261226.md and docs/einstein_radius_20261226.md.
+Direct full-kernel discretization with the previous joint rounding
+fails at rational cusps. Signed circle mixtures cannot repair both
+low spinning continua. A solution would require infinitely many
+even Maass cusp frequencies in a specific remainder. Next bound
+the finite-height version of the E73 spin-one ratio, including
+heavy levels and the spectral tail. Milestone 1 stays open.
+Fourteen tests passed. Three internal first verdicts preserved.
+Recheck the weekly guard on resume and start a new watcher for
+long work. No VM created.
+
 ## 26 December 2026 — Project Einstein, E66–68
 
 The E65 prescription and a six-parameter family of image repairs

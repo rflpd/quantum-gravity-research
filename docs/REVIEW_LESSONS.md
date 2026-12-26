@@ -384,3 +384,15 @@ unbounded low counts. Include the square root of the height and
 test against a modular lattice. In the regression suite the two
 generators enumerated identical nodes in opposite order. Match by
 position after reversing one list before comparing weights.
+
+## E69–73 · 26 December 2026
+
+A tiny quadrature defect on both E66 rows can coexist with the
+wrong rational-cusp limit. Include a moving scale and a negative
+normalization control. In rapidity variables count both signs
+and both branches at a fold. Use direct lattice divisors to
+check the Hecke factors. An absolute bound on orthonormal
+overlaps alone cannot be used after removing the first Fourier
+coefficient or its K kernel. Record the normalization of every
+tail estimate and keep limits inside the smoothed sum until
+separately justified.

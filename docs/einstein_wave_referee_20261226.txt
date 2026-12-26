@@ -1,0 +1,58 @@
+Project Einstein | E73 | Independent first verdict, before feedback
+2026-12-26 UTC
+
+NO under the stated hypotheses. Neither a finite sum (including zero) nor a countably infinite sum with absolutely summable scalar K coefficients can give this function. This does not exclude a smooth cuspidal expansion. Absolute summability of the coefficients after the K factors have been removed is critical.
+
+Exposure limited to the supplied neutral brief and instructions, AGENTS.md, the two assigned local skills, and operational quota and clock outputs. No project history, other research files, external sources, agents, solver runs or feedback. Analytical review conditional on the premises.
+
+Let C=(T_2-2cos(L sqrt(Delta-1/4)))B with L=log 2. The measure for C_1(y)/sqrt(y) is exactly
+  nu = mu_2 - (u -> u+L)_*mu_1 - (u -> |u-L|)_*mu_1.
+In particular for v>L its absolutely continuous density is
+  -m_2(v)+m_1(v-L)+m_1(v+L).
+This continuous tail is unbounded, whereas any proposed sum gives the bounded continuous density sum_r a_r cos(rv). Laplace uniqueness forces equality of the measures, hence of these continuous densities on the tail. This contradicts the premise. Key checks are local wave uniqueness for the shifted kernel, real cusp frequencies on this surface, and absolute convergence before exchanging the sum and the integral. Details follow.
+
+1. Regularity and normalization
+
+Use the positive Delta=-y^2(partial_x^2+partial_y^2), the Fourier convention exp(2 pi i j x) and the kernel F(s,u)=exp(-X cosh u), where s=log y and X=2 pi exp(s). B belongs to every Laplacian power domain. Indeed all iterated distributional Laplacians are in L^2 by the derivative bounds and finite area, and the self-adjoint Laplacian on the complete quotient has the maximal distributional domain (iterate this fact). Equivalently one may work on a torsion-free finite cover and take invariants. For W(t)=2cos(t sqrt(Delta-1/4))B the multiplier on [0,1/4] uses cosh. On compact time intervals every time derivative grows at most polynomially in the eigenvalue. Spectral calculus followed by local elliptic regularity gives a smooth wave with initial data (2B,0). The normalized Hecke operator is bounded in L^2 and commutes with Delta, also seen from the finite isometric correspondence. Thus C is smooth and in all power domains. Its cuspidality is assumed.
+
+In T_2 B=2^(-1/2)[B(2z)+B(z/2)+B((z+1)/2)] the first term has no spin one and the other two select spin two twice. Consequently
+  (T_2 B)_1(y)/sqrt(y) = B_2(y/2)/sqrt(y/2) = integral F(s,u) dmu_2(u).
+In particular there is no extra Hecke weight or change of the final kernel scale.
+
+2. Wave identity and signed measure
+
+On spin one, conjugating Delta-1/4 by sqrt(y) gives H=-partial_s^2+X^2. Direct differentiation gives
+  H F = (X cosh u - X^2 sinh^2 u) F = -partial_u^2 F.
+Thus W_1(t,y)/sqrt(y) equals
+  integral [F(s,u+t)+F(s,u-t)] dmu_1(u).
+The right side solves (partial_t^2+H)w=0 with exactly the indicated data. Uniqueness is local on every backward characteristic cone in the real s line, by the wave energy estimate with smooth potential bounded there. No global L^2 hypothesis for this strip integral or boundary condition at y=0 is needed.
+
+For |t|<=T and 0<b<=X<=D, cosh(u +/- t) lies between exp(-T)cosh u and exp(T)cosh u. Any fixed s,t derivative of the kernels is bounded by a constant times
+  (1+cosh u)^N exp(-b exp(-T) cosh u)
+  <= C exp(-(b/2) exp(-T) cosh u).
+This majorant is integrable against total variation, with vanishing tails uniformly on the indicated sets. It also covers the unshifted transform. Evenness of F in its second variable gives the folded pushforward at t=L, as stated above. The maps are proper and piecewise isometries, so local finiteness, absolute Laplace convergence and singularity of singular parts are preserved (cancellation is possible). For 0<v<L the density of nu is -m_2(v)+m_1(L-v)+m_1(L+v). Atoms at folds and endpoints are counted by the pushforwards, including both copies if u=0. None can change the tail density.
+
+3. Real cusp parameters
+
+An elementary bound avoids assuming an exceptional-spectrum conjecture. Put a=sqrt(3)/2, D_0 the usual modular fundamental domain and S the width-one strip |x|<=1/2, y>=a. Then D_0 is contained in S and S covers the quotient at most twice almost everywhere. Indeed for z in D_0 an image in S requires |cz+d|^2<=y/a, hence |c|<=1/sqrt(ay)<=1/a<2. Modulo sign and target integer translations, c=0 gives one image. For c=1,
+  |x+d|^2 <= y/a-y^2 <= 1/4
+since y>=a. This leaves at most one integer d off the boundaries. The row fixes the image up to translation.
+
+For a cusp eigenfunction f the horizontal mean vanishes at every y. Writing E for the hyperbolic Dirichlet integral, equal to the Euclidean gradient integral in these coordinates, periodic Poincare gives
+  2 E(D_0) >= E(S) >= 4 pi^2 integral_S |f|^2 dx dy
+           >= 4 pi^2 a^2 ||f||^2_{L^2(D_0,dA)}.
+Hence lambda >= 2 pi^2 a^2 > 1/4. All r are real. This check matters because imaginary r would produce a potentially unbounded cosh density.
+
+4. Infinite sums and injectivity
+
+For real r the standard integral representation is
+  K_{ir}(X)=integral_0^infty exp(-X cosh v) cos(rv) dv.
+If sum |a_r|<infinity, the cosine series h converges uniformly on the whole half-line with sup |h|<=sum |a_r|. For X>=b>0 the integrated absolute tail is at most K_0(b) times the omitted coefficient mass. This proves the interchange even for complex coefficients, including repeated frequencies. Finite sums are a special case. Equality a.e. in y already suffices by continuity.
+
+Push nu-h(v)dv forward by w=cosh v, and multiply by exp(-w) to obtain a finite measure. Vanishing of the original transform at X=1,2,... says that after q=exp(-w) all polynomial moments of this finite measure vanish, including the constant. Extend by zero at q=0 on [0,exp(-1)]. Polynomial density gives zero measure. Both coordinate maps are injective and the damping can be undone on compact intervals. Thus nu=h(v)dv. Continuity promotes a.e. equality of the tail densities to pointwise equality. Even very narrow continuous unbounded spikes contradict this uniform bound.
+
+5. Where a stronger inference would fail
+
+For an orthonormal cusp eigenbasis phi_n write C=sum c_n phi_n. In the usual sqrt(y) K normalization the relevant scalars are c_n rho_n(1), with rho_n(1) the Fourier amplitudes of phi_n. Group equal eigenvalues before testing a proposed grouped series. Smoothness gives polynomially weighted square summability of c_n. The spin coefficient expansion itself converges locally uniformly, even absolutely pointwise with uniformly small absolute tails on compact y intervals. Indeed evaluation of the normalized spin coefficient is a uniformly bounded functional there on a sufficiently high Laplacian graph domain by local Sobolev embedding. Bessel's inequality applied to this functional bounds the squared sum of the evaluated basis elements divided by (1+lambda_n)^(2k) for graph norm ||(1+Delta)^k f||. Cauchy-Schwarz against the weighted c_n tail gives the assertion. Those evaluated elements still include K_{ir_n}(2 pi y).
+
+Removing K before estimating the scalar sum is unjustified. For example the single coefficient 1 at frequency R gives density cos(Rv) of norm one, while K_{iR}(X) tends to zero for fixed X as R grows by the Riemann-Lebesgue lemma. Conversely a single fixed mode reproduces its bounded density with precisely the normalization above. The proof forces infinitely many nonzero grouped spin-one terms and divergent absolute scalar sum in the actual cusp expansion. It neither rules out that expansion nor independently establishes existence of B.
