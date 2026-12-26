@@ -1,5 +1,16 @@
 # Research State: Start Here
 
+## 26 December 2026 — Project Einstein, E116–117
+
+Read docs/einstein_cells_20261226.md. Moving the external signed
+input to (4,9] lowers the fixed-count finite test cost by over
+22 times. The example passes the reserved interval but fails
+21 of 60 cell signs. Milestone 1 remains open. E118–119 have
+floating candidates only. Next certify the overlapping and
+separated support tests, including both boundary limits and
+direct terms. No guest provisioned. On resume run the quota
+guard and start a fresh watcher for long work.
+
 ## 26 December 2026 — Project Einstein, E111–115
 
 Start with docs/einstein_spin_control_20261226.md, the E111

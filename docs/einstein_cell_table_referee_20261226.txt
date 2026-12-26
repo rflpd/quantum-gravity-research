@@ -1,0 +1,132 @@
+E117 | Independent analytical review | 2026-12-26
+
+Exposure before first verdict
+I received the proposed rule, domain and upstream assumptions in the challenge.
+I read only scripts/einstein_cell_table.py and docs/einstein_spin_cost_20261226.md
+and docs/einstein_spin_control_20261226.md as research inputs. These expose the
+E111–115 conventions, witnesses and results for [6,9], and the E117 cell code
+including the extra spin-one interval. No E117 output table, optimizer, downstream
+checker, numerical target or other review was consulted. Quota guard and watcher
+used separately. No solve, regeneration, agent, or repository change. I checked
+the tail inequality by rational arithmetic and sampled reference widths directly.
+
+FIRST VERDICT — Conditional pass for the response construction.
+With the stipulated E28/E111/E115 inputs the displayed generator implements the
+smooth cell rows with the right signs and units. The stated additions give the
+correct necessary tests for arbitrary finite signed exterior measures on (3,9]
+at |J|<=2. Interpret the complete cell observable as mass divided by reference
+mass, including singular mass. A direct coefficient is positive for either
+spin orientation and multiplies SIGNED input mass. The generator alone omits
+these additions. No numerical certificate, serialized values, new variation
+bound or sufficiency for positivity is verified here.
+
+Proof and audit conditions
+
+1. Observable and parity
+Put q_0=1, q_1=q_2=2. Let F_k be the sum of the exterior input measures
+over the q_k orientations at |J|=k. Its variation is bounded by the sum
+of their variations. The even output per orientation is the sum of the
+corresponding output measures divided by q_j. For C=(a,b] define
+  W_j(C) = integral_C dt/sqrt(t^2-j^2),
+  D_j(C) = [sum_{|J|=j} output_J(C)] / [q_j W_j(C)].
+These are positive tests on positive outputs since W_j>0. In this family
+the regular even contribution is the average of the per-orientation kernel
+density against dω_j/W_j. The exterior direct part is F_j(C)/(q_j W_j)
+even for singular continuous measures. Thus for an input at (u,k) add
+  1_{k=j} 1_{a<u<=b}/(q_j W_j)
+to the regular unit column before integrating against signed mass. A negative
+unit negates the entire column. The even kernel already acts on total inputs,
+so there is no further factor of two in the regular part. These are density
+units, not integrated mass or mass per energy. For example the first scalar
+cell gives 1/log(61/60) approximately 60.4986 and the extra j=1 cell gives
+approximately 74.6761 per direct unit.
+
+2. Table calculation
+Let B_{ji} denote the unnormalized basis in E111. For j=0, W=log(b/a),
+and integrals of B against dt/t are 2(sqrt(b)-sqrt(a)) for i=0 and
+(b^i-a^i)/i for i>=1. For j>0 set t=j cosh(s), so dω=ds and
+T_i(t/j)=cosh(i s). With v=acosh(a/j), w=acosh(b/j), W=w-v, the integrals
+are W at zero and (sinh(i w)-sinh(i v))/i otherwise. Division by W gives
+exactly vals. In particular the spinning constant has mean one. Each endpoint
+is built from integers in ball arithmetic. The actual 20 cells per spin and
+(3.14,3.16] at j=1 all meet the product bound. The generic helper only tests
+j<a<b and would not enforce that bound on arbitrary future cells.
+
+Write n_{ki}=B_{ki}(3). In the assumed diagonal kernel convention the averaged
+row on normalized inputs is Y_{ki}=n_{ki} diags[k][j][i] vals[i]. This is
+linear averaging in the output index j. For v supported on input block k with
+v_i=B_{ki}(u)/n_{ki}, the induced subtraction uses Uv. Hence the smooth
+column is (Y-YG U)v. The raw and isolated tip columns respectively are
+  sum_i vals[i] mwk(j,i) - YG l,
+  sum_i vals[i] edge[j][i] - YG Le.
+These match T=YG and the minus signs in generate. The tip is retained k=3
+at u=3, not an exterior block. Stored spins multiply each coefficient
+by B_{ki}(9)/n_{ki}, so evaluate against B_{ki}(u)/B_{ki}(9) exactly once.
+The returned top-level norms are bounds on rescaled blocks of U, not basis
+denominators. No direct exterior mass appears in raw, tip or spins.
+
+3. Threshold and scalar moments
+Keep the E111 threshold separate and equal to zero. Use raw threshold minus
+6 once, c_k - c Uv for ordinary inputs with c_k=(-1,2,4), and 4-c Le for
+the tip (already inclusive in the threshold table). Neither widths nor
+parity halves modify those constants. A threshold multiplier is free.
+For the open scalar moment add exactly
+  1_{k=0} 1_{u>3} exp(-2π y (u-3))
+to the induced E111 column if using its direct-omitting table. This can
+approach one. The old [6,9] omission estimate fails. A transformed weight
+must act on this term as on every other part, e.g. X^12 Q(X). No retained
+unit at 3 contributes direct mass to the open moment or any cell.
+
+4. Boundary and verification
+For each spin the main cells partition (3,4]. At an interior grid boundary
+the cell ending there receives the atom, the next does not. 4 is included,
+(4,9] has no direct cell contribution and 9 still enters the exterior tests.
+The additional interval is an independent overlapping row, excluding 3.14,
+including 3.15 and 3.16. Add every applicable weighted row. Split the input
+domain at the union of exact rational endpoints. On each piece (a,b] use
+constant indicators and bound that branch on [a,b] by continuous extension.
+Both limiting branches may thus be tested at a cut. Keep u=3 as a separate
+retained case. Never differentiate across an indicator jump. Enclose the
+exponential itself and its variation on any interval, including the chain
+rule if using sqrt(u). No point or right-limit positivity condition on the
+regular density follows where direct mass may overlap. In particular a
+positive direct density can compensate a negative smooth density there.
+
+5. Error transport and limits of this verdict
+Throughout the enlarged domain |B_{ki}(u)/B_{ki}(9)|<=1 by monotonicity
+on the input range. Thus the rescaled U block sums tested against 5e52
+still control each unit. The band product is <=27 and the observation
+product <=36. With Z=16π²·36 the tail from i=225 is at most
+  1000 Z^225 / (450! (1-Z/(451·452))) < 3.855e-153
+by replacing π with 355/113 from above. Integration against dω/W preserves
+a uniform absolute bound. With the code's per-row sum |Y|<1e28 assertion
+and the inherited inverse estimates, the smooth error is bounded by
+  8·1e28·2e-57 + 4e-153 (1+8·1e72) < 2e-28.
+No extra 1/W multiplies that error. Retain E115's 1e-27 allowance per raw
+or unit including the stipulated fixed packet estimates, E111's 1e-27 for
+scalar moments and 1e-50 for the threshold. This assumes the upstream
+uniform raw, tip, packet and moment bounds, including no direct fixed packet
+in these cells. It does not infer raw or tip error solely from the U check.
+The scalar moment tail uses its own unbounded-output estimate, not ut<=36.
+
+Keep all finite arithmetic enclosures separately, including parsed ball
+radii from str, positive width reciprocals, input evaluations and direct
+exponentials. Compare endpoints using exact cuts, not rounded ball centers.
+For a linear combination charge each model error with the absolute weight
+in the original row basis (expand transformed moments or propagate their
+errors explicitly). Scale by one for raw and by total variation for measures,
+including retained mass and tip once. Uniform kernel bounds and finite TV
+justify averaging and superposition. The indicator terms are bounded Borel
+functions, so the argument also covers infinitely many atoms accumulating
+at 3. Any derivative argument should be applied to the finite smooth formula
+on each branch with uniform remainder added separately.
+
+A nonnegative combination of cells and a nonnegative scalar weight plus
+a free multiple of the net threshold gives a necessary inequality. For a
+signed exterior budget bound the absolute value of the FULL combined unit
+response on every branch and spin, then multiply by TV. The retained bound
+is one-sided for positive retained mass. Width normalization alone gives
+no old cap on the new exterior domain. The [6,9] numerical bounds and point
+witnesses do not transfer by this argument. The code contains runtime
+assertions, but their successful execution and the callback's upstream
+data are outside this source-only review.

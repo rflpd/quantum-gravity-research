@@ -171,3 +171,19 @@ establish the infinite argument or an effective cutoff.
 ```bash
 OPENBLAS_NUM_THREADS=1 python -m unittest tests/test_einstein_{signed_gap,theta_tail,radius,joint,two_heights,horocycle,radial,scalar_reference,scalar_distance,census,graft,rank,two,window,cusp,local_wave}.py
 ```
+
+## E117 host check · 26 December 2026
+
+Recommend a dedicated on-demand guest for clean replays. Keep the
+single writable checkout, quota control and private GitHub credentials
+on the host. The KVM device is writable. This check found 47 GiB of
+available RAM and 336 GiB free storage. Neither virsh nor the QEMU
+system executable was on PATH. Cyber and Poke have their own VMs.
+Their placement and reservations remain unknown. No guest was created.
+
+Use the [E116–117 quick replay](einstein_cells_20261226.md#replay)
+from a clean export as a current acceptance check. Require agreement on
+the corrected defect, packet variation and all 60 signs. The host norm
+job used about 659 MiB peak resident memory. Start with the proposed
+4 vCPUs, 8 GiB RAM and 40 GiB thin disk after checking available
+capacity. Test cancellation from the host before longer batches.

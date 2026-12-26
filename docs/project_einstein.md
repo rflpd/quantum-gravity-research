@@ -74,18 +74,17 @@ count, or 3.34·10²⁸ with any retained band. These bounds
 apply only to this construction. They do not bound the full
 compact seed from above or resolve integrality.
 
-**Decision.** Test whether the [6,9] support choice causes
-the E115 cost. Evaluate both frozen witnesses on exterior
-inputs closer to 3, including their direct scalar moments.
-Use the existing columns where valid. Keep direct inputs
-away from the point probes or replace point tests by interval
-masses with the direct response included. Compare support
-choices at fixed total input variation and bound the full
-inverse contribution separately. Reserve an unexposed spin
-interval before fitting. Prioritize a transferable constraint
-over another improvement to the finite optimum. Major-result
-review at E115. Review again by E125 or earlier on a major
-discovery.
+[E116–117](einstein_cells_20261226.md) demonstrate strong dependence
+on the support restriction. The fixed-count control passes the
+finite test at less than 1/22 of the E115 lower bound on [6,9].
+The reserved interval passes but 21 of 60 cell tests fail.
+
+**Decision.** Test the same interval constraints with external
+inputs allowed to overlap the cells. Include direct contributions
+on both sides of each boundary. Compare to separated support.
+Preserve a distinct check for the next control. Prioritize a
+transferable constraint over another finite optimum. Review by
+E125 or earlier on a major discovery.
 
 ## Progression and decision rule
 

@@ -7,9 +7,9 @@ from einstein_repair import basis
 from hashlib import sha256
 
 
-def vector(j,index,width,n,norms):
-    a,b=cell(index,width)
-    lo=R(6).sqrt() if j==0 else R(6)
+def vector(j,index,width,n,norms,lower=6,window=cell):
+    a,b=window(index,width)
+    lo=R(lower).sqrt() if j==0 else R(lower)
     hi=R(3) if j==0 else R(9)
     def u(z):
         return (lo+hi+(hi-lo)*z)/2

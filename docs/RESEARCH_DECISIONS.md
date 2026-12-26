@@ -2531,3 +2531,48 @@ constant was needed. The 64-cell E115 signed-coefficient grid
 had unresolved negative local coefficients. Retain the simpler
 positive witnesses instead. Challenge exterior support before
 another solve. Zero experiments since this review.
+
+E116 design · Move the lower cutoff for the external signed
+seed from 6 toward 3, keeping the exact two E115 tests and
+including the direct scalar response. Require a gap between
+direct inputs and each measured point when using pointwise
+positivity. Compare the original and enlarged costs at
+common budgets. E117 design · Remove that separation by using
+closed-right, open-left interval masses on the 20 consecutive
+width-1/20 cells from t=3 to 4, per even spin zero, one and
+two. Charge direct responses on every cell. Reserve the
+distinct interval (3.14,3.16] at spin one before fitting.
+Allow general finite signed inputs including atoms in (3,9]
+at spins through two. Require the same compact variation
+check separately for any proposed positive example.
+
+E116 fit frozen · The 35-row solve at width 10⁻⁵ and margin
+10⁻⁶ had a negative representing weight. At width 10⁻⁶ and
+margin 10⁻⁹ all unknowns are strictly positive. Freeze this
+second choice in scripts/einstein_relocate.py. Check the
+reserved interval before examining any other cell. Bound
+the compact seed separately by the E108 weighted Gram.
+
+E117 result · The reserved spin-one interval passes for E116.
+The 60 disjoint mass tests show many strictly negative masses.
+All are now exposed. E118 design · Use those 60 rows and
+threshold, omitting the reserved interval. Derive an external
+variation lower bound on (3,9] including direct overlap.
+Compare with (4,9] and [6,9] at fixed and free retained band.
+No Laplace rows needed in this experiment. Check all cell
+boundaries from both sides before claiming any inequality.
+
+E119 design · Compare costs at identical 60-cell tests and
+threshold for the fixed E113 count. Seek a rigorous control
+when corrections can occupy (3,4] as well. If successful,
+test a different necessary observation without refitting.
+Keep signed inputs distinct from final physical counts. Use
+continuous windows even for negative inputs. The earlier
+reserved interval is exposed and excluded from the search.
+
+E116–117 checkpoint · See docs/einstein_cells_20261226.md.
+The relocated control answers the finite support question.
+The 21 negative cells reject the example. Preserve E118–119
+grid candidates as unverified leads only. The arithmetic
+referee corrected the E116 defect calculation. The corrected
+check, independent replay, 60 signs and 37 tests passed.

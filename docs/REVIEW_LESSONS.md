@@ -519,3 +519,6 @@ An aggregate cancellation bound does not apply to individual modes.
   the necessary variation more than 57 times at fixed count.
   Use a different observation type as a holdout before another
   optimization. Once used to design a test, retire the holdout.
+* E116 exposed a pitfall in interval comparisons. Take the
+  maximum of upper endpoints when bounding a norm. A maximum
+  over overlapping balls may silently retain the wrong row.
