@@ -538,3 +538,10 @@ An aggregate cancellation bound does not apply to individual modes.
   distinguish the allowed set from the occupied set. Check open
   endpoints in integer grid units. When an extra S equation rejects a
   fixed prefix, vary that prefix before inferring a sector exclusion.
+
+- Before another attempt to repair a finite fit, compare every
+  signed sector of the proposed prefix with E47 and E132–133.
+  A missing mandatory sector rules out the whole family preserving
+  that omission. Recheck the diagonal thermal input when a reviewer
+  has kept it symbolic. Compare equal widths before interpreting
+  a raw ratio across a threshold. E134 is a large-spin limit.

@@ -1,5 +1,16 @@
 # Research State: Start Here
 
+## 26 December 2026 — Project Einstein, E131–134
+
+Read docs/einstein_above_20261226.md and docs/project_einstein.md.
+An integer spin-one window passes 171 tests, fails full crossing.
+E132–133 cover every signed spin from magnitude 11 above the
+classical threshold. Internal challenges and 20 tests passed.
+E134 gives an equal-width limiting ratio, not a finite onset.
+No complete spectrum. Review reset at E134. Next test families
+of integer high sectors against joint angular constraints. Run
+the quota guard and start a fresh watcher for long work.
+
 ## 26 December 2026 — Project Einstein, E123–130
 
 Read docs/einstein_occupation_spin_20261226.md. E126 forces low

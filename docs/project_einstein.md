@@ -95,14 +95,26 @@ These bounds overlap. The combined 170 rows admit positive real
 weights with only spin one in the window. Specific low spectra
 fail a further comparison even with arbitrary allowed tails.
 
-**Decision.** Major-result review at E130. Next allow the low
-levels and weights to move together. Test whether a family with
-only spin one in the window can satisfy the additional S comparison
-and the certified tail budget. Require coverage of every permitted
-spin and dimension for an exclusion. Challenge any finite control
-with an unused row and keep integer and real tests separate.
-Review by E140, on a major finding or after three consecutive
-uninformative experiments. Check prior work before claiming novelty.
+[E131–134](einstein_above_20261226.md) retire the 171-equation
+test as a way to force a scalar in the E122 window. The integer
+example fails a separate S comparison and omits mandatory spins.
+At every signed spin with j=|J|≥11, a solution requires between
+5000 and 5·10⁹ times exp(2πaD)/D primary copies at
+16/3<Δ−j<29/4, a=21/4, D=√(2j/a). In equal-width intervals of
+width 1/12 adjacent to 16/3, the above-to-below count ratio tends
+to 6.47615824. This follows from a smooth limiting measure.
+
+**Decision.** Major-result review at E134. Return to construction.
+Use the E17 moment errors to constrain simultaneous integer
+discretizations on the two sides of the classical threshold. Test
+whether a family of candidate high sectors can meet both the
+single-spin requirements and the E94–97 angular constraints on
+differences from the vacuum completion. A useful negative result
+must cover a family including variation of weights or levels.
+Compare against the E65 failure and avoid repeating its fixed tail.
+Do not infer any finite-spin boundary from the limiting ratio alone.
+Review by E144, on a major finding or after three consecutive
+uninformative experiments. Check prior work before novelty claims.
 
 ## Progression and decision rule
 

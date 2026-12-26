@@ -2730,3 +2730,69 @@ Retire the sampled exclusion and the 170-row scalar necessity target
 using positivity alone. Next seek a bound on a whole family of low
 spectra using the residual and a free tail, with the low spectrum
 allowed to vary. Reset at E130. No milestone closure.
+
+E131 design · Previous turn made progress on the spin unions and
+the 170-row counterexample. Can a spin-one-only window survive
+the (5/16,11/16) comparison when all levels and counts may move?
+Keep the same 6678 columns in discovery. Target an integer control
+and an open family of real controls. Freeze an unused comparison at
+(7/24,17/24) and cut Δ=32.001 before testing. A positive control
+retires a linear exclusion at this truncation. If unsuccessful,
+inspect the sign over missing intermediate spins before any claim.
+Allow 420 CPU seconds. Full consistency remains a separate decision.
+
+E131 fit · The 171-column spin-one search returned positive masses
+and Newton converged after integer rounding. The scalar-only run
+ended status 4, inconclusive. Freeze the moving integer packet.
+Check by interval arithmetic and then open the reserved comparison.
+E132 design · If the new comparison rejects E131, test whether a
+single separating functional works on the entire convex hull of
+E130 and E131 prefixes including independent transports of levels,
+multiplicity changes and positive tails. Compare with using one
+comparison alone. If successful report a certified distance, no
+global extrapolation. Keep cut 32.001 and budget 160 CPU seconds.
+
+E131 first verification · Full contraction passed for the integer
+control. The reserved residual is negative with magnitude >1.65e17,
+tail <4.69e13. E132 refinement · Every prefix lacks absolute spin
+13 and 14. E47 already excludes all of them regardless of weights
+or displacements as long as spin 13 is missing below 24. Replace
+the weak neighborhood test by a single exact spin projection per
+sector, to bound how many new states are needed with arbitrary
+energies, new spins and weights. Test the same E59 enclosure with
+temperature differences to isolate part of the prefix and charge
+the complement. Target a forced count at δ<2, δ=Δ−21/4−|J|.
+
+E132 exploration · Projection plus a squared polynomial gives a
+positive count even in the stricter 1/12<δ<2, above the classical
+threshold. Send the finite j=11..399 input to an internal referee.
+At l=.06, M=2048, 80 digits the attempted 400..947 group stopped
+on the Nyquist/imaginary check. Do not rely on that result.
+E133 design · Bypass the finite Fourier join above 399 with the
+E47 saddle. Target a single uniform population guarantee across
+every signed spin from 11, using the same strict new interval.
+Use a simpler polynomial for the large spins. Limit 150 CPU seconds.
+
+E132–133 first results · Finite projected lower estimates exceed
+6500 in units W. The proposed upper 10^9 failed at low j even
+taking the minimum over moments. A bound 5·10^9 passed. E48
+saddle bounds cover D≥8, with a lower constant above 5000.
+E134 design · The comparison to the shifted strip uses unequal
+widths. Derive the large-spin equal-width ratio from E17's
+controlled moment limit as a check against overinterpreting
+the effect. Test compatibility with E59 and E133 and compare
+to the shifted endpoints. No priority claim. Allow 20 CPU seconds.
+
+E131–134 results and strategy review · The spin-one window admits
+an integer control through 171 equations. Its reserved comparison
+and missing spin sectors prevent continuation. Retire incremental
+fits of that family. E132–133 above-threshold count bounds survive
+two internal challenges, with shared inputs described in the report.
+E134 gives a smooth limiting distribution and an equal-width ratio
+6.47615824, a corollary of earlier moment estimates. It is not a
+finite-spin guarantee. No implication of a physical phase transition
+or milestone completion. Twenty targeted tests passed. Major-result
+review resets here. Next require a tail construction to meet explicit
+spin-resolved counts and the changes across spins needed for crossing.
+Focus on what can be ruled out for whole construction families. A
+better fit alone is not a restart condition.
