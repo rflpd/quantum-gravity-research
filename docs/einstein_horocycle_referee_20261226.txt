@@ -1,0 +1,25 @@
+E94 | Independent first verdict | YES
+
+Exposure. Only the supplied challenge and quota instructions, my quota guard and watcher readings, and the infinite-spectrum-verification skill. No prior verdict, feedback, project research files, external sources, solvers or other agents.
+
+Write R(g)f(h)=f(hg), m=∫v dh for probability Haar measure, w=v−m, and R(n(t))=∫exp(2πitξ) E(dξ). The limit is μ(S)=‖E(S)w‖².
+
+1. Put h_y(x)=Γn(x)a(y). Right n(t) shifts x by yt. By Parseval, the positive finite measure μ_y in the question satisfies
+ ∫exp(2πitξ)dμ_y = ∫₀¹ v(h_y(x)n(t)) overline{v(h_y(x))} dx − |b₀(y)|².
+The Fourier products sum absolutely, bounded by ‖B‖∞². Equidistribution applies to v and the translated product for each fixed t by uniform approximation in C₀ (cusp decay and proper right translation). Thus b₀(y)→m and the displayed transform tends to ⟨R(n(t))w,w⟩, with inner product linear in the first slot. At t=0 the masses tend to ‖w‖²=Var(v)>0 by continuity, full support and nonconstancy. Strong continuity gives continuity at zero. Lévy's continuity theorem after normalization yields weak convergence against all bounded continuous tests, including tightness at infinity.
+
+2. E({0}) projects onto n-invariants, which are constants. For a direct check, let f be n-invariant and l(u) lower unipotent. For r>0,
+ n((r−1)/u) l(u) n((r⁻¹−1)/u) = [[r,0],[u,r⁻¹]].
+The norm of the displacement of f by this product equals ‖R(l(u))f−f‖→0 as u→0. Hence f is diagonal-invariant. Conjugating l(t) by a(y) gives l(t/y), so letting y→∞ gives lower invariance too. These subgroups generate G and the right action is transitive. Consequently μ({0})=0. Portmanteau on [−ε,ε] gives lim_{ε↓0} limsup_{y↓0} μ_y([−ε,ε])=0. Deleting j=0 alone would not prove this.
+
+3. Let A_s=R(a(exp s)). Conjugation sends n(t) to n(exp(s)t), hence A_s E(S) A_s⁻¹=E(exp(−s)S) by spectral uniqueness. Therefore
+ μ(exp(−s)S)=‖E(S) A_{−s}w‖².
+For Borel S avoiding zero, Tonelli gives
+ ∫_R μ(exp(−s)S) ds = Σ_{H=(0,∞),(−∞,0)} μ(H) ∫_{S∩H} dξ/|ξ|,
+by following exp(s)ξ on its half-line. Both half-line masses are Var(v)/2 by reality (spectral symmetry) and step 2. If S is Lebesgue null the left integrand vanishes a.e., hence everywhere by continuity.
+
+Conversely suppose μ(S)=0. Write P=E(S), P_s=A_s P A_{−s} and D for the generator of A. For any u in Dom D with Pu=0, both P_s A_s u=0 and P P_s u=P_s P u=0 hold since spectral projections commute. Thus
+ P P_s (A_s u−u)/s = 0.
+Since P_s→P strongly and these are contractions, taking the norm limit gives PDu=0. Starting with Pw=0, induction yields PD^k w=0 for every k. Subtracting a constant preserves analyticity. The real analytic function s↦P A_s w therefore vanishes near zero and by continuation on all of R. The Tonelli identity now forces S to be Lebesgue null. Step 2 permits adding zero to any set. This proves equivalence.
+
+4. A fixed Borel band with Lebesgue-null boundary has convergent measured power, strictly positive in the limit exactly when its length is positive. This includes intervals with either endpoint convention. Equivalence alone gives no uniform comparison to length, convergence rate, shrinking-band estimate, or individual coefficient lower bound. For arbitrary measurable bands it characterizes the limit measure only. For example (1,2) minus the rationals has full limiting measure within (1,2), yet its measured power is zero at y=1/k. As a check, constant B would give zero mass and fail equivalence. At the opposite extreme δ_{1/y} loses all mass vaguely, a possibility excluded here by continuity of the limiting transform at zero and mass convergence.

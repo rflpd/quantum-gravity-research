@@ -1,0 +1,26 @@
+E93 counting input | First independent verdict: YES. For each fixed δ>0 and all sufficiently large real U the scalar count with multiplicity is at least c(a,δ) exp(p√(2a) U)/U. The onset can depend on the spectrum. P0(y) ~ √(y/(2a)) exp(pa/y).
+
+Exposure before verdict: supplied question, including its proposed route and targets, AGENTS quota instructions, guard and watcher outputs and infinite-spectrum-verification skill only. No other research inputs, feedback, agents, web or solver. This is a conditional implication for the given spectrum.
+
+Write w=y+iv, z1=x+iw, z2=−x+iw, and Z=F/√w continued from positive w. Its vacuum is exp(paw) times the two factors (1−exp(ip zj)), and each other term uses chiral weights (t+J)/2,(t−J)/2 ≥0. On either original or transformed coordinates of heights ≥m>0, the nonvacuum absolute tail t>R is bounded by exp(−pmR/2) Σ N exp(−pmt/2). Thus continuation is holomorphic for Re w>0 for fixed real x, with local uniform convergence also after any fixed modular map. For γ with bottom row (c,d) apply γ on z1 and its reflection (negate both off-diagonal entries) on z2. Set D=(cx+d)^2+c²w². Modular invariance at real w and the identity theorem give Z=D^(-1/2) Z' with root positive for real w (D has no zero in this half-plane). The transformed mean temperature is w/D, of real part H=(H1+H2)/2, with
+ H1,2=y/[(cx+d ∓ cv)^2+c²y²].
+
+For |x|≤1/2, |v|≤Cy with C fixed, choose a single reduction of x+iy to the standard fundamental domain. At v=0 both heights are ≥√3/2, so both remain ≥√3/[2(1+C)^2] by the triangle inequality. In particular Z' is bounded by 4 exp(paH)+O_C(1) even for chiral weights zero. For small y, c≠0, |D|≥c²y². If |c|≥2 then H≤1/(4y), and for |c|=1, d≠0 both heights are O(y). The remaining row gives S up to translations. Outside |x|,|v|≤y at least one |x±v|≥y, hence for S, H≤3/(4y). This whole exterior contributes at most O_C(y^(-1) exp(3pa/(4y))) pointwise. The constants need not be uniform as C grows.
+
+Inside the box use S directly. Both heights are ≥1/(5y), so uniformly
+ Z=(x²+w²)^(-1/2) exp(pa w/(x²+w²)) (1+O(exp(−κ/y)))
+for some κ>0 by the vacuum factors and absolute convergence. Moreover 1/y−H ≥ (x²+v²)/(5y³) by the two height formulas. Put x=y^(3/2)X, v=y^(3/2)V. For fixed X,V,
+ w/(x²+w²)=1/y−iv/y²−X²−V²+o(1),   y/√(x²+w²) → 1.
+After stripping exp(pa/y) and cancelling the linear phase, yZ so normalized is dominated in the box by a constant times exp(−pa(X²+V²)/5).
+
+By integer spin, P0(w)=∫_{−1/2}^{1/2} Z dx − exp(paw)(1+exp(−2pw)). The subtraction is bounded. The preceding estimates and Gaussian integration give
+ e^(−pa/y+ipva/y²) P0(y+iv)/√y → exp(−paV²)/√(2a).
+For |v|≤Cy the normalized expression is bounded by K exp(−paV²/5) plus O_C(y^(−3/2) exp(−pa/(4y))), whose integral in V over this range vanishes. This controls the entire Fourier integral, including its tails.
+
+Set T=a/y² and s=y(t−T). Fix 0<h<δ√(2a)/2. Take φ(s)=(1−s²/h²)(sin(Bs)/(Bs))^4, extended at zero. It minorizes the indicator of [−h,h]. Its integral is positive for B sufficiently large by scaling (positive term of order B^−1, loss of order B^−3). Its continuous Fourier transform in convention exp(−ipξs) has compact support [−C,C] by four box convolutions and two derivatives. Fourier inversion, absolutely justified at each y by convergence and integrability of the transform, gives
+ Σ_{J=0} N exp(−pyt) φ(s)
+ = ∫ φhat(ξ) exp(−ipξyT) P0(y−iyξ) dξ
+ ~ y exp(pa/y) φhat(0)/(2a).
+Indeed v=−yξ cancels the linear phase and ξ=−√y V supplies √y and a second Gaussian integral 1/√(2a).
+
+Finally y=√(2a)/(U+δ/2) puts s at the two requested endpoints at ±δ√(2a)/2+yδ²/8, respectively (minus first). Thus |s|≤h lies inside for large U. There exp(−pyt)≤exp(−pa/y+ph), and outside the minorant is nonpositive. The count is therefore ≥ (φhat(0)/(2a)+o(1)) y exp(2pa/y−ph), as claimed. No assumption of evenly spaced levels, uniformity in shrinking δ, or independent chiral modular transformations is required.

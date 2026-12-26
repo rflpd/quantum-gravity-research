@@ -455,3 +455,17 @@ An aggregate cancellation bound does not apply to individual modes.
 * In Gaussian unfolding at c=64 average in angle first. Never
   split the scalar difference into unrestricted level sums near
   zero height solely from pointwise thermal convergence.
+
+## E92–94 · What a convergent sum would require
+
+1. Distinguish cutting the integral from integrating each state
+   and cutting the sum. A divergence argument using absolute
+   values does not settle the signed question. E92 and E93 give
+   separate proofs for the two signed cutoffs.
+2. Reduce a complex test to one real component before sampling
+   a signed average as a point value. A rotating unit phase
+   defeats the modulus inference. See test_einstein_radial.py.
+3. Removing exact zero spin does not control spins approaching
+   zero after rescaling. Test for atoms of the limit and loss
+   at infinity separately. A single cosine passes a broad band
+   and fails the distribution test in test_einstein_horocycle.py.

@@ -1,0 +1,98 @@
+E93 | Independent first verdict
+
+No. The limsup is at least λ−2π, and equality is possible. The proposed
+method works after a real reduction. Small complex averages alone do not
+imply a small modulus somewhere (consider one full turn of a unit phase).
+Exposure before verdict was limited to the neutral claim and proposed
+route, quota instructions and readings, and infinite-spectrum-verification
+skill. No other project material, feedback, web, agents or solver.
+
+1. Reduction and sampling
+
+Write L for the stated limsup and suppose L < λ−2π. Fix a>0 with
+b=λ−2π−4a > L. Either the real or imaginary part of f is nonzero.
+Each has Fourier eigenvalue −1 by evenness, and the associated partial
+integral is the corresponding component of the original. Use a nonzero
+such part throughout, retaining the notation f,k,W. Its partial integral
+S(t) is bounded by exp(bt) for large t. For any fixed d>0, local
+finiteness gives
+  |∫_[t,t+d] W dμ| = |S(t+d)−S(t−)| ≤ (1+exp(bd)) exp(bt).
+The left limit includes the endpoint atom correctly by subtraction.
+Divide by mass ≥ exp((λ−a)t) for all sufficiently large t. The average
+is attained on the interval by continuity and real values, possibly
+off the atoms. Hence some x in [t,t+d] has
+  |W(x)| ≤ C_d exp(−(2π+3a)t).
+No infinite weighted μ integral was taken.
+
+2. Uniform decay
+
+k and W are holomorphic in |arg z|<π/4. On |z−X|≤X/3, X>0,
+Re(z²)≥X²/3, so |k(nz)|≤C_m(nX)^(-2m) for each integer m≥1,
+using exp(−v)≤C_m v^(-m) and ∫|f(r)|r^(2m)dr<∞. The same estimate
+with compact-dependent constant holds locally throughout the sector.
+This supplies domination and normal convergence, including continuity.
+
+Take c>0 with c log(8e)<a, then fix d>0 so small that h=2dc<1/3
+and q=h/(1/3−h)<exp(−(2π+2a)/c). For N=floor(cX) take the samples
+x_j in [X+2jd,X+(2j+1)d], 0≤j<N. Distances between nodes are at
+least d|j−l|, and |x_j−X|≤2Nd≤hX. At X the sum of absolute Lagrange
+weights for N≥2 is at most
+  (2N)^(N−1) Σ_j 1/(j!(N−1−j)!) = (4N)^(N−1)/(N−1)! ≤ (8e)^(N−1).
+Thus the interpolating polynomial at X is O(exp(−(2π+2a)X)).
+The contour remainder integrates W(z)/(z−X) times
+Π_j (X−x_j)/(z−x_j) against dz/(2πi) on |z−X|=X/3. Its modulus
+is ≤ sup_circle |W| q^N = O(exp(−(2π+2a)X)). A node at X is
+already sufficient. All constants are fixed before X tends to infinity.
+
+For the arithmetic Möbius function m(n),
+  k(u)=Σ_n m(n)W(nu)/n.
+Indeed the expanded double sum is absolutely bounded for u≥1 by
+C u^(−2) Σ_(n,l) (nl)^(−3), and the divisor sum gives the identity.
+Hence |k(u)|≤C exp(−Au), A=2π+2a, for u≥1 and also for u>0
+after enlarging C since |k|≤2∫|f|.
+
+3. Oddness and growth
+
+Use M g(s)=∫_0^∞ g(r)r^(s−1)dr. For Re s>0, absolute integration
+(the same calculation with |f| and Re s) and duplication give
+  G(s)=(2π)^s M k(s)/Γ(s)
+      =2π^((1+s)/2) M f(1+s)/Γ((1+s)/2).
+The last expression is holomorphic for Re s>−1. Let
+H(t)=∫_R² f(x)exp(−πt|x|²)dx. Fourier transformation of the Gaussian
+gives H(t)=−t^(−1)H(1/t). H is bounded near zero and O(1/t) at
+infinity. In 0<Re z<1, M H(z)=−M H(1−z) and by polar integration
+  M H(z)=2π π^(−z) Γ(z) M f(2−2z).
+Absolute convergence follows from ∫|f(r)|r^(1−2Re z)dr<∞, uniformly
+on compact substrips. Setting z=(1−s)/2 gives M H(z)=Γ(z)Γ(1−z)G(s).
+Thus G is odd on |Re s|<1 and extends by reflection to an entire function.
+
+For σ≥1/2 the gamma product gives
+  Γ(σ)/|Γ(σ+it)| = Π_(j≥0)(1+t²/(σ+j)²)^(1/2)
+                  ≤ sqrt(cosh(πt)),
+by comparison at σ=1/2 and reflection. For s=x+iy, x≥1, the k bound
+therefore gives |G(s)|≤C(2π/A)^x exp(π|y|/2). For 0≤x≤1 use the
+f formula, ∫|f(r)|(1+r)dr<∞ and the same gamma estimate with
+σ=(1+x)/2. Oddness then gives globally, with η=log(A/(2π))>0,
+  |G(x+iy)|≤C exp(−η|x|+π|y|/2).
+
+4. Support and contradiction
+
+B(w)=∫_R G(x)exp(−2πixw)dx is holomorphic on |Im w|<η/(2π)
+by exponential domination on compact substrips. For real |w|>1/4
+shift to y=−sign(w)T. At fixed T the vertical ends vanish by the
+global bound, and |B(w)|≤(2C/η)exp((π/2−2π|w|)T). Sending T to
+infinity forces support on [−1/4,1/4] on the real axis. Holomorphy
+forces B identically zero. Fourier uniqueness gives G=0, and then
+M f(1+iy)=0 for every y. This is the Fourier transform up to scaling
+and sign of the integrable function v↦exp(v)f(exp(v)), so f=0 by
+uniqueness and continuity. Contradiction.
+
+Checks. The radial f=(1−2πr²)exp(−πr²) has eigenvalue −1 by Gaussian
+scaling differentiation. Its f formula gives G(s)=−s, hence
+k(u)=−2πu exp(−2πu) by Mellin uniqueness, and W(u)=−2πu/(exp(2πu)−1).
+For μ=Σ_(n≥1) exp(λ√n) δ_(√n), gaps tend to zero and the interval
+hypothesis holds. Up to U there are ≤U² terms of common sign, each
+O(U exp((λ−2π)U)), and the last has √n=U−o(1), giving equality.
+Restricting this μ to [j,∞) gives measures each satisfying the same
+asymptotic hypothesis yet tending vaguely to zero. The proof fixes μ
+and requires no uniform onset in j or passage to a limiting measure.

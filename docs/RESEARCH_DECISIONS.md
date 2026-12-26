@@ -2178,3 +2178,69 @@ Retire precision-only extensions. Read einstein_scalar_reference_20261226.md
 for the independent checks and their scope. Next assess whether
 changing the radial test can give absolute convergence without
 subtraction. Eight experiments since E83. No consecutive null results.
+
+E92 · 26 December 2026. Can any radial Fourier-odd Schwartz
+kernel yield absolute scalar unfolding of the original primary
+trace at c=64, even after grouping multiples? Compare the
+Gaussian convergence discussion of Benjamin et al. near (3.43)
+and E91. Test the critical boundary separately. Preserve the
+distinction between this absolute test, subtracted sums and
+statewise integrated weights. Retire the class on a proof.
+Seek isolated review of this question and of E91's unreviewed
+steps. Batch limit 1800 cumulative local solver CPU seconds.
+
+E93 · 26 December 2026. Separate the other order of operations.
+Integrate each scalar first and then truncate sharply in u=√(2t).
+Can a Fourier-odd radial Schwartz kernel suppress the resulting
+signed partial sums below the Gaussian rate? Check discrete support
+via localized positive counts, interpolation, then the Mellin symmetry
+of a single multiple. Compare E92 and the BCFR logarithmic weights.
+Require the full physical trace hypotheses, no continuum replacement.
+Preserve subtractions, joint cancellations and alternate regulators
+as separate possibilities. Seek challenge and review strategy after
+this experiment. Same 1800 cumulative CPU second batch.
+
+E92 challenge extension. Include ordinary signed improper integrals,
+using the distributional form of Hardy's theorem. Test the exact
+exponential order and the boundary case where that order vanishes.
+Record the sharper polynomial threshold separately from the
+referee's statement. For E93 check the local counting input under
+the spectral hypotheses alone against Mukhametzhanov and Pal (129).
+
+E92–93 outcome and ten-experiment review · 26 December 2026.
+E84–85 recover signed low counts given finite middle data. E86–87
+supply witnesses and expose where integrality helps and where a
+single extra crossing test eliminates a family. E88–89 separate
+modular symmetry from a positive discrete trace. E90 forces scalar
+compensation and E91 demonstrates how easy it is to hide a low count.
+The [E91 challenge](einstein_scalar_application_referee_20261226.txt)
+accepts the E75 application, identity and ambiguity conditionally.
+[E92–93](einstein_radial_20261226.md) retire direct Fourier-odd
+radial Schwartz tests, even with signed cancellations, at both
+ordinary cutoffs. Independent checks cover the main component
+claims. No three consecutive uninformative experiments. No change
+to the gravitational dictionary. These are modular implications,
+not an actual spectrum or a count of black-hole states in nature.
+Do not tune another scalar kernel in this class. Move to the joint
+spin distribution of the subtracted trace. Compare E69. An
+infinite construction or full exclusion remains the milestone.
+
+E94 design · Test the correction as one function across spins.
+Use a full horocycle average of two shifted copies to seek the
+limit of the yJ distribution of squared thermal discrepancies.
+Check what mass can escape and whether any open nonzero frequency
+band can be empty. Compare with the E69 single unspecified band.
+Require a positive control and an example which passes a size test
+but fails the new limit. Retire if no stronger constraint is
+obtained. Seek independent review. Same batch cap.
+
+E94 result · [Every scaled spin interval](einstein_horocycle_20261226.md)
+must carry positive limiting correction power. Even the removal
+of any bounded number of moving spins cannot change that limit.
+An independent challenge confirmed the abstract measure claim
+assuming the analytic orbit. The application, analytic density
+and uniform extensions need separate review. Test an actual
+discretization against this law next and preserve a joint
+temperature comparison as a separate challenge. One experiment
+since E93, no consecutive null results. The 32 targeted tests
+passed. The largest lattice check used n=128.

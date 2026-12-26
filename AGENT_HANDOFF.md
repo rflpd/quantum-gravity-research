@@ -1,4 +1,18 @@
 # Agent Handoff: JWST Cosmic Cycle Study
+
+## 26 December 2026 — Project Einstein, E92–94
+
+Start with docs/einstein_horocycle_20261226.md, the current decision
+in docs/project_einstein.md and docs/einstein_radial_20261226.md.
+Both ordinary scalar procedures diverge in the Fourier-odd radial
+Schwartz class. The correction to the modular reference has nonzero
+limiting power on every scaled spin interval. The E94 referee checked
+the abstract implication given analytic-vector regularity. Check
+the application, uniformity and tail separately next. No solution,
+exclusion of the full spectrum or physical discovery. E93 strategy
+review complete. 32 targeted tests passed. No guest or external
+jobs. Run the quota guard on resume and a fresh watcher for long work.
+
 ## 26 December 2026 — Project Einstein, E91
 
 Read docs/einstein_scalar_reference_20261226.md and docs/project_einstein.md.

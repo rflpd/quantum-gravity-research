@@ -1,0 +1,33 @@
+E92 | First verdict
+
+Both claims hold with the understood C>0. Set b=π(2a−1).
+
+Proof. Write k=2πa=π+b, Q(r)=P(r⁻²), and w=1/Q. Positivity makes w decreasing and positive. Q is C¹ since on each [1,L] the integrand and its derivative are dominated by a constant times exp(−πt/L²), integrable by hypothesis. For some s≥1 and all r≥s,
+    w(r) ≤ C⁻¹r² exp(−kr²).
+Assume |A(r)| ≤ M exp(br²) there, enlarging s if needed. This follows from either proposed failure, since a limsup strictly below b gives this eventual bound.
+
+Let G(R)=∫_s^R exp(πr²)H(r)dr. Integrate exp(πr²)w(r) dA(r) by parts. Taking absolute values after this step gives
+    |G(R)| ≤ M [O(1+R²) + ∫_s^R exp(kr²)(2πr w(r) − w'(r))dr].
+The first integrand term contributes O(R⁴). The second contributes at most
+    exp(ks²)w(s) + ∫_s^R 2kr exp(kr²)w(r)dr = O(1+R⁴)
+by another integration by parts, dropping a nonpositive endpoint. This controls a primitive even for conditionally oscillating H.
+
+With m the arithmetic Möbius function, f(r)=Σ_{n≥1}m(n)H(nr) on r≥s by the divisor identity. Indeed |f(jnr)| ≤ D_N (jnr)^(−N) for any N>1, giving uniform absolute double summability and allowing integration with the Gaussian weight on each finite interval. For n≥2 put c_n=π(1−n⁻²)≥3π/4. Then
+    ∫_s^R exp(πr²) H(nr)dr = n⁻¹ ∫_{ns}^{nR} exp(−c_n u²)dG(u).
+Integration by parts bounds its modulus uniformly in R by
+    const/n [2 sup_{u≥ns}(1+u⁴)exp(−3πu²/4)
+             + 2π∫_{ns}^∞ u(1+u⁴)exp(−3πu²/4)du]
+    = O(exp(−πn²s²/2)/n).
+Thus F(R)=∫_s^R exp(πr²)f(r)dr = G(R)+O(1).
+
+For φ in Schwartz space on R² write h(r)=r∫_{S¹}φ(rω)dω. On the exterior the weighted f acts by −∫_s^∞ F(r)h'(r)dr, agreeing on compact tests by integration by parts since F(s)=0. This is continuous since |h'| is bounded by a Schwartz seminorm times (1+r)^(−7). Add the ordinary integral on the disk. This gives a tempered extension of exp(π|x|²)f, and the Fourier side is its negative. Demange now gives f(r)=q(r²)exp(−πr²) by radial symmetry. The degree d of q is at least one since the Gaussian has eigenvalue +1.
+
+If z is the leading coefficient, H(r) ~ z r^(2d)exp(−πr²), as the n≥2 tail for r≥1 is bounded by
+    const r^(2d)exp(−4πr²) Σ_{n≥2} n^(2d)exp(−π(n²−4)).
+Hence eventually Re(conj(z)A'(r)/|z|) ≥ c r^(2d−2)exp(br²) for c>0. For b=0 this forces divergence. For b>0 integrate on [R−1/R,R] to obtain a projected increment at least c' R^(2d−3)exp(bR²).
+
+Indeed, failure for b>0 supplies the stronger bound |A(r)| ≤ M exp((b−ε)r²) for some 0<ε<b. The preceding proof uses only the weaker bound up to the last step. The increment contradicts the strict bound.
+
+If C is allowed to be nonpositive, both assertions fail with μ=δ_g and f=(1−2πr²)exp(−πr²), a −1 eigenfunction by differentiating the Gaussian transform. Then Q≤1 and H is integrable on [1,∞) by Schwartz decay.
+
+Exposure. Only the supplied neutral statement, instructions, permitted skill and quota checks. No history, outside sources, agents, solver or feedback.

@@ -28,14 +28,24 @@ constraint with an independently reproduced integral. A single
 high level can mask the first band in this constraint while
 respecting every thermal upper bound.
 
-**Decision.** Test whether changing the radial Schwartz kernel can
-overcome the high-energy convergence barrier for direct scalar
-unfolding. Compare the mandatory growth from the modular vacuum
-with Fourier uncertainty after summing all multiples. Distinguish
-absolute convergence from cancellations after subtraction. If the
-class fails, redirect to coupled angular constraints or a construction
-that controls all spins. Challenge the E91 application and ambiguity.
-Eight experiments since E83. Review by E93 or sooner on a major result.
+[E92–93](einstein_radial_20261226.md) rule out convergence for a
+whole class of unsubtracted scalar tests in both ordinary orders.
+[E94](einstein_horocycle_20261226.md) proves a necessary condition
+on the difference from the vacuum completion. Every fixed interval
+of scaled spin must carry power. No bounded number of moving
+spins can carry it, even truncating both spectra at t=K/y² with
+K>21 for small y.
+
+**Decision.** Challenge the E94 analytic continuation, uniformity
+and energy cutoff. Next compute the scaled power for an explicit
+class of proposed discretizations. Use the joint law at two
+temperatures to test whether passing the one-temperature limit
+is sufficient. Compare against a genuine lattice difference and
+E69's failed discretization. Seek an obstruction for all models
+in a class, or a controlled construction retaining integrality,
+positivity and the entire angular law. Do not claim that correcting
+a signed amplitude recovers a CFT. One experiment since the
+E93 review. Review again by E103 or earlier on a major discovery.
 
 ## Progression and decision rule
 
