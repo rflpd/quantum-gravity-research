@@ -200,3 +200,12 @@ LP failure on a spinning band can reverse on a finer grid. E45
 also gave a higher-order proposal with an unsafe dip between grid
 points. See tests/test_einstein_first.py. No grid status settles
 a sign over all support.
+
+## E46 · 26 December 2026
+
+When a grid suggests a separator, challenge it near the exact
+twist floor and at intermediate spins. Both positive grid margins
+here disappeared on refinement. Before adding more derivatives,
+test a different torus point and bound all possible replacements
+above a cutoff. This distinguishes a bad low spectrum from a
+defect that could arise merely from stopping the sum early.

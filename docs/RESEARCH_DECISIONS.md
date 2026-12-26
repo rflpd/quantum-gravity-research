@@ -1,5 +1,15 @@
 # Physics research decisions
 
+## 26 December 2026 — Project Einstein, E46
+
+Both first spins pass 187 equations with integer multiplicities.
+Neither specific spectrum can be repaired by replacing all states
+at Δ ≥ 24. Independent internal review covered the original cutoff
+64.0625. See docs/einstein_angular_20261226.md and Current decision
+in docs/project_einstein.md. Next test a universal constraint on
+spin classes modulo four. The goal remains active. Run the quota
+guard on resume and start a fresh watcher for long work.
+
 ## 25 December 2026 — Project Einstein, E44–45
 
 Read Current decision in docs/project_einstein.md and the proof
@@ -1041,3 +1051,48 @@ challenges passed on first review. These are internal checks.
 All three saved packets regenerated identically. Local solver
 work stayed within the 1800-second batch cap. See the decision
 and comparison of alternatives in docs/project_einstein.md.
+
+### E46 — complete angular information at total order 21
+
+Previous goal turn made progress (cff095d). Test all even
+harmonics m=0,2,...,20 with odd n and m+n≤21 together with
+the E44 basis. Thus m=10,n=1 is included, and so are all other
+missing reflection-even angular tests through that order.
+Retain E44's higher radial orders and three extra equations,
+187 rows. Compare an isolated scalar at 8 and isolated paired
+spin one at 8, with every other level strictly above 8.25.
+Positive real solves retire linear exclusions for that case.
+Try the integer check if feasible. Failure in a proposal is
+inconclusive. For an exclusion require full rays, band endpoints,
+vacuum and an infinite tail. If both classes pass, change the
+question before increasing the order again. Compare direct
+nonlocal constraints with a different construction and avoid
+tuning the variance. Cap this solver batch at 1800 cumulative
+seconds. Angle and orbit controls from earlier work are exposed.
+
+E46 grid check. The 187-row primal did not yield positive
+supports. Both restricted grids and their union admit a proposed
+separator with small positive margin. Test full first-band
+freedom and each omitted-spin case, including exact spin
+thresholds this time. Drop the thermal and elliptic exponential
+extras for a polynomial sign certificate. Keep angular modes
+through 20. Use E45 thermal order 80 and order 40 for conditioning
+comparison. Require domain coverage or retain as inconclusive.
+
+E46 continuation. Both 164-row real controls succeeded on
+the polynomial grid at order 80. Stop the order 40 comparison.
+Both expanded 187-row proposals now have positive real weights
+with strict twist slack. Integer correction is in progress.
+Before inspecting their nonlocal residual, fix τ=(1+3i)/4
+versus −1/τ and retain only dimensions below 64+1/16. Test
+whether *any* high spectrum can repair the real part, using
+the E4 thermal bound at 1/2. This is a diagnostic of specific
+low levels, never of a whole spin class.
+
+E46 result. Both 187-row integer checks passed. The nonlocal
+residual exceeds the largest possible thermal correction for
+both low spectra at 64.0625. An isolated reviewer reproduced
+that exclusion. Follow-up with D=24 also excludes both. See
+docs/einstein_angular_20261226.md. All 18 related tests passed.
+Local solver work stayed within 1800 cumulative seconds. Avoid
+extending the same derivative search.

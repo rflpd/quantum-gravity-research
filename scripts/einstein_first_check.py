@@ -1,4 +1,4 @@
-"""Independent formulae for the 157 finite first-band equations."""
+"""Independent formulae for the finite first-band equations."""
 from pathlib import Path
 from math import factorial, comb
 import json
@@ -11,11 +11,11 @@ SIZE = 157
 ROOT = Path(__file__).resolve().parents[1]/'data/derived/einstein'
 
 
-def polynomials():
-    powers = [(-4*R.pi())**i/factorial(i) for i in range(200)]
+def polynomials(modes=((0,199),(2,77),(4,13),(6,9),(8,5))):
+    powers = [(-4*R.pi())**i/factorial(i) for i in range(1+max(n for _,n in modes))]
     return {m:[P([powers[i]*comb(n+2*m,n-i) for i in range(n+1)])
                for n in range(1,stop+1,2)]
-            for m,stop in [(0,199),(2,77),(4,13),(6,9),(8,5)]}
+            for m,stop in modes}
 
 
 def values(d,j,n,polys,derivative=False):
@@ -39,29 +39,30 @@ def values(d,j,n,polys,derivative=False):
     return [weight*v for v in out]
 
 
-def domain(packet):
+def domain(packet,size=SIZE):
     d,j,n = packet['fixed']
     if any(type(x)!=int for x in (d,j,n)) or d!=8 or j not in (0,1,2) or n<=0 or j and n%2:
         raise ValueError('fixed atom')
-    pts,r = parse(packet,SIZE)
+    pts,r = parse(packet,size)
     if any(not (x-r>R(33)/4 and x-r>R(21)/4+k and k>=0 and (k==0 or m%2==0))
            for x,k,m in pts):
         raise ValueError('moving support')
     return (R(d),j,n),pts,r
 
 
-def verify(packet):
+def verify(packet,modes=None):
     ctx.dps=1050
-    fixed,pts,r = domain(packet)
-    basis = polynomials()
+    basis = polynomials() if modes is None else polynomials(modes)
+    size = 3+sum(map(len,basis.values()))
+    fixed,pts,r = domain(packet,size)
     atoms = [(R(u+v),u-v,(-1)**(u+v)) for u in (0,1) for v in (0,1)]
     atoms.extend([fixed]+pts)
     val = [values(*atom,basis) for atom in atoms]
-    residual = M(SIZE,1,[sum(row) for row in zip(*val,strict=True)])
+    residual = M(size,1,[sum(row) for row in zip(*val,strict=True)])
     box = R(0,r.upper())
     jac = M([values(d+box,j,n,basis,True) for d,j,n in pts]).transpose()
-    I = M(SIZE,SIZE)
-    for i in range(SIZE):
+    I = M(size,size)
+    for i in range(size):
         I[i,i] = 1
     C = jac.mid().solve(I,algorithm='approx').mid()
     L = norm(I-C*jac)

@@ -3,22 +3,26 @@ import json
 from pathlib import Path
 import sys
 from flint import arb as R, arb_mat as M, ctx
-from einstein_first_search import BLOCKS, DEN, SIZE, column
+from einstein_first_search import BLOCKS, DEN, column
 
 
-def starting_point(support,den=DEN):
-    if len(support)!=SIZE or support[0][0]!=8*den:
+def starting_point(support,den=DEN,blocks=BLOCKS):
+    size = 3+sum((n+1)//2 for _,n in blocks)
+    def col(d,j):
+        return column(d,j,blocks)
+    if len(support)!=size or support[0][0]!=8*den:
         raise ValueError('square solve with fixed level required')
     points = [(R(i)/den,j) for i,j in support]
     p = 2*R.pi()
     q = (-p).exp()
-    V = M(SIZE,1,[x-2*q*y+q*q*z for x,y,z in zip(column(R(0),0),column(R(1),1),
-                                                    column(R(2),0),strict=True)])
-    A = M([column(d,j) for d,j in points]).transpose()
+    V = M(size,1,[x-2*q*y+q*q*z for x,y,z in zip(col(R(0),0),col(R(1),1),
+                                                    col(R(2),0),strict=True)])
+    A = M([col(d,j) for d,j in points]).transpose()
     # Add one movable atom so that fixing the first count leaves a square
     # Jacobian. Trace the positive segment of the affine family of weights.
-    extras = [(d+R(1)/(2*DEN),j) for d,j in points[1:6]]
-    sol = A.solve(M([(-V).entries()]+[column(d,j) for d,j in extras]).transpose())
+    # Keep the E44 displacement independent of the support grid spacing.
+    extras = [(d+R(1)/24,j) for d,j in points[1:6]]
+    sol = A.solve(M([(-V).entries()]+[col(d,j) for d,j in extras]).transpose())
     w,*rays = sol.transpose().tolist()
     if not all(x>0 for x in w):
         raise ArithmeticError('real solve')
@@ -48,17 +52,17 @@ def starting_point(support,den=DEN):
             raise ArithmeticError('rounding')
         ns.append(unit*int(count))
     assert ns[0]==h
-    fixed = V + M(SIZE,1,column(R(8),js[0]))*(h*(-8*p).exp())
+    fixed = V + M(size,1,col(R(8),js[0]))*(h*(-8*p).exp())
     return ds[1:],js,ns,fixed
 
 
-def derivative(d,j):
+def derivative(d,j,blocks=BLOCKS):
     t = d-R(21)/4
     p = 2*R.pi()
     prev,cur = R(1),2*j*j-t*t
     dprev,dcur = R(0),-2*t
     out = []
-    for m,n in BLOCKS:
+    for m,n in blocks:
         a,b,da,db = R(1),1+2*m-2*p*t,R(0),-2*p
         for k in range(1,n+1):
             if k%2:
@@ -75,15 +79,16 @@ def derivative(d,j):
     return out
 
 
-def solve(source,dest,den=DEN):
+def solve(source,dest,den=DEN,blocks=BLOCKS):
     ctx.dps = 1550
-    ds,js,ns,fixed = starting_point(json.loads(Path(source).read_text()),int(den))
+    ds,js,ns,fixed = starting_point(json.loads(Path(source).read_text()),int(den),blocks)
+    size = len(ds)
     starts = ds[:]
     for it in range(12):
         w = [n*(-2*R.pi()*d).exp() for d,n in zip(ds,ns[1:])]
-        B = M([column(d,j) for d,j in zip(ds,js[1:])]).transpose()
-        F = fixed+B*M(SIZE,1,w)
-        J = M([[x*s for x in derivative(d,j)] for d,j,s in zip(ds,js[1:],w)]).transpose()
+        B = M([column(d,j,blocks) for d,j in zip(ds,js[1:])]).transpose()
+        F = fixed+B*M(size,1,w)
+        J = M([[x*s for x in derivative(d,j,blocks)] for d,j,s in zip(ds,js[1:],w)]).transpose()
         step = J.mid().solve(-F.mid(),algorithm='approx').entries()
         mx = max(abs(x) for x in step)
         print('step',it,mx.str(8),flush=True)

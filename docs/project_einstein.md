@@ -9,29 +9,27 @@ testable prediction and independent validation before claiming success.
 Maintain this objective across milestones. A fit, a mathematical proof
 or a successful toy theory does not complete it.
 
-## Current decision · 25 December 2026
+## Current decision · 26 December 2026
 
-**Milestone 1 remains open.** [E44–45](einstein_first_20261225.md)
-exclude spin two alone in the first band. Spin zero alone and
-spin one alone each satisfy the combined 157 equations. Retire
-exclusion by those rows for either of these two hypotheses.
+**Milestone 1 remains open.** [E46](einstein_angular_20261226.md)
+found both first spins still possible under 187 equations. Each
+specific low spectrum fails a nonlocal S test even with an
+arbitrary exterior above and including Δ=24. Retire discrimination
+by these rows alone. Preserve the [E45](einstein_first_20261225.md)
+exclusion of spin two alone.
 
-**Next decision.** Can exact angular crossing discriminate between
-the surviving alternatives? The unused m=10,n=1 equation fails for
-both packets. Test whether a linear combination of spin
-constraints and thermal tests can force either spin zero or spin
-one separately with the other allowed throughout the first band.
-Require the entire gap domain including every higher spin. Use
-the frozen packets to identify absent constraints, never as
-evidence against all spectra. If the new tests still cannot
-distinguish the classes, change the question before enlarging
-the system again.
+**Next decision.** Can a full solution avoid either even spin
+class modulo four below Δ=24? At x=1/4 the real part measures the
+difference between the two classes. Combine it with x=0 and 1/2
+to isolate the classes. Include the vacuum, transformed channels
+and the entire infinite tail. Test the strongest available earlier
+bounds before claiming a new restriction. A forced population
+must hold independently of the E46 samples. Stop if the result
+only repeats a known constraint. Do not raise the derivative order.
 
-A different construction would have to control its infinite
-exterior and address the E37 sign obstruction. Reopen it when a
-bound or new mechanism makes that feasible. The angular route
-takes priority because a valid sign certificate constrains every
-initialization and can eliminate a class directly.
+This route can constrain a whole class without fixing levels.
+Reopen infinite construction when a new mechanism addresses the
+E37 sign obstruction and controls the exterior.
 
 ## Progression and decision rule
 
@@ -446,3 +444,10 @@ No general solution or exclusion, gravity dual, or new evidence
 about nature. Further work must improve on the combined 157
 rows or pursue a distinct construction. See the [proof and
 reproduction commands](einstein_first_20261225.md).
+
+## E46 checkpoint · 26 December 2026
+
+One substantive decision. The finite equations admit both cases,
+and the nonlocal test proves both low spectra need revision.
+Consecutive uninformative decisions 0. No full solution, CFT or
+physical prediction. [Verification and scope](einstein_angular_20261226.md).
