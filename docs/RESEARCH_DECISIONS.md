@@ -2317,3 +2317,115 @@ uniform-grid transfer and E99 continuum arithmetic still lead work.
 The earlier E62 rounding has not been identified with the new
 baseline. Six experiments since E93, no consecutive null results.
 Continue with the noncuspidal part as in project_einstein.md.
+
+E100 · 26 December 2026. After E99 test whether adding circle
+spectra with signed weights and arbitrary zero-angular-mean
+corrections can eliminate the forbidden scalar continuum. Use
+both momentum and winding axes, with absolute thermal convergence
+against the radius variation. Compare E72, which tested spinning
+states without general cusp corrections. Examine arbitrary
+discrete scalar patches. Look for a precise radius-integrability
+threshold rather than supposing that all spectral representations
+satisfy the hypothesis. Independent E97 and E99 checks requested.
+Same cumulative local solver CPU cap 1800 seconds.
+
+E101 design · Attempt to evade E100 by a specific regularized
+theta integral. Use a radius tail R^(−ρ) dR/R at a nontrivial
+zero of zeta with Re ρ≥1/2. Subtract the large-radius volume
+and return its meromorphic integral. Derive the exact origin,
+scalar density on either side of z=1 and spinning support.
+Check absolute convergence of the resulting thermal measures
+and allow summable mixtures. Compare E100 and E72.
+
+E102 design · Can a sum of those tails repair the entire scalar
+gap and origin? Try to synthesize an arbitrary prescribed odd
+log-radius mismatch on |u|≤log √5.5. Use unconditional vertical
+zero counts, choose one zero per high Fourier frequency, then
+prove a closed range and uniqueness on the shorter interval.
+Include a separate origin moment. Require real, absolutely
+summable coefficients. Test the resulting spin content and any
+obstruction honestly. Seek independent challenge on the analytic
+components. Cumulative local solver CPU cap remains 1800s.
+
+E103 design · Test whether the freedom in E102 can enforce
+the spin-one gap simultaneously, using the whole log-radius
+profile on a symmetric interval and separate value and integral
+moments. Require an exact verification of spin multiplicities
+and check the resulting spin-two edge against E72. Distinguish
+zero scalar/one densities below the gap, a signed modular trace,
+and existence of the milestone. Review strategy immediately.
+
+E100–103 outcome and ten-experiment review · 26 December 2026.
+
+E94–97 established hot-spin power and two-height tests and a
+growing per-band correction budget. E98–99 distinguished thermal
+imitation from an exact completion and forced a scalar correction.
+Independent E97 grid and E99 arithmetic checks passed. E100
+excludes ordinary first-moment circle mixtures even with general
+cuspidal additions. E101–103 use a convergent volume-subtracted
+invariant, interpolation at zeta zeros, and exact profile matching
+to clear the origin and scalar and first-spin gaps. The spin-two
+deficit persists, with a precise equation in
+einstein_theta_tail_20261226.md. Reviewers checked the components
+independently under their stated inputs. No three consecutive
+uninformative trials. The milestone and physical claims remain
+open. The new direction is to attack that equation using actual
+even Maass eigenfunctions with their Hecke factors. A signed
+solution would still need positivity and quantization. Do not
+continue improving only the gap once the signed case succeeds.
+
+E104–105 design · Can the factor λ(2)−2cos(r log 2) be
+bounded away from zero in every sufficiently high fixed-width
+frequency window? Try a long spin-one packet high in the cusp,
+using the Hecke operator to move it to spin two and subtracting
+the wave. Compare E73, avoid any random eigenvalue assumption.
+If successful use the resulting frequencies in a real cosine
+synthesis for E103 (3), control derivatives of the first-spin
+response for the zeta-zero step, prove convergence on all spins
+and check the gap on all support. Test the obstruction that
+remains at high energies. Same batch cap 1800 CPU seconds.
+
+E106 design · Test whether a positivity failure remains at infinitely
+many spins even after the signed gap is restored. Compare the q=2
+term of M at odd spin to all permitted changes in E105 in the
+window s=b exp(−α√j/4), t=j+2s². Seek the limiting scaled signed
+density and integrated shortfall. This concerns our constructed
+class, not arbitrary modular spectra. Seek isolated challenge.
+Review strategy after this signed construction.
+
+E104–106 major-result review · The cusp packet gives an actual
+frequency in every required window. Interpolation restores the
+spin-two gap. A signed continuous modular spectrum can meet the
+full support requirements, conditional on the standard spectral
+inputs and E69 M. The sharp odd-spin failure survives polynomial
+density changes. The high scalar continuum persists. The next
+step now concerns positivity, not further signed gap fitting.
+Directly follow CLM's insight that corrections with exponentially
+growing variation are needed. Keep the c=64 constraints unchanged.
+
+E107 design · Move mass within exponentially narrow windows at
+each high odd spin, with zero net mass per spin. Test if the
+nonidentity modular images form a polynomially bounded density,
+using the extra moment cancellation. Use E105 to reclear any
+low-energy leakage. Require positivity at every sufficiently
+large shifted energy uniformly in spin and a full signed gap.
+A negative compact region and continuum would still keep the
+milestone open. Same local CPU cap.
+
+E107 outcome and major-result review · 26 December 2026.
+Moving weight at fixed odd spin removes the unbounded sequence
+of sign failures in E106. Conditional on the modular inputs, the
+new signed solution has both gaps and uniform eventual positivity.
+The interpolation norm is unknown. This is an existence argument
+with a continuous measure. It gives neither a finite verification
+cutoff nor positive integer counts. The new internal review
+checks the modular images. Challenge the combined low-sector
+and uniform sign argument separately. No physical inference.
+
+E108 direction · Seek a computable bound for the repair before
+any further scans. Compare to the B=3 finite-band inverse in
+E27–31. Check its hypotheses for the transported measure,
+including spin edges, and whether its explicit constants yield
+a tractable compact positivity test. Preserve the earlier failed
+protected-cell construction as a control. Redirect if the cost
+is prohibitive. Zero experiments since this review.

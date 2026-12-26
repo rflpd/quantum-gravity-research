@@ -1,0 +1,160 @@
+E105 independent first verdict
+
+YES for a choice of cusp modes, under the supplied existence hypothesis.
+For real normalized data this works for EVERY such sequence and after
+ANY fixed finite deletion. No uniform conditioning in the deletion is
+claimed. The result is a signed continuous correction. It makes no
+positivity, integrality, or discrete-spectrum existence claim.
+
+Exposure before verdict
+I saw the challenge including its suggested interval, perturbation,
+derivative and moment strategy, the supplied operating instructions,
+the infinite-spectrum-verification skill and quota readings. No research
+files, history, prior solutions, other agents, web or external work were
+consulted. This is an analytic argument with no solver run.
+
+Reality convention
+Use real even cusp modes. If the existential inputs were witnessed by
+complex modes u, take Re((1+i s)u) with s in {1,-1} chosen separately
+so |Re q - s Im q| >= |q|. This is still an even modular cusp eigenfunction
+at the same r. Both signed first coefficients stay normalized, and the
+new coefficients (denoted lambda below) obey the same majorant up to
+sqrt(2), which suffices throughout. Real input needs no change. This
+distinguishes choosing the modes from requiring an immutable, possibly
+complex family. For that different interpretation real division by q is
+not justified by |q| alone (purely imaginary responses, for instance,
+could only give an imaginary sum). No such family is asserted to exist.
+
+Let F(v)=m1(h+v)+m1(h-v)-m2(v). It is smooth, real, even. Since
+cosh(1) >= 3/2 > 11/8 we have 0<V<1. Keep an arbitrary cofinite
+subset I of the available large positive indices, all with r_n>0,
+and set unused amplitudes to zero. We construct b in real l^2(I) with
+
+  sum b_n sin(r_n v) = F'''(v)        in L^2_odd(-V,V),
+  sum b_n/r_n^3 = F(0),          -sum b_n/r_n = F''(0).         (1)
+
+1. Closed range after restriction and deletion.
+
+On (-1,1) the sines sin(n pi v), n>=1, are an orthonormal basis for
+odd L^2. Fill absent indices with r_n=n pi temporarily. For finite b
+expand sin((n pi+d_n)v) in d_n v about n pi v, |d_n|<=0.1.
+At order k>=1 the signed sines or cosines at frequencies n pi are
+orthonormal within that order, and multiplication by v^k has norm <=1.
+Thus the norm of the difference of synthesis operators is bounded by
+sum_{k>=1} 0.1^k/k! = exp(0.1)-1 < 1. The bound also controls the
+Taylor remainder after any order by the corresponding series tail.
+By completion and the Neumann series the full perturbed synthesis U
+is an isomorphism onto odd L^2(-1,1). In particular every partial
+synthesis tail has L^2 norm <= exp(0.1) times its l^2 coefficient norm.
+
+Write R for restriction to (-V,V), onto by zero extension. The map
+T0 b=(RU b,0,0) from full l^2 onto Y x {0,0}, Y=L^2_odd(-V,V),
+has closed range of finite codimension in Y x R^2. Restrict its domain
+to sequences supported in I and in the kernels of both moment rows
+in (1), with rows extended by zero outside I. This is a closed
+finite-codimension subspace D since r_n grows like n and both rows
+are l^2. T0(D) is closed of finite codimension in the target. Indeed
+D+ker T0 is closed of finite codimension by passage to the finite
+dimensional quotient by D, and T0 induces a topological isomorphism
+modulo its kernel onto its range. The augmented operator T in (1) on
+l^2(I) has range containing T0(D), hence closed. This step alone
+does not establish surjectivity.
+
+2. No annihilator survives.
+
+If (g,c,d) is orthogonal to the range of T, put
+  G(z)=integral_{-V}^V g(v) sin(zv) dv,
+  H(z)=z^3 G(z)+c-d z^2.
+H is even entire and vanishes at each distinct pair +/- r_n, n in I.
+Here g is L^1 on the finite interval, so the integral and its analytic
+derivatives are dominated on compact z sets and
+  |H(z)| <= C(1+|z|)^3 exp(V |Im z|).
+If H is nonzero, remove its zero at zero by dividing by z^k to obtain
+P with P(0) nonzero. Its disk zero count N(t) is >= 2t/pi - O(1)
+for large t by the phase bound and cofinite choice. Jensen's formula
+at arbitrarily large radii B avoiding boundary zeros gives
+  2B/pi - O(log B) <= integral_0^B N(t) dt/t
+    = mean_theta log |P(B exp(i theta))| - log |P(0)|
+    <= 2VB/pi + O(log B).
+This contradicts V<1. Thus H=0. Since G is odd analytic, z^3 G
+starts in order at least four. Both c and d vanish, then G=0.
+Testing at n pi and extending g by zero gives g=0 by sine completeness.
+Closed range and zero orthogonal complement prove (1) for every F.
+The strict shortening matters. On the full interval the full basis
+already fixes b uniquely from the third derivative, precluding
+independent moment prescriptions.
+
+3. Recovering the value and checking phases.
+
+Choose one solution b of (1) and set a_n=b_n/(q_n r_n^3), real.
+For k=0,1,2 on any tail E of I,
+  sum_E |a_n| r_n^k <= 2 ||b_E||_2 (sum_E r_n^(2k-6))^(1/2).
+All three bounds tend to zero. With L_j=sqrt(2) sigma_1(j)/sqrt(j)
+the corresponding tails of A_j and its first two derivatives are
+bounded on the whole real line by L_j times these bounds. In particular
+A_1 is globally C^2. By the cosine addition formula the requested
+left side is exactly
+  B(v)=sum_I b_n cos(r_n v)/r_n^3.
+The symmetric shifts cancel the sine terms with factor 2 cos(r_n h).
+B converges in uniform C^2 with the same estimates omitting factor 2.
+The third derivative of cos(rv) is +r^3 sin(rv). On (-V,V) the third
+derivatives of the partial sums converge in L^2 by step 1, hence
+B'''=F''' distributionally by testing against compactly supported
+smooth functions. B-F is a polynomial of degree at most two there.
+Its value and second derivative at zero vanish by (1), and its first
+derivative vanishes by evenness. Continuity includes both endpoints.
+As a sign check, a single retained mode b_k=1 gives the target
+cos(r_k v)/r_k^3 with moments 1/r_k^3 and -1/r_k.
+
+4. Modular convergence and all spins.
+
+For z=x+iy, y>0, use the real integral
+  K_{ir}(2 pi j y)=integral_0^infty exp(-2 pi j y cosh v) cos(rv) dv.
+The sum of the cusp modes with coefficients a_n therefore equals
+  sqrt(y) sum_{j>=1} sum_{s=+1,-1} exp(2 pi i s j x)
+      integral_0^infty exp(-2 pi y j cosh v) A_j(v) dv.
+The two phases combine to 2 cos(2 pi j x). Each spin s j has the
+pushforward of A_j(v)dv from v>=0, no extra factor two. In t this
+is A_j(acosh(t/j)) dt/sqrt(t^2-j^2) for t>j, locally integrable
+at j with no endpoint atom. Only finitely many spins meet a bounded
+t interval. There is no spin zero or vacuum change.
+
+Here is a joint absolute bound justifying the formula. Fix eta>0
+and y>=eta, all x, any fixed nonnegative derivative orders p,l in
+x,y. Write t=j cosh v >= j >=1. Derivatives of the kernel including
+sqrt(y) are bounded in modulus by
+  C_{eta,p,l} (1+sqrt(y)) t^(p+l) exp(-2 pi y t)
+    <= C'_{eta,p,l} exp(-pi eta t).
+This uses t>=1 and y>=eta to absorb the powers in the other exponential.
+The same estimate holds without sqrt(y) or with additional fixed
+polynomial thermal moments, changing the constant. Taking absolute
+values before any phase cancellation, the contribution from any mode
+set E, spins |spin|>=J and v>=W>=0 is bounded by
+  2 C' sum_E |a_n| sum_{j>=J} L_j exp(-pi eta j)
+       integral_W^infty exp(-pi eta j v^2/2) dv,
+where the integral is inside the j sum, by cosh v >= 1+v^2/2.
+At W=0 the integral is (2 eta j)^(-1/2), and L_j=O(j^(3/2))
+by the elementary divisor sum bound. Thus mode, spin and v tails
+separately vanish uniformly, keeping the other two ranges full.
+For t>=T one can also extract exp(-pi eta T/2) and use the same
+summable estimate at eta/2. These bounds give absolute thermal
+control of the total variations and all the stated interchanges.
+
+At any z and its S image use eta=min(y,y/|z|^2)>0. On a compact set
+and its image use the common minimum, likewise for each fixed modular
+transformation. Passing to the limit of finite modular cusp sums
+preserves modularity. The bound also gives exponential cusp decay by
+retaining part of exp(-2 pi y t) for y large. The limit need not be a
+single Laplace eigenfunction. No uniform bound down to y=0 is used.
+
+Quantifiers and escape check
+For each target and fixed deletion one infinite coefficient sequence
+works at once for the entire closed interval and every y>0. For each
+eta, finite derivative orders and error tolerance one may then take
+sufficiently large cutoffs uniformly as above. A sequence with unit
+b mass at a moving index would NOT have uniformly small l^2 tails
+(the corresponding sine norms on the short interval tend to sqrt(V)).
+No compactness of such a sequence is assumed. True surjectivity gives
+a fixed b whose l^2 tails vanish, and the thermal estimates exclude
+loss of weighted mass for its truncations. No finite truncation is
+claimed to match a general F exactly.

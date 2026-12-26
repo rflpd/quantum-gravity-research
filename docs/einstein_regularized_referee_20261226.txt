@@ -1,0 +1,161 @@
+E101 | Independent first verdict
+
+Exposure. I used the supplied question, the operating and quota instructions,
+the quota readings and the infinite-spectrum-verification skill. No project
+research files, proposed answer, previous verdict, outside sources, other
+reviewers or solver runs were used. This is an analytic review before feedback.
+
+Verdict. Yes, in the locally finite signed Radon sense for conjugate-paired
+mixtures. A single nonreal parameter gives a complex measure. The expansion
+has an origin atom, no other atoms, a scalar continuum starting at t=1/2
+and integer spins with |J| <= t. No extra volume term is needed. This gives
+neither a positivity assertion nor a discrete spectrum with integer counts.
+
+Normalization and formula
+
+Write
+  U_s(x,y) = sqrt(y) sum_{J in Z} e^(2 pi i x J)
+                        integral_[0,infty) e^(-2 pi y t) dmu_{s,J}(t).
+Use s=rho for the verdict. All powers of positive numbers use their real
+logarithm. The coefficient of the atom at (t,J)=(0,0) is 1/s.
+For J=0 and z=sqrt(2t)>0 the density relative to dz/z is
+  0                                                   for 0<z<1,
+  2 sum_{1<=k<z} [(k/z)^s - (z/k)^s]                 for z>=1.
+The continuous value at 1 is zero. At any positive integer the summand
+entering the sum is zero at entry. There is no endpoint delta function.
+For 1<z<2 the density is 2(z^(-s)-z^s), nonzero since Re s>0.
+
+For each J=+q or -q, q a positive integer, there is zero measure below
+t=q and no atom at q. For t>q set
+  w = arcosh(t/q)/2,   L_a = log(a/sqrt(q))   for a|q, a>0.
+Use the positive square root and real nonnegative arcosh. The density is
+  dmu_{s,J}(t) = sum_{a|q} exp(-s |L_a+w|) dt / sqrt(t^2-q^2).
+This is per sign. The inverse square root at the edge is integrable.
+The formula includes both branches wherever present, including collisions.
+
+Derivation and volume check
+
+Replace rho by s. Poisson summation in m gives
+  Theta_R = R sum_{n,l in Z} exp[-pi R^2 (y n^2 + (l-xn)^2/y)].
+The sole zero vector contributes exactly R. On any compact y interval
+[c,C] with c>0, n=0, l nonzero gives an exponentially small Gaussian sum
+in R^2. For n nonzero the l sum is bounded uniformly in the shift by
+a constant depending only on C (group by unit distance from the shift),
+and the n sum is O_c(exp(-pi c R^2)) for R>=1. Thus Theta_R-R is
+O_{c,C}(R exp(-b R^2)) for some b>0. The subtracted integral is entire
+in s by compact domination, even with powers of log R. The prescribed
+U_s is meromorphic with only a simple pole of residue 1 at s=1.
+It is modular invariant because both the subtraction and the added
+constant are invariant and each Theta_R is invariant.
+
+For Re s>1 the integral of R against R^(-s)dR/R is 1/(s-1).
+The two volume terms cancel exactly, leaving the ordinary integral of
+Theta_R. Absolute interchange follows by the same estimate at x=0
+with s replaced by Re s. The lattice origin integrates to sqrt(y)/s.
+For each k>=1 the two m-axis terms give z=k/R, 0<z<=k, weight
+2(z/k)^s dz/z after reversing limits. The two n-axis terms give z=kR,
+z>=k, weight 2(k/z)^s dz/z. Off the endpoints their combined sum is
+  2 z^s zeta(s) + 2 sum_{1<=k<z} [(k/z)^s - (z/k)^s].
+Changing endpoint conventions has no effect on the measure.
+
+For Re s>0 on compact parameter sets the finite sum vanishes below 1
+and is O(z(1+z^B)) above 1 with B an upper bound on Re s. The Gaussian
+controls this at infinity. The first term is integrable at zero away
+from the parameter pole, uniformly on compact sets with Re s bounded
+below by a positive constant. Its full thermal contribution is
+  pi^(-s/2) Gamma(s/2) zeta(s) y^((1-s)/2).
+This follows by substituting pi y z^2 for the integration variable.
+Its residue at 1 is 1, precisely the volume residue. At rho it vanishes
+with no singular factor. In particular, continuation is applied to the
+combined formula, never to an unregularized divergent positive tail at
+rho. A leftover 1/(rho-1) added to the continued expansion would count
+the volume prescription twice. In this normalization a constant D in
+U would correspond to scalar measure 2D dz, since
+sqrt(y) integral_0^infty exp(-pi y z^2) dz = 1/2.
+
+Spin branches and support
+
+For mn=J, let a=|m|, b=|n|=q/a. Each ordered pair has two sign
+choices for this J. With u=log R-L_a the range is u>=-L_a, and
+  t=(a^2/R^2+b^2 R^2)/2=q cosh(2u),   dR/R=du.
+At t>q each allowed root u=+w or -w has |dt/du|=2 sqrt(t^2-q^2).
+The sign multiplicity cancels the factor 2. The +w root contributes
+exp[-s(L_a+w)] when L_a+w>=0. For the -w root relabel a by q/a
+so that L_a changes sign. It contributes exp[s(L_a+w)] when
+L_a+w<=0. The common equality occurs only at an isolated t per
+divisor, so it is counted once in the displayed version. The original
+measure in log R has no atoms, and the preimage of each threshold for
+fixed q is finite. Neither a stationary point nor the endpoint R=1
+introduces a point mass.
+
+Every nonzero integer spin occurs for a single s. For w>log(sqrt q)
+the numerator is exp(-s w) q^(s/2) sum_{a|q} a^(-s), nonzero since
+each prime-power geometric sum has ratio of modulus <1. For precision
+about support under complex cancellation, on each open interval of
+w>0 cut by the values -L_a>0 the numerator is A exp(-s w)+B exp(s w)
+where A=sum_{L_a+w>0} exp(-s L_a), B=sum_{L_a+w<0} exp(s L_a).
+The exact closed support for this spin is the closure in t of the
+images of those intervals with (A,B) different from (0,0), since the
+two exponentials are independent and isolated zeros do not cut support.
+This criterion also covers the edge by closure. The kinematic range
+over the contributing branches is the full [q,infty) already for a=q.
+For mixtures one must combine coefficients before claiming nonzero
+support. All stated forbidden regions persist under summation.
+
+Convergence, continuation and mixtures
+
+For sigma=Re s>0 the spin numerator has modulus at most d(q), the
+number of positive divisors. This bound also majorizes the sum of the
+absolute branch weights. For y>=c>0 and t=q+v,
+  integral_q^infty exp(-2 pi y t) dt/sqrt(t^2-q^2)
+  <= exp(-2 pi c q) integral_0^infty exp(-2 pi c v) dv/sqrt(2q v)
+  = exp(-2 pi c q)/(2 sqrt(c q)).
+Sum over both signs and use d(q)<=q. This gives compact domination
+for the holomorphic spin terms throughout Re s>0. Together with the
+scalar bounds it proves the expansion by meromorphic continuation
+from Re s>1 throughout that connected half-plane. There is no branch
+choice in s, and the multiplicity of a zeta zero plays no role.
+
+Uniformly over the zeros in the question, |1/s|<1/10. For z>=1 the
+absolute scalar density relative to dz/z is bounded by
+  2 sum_{k<z} (1+z/k) <= 2z(2+log z).
+Thus a common positive envelope M is the atom of size 1/10, this last
+scalar bound on z>=1, and the spin densities d(q)/sqrt(t^2-q^2) for
+t>q per sign. Its integral H(c) against exp(-2 pi c t), summed over
+all spins, is finite for every c>0. It is locally finite, even on
+bounded t with all J included. For T>=0 its thermal tail on t>T at
+y>=c is at most exp(-pi c T) H(c/2) before the sqrt(y) prefactor.
+
+For coefficients h_r with sum |h_r|=K<infty the mixture is dominated
+in variation by K M. It converges in local total variation and in every
+exponentially weighted total variation norm. The omitted coefficient
+tail costs at most H(c) times its absolute coefficient sum. On [c,C]
+multiply the thermal bounds by sqrt(C), uniformly in real x. At a point
+tau=x+iy and its S image take c=min(y,y/|tau|^2) and C the maximum.
+The same argument works on compact sets and their modular images.
+Hence the sum is invariant and the expansion holds at every y>0.
+Complex conjugation of s conjugates each measure, so paired conjugate
+coefficients give real signed measures. Global finite variation without
+thermal weighting is not required. The common envelope forbids any
+concentration at continuum edges and the tail estimate prevents loss
+of thermal weight at infinity. The net origin coefficient is sum h_r/r
+where r runs over the included zeros. It may cancel. No further vacuum
+term is supplied.
+
+Uniqueness and controls
+
+An added measure with zero transform for every x,y in this class has
+zero Fourier coefficient at each spin by absolute convergence. Tilt
+each such spin measure by exp(-2 pi c t) to make it finite and push
+it to u=exp(-2 pi t) in [0,1]. Its polynomial moments all vanish by
+taking y=c+n for integers n>=0. Polynomial density gives the zero
+measure and the change of variable is injective. Thus no hidden
+counterterm in this class is free.
+
+As a positive control s=2 before imposing a zero gives the ordinary
+positive integral, atom 1/2 and positive axis densities by the original
+two axis sums. For q=1 the one positive-log-radius branch gives exactly
+exp(-2w)/sqrt(t^2-1) per sign at s=2. As a failure control, scalar
+mass exp(2 pi c N) at t=N tends locally to zero yet keeps unit reduced
+thermal weight at y=c. Its H(c/2) bound diverges. This explains why
+local convergence alone would have been insufficient here.

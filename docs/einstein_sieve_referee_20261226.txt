@@ -1,0 +1,35 @@
+E100 scalar challenge | Independent first verdict before feedback
+
+Impossible for every Z > 1. Possible for every 0 < Z <= 1, including the open cutoff Z = 1. Equality means equality of signed measures on the indicated open interval.
+
+Exposure
+I used only the supplied challenge (including the proposed sieve and overlap test), the supplied AGENTS.md instructions, the quota guard and watcher, and the installed infinite-spectrum-verification skill. No other repository inputs, prior verdicts, feedback, agents, web, goals, external jobs or numerical solver.
+
+Proof
+Write L = dz/z, F(z) = sum_{k>=1} c_k z^(2k), I(t) = 1/t, and D_a for pushforward by t -> at. Regard nu as extended by zero off [1,infinity). Set M = 2(nu + I_*nu), so I_*M = M, including any double contribution at 1. The added lattice measure is T M = sum_{n>=1} D_n M. We have
+  integral t^(-1) d|M|(t) <= 2 integral (R + 1/R) d|nu|(R) < infinity.
+For any finite B > 0 and N >= 0,
+  sum_{n>N} |D_n M|((0,B)) <= B integral_{0<t<B/(N+1)} t^(-1) d|M|(t).
+Indeed only t < B/(N+1) contributes, with at most B/t indices. The bound tends to zero and controls every restriction within (0,B). It also holds for the absolutely continuous part A of M. Thus collisions and signed cancellations are harmless.
+
+Take the absolutely continuous part relative to L first. Countably many dilates of the singular part remain supported on a common L-null set, as do the discrete patches. Absolute variation convergence justifies summation. Inversion preserves L and null sets, hence I_*A = A by uniqueness. A zero result forces
+  T A = -F L on (0,Z).
+No hypothesis on signs of A or separation of atoms is used.
+
+For integer P >= 2 use S_P = product_{primes p<=P} (Id - D_p). All dilations read only from within (0,Z) when restricted there. Expanding this finite product and grouping the absolutely convergent sums gives
+  S_P T A = sum_{n with no prime divisor <= P} D_n A.
+The coefficient at n is the inclusion-exclusion sum over subsets of its prime divisors <= P. The term n=1 survives, and all other survivors exceed P. The preceding tail bound with N=P gives convergence to A in total variation on (0,B) for every finite B<Z. No absolute sum with a divisor weight is needed.
+
+On the density side,
+  S_P(F L) = [sum_{k>=1} c_k z^(2k) product_{p<=P}(1-p^(-2k))] L
+where the product is over primes. Each factor product tends to 1/zeta(2k) by expanding its reciprocal into the sum over integers with all prime factors <= P. The omitted reciprocal sum is bounded by sum_{n>P} n^(-2), uniformly in k. This also bounds the error of the products since both reciprocal sums are >= 1. On (0,B) the series tail beyond K is bounded by (z/B)^2 sum_{k>K} c_k B^(2k), integrable against L with integral tending to zero. Thus the density limit is
+  H(z) = sum_{k>=1} c_k z^(2k)/zeta(2k)
+in L^1((0,B),L), and A = -H L throughout (0,Z).
+
+For Z>1 choose 1<B<Z finite. On (1/B,B) inversion symmetry forces H(z)=H(1/z) almost everywhere. Every coefficient is positive, so H(z)>H(1/z) at every 1<z<B. This contradicts equality on a set of positive L-measure.
+
+Control and boundary
+Take dnu(R) = -H(1/R) dR/(2R) for R>1, with no atom at 1 and no patches. Since H(1/R) <= H(1)/R^2 the required first absolute moment is finite. Below 1 the nR branch contributes nothing. The n/R branch gives density -sum_{n>=1} H(z/n) = -F(z) relative to L by nonnegative summation and the zeta factors. The tail is bounded by H(1) z^2 sum_{n>N} n^(-2) for 0<z<=1. This one measure works for every requested cutoff <=1. There is no overlap of positive length at Z=1 and no endpoint atom in this example.
+
+Escape check
+The tail estimate is for each fixed measure. For nu_j = delta_j/j the first moment is one and nu_j tends vaguely to zero, yet the reciprocal lattice (2/j) sum_{n>=1} delta_{n/j} tends vaguely to 2 dz by Riemann sums. The direct lattice leaves every compact set. No uniform tail over such a family or interchange of a varying-measure limit with the sieve enters the proof.

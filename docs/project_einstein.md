@@ -45,16 +45,22 @@ imitating genuine cusp oscillations and exclude all completions
 of those sectors. A viable modular correction must change the
 scalar average too.
 
-**Decision.** Next treat the component with nonzero angular
-average. Start from the compulsory scalar Laplace difference
-in E99. Test whether an explicit modular function with that
-average can both match the low-energy scalar gap and remain
-a thermal sum with t≥|J| in every spinning sector. Compare to
-E88's averaging failure and E72's spin-one and spin-two
-incompatibility for circle mixtures. A signed target is useful
-only with a clear path to discrete positive weights. Check the
-E97 fixed grid and E99 arithmetic independently. Six experiments
-since E93. Review by E103 or earlier on a major discovery.
+[E100–103](einstein_theta_tail_20261226.md) address the scalar
+sector. [E104–106](einstein_signed_gap_20261226.md) clear both
+gaps with signed continuous weights but retain a negative
+interval at every sufficiently large odd spin.
+[E107](einstein_edge_transport_20261226.md) moves weight at
+fixed spin and restores the gaps. Conditional on the stated
+inputs, the resulting density is positive uniformly at high
+energy. We have no cutoff, no proof of positivity on the
+remaining compact region and no discrete integer solution.
+
+**Decision.** Obtain a combined challenge of E107 steps 3–4.
+Seek a computable low-energy repair using the earlier B=3
+finite-band inverse. Check edge control and quantitative costs
+before attempting scans. Keep the integer target and distinguish
+it from this continuous relaxation. Major-result review at E107.
+Review again by E117 or earlier on a major discovery.
 
 ## Progression and decision rule
 

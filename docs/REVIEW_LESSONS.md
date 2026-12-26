@@ -490,3 +490,11 @@ An aggregate cancellation bound does not apply to individual modes.
   first verdict alone does not imply that all promised proof
   sections are complete. Keep partial and replacement reviews
   separate.
+* For a proposed repair separate the changes to scalar, spinning
+  and edge densities. Ordinary radii face the E100 obstruction.
+  Regularized profiles and cusp modes clear the signed gap but
+  their polynomial spin bounds leave E106's edge sign intact.
+  In E107 each direct move preserves mass and changes energy
+  moments. Bound the first absolute centered moment before
+  summing modular images. Check scalar leakage at the origin
+  again after every such move.

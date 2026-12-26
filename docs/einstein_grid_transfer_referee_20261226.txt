@@ -1,0 +1,24 @@
+Independent E97 grid transfer | First verdict: PASS, conditional on the stated liminf assumption.
+
+Fix its single r and fix integer N >= 1. Set M=N and a_m=nearest integer to 1000*pi*m/r, 0<=m<=M (either tie). Round each absolute location separately. Then a_0=0, consecutive spacings exceed 30 since 1000*pi/99-1>30, and a_M<=1000*pi*N/3+1/2<1100N. The phase error delta_m=r*a_m/1000-m*pi has |delta_m|<=99/2000<0.05 uniformly, without accumulation.
+
+For values f_k use Lf=sum_{m=0}^{M-1} (-1)^m (f_{a_m}-f_{a_{m+1}}). Telescoping on disjoint edge blocks bounds |Lf| by total grid variation pointwise. This applies to f_k=d_j(v_k/X) at each j.
+
+Write B=sqrt(4 cosh(pi r)/pi), F_k(x)=B K_{ir}(2*pi*v_k*x). For t=pi*v_k*x>0, the nonintegral-order K series (conjugate branches) gives
+ K_{ir}(2t)=Re[Gamma(ir) t^(-ir) sum_{n>=0} t^(2n)/(n! (1-ir)_n)].
+Indeed K_nu=pi(I_{-nu}-I_nu)/(2 sin(pi nu)), and reflection gives pi/(sin(pi nu) Gamma(1-nu))=Gamma(nu). Each factor |h-ir|>=h>=1 for h>=1. Since t<=pi/50 and t^2<0.004, the complex tail after 1 is bounded by exp(t^2)-1 <= t^2/(1-t^2)<0.005. This is an absolute error after removing the amplitude, including at cosine zeros.
+
+By reflection |Gamma(ir)|^2=pi/(r sinh(pi r)), so A=B|Gamma(ir)|=2 sqrt(coth(pi r)/r)>2/sqrt(r). With theta(x)=arg Gamma(ir)-r log(pi*x/100), the leading cosine at a_m is cos(theta+m*pi+delta_m). Hence
+ |F_{a_m}/A-(-1)^m cos theta|<0.055.
+On [1,2], |integral x^(-2ir) dx|=|(2^(1-2ir)-1)/(1-2ir)|<=3/sqrt(1+4r^2)<1/2.
+Thus integral cos^2(theta) dx > 1/4 independently of the phase. The interval has length one. In LF all 2M leading contributions have the same sign, so the reverse triangle inequality gives
+ ||LF||_2 >= 2M A (||cos theta||_2-0.055) > 2M A*0.445.
+
+Apply the hypothesis once to L, whose real coefficients depend only on the fixed r,N. The pointwise domination and taking the nonnegative square root give
+ liminf_X ||total variation||_X >= 2e-14 ||LF||_2
+ > 8e-14 * 0.445 M/sqrt(r) > 3.56e-15 N
+since sqrt(r)<10. No uniformity over combinations or growing N is required.
+
+If real N>=1 is intended, the same target follows using only full edges. For r<6 take M=floor N>=N/2, giving M/sqrt(r)>N/6. For r>=6 take M=ceil N<=2N, giving M/sqrt(r)>N/10. In both cases a_M<=1000*pi*N/3+1/2<1100N.
+
+Exposure: supplied brief and operating instructions, installed physics-certificate-review skill and quota guard/watch output only. No other project inputs, prior reviews, web, agents, goals, external jobs or numerical solver. This assesses only the implication.

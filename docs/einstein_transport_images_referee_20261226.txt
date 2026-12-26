@@ -1,0 +1,97 @@
+E107 | independent first verdict — PASS with seedwise summation.
+The proposed nonidentity coefficient is correct for the sum divided by
+sqrt(y). Its multiplier is uniformly O(t), smooth up to each edge, and
+has a simple zero at the scalar origin. There is no extra distribution.
+Absolute convergence here is after integration of each signed seed.
+Taking total variation before that cancellation would fail.
+
+Conventions. Write p=2π, τ=x+iy, y>0, j=|k| odd ≥23, ε as given,
+h_j=ε/sqrt(j). Both signs occur. This is a signed continuous measure
+problem, with integer spin, no added vacuum or integrality/positivity
+claim. The identity gives exactly the input measures at J=k. They have
+no atom at either endpoint. The image has support in t≥|J|.
+
+1. On the modular side, ∫dν_k=0 and
+  ∫(u-j)|dν_k| ≤ C h_j,   ∫(u-j)dν_k = -(32/15) h_j.
+Thus subtracting a test function's value at j bounds the integral by
+C h_j sup|f'| on the seed. Every polynomial moment of the sequence h
+is summable (group j between successive squares). At γτ=X'+iY the
+integrated term is bounded by C h_j Y^(3/2) exp(-pjY). For the identity
+and primitive bottom rows (q,d), q>0, Y=y/|qτ+d|², with the identity
+row (0,1). On any compact in the upper half-plane |qτ+d|² dominates
+c_K(q²+d²). Hence the double sum converges absolutely locally uniformly
+after seed integration, also at any modular image. The same bound with
+a compact constant and a polynomial in j works for each fixed number
+of derivatives: positive-order derivatives of γτ are O_K(Y) by the
+fractional linear formula, and the subtraction supplies the factor Y
+via the u derivative. Integer k gives translation invariance of the
+seed and right multiplication permutes the left cosets, proving
+modularity. As a check on order, a positive unit seed without subtraction
+would give a harmonic absolute tail even over d in one residue class
+at fixed q. The ungrouped variation likewise diverges.
+
+2. For d=d0+nq, d0 a unit mod q, take a=d0^(-1) mod q (trivial phase
+for q=1). Put X=x+d0/q+n. Then γτ=a/q-1/[q²(X+iy)].
+After dividing by sqrt(y) and removing exp(ipka/q), the single row is
+the seed integral of
+  exp[-p/q² (A+/(y-iX)+A-/(y+iX))] / (q |X+iy|),
+  A±=(u±k)/2.
+For z=y∓iX and A≥0 the Gaussian integral, by E=r², gives
+  ∫_0^∞ exp(-pzE) cos(2p sqrt(AE)/q) dE/sqrt(E)
+    = sqrt(π/(pz)) exp(-pA/(q²z)),
+with the root positive at real z>0. Multiply the two formulas. Their
+prefactor is 1/(2|X+iy|). With E±=(t±s)/2 the product measure becomes
+dt ds/sqrt(t²-s²) on t>|s|. Thus the row after seed integration equals
+  ∫_R exp(ipsX) H(s) ds,
+  H(s)=(2/q)∫_{|s|}^∞ exp(-pyt) B(t,s) dt/sqrt(t²-s²),
+  B(t,s)=∫ C_q((t+s)(u+k)) C_q((t-s)(u-k)) dν_k,
+  C_q(v)=cos(p sqrt(v)/q).
+This change of variables is absolutely integrable for fixed k,q,y by
+the exponentially weighted product of half-line measures and finite
+seed variation. The axes have zero mass.
+
+3. On v≥0, |C_q|≤1, |C_q'|≤p²/(2q²) including v=0. Subtraction gives
+  |B(t,s)| ≤ C h_j t/q²  (t≥|s|).
+Set r=sqrt(t²-s²). The integral for H is now against dr with integrand
+(2/q) exp(-pyt) B(t,s)/t. It is continuous in s after integration,
+including s=0, by domination by C h_j q^(-3) exp(-pyr) for r>0.
+Using t≥(r+|s|)/sqrt(2) gives exponential decay in |s|, so H is L¹.
+The integrated row itself is L¹ in X by the bound
+C h_j y q^(-3) (X²+y²)^(-3/2) from step 1. Fourier inversion/uniqueness
+therefore identifies its transform with H at EVERY s, particularly
+zero. Periodizing over n and unfolding the J coefficient is now an
+ordinary absolutely convergent integral. The shift contributes
+exp(ipJd0/q). Summing d0 gives S(J,k;q)=Σ exp(ip(Jd0+ka)/q).
+There is no factor for a second row sign in PSL.
+
+Consequently the nonidentity Fourier coefficient divided by sqrt(y) is
+  ∫_{|J|}^∞ exp(-pyt) F_J(t) dt/sqrt(t²-J²),
+  F_J(t)=2 Σ_{k,q} S(J,k;q) B(t,J)/q,
+as proposed. Since |S|≤q, |F_J(t)|≤C t Σ_k h_j Σ_q q^(-2).
+The same majorant holds summandwise in absolute value after seed
+integration. The r bound gives summable exponential tails over all J
+uniformly for y bounded below, also with fixed polynomial weights in
+t,J by absorbing them in half the exponential. This controls both
+truncations and Fourier reconstruction. Fourier uniqueness on the
+circle recovers the entire periodic function.
+
+4. For each n≥0, |C_q^(n)(v)|≤c_n q^(-2n) on v≥0. Indeed C_q' is
+-p²/(2q²) times ∫_0^1 C_q(a²v) da, so induction includes the endpoint.
+For |s|≤t≤T the u derivative of the nth t derivative of the cosine
+product is bounded by C_{n,T}(1+j)^n/q²: differentiating the powers
+of u±k leaves at least one differentiated cosine if n≥1, and a
+derivative hitting a cosine supplies q^(-2) directly. Subtraction
+therefore gives a summable uniform bound for every derivative of F.
+This proves one-sided C∞ including t=|J|. The full Lebesgue density
+may have an integrable inverse square root at a nonzero edge.
+
+At J=0, B(0,0)=0 and ∂t B(0,0)=-p²∫u dν_k/q², hence
+  F_0'(0)=(64p²/15) Σ_k h_j Σ_{q≥1} S(0,k;q)/q³ > 0.
+The sums S(0,k;q) are real by pairing opposite residues and q=1
+dominates since Σ_{q≥2} q^(-2)<1. Thus F_0(t)/t extends smoothly
+with finite positive limit. The image is locally finite of distribution
+order zero, without an origin prescription. The exact Fourier identity
+leaves no missing boundary terms. More generally any putative difference
+supported on the half-line with the same Laplace data and admitting
+exponential damping for all y>0 vanishes: continue the zero transform
+to Re y>0 and apply Fourier uniqueness at fixed positive damping.

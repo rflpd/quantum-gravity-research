@@ -1,0 +1,48 @@
+E106 independent first verdict — one positive odd signed spin
+
+The rescaled density tends to 8π²b² − 1 on every compact b interval
+in [0,∞), uniformly. The first limiting zero is b_* = 1/(2√2 π).
+With A = α√j, the signed mass from v=0 through
+v_* = 2 asinh(b_* exp(−A/4)/√j) is
+    −(√2/(3π) + o(1)) exp(A/4)/√j.
+The integral of the negative part on this interval has the same leading
+magnitude with positive sign. These assertions allow any added real
+density H_j per dv bounded by a fixed polynomial in j uniformly near zero.
+
+Proof. Use v≥0. Then s=√j sinh(v/2), X=√j cosh(v/2), ds/dv=X/2,
+including the right endpoint derivative at v=0. E69 gives the total
+density ρ_j(v)=2[C_j+Σ_{q≥1}(B_q(X,s)−B_q(0,0))/q]+H_j(v).
+There is no sum over spin signs. Use the continuous endpoint value for M
+and a bounded representative for the perturbation (essential uniformity
+if densities are defined only almost everywhere).
+
+Put ε=exp(−A/4), s=εb, 0≤b≤L fixed. Then X−√j=s²/(X+√j)
+is O_L(ε²/√j). Write c_q(z)=cosh(αz/q), d_q(z)=cosh(βz/q).
+For q=1 all three sums are 1 and the formal subtraction vanishes.
+The contribution to ε²ρ_j is
+    2[ε⁴(c_1(X)−d_1(X))][(c_1(s)−d_1(s))/ε²].
+The first bracket tends uniformly to 1/2 since β<α. The second is
+(α²−β²)b²/2 + O_L(ε²) = 8π²b² + O_L(ε²).
+
+For q=2 the sole unit is its own inverse, so S_l=(−1)^(j+l).
+Thus S_0=−1 and S_{±1}=1. The prefactor 2/q is 1 and B_2(0,0)=−4.
+The rescaled contribution is
+    4ε² − [ε²(c_2(X)+d_2(X))][c_2(s)+d_2(s)] → 0 − (1/2)·2 = −1
+uniformly. For q≥3 the scaled absolute sum is bounded by
+    8α² ε²(j+2s²) exp(α(X+s)/3) = O_L(j exp(−A/6)).
+The remaining ε²(2C_j+H_j) tends uniformly to zero by the continued
+term bound |C_j|≤2400√j and the polynomial assumption. This proves the
+profile, including uniform strict negativity up to any fixed b<b_* and
+positivity on compact intervals strictly above b_*.
+
+Now dv/db=2ε/X. Multiplying the signed mass by √j ε gives
+    2 ∫_0^{b_*} (√j/X) ε²ρ_j(v(b)) db
+      → 2 ∫_0^{b_*} (8π²b²−1) db = −4b_*/3 = −√2/(3π).
+Both factors converge uniformly, and taking the negative part is
+1-Lipschitz. No actual zero at v_* or regularity of H_j is required.
+
+Exposure before verdict. User challenge and supplied AGENTS instructions,
+infinite-spectrum-verification skill, quota guard and own watcher outputs,
+heading/E69 line index of the permitted cusp file and its E69 explicit
+estimates (docs/einstein_cusp_20261226.md lines 47–125). No E72 needed.
+No other research inputs, feedback, agents, web or solver.

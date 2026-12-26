@@ -1,0 +1,63 @@
+E104 independent challenge
+First verdict before feedback — YES, under the stated spectral facts. The
+maximum discrepancy in the closed window is at least
+sqrt(1 + 4 cos^2(T log 2)) - o_delta(1).
+
+Exposure — The assigned question supplied the claim, spectral assumptions,
+packet and suggested Fourier/localization route. I used only that prompt,
+the supplied operating instructions, quota checks and the infinite-spectrum-
+verification skill. No other project material, prior verdict, feedback, web,
+agents, goals, solver or external jobs.
+
+Proof
+Use dx dy / y^2 and a width-one cusp. Fix delta > 0 and take T > delta
+large. Set a = log 2, b = log 10, L = (log T)/4 - b. Fix a real smooth
+h compactly supported in (0,1) of L2 norm one. With t = log y put
+  chi(t) = sqrt(2/L) h((t-b)/L),
+  f = sqrt(y) exp(iTt) chi(t) cos(2 pi x).
+Extend by zero off the embedded cusp. This smooth even packet has norm
+one since the horizontal squared cosine integrates to 1/2 and y cancels
+the weight in log coordinates. Its mean is zero. No cuspidality is assumed.
+
+For y > 2 the three arguments in T_2 are in the periodic cusp strip
+up to translations. The two terms at y/2 cancel because their cosines
+are opposite. The factor sqrt(2) in sqrt(2y) cancels the normalization.
+Thus on this strip
+  T_2 f = sqrt(y) exp(iT(t+a)) chi(t+a) cos(4 pi x).
+The shifted support lies above y = 5, so this restriction has full unit
+norm by translation in t. It is orthogonal there to f, which also has
+unit norm there. Consequently, for c = 2 cos(aT),
+  ||(T_2 - c) f|| >= sqrt(1+c^2).
+This uses no formula for T_2 f on the rest of the surface.
+
+Write E_T = 1/4 + T^2. Conjugating H = -y^2(d_x^2 + d_y^2) by sqrt(y)
+on this mode gives -d_t^2 + 1/4 + 4 pi^2 exp(2t). Removing exp(iTt)
+leaves the residual -2iT chi' - chi'' + 4 pi^2 exp(2t) chi. Hence
+  eta = ||(H-E_T)f|| / T
+      <= 2||h'||/L + ||h''||/(T L^2) + 4 pi^2 / sqrt(T) -> 0.
+
+Let P be the full H spectral projection onto the closed energy interval
+[1/4+(T-delta)^2, 1/4+(T+delta)^2]. Outside it |E-E_T| >= T delta,
+including any exceptional low energies. Integrating against the positive
+spectral measure of f gives ||(I-P)f|| <= eta/delta. Inside it, with
+r = sqrt(E-1/4), we have
+  |2 cos(ar)-c| <= 2a |r-T| <= 2a |E-E_T|/T.
+Thus for C = 2 cos(a sqrt(H-1/4)), ||(C-c)P f|| <= 2a eta.
+Both bounds use the full second moment, with no sum or limit interchange.
+In particular a fixed delta does not impose a fixed phase error.
+
+Now D P f = (T_2-c) f - (T_2-c)(I-P)f - (C-c)P f, so
+  ||D P f|| >= sqrt(1+c^2) - ((3/sqrt(2)+2)/delta + 2a) eta.
+For fixed delta this exceeds 1/2 for every sufficiently large T.
+Commutation and evenness keep the output in the even window. D kills
+the continuous spectrum and constants exactly. In the simultaneous even
+cusp basis the squared output norm is therefore the sum over the window
+of |lambda_2 - 2 cos(ar)|^2 times the squared packet coefficients.
+Those coefficients have total squared mass at most one, even if some
+input mass is continuous. A purely continuous input would give zero,
+and discrepancies all <= 1/2 would give squared norm <= 1/4. Both are
+impossible. Discreteness gives a finite nonempty set in this window,
+counting multiplicities, and its maximum obeys the claimed bound.
+The operators are real with real eigenvalues, so a nonzero real or
+imaginary part yields a real even cusp eigenfunction with the same
+frequency and Hecke eigenvalue. The estimate is for fixed delta only.

@@ -150,3 +150,24 @@ logs. Capture stdout and stderr with the commit ID. The script
 does not have account access or police the reserve. Keep that
 responsibility with the host. Before provisioning, confirm host
 reservations for other workloads. No access to other guests is needed.
+
+## E107 host check · 26 December 2026
+
+Keep the proposed physics guest on demand. The host has a writable
+KVM device, 32 hardware threads, 47 GiB RAM available and 337 GiB
+free on the project filesystem at this check. One visible QEMU
+process specifies two virtual CPUs and 2048 MiB. This does not
+identify either project's VM or measure all reservations.
+Neither virsh nor qemu-system-x86_64 was on the session PATH.
+No guest or software was installed. Check the existing host VM
+manager and shared capacity before provisioning.
+
+In addition to the quick E91 replay, use this Bash command from
+the exported tree in the bootstrap environment. The host run took
+27.5 seconds for 66 tests. The E107 numerical checks cover the
+explicit direct change and sampled edge bounds. They cannot
+establish the infinite argument or an effective cutoff.
+
+```bash
+OPENBLAS_NUM_THREADS=1 python -m unittest tests/test_einstein_{signed_gap,theta_tail,radius,joint,two_heights,horocycle,radial,scalar_reference,scalar_distance,census,graft,rank,two,window,cusp,local_wave}.py
+```

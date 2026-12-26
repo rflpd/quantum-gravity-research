@@ -1,0 +1,48 @@
+E103 | Independent first verdict, before feedback
+
+Exposure limited to the user brief (including proposed method and basis permission), supplied operating instructions, infinite-spectrum-verification skill and quota telemetry. No other project inputs, web, agents, goals, repo changes or numerical solve. Elementary endpoint arithmetic only.
+
+Verdict. YES for the three specified signed cancellations, assuming the supplied component laws and allowing conjugate-paired complex coefficients giving a real measure. The construction even gives sum |rho c_rho|² < infinity and sum |c_rho| < infinity. Spin two has a forced residual. The brief supplies no identity or sign estimate for it. This is no certificate of a positive or discrete modular spectrum.
+
+Use v>=0 for physical rapidity and write p_j(v) dv for M on that half-line at fixed positive spin. Thus p_j=m_j for half-line densities continued evenly, or p_j=2m_j if M pushes forward the full real v-line with density m_j. No sum over opposite spins. Put
+ A=log(sqrt(5.5))=0.85237405..., B=acosh(2.75)/2=0.83495952... .
+Write f=f0+sum c_rho exp(-rho u) also for negative u in [-A,A], by the same series. For spin one the two pairs (1,1),(-1,-1) have v=2u. Multiplicity two cancels du/dv=1/2. Hence prescribe f(u)=H(u)=-p_1(2u) throughout [-A,A]. Smooth evenness allows this extension past B. There is no atom at v=0 even though dt/dv vanishes there.
+
+For z>0 the formal sum F(z)+2 sum_{n>=1} f0(log(n/z)) vanishes by direct zeta summation, absolutely with absolute second term F(z). The physical circle integral uses |log(n/z)|. For n<z replace the formal value at -x by that at x=log(z/n). The prescribed regularized scalar law adds the same difference for each exponential. Thus the total scalar density against dz/z is
+ 2 sum_{n<=z} [ f(log(z/n)) - f(-log(z/n)) ] .
+The difference vanishes at n=z, and a single endpoint of a continuous radius integral carries no weight. This proves the requested cancellation, including z<1 and by continuity the upper edge. The origin equation is
+ sum c_rho/rho = D = 6 + sum_{k>=1} c_k/(4k zeta(2k)),
+since the ordinary mass is negative. The vacuum is unchanged under the stated laws.
+
+Synthesis proof. Retain a symmetric cofinite tail indexed by n, rho_{-n}=conj(rho_n), and set d_n=-rho_n c_{rho_n}. For g=H-f0 solve in L²[-A,A] direct sum C²
+ T d = (sum d_n e^{-rho_n u}, sum d_n/rho_n, sum d_n/rho_n²)
+     = (g', -g(0), -D).
+The two scalar rows are bounded on l². The derivative synthesis S (first row) has closed range of finite codimension by restricting a full Riesz synthesis on [-.87,.87] after finite deletion (the restriction is onto and images of finite-codimensional closed subspaces under this quotient are closed of finite codimension). A direct proof below also covers any ambiguity about 'basis'. T has closed range since over ran S its range is the graph of the moment rows composed with the bounded inverse on (ker S)^perp, plus the finite-dimensional moment image of ker S.
+
+Any continuous complex-linear annihilator gives h in L² and constants P,Q with
+ E(w)=w² integral_{-A}^A h(u)e^{-wu} du + P w + Q
+zero at all retained rho_n. Its modulus is <= C(1+|w|)² exp(A |Re w|). If nonzero, factor out any zero at 0 and apply Jensen on radius r. The integrated count is at least (2*.87/pi)r-O(log r) by the two tails and their disjoint imaginary windows, while the mean log bound gives at most (2*A/pi)r+O(log r). Impossible. E identically zero implies Q=P=0 at order zero and one, then h=0 by Fourier uniqueness. This proves joint surjectivity, including independence of BOTH moments on ker S. Plain linear independence of the two scalar sequences alone would not suffice.
+
+Average the solution with conjugate index reversal. Cauchy-Schwarz gives sum_tail |c_rho| <= ||d_tail||_2 ||(1/rho)_tail||_2. On [-A,A] multiply this by e^A for uniform convergence. Derivatives converge in L² by bounded synthesis, hence primitives converge uniformly using the value at zero and the bound sqrt(A) times the derivative error in L². Thus equality holds pointwise. Entire F gives locally uniform absolute convergence with all derivatives for f0, and f0 is O(e^{-2u}) for u>=0.
+
+Direct justification of the derivative synthesis, independent of the basis interpretation. Let L=.87 and lambda_n=-i rho_n. For W(z)=integral h(u) exp(-izu) du on [-A,A], sampling W(lambda_n) is the transpose pairing with S. Upper l² bound follows by the area mean inequality on disjoint disks of radius 1/4 around these points and horizontal Plancherel in |Im z|<=2. Indeed squared horizontal norms are <= 2 pi e^{4A} ||h||². This also supplies the upper synthesis bound by duality.
+
+Choose A<C<L. Every transform V of L² data on [-C,C] satisfies
+ sup_R |V| <= K sup_n |V(lambda_n)|.
+Otherwise normalize real suprema to one, let sample suprema tend to zero and translate the functions by real x_k putting a value of modulus >=1/2 at zero. Their moduli are bounded by exp(C |Im z|), since multiplying by exp(±iCz) in the respective upper/lower half-plane gives a bounded analytic function with boundary norm <=1 (half-plane maximum principle). A subsequence converges locally uniformly to a nonzero entire limit. The translated points lambda_n-x_k also have a subsequential local limit with count >=2Lr/pi-O(1) in large disks. Explicitly subtract the nearest integer multiple of pi/L to x_k, shift the indices accordingly, and extract diagonally for each fixed shifted index. The deleted finite set stabilizes or leaves all bounded index ranges. Separation persists. These limit points are zeros, contradicting Jensen as above with C in place of A.
+
+Apply the sup estimate to W(z) sinc((C-A)(z-x)), sinc(s)=sin(s)/s. It has the required support by convolution with an interval. Evaluate at real x, square, dominate the sample supremum squared by the sum and integrate dx. The integrals of the squared sinc factors are bounded uniformly in n by horizontal Plancherel (|Im lambda_n|<=1). Thus ||h||² <= const sum |W(lambda_n)|². This lower bound on the dual proves S is onto. Strict interval slack matters. As a control, with exact equally spaced frequencies and a common real damping on the full basis interval, Fourier uniqueness leaves no kernel to tune moments, and deleting even one mode there loses surjectivity.
+
+Spin two. Set l=log 2 and V=acosh(11/8)=0.84101932... . For (2,1) and its simultaneous negative, rapidity is |2u-l|. For (1,2) and its negative it is 2u+l. Below l there are two preimages from the former, above l one from each. The change is at t=2 cosh(l)=2.5. Each branch has net weight one. For 0<v<V their sum is
+ f((l+v)/2) + f(|l-v|/2).
+The maximum argument is (l+V)/2=0.76708325... < B. Therefore even just the spin-one condition forces the total spin-two density
+ p_2(v) - p_1(l+v) - p_1(l-v)
+using even continuation. At the lower edge the limiting value is p_2(0)-2p_1(l), at the switch p_2(l)-p_1(2l)-p_1(0). Neither point carries an atom. At the upper edge take v=V by continuity. A further gap requires the identity throughout, and positivity requires the corresponding nonnegative difference. A negative lower-edge value fails positivity on an interval. No remaining choice of the moment solution can change these tests. Higher circle spins have t>=|j| by AM-GM.
+
+Reality qualification. The usual real paired expansion is 2 Re sum_{n>0} c_{rho_n} e^{-rho_n u}, with two real degrees of freedom per pair. If each coefficient itself must be real and equal to its partner, the general synthesis claim in that interpretation is unsupported. For example the allowed frequency bounds and basis premise permit rho_n=a+i pi n/L for a fixed a in [1/2,1). Then e^{au}(H(u)-f0(u)) must be even, requiring
+ H(u)=[e^{au} f0(u)-e^{-au} f0(-u)]/[2 sinh(au)]
+for 0<u<B, strictly positive by c_k>0 and 2k>a. In particular an arbitrary even prescription (e.g. zero) fails. This tests the synthesis premise alone, without postulating a particular modular reference.
+
+Convergence and scope. All statements concern signed measures with integer spin and continuous energy. Pushforwards add at collisions. With q=sum_tail |c_rho|, the neglected origin has modulus <=2q, the neglected scalar absolute density is bounded by 2q sum_{n<=z}(1+z/n) <= 2q z(2+log z) for z>=1 and vanishes below 1. The ordinary scalar density alone is O(z²) below 1 and O(z) above, by splitting at n=z and using |f0(u)|<=const exp(-2u). The spin tail weight in u is bounded by q exp(-u/2). For every s>0 the sum of exp(-s t) over a,b both nonzero is <=2 pi/s uniformly in R, by bounding each one-sided Gaussian sum by its integral. Thus the spin tail in weighted total variation is <=4 pi q/s. This estimate also works for f0 with its finite L¹ norm in place of 2q. For t>T one gains exp(-sT/2) using the estimates at s/2. These bounds imply local finiteness, uniform convergence of the added measures in exponentially weighted variation, and no hidden boundary masses. The primitive check controls spin densities even at the folds. A single conjugate pair or finite partial sum obeys the same bounds. A sequence of masses exp(sT) at t=T could vanish locally yet retain unit weighted mass, which the s/2 bound rules out here.
+
+For a fixed upper-half-plane point and its S image take s no larger than 2 pi times the smaller imaginary part for the usual thermal kernel, uniformly on compact sets. Spin phases have modulus one. Thus any assumed component crossing identities pass to the sum, provided M itself is well defined as assumed. The component laws alone do not prove those identities. No positivity, integer level multiplicities, or additional gap follows. The result is exact for the infinite series and the three specified tests.

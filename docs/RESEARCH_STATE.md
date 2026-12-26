@@ -1,5 +1,20 @@
 # Research State: Start Here
 
+## 26 December 2026 — Project Einstein, E100–107
+
+Start with docs/einstein_edge_transport_20261226.md and the
+current decision in docs/project_einstein.md. Read the signed
+gap and theta tail reports for E100–106. Conditional on the
+modular inputs, E107 restores both gaps and confines possible
+negative weights to a bounded energy range. No computable
+cutoff, no full positivity, no integer spectrum, no discovery
+about nature. Obtain a combined challenge of steps 3–4 and
+test the finite-band alternative for effective bounds next.
+Review reset at E107. E97 and E99 checks saved. 66 targeted
+tests passed. No guest created. See docs/physics_vm.md for
+the host baseline. Recheck quota and restart the watcher
+before further long work.
+
 ## 26 December 2026 — Project Einstein, E95–99
 
 Read docs/einstein_imitation_20261226.md, the current decision in

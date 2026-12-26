@@ -1,0 +1,31 @@
+E102 | Isolated first verdict
+
+YES, conditional on the stated tail. Every real b is attainable, even for D = 0. The argument works after any further finite symmetric deletion. The essential step for exact solvability is closed range before applying Jensen. The derivative series only needs L² convergence.
+
+Exposure before verdict. I saw the question, including the suggested proof strategy, the supplied operating instructions, the infinite-spectrum-verification skill and quota telemetry. No prior E102 result, feedback, project research files, external sources, other reviewers or solver runs. I take the zero hypothesis as given.
+
+Proof. Write A = .87, I = [-A,A], J = [-L,L], L = (log 5.5)/2 < A. Use complex L² with Lebesgue measure. Fix a conjugation-stable tail T = {|n| >= N} where all hypotheses hold and N >= 1. The ordinate windows are disjoint and reflected under n -> -n. Put lambda_n = .75 + i pi n/A. Set mu_n = rho_n on T and lambda_n elsewhere. Then |mu_n - lambda_n| <= q = sqrt(.25² + .64²), and A q < .60 < log 2.
+
+Let U be unitary synthesis from l²(Z) using exp(i pi n u/A)/sqrt(2A) on I. For finite sequences x the map V replacing these columns by exp((mu_n - .75)u)/sqrt(2A) satisfies
+  (V-U)x = sum_{k>=1} u^k U(((mu_n-lambda_n)^k x_n)_n)/k!.
+Each summand has L² norm at most (Aq)^k ||x||_2/k!, so the operator series converges in norm and ||V-U|| <= exp(Aq)-1 < 1. The Neumann series gives invertibility. Multiplication by sqrt(2A) exp(.75u) is boundedly invertible on I. Thus Sx = sum x_n exp(mu_n u) is an isomorphism onto L²(I). Centering before estimating the perturbation avoids any weight penalty.
+
+Let R restrict to J and m(x) = sum_{n in T} x_n/rho_n². This is bounded by Cauchy-Schwarz since |rho_n| >= pi |n|/A - .64 on T. The bounded map
+  B(x,t) = (RSx, m(x)+t) from l²(Z) direct sum C to L²(J) direct sum C
+is onto by zero extension, S inverse and adjustment of t. Restrict its domain to M = {x off T zero, t = 0}, a closed finite-codimensional subspace. B(M) is closed. Indeed M + ker B is closed as the preimage of a subspace of the finite-dimensional quotient by M, and is B^{-1}(B(M)). The open mapping theorem makes B a quotient map. This step precludes a merely dense image after deleting modes and adjoining the moment.
+
+A continuous complex-linear annihilator of B(M) has the form (f,s) -> integral_J g f + h s, g in L²(J), h complex, with conjugation absorbed into the coefficients. Then
+  F(z) = z² integral_J g(u) exp(zu) du + h
+vanishes at all rho_n in T. The integral is entire by the bound ||g||_1 (rL)^k/k! on its kth Taylor term for |z| <= r. If F is nonzero, divide out its zero of order d >= 0 at 0 to obtain G with G(0) nonzero. For r >= 1,
+  log |G(r exp(i theta))| <= L r |cos theta| + 2 log r + O(1).
+Since |rho_n| <= pi |n|/A + 1.64 and the zeros are distinct, the zero count of G satisfies n_G(t) >= 2At/pi - O(1) for large t. Jensen's formula along unbounded radii avoiding zeros gives
+  2Ar/pi - O(log r) <= integral_0^r n_G(t) dt/t
+    = mean_theta log |G(r exp(i theta))| - log |G(0)|
+    <= 2Lr/pi + O(log r).
+This contradicts A > L. Both signs of n and the angular mean 2/pi are essential to this estimate. Thus F vanishes identically, h = F(0) = 0 and the transform of g vanishes identically. Evaluating at the Fourier frequencies of J gives g = 0. Closed range and trivial annihilator prove B(M) is the whole target.
+
+Choose (x,0) in M with B(x,0) = (D',b). Averaging x with (conjugate(x_{-n}))_n preserves both outputs because they are real. Taking the even part on J gives sum x_n cosh(rho_n u) = D' in L²(J), since D' is even. Set c_n = x_n/rho_n on T and omit the other modes. Pairing is preserved and sum c_n/rho_n = b. For every cutoff K >= N,
+  sum_{|n|>K} |c_n| <= ||x_{|n|>K}||_2 (sum_{|n|>K} |rho_n|^{-2})^{1/2}.
+The full sum is finite by the same bound. Multiplying this tail by cosh L bounds the absolute sinh series tail uniformly on J since |Re rho_n| <= 1. The L² derivative tail is bounded by ||S|| ||x_{|n|>K}||_2. Integrating from 0 to any u in J costs at most sqrt(L) times that norm, uniformly including the endpoints. Integrating finite sums and passing to the limit therefore gives sum c_n sinh(rho_n u) = D(u) - D(0) = D(u) everywhere. No pointwise differentiation of an infinite series is needed.
+
+Checks. One conjugate pair x_N = x_{-N} = 1 yields D(u) = 2 Re(sinh(rho_N u)/rho_N) and b = 2 Re(1/rho_N²), confirming the moment power. Sending that pair to infinity keeps its coefficient l² norm fixed while the integrated output and moment vanish. The proof uses a single exact preimage, so it needs no compactness of moving finite fits. Surjectivity for (0,1) explicitly rules out a hidden compatibility condition on b.
