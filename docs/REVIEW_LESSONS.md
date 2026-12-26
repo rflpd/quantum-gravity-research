@@ -220,3 +220,14 @@ explicitly. A moment matrix with four positive directions forces
 four distinct contributing sites even when multiplicities are
 unbounded. Exercise the repeated-site and cutoff controls in
 tests/test_einstein_rank.py.
+
+## E49 · 26 December 2026
+
+An optimal LP with a square support can still have negative weights
+when solved directly. Test the normalized basis before the expensive
+integer correction. A dual-simplex repair on the original columns
+resolved both cases. Keep the high-precision acceptance test.
+Separate the error from cutting off proposed towers from an
+additional exterior bound. They start at different energies.
+The certified towers here are analytic. Exercise the failed basis
+and direct sum regressions in tests/test_einstein_orbit.py.

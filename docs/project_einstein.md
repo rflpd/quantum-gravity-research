@@ -11,28 +11,30 @@ or a successful toy theory does not complete it.
 
 ## Current decision · 26 December 2026
 
-**Milestone 1 remains open.** [E47–48](einstein_rank_20261226.md)
-require four distinct primary dimensions at every signed spin
-with Δ−|J|<24. A separate calculation forces 64 distinct pairs
-below Δ=24. This identifies eight signed spin sectors missing
-there in both [E46](einstein_angular_20261226.md) examples.
-The simpler modulo-four question was settled by E9.
+**Milestone 1 remains open.** [E49](einstein_orbit_20261226.md)
+satisfies all 228 combined tests for either first spin. Four
+distinct dimensions per signed spin and the entire bounded
+additional exterior are compatible with those finite equations.
+The projected moments still reject both cores below Δ=18.
+Stop enlarging this finite fit. Preserve E45 and E47–48 as
+necessary conditions on any proposed full solution.
 
-**Next decision.** Can exact spin projections and the first-band
-constraint hold for a single spectrum with either surviving first
-spin absent? Test a joint exclusion using the finite Fourier
-identities and E45 angular information. Keep the transformed
-primary contribution as a linear function of the very same
-levels. E11–13 showed why failure at fixed nodes is insufficient.
-Start with Δ≥8, then disallow the proposed missing spin only
-within 8≤Δ<8.25. For a dual certify all spin rays and the entire
-exterior. For a finite control require rigorous positive weights.
-Do not optimize the number four, raise derivative order or repeat
-the old grids alone.
+**Next decision.** Return to modular construction. Can any
+threshold-preserving scalar correction on [6,9] repair the
+[E37](einstein_wide_20261223.md) sign failure while maintaining
+positive density on its own support? [E40](einstein_anchor_20261223.md)
+eliminated one direction. Its lower norm bound lacks a justified
+upper budget. Test the entire function space through the adjoint
+of the direct plus inverse response. Seek nonnegative weights on
+the corrected scalar density and protected probes whose combined
+response vanishes modulo the threshold constraint. A negative
+baseline would then rule out the entire allowed family. Check
+precisely when density positivity is required in the construction.
 
-If the combined rows admit both finite controls, redirect to
-construction with enforced modular covariance. Revisit E37 only
-with a new mechanism that addresses its sign obstruction.
+If a feasible correction emerges, test other spins and the full
+exterior before accepting it. If neither a witness nor a principled
+bound survives, park this initialization and compare a different
+modular construction with the E4 compactness route. Review at E50.
 
 ## Progression and decision rule
 
@@ -466,3 +468,14 @@ statement. The literature gives stronger asymptotic results.
 No priority claim or physical discovery. The next comparison
 must couple different spins to test compatibility. Additional
 separate spin counts would not resolve full existence.
+
+## E49 decision · 26 December 2026
+
+One substantive experiment, zero consecutive uninformative
+experiments. The integer solutions survive a whole class of
+additional exteriors and the previously failed torus point.
+A proof of failure for each specific core now reaches Δ=18.
+Two independent internal challenges passed on the finite equations
+and series bounds. No external validation. No evidence of existence,
+a complete CFT, gravity dual or physical discovery. See the
+[proof and replay](einstein_orbit_20261226.md).

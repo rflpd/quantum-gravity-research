@@ -6,10 +6,12 @@ from flint import arb as R, arb_mat as M, ctx
 from einstein_first_search import BLOCKS, DEN, column
 
 
-def starting_point(support,den=DEN,blocks=BLOCKS):
+def starting_point(support,den=DEN,blocks=BLOCKS,extra=None,background=None):
     size = 3+sum((n+1)//2 for _,n in blocks)
+    if extra:
+        size += len(extra(R(0),0))
     def col(d,j):
-        return column(d,j,blocks)
+        return column(d,j,blocks)+(extra(d,j) if extra else [])
     if len(support)!=size or support[0][0]!=8*den:
         raise ValueError('square solve with fixed level required')
     points = [(R(i)/den,j) for i,j in support]
@@ -17,6 +19,8 @@ def starting_point(support,den=DEN,blocks=BLOCKS):
     q = (-p).exp()
     V = M(size,1,[x-2*q*y+q*q*z for x,y,z in zip(col(R(0),0),col(R(1),1),
                                                     col(R(2),0),strict=True)])
+    if background is not None:
+        V += M(size,1,background)
     A = M([col(d,j) for d,j in points]).transpose()
     # Add one movable atom so that fixing the first count leaves a square
     # Jacobian. Trace the positive segment of the affine family of weights.
@@ -79,16 +83,19 @@ def derivative(d,j,blocks=BLOCKS):
     return out
 
 
-def solve(source,dest,den=DEN,blocks=BLOCKS):
+def solve(source,dest,den=DEN,blocks=BLOCKS,extra=None,background=None):
     ctx.dps = 1550
-    ds,js,ns,fixed = starting_point(json.loads(Path(source).read_text()),int(den),blocks)
+    ds,js,ns,fixed = starting_point(json.loads(Path(source).read_text()),int(den),blocks,extra,background)
     size = len(ds)
     starts = ds[:]
+    def evaluate(d,j,derive=False):
+        base = (derivative if derive else column)(d,j,blocks)
+        return base+(extra(d,j,derive) if extra else [])
     for it in range(12):
         w = [n*(-2*R.pi()*d).exp() for d,n in zip(ds,ns[1:])]
-        B = M([column(d,j,blocks) for d,j in zip(ds,js[1:])]).transpose()
+        B = M([evaluate(d,j) for d,j in zip(ds,js[1:])]).transpose()
         F = fixed+B*M(size,1,w)
-        J = M([[x*s for x in derivative(d,j,blocks)] for d,j,s in zip(ds,js[1:],w)]).transpose()
+        J = M([[x*s for x in evaluate(d,j,True)] for d,j,s in zip(ds,js[1:],w)]).transpose()
         step = J.mid().solve(-F.mid(),algorithm='approx').entries()
         mx = max(abs(x) for x in step)
         print('step',it,mx.str(8),flush=True)

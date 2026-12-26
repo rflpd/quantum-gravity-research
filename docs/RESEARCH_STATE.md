@@ -1,5 +1,16 @@
 # Research State: Start Here
 
+## 26 December 2026 — Project Einstein, E49
+
+Both first spins pass 228 equations with integer counts, four
+infinite towers and an arbitrary additional bounded paired exterior
+at t≥948. Neither example can retain its levels below Δ=18 in any
+full solution. Retire this finite discrimination route. Read
+docs/einstein_orbit_20261226.md and Current decision in
+docs/project_einstein.md for the change to a construction with
+exact modular symmetry. E50 is the next strategy review. Run
+the guard on resume and a new watcher before long work.
+
 ## 26 December 2026 — Project Einstein, E47–48
 
 Every signed spin needs at least four distinct primary dimensions

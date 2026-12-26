@@ -1,5 +1,16 @@
 # Physics research decisions
 
+## 26 December 2026 — Project Einstein, E49
+
+Both first spins pass 228 equations with integer counts, four
+infinite towers and an arbitrary additional bounded paired exterior
+at t≥948. Neither example can retain its levels below Δ=18 in any
+full solution. Retire this finite discrimination route. Read
+docs/einstein_orbit_20261226.md and Current decision in
+docs/project_einstein.md for the change to a construction with
+exact modular symmetry. E50 is the next strategy review. Run
+the guard on resume and a new watcher before long work.
+
 ## 26 December 2026 — Project Einstein, E47–48
 
 Every signed spin needs at least four distinct primary dimensions
@@ -1149,3 +1160,70 @@ isolated referee first verdicts were passes, separately for
 17 tests passed. The calculations stayed within the 1800-second
 solver budget. See docs/einstein_rank_20261226.md for comparison
 with prior work and docs/project_einstein.md for the next decision.
+
+### E49 — joint exact spin projections
+
+Previous turn made progress (7c3bd0d). E46 proved both first
+spins possible in 187 finite equations, then rejected the frozen
+spectra at τ=(1+3i)/4. E47–48 require four distinct levels per
+signed spin. Test full x=k/40 Fourier data at b=5/8 and 3/4,
+including this exposed point, with the same levels on both sides
+and E45's 134 polynomial rows plus the two elliptic constraints.
+Test also the stronger E46 polynomials without raising derivative
+order. Seek isolated J=0 or paired ±1 at Δ=8 with all other levels
+above 8.25. Feasible controls are also witnesses for unrestricted
+first bands. Try fixed towers at Δ=|J|+10,11,12,13 to enforce rank
+counts, including all spins. They cannot reproduce the required
+asymptotic density. Require interval positive weights for a linear
+control. For an exclusion check all permitted dimensions and spins,
+including the whole first band subject only to the missing spin.
+Failure on a grid is inconclusive. If both pass retire these rows
+for discrimination and pivot to a modular construction. Cap at
+1800 cumulative local solver seconds.
+
+E49 extension before the proposal result. Try a uniform version.
+Keep the four unit towers only for |J|<948. Allow arbitrary positive
+additional exterior at t=Δ−21/4≥948, provided its primary thermal
+mass at b=1/10 obeys E4. Bound its effect on every chosen test by
+a common interval. A solution for each such exterior would show
+these particular finite constraints cannot resolve either first
+spin even with the far exterior supplied, while still leaving
+intermediate energy and the other S equations open.
+
+First E49 fits. Both LP proposals returned 228 nodes. Direct
+solves rejected both. The normalized tables had five and eight
+negative coefficients respectively. Stricter auxiliary LP runs
+were stopped when dual-simplex repair gave positive square
+systems after 12 and 44 pivots. Verify both independently.
+For a closed-form check, continue the four unit towers for every
+spin including 948 and up. The arbitrary far exterior is additive,
+reflection paired for the complex identities. The towers beyond
+the numerical proposal are covered by the verification, not dropped.
+
+Before seeing the integer packets, reserve τ=1/4+11i/16 for a
+nonlocal extension check of each low spectrum. Neither this height
+nor its S partner was included in E49. Compare replacement of
+everything at Δ≥32, then Δ≥24 only if the bound suffices there.
+Use the E4 B(1/2) estimate and E46 convention. This is a test of
+the specific low levels. It cannot exclude a first-spin class.
+
+E49 reserved point excludes either frozen core for replacement
+at 32 by the E4 absolute bound. That bound is inconclusive at 24.
+Try the E47 projected moment test with the known low contribution
+removed. If a positive direction survives, a positive completion
+must add further levels below the cutoff. Test the same cutoffs
+15, 18 and 24 as E47. This is a post-hoc check on the packets.
+
+E49 decision. The exact solutions of 228 selected tests exist for
+either isolated first spin and each bounded additive exterior.
+Projected residuals after removing the low levels reject both
+cores for complete replacement at 18, including each scalar sector.
+The 15 check was inconclusive. An isolated referee verified the
+exterior and analytic sums. A second verified contraction for
+both packets. Neither reviewed the residual test. All 15 tests
+passed after extending a direct tower comparison from 80 to 160
+terms at fixed tolerance. The LP repair replay reproduced both
+node files. Local solver work stayed under 1800 cumulative
+seconds. See docs/einstein_orbit_20261226.md. Retire these joint
+rows for deciding the first spin and redirect to the adjoint
+positivity question in docs/project_einstein.md. E50 review due.
