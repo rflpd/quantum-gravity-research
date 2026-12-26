@@ -97,3 +97,9 @@ while its sum across spins still fails S. E61 demonstrates this risk.
 The fixed-angle regular remainder must still be matched to bounded-spin
 data up to a flat error. The E62 necessary condition retains the same
 exponent since V≥const/j² for the new first nodes as well.
+
+## Subsequent test
+
+[E66–67](einstein_links_20261226.md) excludes the full weighted
+proposal even allowing arbitrary completion through spin 22.
+The separate one-spin accuracy statements remain valid.

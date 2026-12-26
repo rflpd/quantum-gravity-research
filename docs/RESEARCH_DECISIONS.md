@@ -1,5 +1,18 @@
 # Physics research decisions
 
+## 26 December 2026 — Project Einstein, E66–68
+
+The E65 prescription and a six-parameter family of image repairs
+cannot be completed by any changes through spin 22. New modular
+comparisons cancel these spins exactly. Independent internal
+review reproduced the first E66 direction. See the links,
+reconstruct and comparison reports in docs/project_einstein.md.
+An exact high sector determines at most one completion. Next
+start from an exactly modular trace and measure the defects
+introduced by modifying it. Existence at c=64 remains open.
+Check quota on resume and start a fresh watcher for long work.
+No guest has been provisioned.
+
 ## 26 December 2026 — Project Einstein, E63–65
 
 E62 fails individual spins and has insufficient distinct support
@@ -1743,3 +1756,51 @@ the quadrature order, controls the moving circle and passes all
 five finite challenges, 3424 earlier projections and 205 upper
 budgets. Full modular existence unresolved. See the Laguerre
 and dense reports. Reassess prior work before a novelty claim.
+
+E66 · 26 December 2026. Test E65 across spins at a common rational
+height y. For |cτ+d|=1 the height is unchanged and the modular
+multiplier is one. Use distinct pairs d,d inverse mod c to eliminate
+all symmetrized low spin coefficients, including the four vacuum
+terms. Bound all rounding errors and the full omitted tail. First
+seek a stable real linear witness using ball arithmetic on the
+geometry. Prefer a simple certificate over a large angular solve.
+If inconclusive vary the height or mix two heights. Failure would
+exclude every low completion of the weighted tower. No conclusion
+about unrelated spectra. Cap 1800 cumulative local solver seconds.
+
+At a single height the first 23 pairs require c up to 17,
+forcing y below 1/17. Use multiple heights to keep thermal
+tails short. Freeze the primary grid y=(23+0.8i)/100,
+0≤i≤12, with c=1,2,3 between different heights. Omit one
+constant column common to all heights. Reserve a displaced grid.
+
+E67 · 26 December 2026. Discovery projections appear incompatible
+with joint angular comparisons. Test restoring all denominators
+through a fixed Q=3..8 at every spin j≥23, retaining the rest of
+the E65 construction. Use the same grid for diagnosis, then add
+1/1000 to every height before a reserved replay. Compare at fixed
+rounding budget, separately certify errors, and test if fractional
+mixtures of these repairs help. A single compatible row is
+insufficient. Same allowance, 1800 CPU second batch limit.
+
+E68 · 26 December 2026. Turn finite removal of unknown spins into
+an analytic uniqueness and reconstruction test. Use rational cusps
+and trigonometric interpolation to compare two proposed spectra
+agreeing at unbounded spin outside a finite interval. Check whether
+the entire positive remainder at both signs determines the bounded
+spins and whether a summably small high perturbation can be invisible.
+Contrast with nondecaying constant modular functions. No inference
+of existence from uniqueness. No new numerical batch needed for the
+argument.
+
+E66–68 outcome. Retire E65 and its six independent constant
+restorations through q=8. The exact modular comparisons cancel
+all spins through 22. The isolated referee reproduced the E66
+first direction. The six-parameter comparison E67 and the
+high-spin interpolation identity E68 are lead calculations.
+An exact high sector can have at most one low completion for a
+fixed vacuum. Check a modular starting trace before any more
+quadrature, quantify the changes introduced by its discretization,
+and preserve the new crossing constraints in the construction.
+See the linked reports and literature comparison. No full
+spectrum, gravity dual or physical discovery follows.

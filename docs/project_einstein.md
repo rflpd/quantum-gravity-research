@@ -11,31 +11,30 @@ or a successful toy theory does not complete it.
 
 ## Current decision · 26 December 2026
 
-**Milestone 1 remains open.** [E63–64](einstein_laguerre_20261226.md)
-exclude the E62 weights at specific spins, then the entire support
-at sufficiently large spins. The conditional lower density is
-one per 1/√j in s=√((Δ−j−21/4)/2) on fixed intervals. This
-forces at least (1/√24−o(1))√j distinct dimensions between the
-shifted and classical rotating thresholds per sign. Independent
-internal work checked the 2047 interval, moment transfer and complex
-temperature projection. The first root-count argument needed a
-correction. The explicit onset and gap refinements are lead work.
+**Milestone 1 remains open.** [E66–67](einstein_links_20261226.md)
+exclude E65 under all bounded-spin repairs through 22 and six
+independent uniform changes to the specified image weights.
+The null directions cancel every low coefficient by exact linear
+algebra. Internal independent challenge confirms the first E66
+direction. The family result and [E68](einstein_reconstruct_20261226.md)
+interpolation formula are lead work. A compatible high spectrum
+can have at most one low completion for this vacuum.
 
-**Strategy review.** Retire reweighting E62. [E65](einstein_dense_20261226.md)
-has sufficient resolution for the moving-circle estimate and
-passes the five new finite probes. No low spectrum is attached.
-The lower density could be of independent interest even if this
-construction fails. Check it against the strongest available
-literature and against the gravitational threshold dictionary.
-Keep any priority claim pending external validation.
+**Strategy review.** Keep the [E64 density bound](einstein_laguerre_20261226.md).
+See [prior work and physical interpretation](einstein_comparison_20261226.md).
+Retire E65. Neither better quadrature alone nor further searches
+for its missing low levels can address a discrepancy across spins.
+Do not mistake this result for an exclusion of the milestone.
 
-**Next decision.** Move from individual spin accuracy to controlling
-the sum. At fixed positive r the E65 regular remainder after
-vacuum subtraction must match analytic bounded-spin contributions
-up to a flat error. Separate the effect of rounding from the
-unrounded regularization. Seek an all-rounding obstruction or
-a construction with compatible boundary data. Do not spend a
-batch refitting low levels to individual E63 probes.
+**Next decision.** Start from an exactly modular comparison trace.
+Verify the E66 null directions on it before changing any levels.
+Separate the effects of missing high image terms, continuum-to-node
+replacement and integerization. Look for repairs that preserve the
+crossing identities by construction. Compare the fixed c=64 costs
+to the existing large-c repair analysis. Test unused heights before
+drawing conclusions from any finite set of directions. The
+reconstruction limit is cancellation-sensitive and should first
+be exercised on inputs with explicit analytic tail control.
 
 ## Progression and decision rule
 

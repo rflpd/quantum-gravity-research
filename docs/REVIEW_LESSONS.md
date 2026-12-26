@@ -371,3 +371,16 @@ the squared frequency. The first Laguerre reviewer dropped a
 nonvanishing relative correction at fixed circle radius. Preserve
 the correction, or prove a uniform estimate on moving circles.
 The finite onset calculation keeps the entire correction.
+
+## E66–68 · eliminate unknown Fourier coefficients exactly
+
+At a fixed height merge the response to every occurrence of
+a spin. Across heights merge the response to every occurrence of
+the same node before taking absolute values. The first E66 trial
+with separate edge errors was inconclusive. The contracted bound
+excludes E65 with a margin above 10¹⁰ times its rounding cost.
+An approximate null vector without a validated solve cannot remove
+unbounded low counts. Include the square root of the height and
+test against a modular lattice. In the regression suite the two
+generators enumerated identical nodes in opposite order. Match by
+position after reversing one list before comparing weights.
