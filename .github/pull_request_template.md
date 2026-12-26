@@ -1,6 +1,8 @@
 <!-- Start the title with [challenge-id], e.g. [spin], when relevant.
 Link the tracking issue and related PRs here. Keep blind verdicts separate.
-State which commit a reviewer should reproduce. -->
+Give the starting commit, last tested commit, linked issue and branch
+writer. Confirm the remote branch matches the tested revision. Update
+these details if another push changes the evidence. -->
 
 <!-- For a synthesis, link the evidence batch, case IDs, methods,
 credits, strongest contrary result and any unresolved objections. -->

@@ -20,3 +20,10 @@ An isolated reviewer should use only the agreed neutral brief. -->
 
 <!-- Which different approach would help? Link related issues or PRs.
 When you finish or pause, leave a short result or a handoff here. -->
+
+## Coordination and handoff
+
+<!-- For shared work, link the branch and PR, name the current writer,
+and list paths being changed. When handing off, name the next writer,
+last pushed and tested commit IDs, checks and next step. Never paste
+credentials, local machine paths or private work. -->

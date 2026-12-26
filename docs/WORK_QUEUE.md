@@ -36,9 +36,10 @@ disagreements and send one synthesis PR for human review.
    Keep each attempt in its own note. Link the issue, any competing
    approaches and the exact commits you rely on. Leave shared experiment
    numbering and project logs to maintainers.
-4. If you pause, leave a short handoff with the last checked input, the
-   first failure and the next discriminating test. If you finish, link the
-   evidence and explain what remains open. A failed approach is useful.
+4. Follow the [pull and push guide](../CONTRIBUTING.md#coordinate-pulls-and-pushes).
+   If you pause, record the branch, pushed commit, next writer, last checked
+   input, first failure and next test. If you finish, link the evidence and
+   explain what remains open. A failed approach is useful.
 5. Maintainers can apply the labels above to existing work. Mark a ready
    submission `needs-review`, remove stale status labels, and retain
    `negative-result` when closing a failed route. Merge related fixes

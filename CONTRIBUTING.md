@@ -29,46 +29,127 @@ decision. Raw runs can stay in contributor forks.
 
 ## One branch per idea
 
-Anyone can [fork and contribute](docs/JOIN.md#get-access). These commands
-assume the two remotes in that guide. Push to your fork and open a pull
-request into `rflpd/quantum-gravity-research:main`. Collaborators with a
-direct clone may use `origin/main` in place of `upstream/main`.
+Use `research/<handle>/<short-question>` for an experiment or
+`review/<handle>/<short-question>` for an independent check. Give each
+parallel agent its own branch and worktree. Choose one person to publish
+each branch. Agree on overlapping files in the [work queue](docs/WORK_QUEUE.md).
+Independent attempts can use separate branches and notes.
 
-`main` is the shared record. Use `research/<handle>/<short-question>`
-for an experiment or `review/<handle>/<short-question>` for an
-independent check. Substitute your own GitHub handle and question.
-Here is an example for someone testing the angular constraint.
+## Coordinate pulls and pushes
+
+**Before starting**, [set up your fork](docs/JOIN.md#get-access). In the
+examples, `origin` is your fork and `upstream` is the shared project.
+A maintainer working directly in a project clone can use `origin` in
+place of `upstream` and push a topic branch there. Verify the remote
+destinations locally. Keep credentials and remote URLs containing tokens
+out of shared logs. Replace `alex` and `angular-gap` throughout.
+
+### Start or resume
+
+Check for local changes first. Keep unfinished edits on their own branch.
+Start a new branch from the latest shared commit and record that commit
+in the issue or draft PR with the question and files you plan to change.
 
 ```sh
+git status --short --branch
 git fetch upstream
 git switch --no-track -c research/alex/angular-gap upstream/main
+git rev-parse HEAD
+python scripts/contribute.py start spin alex angular-gap
 ```
 
-Generate a note with `python scripts/contribute.py start spin alex angular-gap`
-and fill in the six sections. Keep any new scripts and tests
-under `scripts/` and `tests/`. Use descriptive file names. The root
-ignore rules deliberately exclude most other paths. Check the staged
-files before sharing. Keep local data, credentials and chat logs out.
+For a second agent working on another idea, create its own worktree.
+For example, after fetching the shared repository, run
+`git worktree add --no-track -b review/alex/edge ../edge-review upstream/main`.
+Give that agent the new directory. Keep its commits separate.
+
+**To resume an existing published branch**, do this instead. Use a clean
+worktree and verify that the fetched changes belong to the agreed writer.
+For a first checkout of that branch use
+`git switch --track origin/research/alex/angular-gap` in place of the switch below.
+
+```sh
+git fetch origin
+git switch research/alex/angular-gap
+git log --oneline --left-right HEAD...origin/research/alex/angular-gap
+git merge --ff-only origin/research/alex/angular-gap
+```
+
+This updates your local branch without combining divergent work.
+For an unpublished branch, switch to the existing local branch and skip the
+remote branch steps. For blind reviews, the coordinator supplies a pinned
+commit. Save the first verdict on that revision before syncing other work.
+
+### Checkpoint and sync
+
+Commit a coherent change before integrating updates. Stage only the files
+you intend to share. Use your own note path and put related scripts and
+tests under `scripts/` and `tests/`. Keep private data and chat logs local.
 
 ```sh
 git add docs/experiments/alex/spin-angular-gap.md
 git diff --cached --check
-git diff --cached --stat
+git diff --cached
 git commit -m "Test the angular gap near the first allowed spin"
-git push -u origin HEAD
 ```
 
-For a second experiment on the same computer, a separate working tree
-avoids switching branches while calculations run.
+**Before every push** check the active branch and working tree. Fetch both
+remotes. Stop if you are on the wrong branch or have uncommitted edits.
+On the first push, choose a fresh name if the fork already has that branch.
+For an existing branch, repeat the log comparison and fast-forward
+step above after fetching. Integrate the latest shared work on your
+topic branch. Keep the original input commit in the research record.
 
 ```sh
-git worktree add --no-track -b review/alex/edge ../edge-review upstream/main
+git status --short --branch
+git fetch origin
+git fetch upstream
+git branch --remotes --list origin/research/alex/angular-gap
 ```
 
-After committing your work, bring in changes with `git fetch upstream`
-and `git merge upstream/main` on your branch. Recheck any changed
-assumptions. Never force-push a shared branch. If work depends on an
-unmerged result, link its branch and exact commit.
+After handling the fork branch as described above, continue on your topic branch.
+
+```sh
+git merge --no-edit upstream/main
+git diff --check upstream/main...HEAD
+git diff upstream/main...HEAD
+git log --oneline upstream/main..HEAD
+python scripts/contribute.py check docs/experiments/alex/spin-angular-gap.md
+```
+
+Review the full diff and outgoing commits for private or unrelated work.
+Rerun affected tests and recheck any conclusions based on changed inputs.
+If you have no experiment note, skip the note check. Push only the tested
+branch with the contributor’s authorization. Compare the local and remote
+commit IDs after the push.
+
+```sh
+git push -u origin research/alex/angular-gap
+git rev-parse HEAD
+git ls-remote origin refs/heads/research/alex/angular-gap
+```
+
+Confirm both IDs match. Open or update **one** PR from that branch to
+`rflpd/quantum-gravity-research:main`. Link the issue, identify the
+tested commit and report the results and limits. When `main` advances,
+repeat the sync and test steps. Changes can dismiss earlier approvals.
+Never push straight to `main` or use force to fix a rejected push.
+
+### Concurrent work and handoff
+
+* If a push or fast-forward is rejected, fetch again and inspect both
+  histories. Contact the other writer before merging their work. Keep
+  divergent approaches on separate branches. For a conflict with
+  `main`, resolve it with the affected contributors and rerun tests.
+  Use `git merge --abort` to leave an unresolved merge if necessary.
+* If you pause, leave the branch, base and last pushed commit, affected
+  paths, tests, first failure and next step in the issue or draft PR.
+  Mark any local-only work clearly. Agree who pushes next. A contributor
+  without write access to your fork starts their own branch from the
+  agreed commit and links the original PR. Do not share credentials.
+* After merge, fetch the shared repository again and start the next
+  question from its updated `main`. Only the maintainer updates the
+  shared decision log and experiment numbers.
 
 ## How a result enters the record
 
