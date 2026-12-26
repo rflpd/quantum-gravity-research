@@ -44,12 +44,14 @@ No local installation is required for this route.
 **From a computer**, clone the private repository with your own account.
 If you use GitHub CLI, the first two commands check your login and
 repository permission. Look for WRITE or ADMIN. Neither command pushes
-a change. Without GitHub CLI, use the HTTPS clone URL in the Code menu.
+a change. The clone command uses your GitHub CLI login over HTTPS for
+this checkout only. This helps when SSH uses a different account.
+Without GitHub CLI, use the HTTPS clone URL in the Code menu.
 
 ```sh
 gh api user --jq .login
 gh repo view rflpd/quantum-gravity-research --json viewerPermission
-gh repo clone rflpd/quantum-gravity-research
+git clone --config 'credential.https://github.com.helper=!gh auth git-credential' https://github.com/rflpd/quantum-gravity-research.git
 cd quantum-gravity-research
 ```
 
