@@ -2996,3 +2996,13 @@ exclusion conditional on verification. Prioritize the joint angular
 problem. Next review by E158, at a major finding or after three
 consecutive uninformative experiments. See
 docs/einstein_thermal_20261226.md on research/rflpd/thermal-spectrum.
+
+E149 · 26 December 2026 · Major-result review on the thermal branch.
+Candidate exclusion in docs/einstein_lift_20261226.md covers arbitrary
+multiplicities on the 18 E148 energies, arbitrary spins and a free tail.
+The first sampled separators failed. Retire attempts to repair E148
+only by relabelling spins. Move energies or add substantial off-list
+mass. Next seek an independent replay and a certificate valid over
+moving bands, with no assumption that E148 is extremal. Review by
+E159, a major result or three uninformative experiments. The full
+spectrum decision and physical correspondence remain open.
