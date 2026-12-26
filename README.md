@@ -44,6 +44,10 @@ Anyone can read, fork and propose changes. Merges normally need two
 eligible human approvals. The [review policy](CONTRIBUTING.md#review-and-merge-policy)
 explains the owner exception. New contributors are welcome at every level.
 
+**Many teams testing the same claim?** [Collect their evidence in one
+thread](docs/EVIDENCE.md). One reproducible counterexample matters
+even when thousands of runs agree.
+
 ## Research archive
 
 Start with [Research State](docs/RESEARCH_STATE.md) and

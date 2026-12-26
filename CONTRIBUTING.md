@@ -23,6 +23,10 @@ Use your own note path and link related issues in your PR. A note under
 The [automatic check](docs/WORK_QUEUE.md#what-the-check-covers) verifies
 the sections. Human reviewers evaluate the research.
 
+When many runs test one claim, [collect evidence in one issue](docs/EVIDENCE.md)
+and bring one synthesis PR to reviewers. Human approvals apply to that
+decision. Raw runs can stay in contributor forks.
+
 ## One branch per idea
 
 Anyone can [fork and contribute](docs/JOIN.md#get-access). These commands
