@@ -2,6 +2,9 @@
 Link the tracking issue and related PRs here. Keep blind verdicts separate.
 State which commit a reviewer should reproduce. -->
 
+<!-- For a synthesis, link the evidence batch, case IDs, methods,
+credits, strongest contrary result and any unresolved objections. -->
+
 ## What question did you try to settle?
 
 <!-- State the claim, the assumptions and the outcome that would have changed your mind. -->

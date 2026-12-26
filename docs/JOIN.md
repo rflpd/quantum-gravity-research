@@ -59,6 +59,9 @@ For read-only use, clone the upstream URL directly. A local agent
 does not need GitHub access to work in your checkout. Inspect its
 changes before publishing them and keep private inputs local.
 
+If several people are testing one claim, [combine reports](EVIDENCE.md)
+and request human review on a single synthesis PR.
+
 ## First five minutes
 
 Open a checkout with your preferred agent. The challenge browser uses

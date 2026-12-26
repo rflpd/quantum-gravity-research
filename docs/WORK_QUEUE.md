@@ -16,6 +16,13 @@ valuable when it starts from different assumptions.
 | Review evidence | [Review requests](https://github.com/rflpd/quantum-gravity-research/labels/needs-review) | [All ready PRs](https://github.com/rflpd/quantum-gravity-research/pulls?q=is%3Aopen+is%3Apr+draft%3Afalse) |
 | Learn from a dead end | [Negative results](https://github.com/rflpd/quantum-gravity-research/labels/negative-result) | [Document an attempt](JOIN.md#first-five-minutes) |
 
+## When many people test the same claim
+
+[Find an evidence batch](https://github.com/rflpd/quantum-gravity-research/labels/evidence-batch)
+or [start one](https://github.com/rflpd/quantum-gravity-research/issues/new?template=evidence-batch.md).
+Use [the batch guide](EVIDENCE.md) to combine reports, preserve
+disagreements and send one synthesis PR for human review.
+
 ## One question, one thread
 
 1. Look through open work before an expensive experiment. For a blind
