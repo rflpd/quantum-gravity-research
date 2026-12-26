@@ -1,0 +1,42 @@
+FIRST VERDICT — isolated analytic referee
+
+Excluded for every fixed real s and κ > A = 2π(21/4), for every finite seed as specified. Even an arbitrary correction of zero x average cannot give the required trace. In fact the scalar average alone is incompatible with a locally finite, absolutely thermally convergent discrete spectrum with constant real scalar coefficients, even allowing deletions or moves of seed levels.
+
+Exposure before verdict
+I used the supplied challenge and AGENTS instructions, the requested infinite-spectrum-verification skill and quota tools, and checked my own watcher process. No project results, other files from the project, external sources, solver, agents, or feedback were used.
+
+Scalar asymptotic
+Let H be the normalized average and P G = y^(-1/2) ∫_0^1 G(x+iy) dx. Set
+  T = κ/(2π) − 21/4 > 0,   p = 1/2 − 2s,   C = √(π/κ).
+Then
+  P F = exp(Ay) + exp((A−4π)y) + Σ_{positive states with J=0} N exp(−2πty),
+  P(H−F) = −C y^p exp(−2πTy)
+       × [1 + (κ − s/(2κ))/y
+            + (κ²/2 − s/2 + 3s(s+1)/(8κ²))/y² + O(y^(-3))].
+For the unscaled Fourier coefficient multiply by √y, so its correction has power 1−2s. The two negative vacuum terms have spins ±1. They are included in the estimates before averaging.
+
+Derivation and tails
+The seed is periodic by integer spin. Use primitive bottom rows modulo sign, once each, identity (0,1) and c≥1, d in Z. Write
+  D = 1/u = c²y + (cx+d)²/y,    r_cd = w(u)/w(y) = y^(-s) exp(κ/y) D^(-s) exp(−κD),
+  R = Σ r_cd,    B = Σ r_cd F(γz)/√y
+over the nonidentity rows. On compact subsets of the upper half plane D is bounded below by a positive multiple of c²+d². The finite trace obeys |F(γz)| ≤ M √u exp(Au), M the sum of absolute multiplicities. Thus both series converge absolutely locally uniformly by Gaussian domination, also on any fixed modular image of a compact set. The denominator is positive and right multiplication permutes cosets.
+
+For y≥1, factor D=c²y(1+v²/(c²y)), v=(cx+d)/√y. The factor (1+v²/(c²y))^(-s) exp(−κv²) is bounded by a constant times exp(−κv²/2). Summing this shifted Gaussian over all d costs O(√y) uniformly in x and c (compare each decreasing half with its integral plus a maximum). Hence the c≥m part, m=1 or 2, is
+  O(y^p Σ_{c≥m} c^(-2s) exp(−κc²y)) = O(y^p exp(−κm²y)).
+Here the residual c sum after extracting the first exponential is bounded at y=1. Also u≤1/y gives |B| ≤ M exp(A/y) R/y. Uniformly, F(z)/√y = exp(Ay)(1+O(exp(−2πy))). The exact quotient difference is
+  (H−F)/√y = (B−R F(z)/√y)/(1+R).
+Thus its leading term is −exp(Ay) R with relative error O(exp(−δy)) for some δ>0. In particular no high spin phase or nonidentity numerator can compensate this normalization loss.
+
+For c=1 all d occur. The intervals x+d tile the real line, giving exactly
+  ∫_0^1 R_{c=1} dx = y^p exp(−κy+κ/y) ∫_R exp(−κv²)(1+v²/y)^(-s) dv.
+The c≥2 bound is exponentially smaller. Taylor expand in 1/y through order two. The integrated remainder is O(y^(-3)) since the third derivative is bounded on [0,1] by a constant times |v|^6(1+v²)^(|s|+3) times the Gaussian. The normalized second and fourth Gaussian moments are 1/(2κ) and 3/(4κ²), proving the formula. Even if s=2κ² cancels the first inverse power, the next coefficient is κ²+3/4.
+
+Discrete comparison
+For a candidate trace the positive part is a counting measure on t≥max(11/4,|J|), J integer, with finite mass in bounded energy intervals, integral weights and finite Σ N exp(−2πyt) at each y>0. Projection is justified by this absolute bound, uniform for y≥y0>0 and all x. The common signed vacuum cancels. Combine coincident scalar atoms and subtract the entire seed scalar measure. If this signed difference is nonzero it has a least location b with net coefficient a≠0 and a gap ε>0 to the rest by local finiteness and the lower bound. Its transform equals
+  exp(−2πby) [a + O(exp(−2πεy))].
+Indeed the scaled tail is bounded by exp(−2πε(y−y0)) times the absolute scaled thermal sum at y0. The identically zero difference is ruled out by the computed sign. Exponential rate forces b=T, so all lower scalar data must agree even if arbitrary rearrangements were allowed.
+
+If κ<16π then T<11/4. At equality the gap edge is allowed. At or above the edge a new scalar cannot give a negative leading difference. At an existing scalar level of total seed multiplicity n, one must compare the NET change, which may be negative. A coincident spinning level alone contributes nothing. For s<1/4 the scaled change diverges negatively, and for s>1/4 it tends to zero, both incompatible with a finite nonzero first coefficient. This includes s=1/2 where only the unscaled power is zero. At s=1/4 the putative multiplicity n−C is nonintegral since 0<C<√(2/21)<1. Even with real coefficients, removing that atom leaves a nonzero relative (κ−1/(8κ))/y correction, impossible across a positive gap to the next atom.
+
+Scope and checks
+A single unit scalar deletion at an occupied level gives exactly the admissible constant −1 after scaling. A unit scalar sent to t=n→∞ disappears at every fixed y>0, so no conservation of total mass under limits was assumed. The argument concerns each fixed finite seed and the stated normalized weights with any correction annihilated by P. It does not resolve other weights, scalar-changing repairs, infinite seeds without the finite-seed bound, parameter limits, general continuous spectra, or existence of an unrelated modular trace.

@@ -1,0 +1,65 @@
+FIRST VERDICT — PASS for the specified c=64 finite S control only
+
+Exposure before verdict
+I used the supplied neutral brief and operating instructions, the installed
+physics-certificate-review skill, the quota guard and watcher, and only
+/tmp/e86/c49/fit.json as research data. Its SHA256 is
+dae2c7e8094d2c4ad32886e1740a8d53603ca926687dc45752e792726587be0f.
+I inspected python-flint's API in the specified runtime and wrote my own
+checker. No prior project results, author code, feedback, external research,
+or delegation. The input spectrum is shared evidence. The verification is
+independent. The initial trial radius 2^-180 was too small for the measured
+correction. The certified radius below was chosen after that trial.
+
+Construction and result
+I find a unique real shift vector in the closed infinity ball of radius
+r = 2^-167 about zero, with maximum absolute shift < 2.748e-51.
+The center energies are the exact input decimals. Only the 233 moving
+energies vary. The 1329 fixed triples use t = first entry / 16. I added
+the two prescribed multiplicities at 11/4. Every nonvacuum N is a positive
+integer and every nonzero spin has even N. The two weights N/2 at opposite
+spins sum to N cos(2 pi J x) after angular phases. Throughout the box
+t >= max(11/4,|J|) and every |J|=2 has t > 3. Vacuum normalization follows
+from expanding (1-q)(1-conjugate(q)) against the vacuum factor, giving
+the four terms with signs +,-,-,+ and spins 0,1,-1,0.
+
+Proof
+Let f be the vector of F(x+iy)-F((-x+iy)/(x^2+y^2)) at the specified
+rational grid, dropping only (0,5/4), whose row negates (0,4/5).
+Thus 233 equations suffice for all 234 points. For one moving term with
+unshifted contribution p at height y, its derivative in its shift s is
+c p exp(c s), c = -2 pi y. I subtracted the corresponding transformed
+derivative, including the square root of each respective height in p.
+Arb at 576 bits enclosed f(0) and the entire Jacobian on the box.
+B is a fixed dyadic approximate inverse. Induced infinity norms obey
+
+  eta = ||B f(0)|| < 2.747684e-51
+  L = sup ||I - B Df(s)|| < 1.528e-26
+  eta + L r < r.
+
+Hence s -> s - B f(s) maps the closed box into itself contractively.
+B Df(0) is invertible by the norm bound, so B is invertible. The fixed
+point is an exact zero. Its distance from -B f(0) is at most L r,
+certified below 8.17e-77 using the unrounded bound. No inverse accuracy
+assumption is needed.
+
+Thermal checks
+Write V and P for vacuum and nonvacuum sums without sqrt(y) at x=0.
+With g=11/4, the selfdual derivative gives the necessary upper bound
+U = [d(sqrt(y)V(y))/dy at 1] / (2 pi g - 1/2) on P(1).
+S and positivity then give the upper bound
+[V(1/y)+U exp(-2 pi g (1/y-1))]/y - V(y) on P(y) for y=.21.
+Enclosures over the entire shift box, shown rounded, give
+
+  y       P(y)             upper bound       fraction of bound
+  1       2.10936104e14    4.21449715e14     0.50050124
+  .21     1.56311721e53    7.88130977e68     1.983322e-16
+
+These are checks of inequalities. The conclusion covers only the finite
+grid and stated side conditions. It establishes neither full modularity
+nor a physical CFT.
+
+Replay from the project root with python-flint 0.9.0
+PYTHONPATH=$PWD/.venv-bootstrap/lib/python3.14/site-packages python /tmp/check86.py --shifts
+The optional flag prints rigorous additive shift intervals in zero-based
+moving-array order. The final run used about 5.1 CPU seconds.

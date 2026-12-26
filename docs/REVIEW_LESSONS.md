@@ -440,3 +440,18 @@ An aggregate cancellation bound does not apply to individual modes.
   the specified middle of the spectrum. It does not exclude all
   middles. An exactly rounded count still needs actual levels,
   a consistent tail and the full modular identity.
+
+## E86–90 · Sampling and scalar comparisons
+
+* Remove exactly reciprocal sample duplicates before inversion.
+  Check back in the original coordinates after SVD scaling.
+  A reported optimum with negative recovered populations failed.
+* For a large interval box, sum derivative columns through the
+  inverse before enclosing the Taylor remainder. An integer total
+  for a paired spin can conceal half a state at each sign.
+* Cusp asymptotics at fixed parameter do not pass automatically
+  to a norm limit. Test the required positive contribution on
+  a fixed height strip. Verify the scalar Fourier mode separately.
+* In Gaussian unfolding at c=64 average in angle first. Never
+  split the scalar difference into unrestricted level sums near
+  zero height solely from pointwise thermal convergence.

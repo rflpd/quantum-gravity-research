@@ -11,30 +11,31 @@ or a successful toy theory does not complete it.
 
 ## Current decision · 26 December 2026
 
-**Milestone 1 remains open.** [E82–83](einstein_graft_20261226.md)
-let almost arbitrary paired tails above t=1024 pass 135 equations
-and 205 inequalities. [E84–85](einstein_census_20261226.md) go
-in the opposite direction. Every full solution's t in [3,120)
-determines its five signed primary counts below 3 by an explicit
-finite linear estimator and rounding. Even arbitrary changes at
-both ends cannot repair the middle of the examples. The inverse
-was checked independently inside the project. There is no known
-admissible middle and no evidence yet for a full CFT or bulk dual.
+**Milestone 1 remains open.** [E86–87](einstein_sample_20261226.md)
+retire separation by the 234 E85 rows alone. They admit integer
+controls with zero spin two but fail an independent temperature
+test. Integrality detects other failures. [E88–89](einstein_echo_20261226.md)
+rule out a normalized average and construct exact modular cusp
+corrections with arbitrary low spinning signals. The corrections
+leave the scalar sector unchanged and need not be positive.
+[E90](einstein_scalar_compare_20261226.md) shows that two solutions
+differing in scalar counts must have differences of both signs
+at infinitely many levels in total. An extra first-band scalar
+requires a loss below t=15000. That finite extension awaits review.
 
-**Decision.** Retire row-by-row finite fits. Use the E85 equations
-to constrain the middle directly. Seek a signed linear combination
-whose middle response and infinite remainder are certifiable on
-the full support, including rays approaching the twist boundary.
-First test the alternative of zero spin two over 11/4≤t<3.
-The point t=3 belongs to the middle. Compare against E81 and
-general constraints from the angular and thermal rows. Check if
-integrality supplies information beyond the span of the sampled
-S equations. An estimator built from the same equations cannot
-add independent linear information by itself. If no separation
-appears, test the alternative of constructing a cusp contribution
-with the required low counts and a controlled modular residual.
-Two experiments since the E83 review. Review again by E93 or
-sooner under the standing decision rule.
+**Decision.** Seek an absolute test for one spectrum. Apply the
+E90 Gaussian identity to F minus the E69 modular reference M+6Θ
+with the same vacuum and bounded difference. First bound the
+difference uniformly by modular reduction. Control the small-height
+piece before splitting any scalar sums. Verify both signs of the
+reference weight and all continuum and threshold contributions.
+Compare the resulting scalar constraint with E53. If dominated
+by the truncation error, use a kernel with smaller omitted cost
+or switch to an independent scalar construction. Seek isolated
+challenge on the E90 cutoff argument. Keep the E89 norm and
+positivity tests when restoring rotating sectors. Seven experiments
+since the E83 strategy review. Review again by E93 or sooner under
+the standing rule.
 
 ## Progression and decision rule
 

@@ -2077,3 +2077,85 @@ einstein_census_20261226.md. Use integrality or a certified
 inequality to constrain possible middles next. Do not count
 linear recombinations as new independent equations. Two
 experiments since strategy review, zero consecutive uninformative.
+
+E86 · 26 December 2026. Use all real E85 S rows directly in
+an all-support separation test for no |J|=2 at 11/4≤t<3.
+First whiten the rows on a sparse support and ask for a
+positive margin or a positive basis. Refine a proposed inequality
+on the continuum and control its infinite remainder before any
+claim. A verified positive basis retires linear separation from
+this set alone. Compare with E55 on unit spin, E81 on spin two,
+and E85's exact integer condition independently. If zero survives,
+identify where integer information first excludes real alternatives
+or switch to a construction. Shared local limit 1800 CPU seconds.
+
+E86–87 · 26 December 2026. A provisional paired integer control
+passes the sample equations with zero spin two below 3. A first
+wide grid violated the thermal ceiling at y=.21. Require the
+self-dual and .21 ceilings on the next control. Remove the
+(t,J)=(3,±2) support as well to avoid relying on the endpoint.
+E87 asks if *integer middle counts* can force a fractional low
+count, even with the real samples satisfied. Attempt a uniform
+proof with a small variable spin-two mass at the gap, covering
+zero, fractional and paired integer inputs. A counterexample to
+integer completion would isolate what E85 adds beyond the linear
+sample conditions. Seek a common failure against an unused
+temperature and compare with the full thermal bound. Local
+batch continues within 1800 cumulative solver CPU seconds.
+
+E88 · 26 December 2026. E86 cannot separate by the E85 rows.
+Test a modular construction before fitting any more individual
+equations. Average any finite seed including the fixed vacuum
+over modular images with heights u, weights u^s exp(−κ/u),
+dividing by the same sum on the constant 1. Compare to the
+E69 continuum completion and E73 cusp condition. Can this
+preserve the seed to arbitrary finite energy, supply a nonzero
+cuspidal response and retain a discrete positive spectrum?
+Compute the first scalar correction and reject the family if
+that term is incompatible with local finiteness and positivity.
+Test if the cusp sector can repair it. Keep the same cumulative
+local batch limit. No physical interpretation without a spectrum.
+
+E89 · 26 December 2026. E88 suggests the first obstruction is
+scalar. Test a positive alternative for the spinning sectors
+by applying the Hecke minus wave operator of E73 to a high-spin
+averaged seed. Can we prescribe any finite signed collection
+below a cutoff, leaving the scalar unchanged at all heights,
+with an exact modular function and a controlled error at the
+cusp? Require uniform bounds on the transformed error, not just
+a formal transform of one mode. If yes, redirect to the scalar
+completion and the control of the limit. If no, locate the
+coupling that constrains the spins. Same local batch limit.
+
+E90 · 26 December 2026. E88 rules out the normalized average
+and E89 leaves the scalar sector untouched. Test whether angular
+averaging against the two-dimensional Gaussian theta sum gives
+a scalar-only obstruction. Compare two solutions of milestone 1
+to cancel the vacuum, with completely arbitrary changes in their
+spinning sectors. Test finite scalar changes and one-sided changes
+separately. A difference of two circle lattices provides a
+nontrivial control. Avoid splitting a signed integral without
+absolute convergence. Compare to E68 high-spin uniqueness.
+No new solver batch required.
+
+E90 extension. A related scalar crossing identity appears in
+Benjamin, Chang, Fitzpatrick and Ramella (2025), eq. 3.43. Their
+unrestricted termwise use needs convergence unavailable at 64.
+Truncate the unfolded integral at y=1/25, before splitting spectra.
+Bound both omitted ends and ask whether even one scalar addition
+in the first band forces a loss somewhere below t=15000. Test the
+sign throughout the middle. This stronger finite conclusion is
+a lead extension beyond the first referee brief.
+
+E86–90 outcomes · 26 December 2026. All 234 sample equations
+allow zero spin two and integer controls with arbitrary eligible
+paired tails. Real completions can hide an integer parity failure.
+See einstein_sample_20261226.md. A normalized averaging construction
+fails scalar discreteness. A separate Hecke minus wave construction
+can prescribe spinning asymptotics while losing the same states in
+an L² limit. See einstein_echo_20261226.md. E90 proves compensation
+for any scalar difference of two solutions and supplies a lead
+finite bound, see einstein_scalar_compare_20261226.md. Four
+isolated verdicts distinguish the checked parts. Next try the
+known signed reference in place of a second solution. Seven
+experiments since E83, zero consecutive uninformative results.

@@ -1,5 +1,19 @@
 # Agent Handoff: JWST Cosmic Cycle Study
 
+## 26 December 2026 — Project Einstein, E86–90
+
+Read docs/einstein_scalar_compare_20261226.md and the current
+decision in docs/project_einstein.md. A difference of two full
+scalar spectra must vanish or have infinite support and both signs.
+The finite compensation bound still needs independent challenge.
+E86 passes all 234 sample equations without low spin two but fails
+another S test. E88–89 distinguish modular functions with arbitrary
+spinning asymptotics from discrete positive spectra. No full solution
+or discovery about nature. Next apply the scalar comparison to a
+known reference rather than two unknown spectra. Review by E93.
+36 tests passed. Recheck the guard on resume and start a fresh
+watcher for long derivations.
+
 ## 26 December 2026 — Project Einstein, E82–85
 
 Read docs/einstein_census_20261226.md and the current decision in

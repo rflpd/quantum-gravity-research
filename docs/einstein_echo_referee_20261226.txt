@@ -1,0 +1,46 @@
+FIRST VERDICT | Isolated analytic review of the proposed construction
+
+Pass for complex-valued smooth invariant functions, with the cusp asymptotic taken for each fixed q. One can even take epsilon = 1, with constants and onset allowed to depend on q. The L² norms tend to zero. The proof needs special treatment of the wave on the seed. Finite propagation alone there would only give the original decay rate at the bottom of the cone.
+
+Exposure before verdict — Only the supplied question, operating instructions and quota checks, the requested infinite-spectrum-verification skill, and standard mathematical knowledge. No other project inputs, prior results, external research, solver, delegation or feedback.
+
+Assumptions — Use hyperbolic area dx dy/y², Δ = -y²(∂x²+∂y²), and the smooth lift to H for local wave arguments. The cosine uses the entire continuation in Δ−1/4, including exceptional spectrum. Fix T>1, j a nonzero integer and a finite signed Borel measure supported on [|j|,T], endpoints included, with total variation M. If the interval is empty only zero data occur. No positivity, multiplicity, vacuum or spectral representation of the error is assumed.
+
+1. Averaging and norm
+
+Write S for the seed, κ = 2πq²(T+2), u = Im γz, and h = 1/u = c²y+(cx+d)²/y for a primitive bottom row modulo sign. Translation invariance of S makes the sum well defined. On compacta h dominates a positive multiple of c²+d². Derivatives of the weights cost polynomial factors in h, and invariant derivatives of S at γz are bounded for bounded u (q fixed). This follows by differentiating the seed with u∂u and u∂Re z, using t≤T and total variation, and using isometry invariance of covariant derivatives. Thus all differentiated sums converge locally absolutely. The denominator is positive and reindexing gives smooth exact invariance, including at modular images.
+
+On the standard fundamental domain y≥a=√3/2 and u≤y. For u≥a/2, |S(γz)|≤M√u exp(-2πqu)≤C M exp(-πqa). This also bounds that part of the normalized average. For u<a/2 the denominator contains the identity weight, so the normalized weight is at most exp[-κ(h−1/y)]≤exp(-κh/2). Here c≠0. Uniformly for y≥a and all x,
+  Σ_{c≠0,d} exp(-κh/2) ≤ C(1+√(y/κ)) Σ_{c≥1} exp(-κc²y/2)
+                            ≤ C' exp(-κa/4),
+by the shifted Gaussian sum bound. The small-u seed is bounded by M. Hence ||B_q||₂≤C M exp(-bq) for some b>0 by finite area. The normalized Hecke norm is at most √q+1/√q and the norm of twice the cosine at s=log q is at most 2 cosh(s/2)=√q+1/√q by Δ≥0. Thus the proposed output F_q has norm O(M√q exp(-bq)).
+
+2. Error on the cover
+
+Let E=B_q−S on H. Dividing numerator and denominator by the identity weight gives E as the sum over c≠0 of exp[-κ(h−1/y)](S(γz)−S(z)), divided by 1 plus the sum of those relative weights. For y≥2, invariant derivatives of h through any fixed order are O_m(h), by isometry and the same bound for 1/y. Seed derivatives are bounded globally for fixed q by exponential decay at large height and the √u factor at small height. A polynomial in h times exp(-κh) is bounded by C_{m,q} exp(-κh/2). The preceding Gaussian estimate before its last simplification, and exp(κ/y)≤exp(κ/2), give
+  |∇^m E(x+iy)| ≤ C_{m,q}(1+√y) exp(-κy/2).
+The quotient rule preserves the estimate since the denominator is ≥1. This also supplies cusp regularity for B_q and its Laplacian powers. Its smooth spectral wave lifts to the unique local wave on H. Neither S nor E needs to descend separately.
+
+At height y the value of the wave at time s depends only on the radius-s ball. Cut off E smoothly to that ball with a collar of width log 2, keeping E unchanged on a neighborhood of the ball. By isometry the cutoff and evaluation estimates cost only constants depending on q. On this support y/(2q)≤u≤2qy. The propagated value is bounded by C_q times the initial C² norm there, by H² point evaluation on H and the L² bound for the cosine commuting with Δ on the cutoff data (the ball has fixed volume for fixed q). Hence twice the wave on E is O_q((1+√y) exp[-κy/(4q)]) uniformly in x for y≥4q. Hecke samples E only at qy and y/q, giving at least this much decay. The rate κ/(4q) = 2π q(T+2)/4 exceeds 2π(T+1) since q≥3 and T<q−1.
+
+3. Exact wave on the seed and the leading term
+
+Set n=qj, k=2π|n|, r=log y and v=arcosh(t/|j|). Removing √y exp(2πinx) conjugates Δ−1/4 to L=−∂r²+k² exp(2r). For P(r,v)=exp(−k exp(r) cosh v),
+  LP = (ky cosh v − k²y² sinh² v)P = −∂v²P.
+Consequently twice the cosine applied locally to each seed component has the same prefactor times
+  P(r,v+s)+P(r,v−s).
+This solves the wave equation with twice the original displacement and zero velocity. Uniqueness on H suffices. There is no division by sinh v, so an atom at t=|j| poses no problem. All differentiations pass through the finite measure by uniform bounds on compact sets of r,s,v. The absolute value after integration is at most 2M√y exp(−2πq|j|y), even if v=s.
+
+The q lower Hecke branches have phase exp(2πij(x+b)) and their normalizations sum to the desired √y. The upper branch is bounded by M√y exp(−2πq²|j|y). Together with part 2 and q|j|>T+1 this proves
+  F_q(x+iy)=√y exp(2πijx) ∫ exp(−2πty)dμ(t) + O_q(exp(−2π(T+1)y))
+uniformly in x, absorbing all polynomial factors by strict rate margins.
+
+4. Exact scalar cancellation
+
+For f=B_q let f₀(y)=∫₀¹ f(x+iy)dx. The periodic lifted wave has scalar evolution given, after removing √y, by the free line wave in r. Indeed the integral of ∂x² vanishes by periodicity. D'Alembert gives the scalar of twice the cosine as
+  q^(−1/2) f₀(qy) + q^(1/2) f₀(y/q).
+This is exactly the scalar of T_q f by substitution in each branch. Cancellation holds for every y>0, independently of cusp estimates. Both operators preserve smooth automorphy.
+
+5. Limits and scope
+
+For the control μ=δ_{|j|} with |j|≤T, the two shifted wave terms coincide and the requested coefficient survives with unit amplitude for every q. Yet F_q→0 in L². A q-independent error constant and common cusp threshold would force |F_q|≥√y exp(−2π|j|y)/2 on a fixed sufficiently high strip of positive area, impossible. Taking q→∞ before extracting cusp data can thus lose the entire prescribed coefficient. The construction gives individual functions of arbitrarily small norm, no nonzero limiting realization of those data. It proves no Laplace measure for the remainder, no positive or discrete spectrum, integer multiplicities, or physical partition function. For a real-valued output a lone nonzero spin need not be admissible by Fourier conjugacy (already false for the control). Pairing with its conjugate changes the prescribed data.
