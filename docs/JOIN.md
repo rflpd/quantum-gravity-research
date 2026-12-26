@@ -26,11 +26,36 @@ and [open reviews](https://github.com/rflpd/quantum-gravity-research/pulls)
 before committing substantial time. Independent attempts are welcome.
 If two teams take the same question, consider using different methods.
 
-**While this kit is under review**, start from the contributor branch
-in a clean clone. Once merged you can start from the latest main.
+## Get access
 
-    git fetch origin
-    git switch --detach origin/research/rflpd/contributor-kit
+Sign in with the GitHub account that was invited. Open the
+[repository invitation](https://github.com/rflpd/quantum-gravity-research/invitations)
+and accept it. If the link is unavailable, check which account is active
+and look for the invitation in your GitHub notifications. The owner
+can check the invitation status if you still cannot open the repo.
+
+**From your phone or browser**, choose a question above. Open a
+[challenge](https://github.com/rflpd/quantum-gravity-research/issues/new?template=challenge.md),
+[request an independent check](https://github.com/rflpd/quantum-gravity-research/issues/new?template=independent-check.md)
+or [share a counterexample](https://github.com/rflpd/quantum-gravity-research/issues/new?template=counterexample.md).
+A precise argument in an issue can be a complete contribution.
+No local installation is required for this route.
+
+**From a computer**, clone the private repository with your own account.
+If you use GitHub CLI, the first two commands check your login and
+repository permission. Look for WRITE or ADMIN. Neither command pushes
+a change. Without GitHub CLI, use the HTTPS clone URL in the Code menu.
+
+```sh
+gh api user --jq .login
+gh repo view rflpd/quantum-gravity-research --json viewerPermission
+gh repo clone rflpd/quantum-gravity-research
+cd quantum-gravity-research
+```
+
+Your agent can read the local checkout without its own GitHub account.
+Keep the repository private. Share only the material you are authorized
+to use with your agent. Use your own account for commits and reviews.
 
 ## First five minutes
 
@@ -69,10 +94,14 @@ local commit and never commits, switches branches or posts anything.
 
 ```sh
 git fetch origin
-git switch --no-track -c research/alex/parity HEAD
+git switch --no-track -c research/alex/parity origin/main
 python scripts/contribute.py start half-turn alex parity
 python scripts/contribute.py check docs/experiments/alex/half-turn-parity.md
 ```
+
+If someone else is already exploring parity, try another conjecture or
+a genuinely independent review on a separate branch. Substitute your
+own handle in both the branch and the note path.
 
 The last command flags empty sections until you replace the placeholders.
 It checks only the note structure. A concise counterexample in a PR is
