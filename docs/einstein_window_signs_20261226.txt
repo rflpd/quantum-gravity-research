@@ -1,0 +1,30 @@
+Project Einstein E76 | Isolated first verdict before feedback
+
+YES for total negative magnitude and existence of a positive summand. NO for a single large negative summand or a required plurality of positive summands.
+
+Exposure. Only the supplied brief and weekly instructions, the two allowed local SKILL.md files and the required guard/watcher readings informed this review. No other project material, history, feedback, network research, agents or solver runs. Weekly remaining 92% at checks. This is an analytic implication conditional on the two input intervals.
+
+Put A=16π, B=160π. Write f(x)=K_{ir}(x), g(x)=K_0(x). I use the standard integral
+  f(x) = (1/2) ∫_R exp(-x cosh t + irt) dt.
+It gives g>0, |f|≤g and f/g→1 as x→∞ (rescale t=u/√x after removing exp(-x), with Gaussian domination). Both functions and their first derivatives decay exponentially at infinity. The Bessel equation gives (xf')'=(x-r²/x)f. Thus f is positive and decreasing throughout x≥r, x>0. Indeed to the right of a hypothetical last zero there, integrating from x to infinity gives xf'(x)<0, incompatible with rising from zero. Eventual positivity follows from the ratio limit. The same derivative argument now holds on the whole stated range.
+
+On that range the Wronskian gives
+  xg(x)² W_r'(x) = r² ∫_x^∞ f(t)g(t) dt/t.
+This follows by differentiating the left side and using decay. Since f(t)≤f(x) and g(t)≤exp(x-t)g(x) for t≥x, we get
+  0≤(log W_r)'(x)≤r²/x²,   W_r(x)≥exp(-r²/x)
+by integrating up to infinity. In particular W_r(B)>0 for every r≤500, and 0<W_r(A)/W_r(B)≤1 for r≤A.
+
+For A<r≤120 shift the full integral to Im t=π/3. The integrand is entire and the vertical sides vanish by cos(Im t)≥1/2. Hence
+  |f(A)|≤exp(-πr/3)g(A/2).
+Substituting u=√x sinh(t/2) on the positive half gives
+  g(x)=(2 exp(-x)/√x) ∫_0^∞ exp(-2u²)(1+u²/x)^(-1/2) du,
+so g(A/2)/g(A)≤√2 exp(A/2). Consequently
+  |W_r(A)/W_r(B)|≤√2 exp(A/2-πr/3+r²/B)
+                    <√2 exp(-A/4)<10^(-4),
+using π/3>1, r/B<1/4, r>A and A/4>12 (e³>20 by its series).
+
+In units of 10^12 let P,N be the positive and absolute negative totals of b_r W_r(B) up to 500. Local finiteness makes the sums finite. The first sum uses these same terms multiplied by factors in [-10^(-4),1], including factor zero on 120<r≤500. Hence
+  10.7226 < P+0.0001 N = (P-N)+1.0001 N < 2.8622+1.0001 N.
+So N>7.8604/1.0001>7.85 and P=N+(P-N)>N+2.7990>0. This uses no information about r>500 or convergence there.
+
+For the individual-term interpretation take r=0,121,122 with second-sum contributions 10.73,-3.95,-3.95 in these units (divide by W_r(B) to specify coefficients). The sums are 10.73 and 2.83. There is exactly one positive term and neither negative term alone crosses 7.85.

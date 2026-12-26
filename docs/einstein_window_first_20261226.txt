@@ -1,0 +1,20 @@
+First isolated verdict. Unresolved as stated. I can prove the estimate with exp(-aR) for a=pi/2-2 arctan(cos 1), or with exp(-R) and a stronger norm. Failure of the following continuation estimate at angle 1 is not a counterexample.
+
+Write d=cos(a)/(1+sin(a)), M_d the brief's supremum with cos(1) replaced by d. For either angle M_d is finite by the given bound after rescaling large y and by absolute convergence on compact intervals. Use unnormalized hyperbolic area. Continue the radius s circular average of B in the fundamental region by substituting
+ D=cosh s-sinh s cos u, Y=y/D, X=x+y sinh s sin u/D
+in the Fourier-Laplace expansion and averaging du/(2pi). At s=ia,
+ Re Y-|Im X|= y cos a/(1+sin a |sin u|)>=dy,
+ |Y|<=y/cos a.
+Thus its L2 norm is at most sqrt(pi/(3 cos a)) M_d. Throughout the segment from zero these inequalities with uniform positive margins against zero persist on a small complex neighborhood (with smaller d and larger prefactor). This gives holomorphy in L2 by absolute domination, choosing the square root from positive Y. Only fundamental-region representatives are needed.
+
+For real radii the circle mean has spherical multiplier P_{-1/2+ir}(cosh s) by the radial Laplacian equation with initial data 1,0 (equivalently apply radial averaging to smooth eigenfunctions and use self-adjointness of the circle average). Project onto bounded real cusp frequencies first and continue there by uniqueness. Normalized T2 commutes with the Laplacian and preserves the cusp space, and has norm <=3/sqrt(2) by the degree-three correspondence and Cauchy-Schwarz. Thus applying the defining operator of C on these bands costs <5. By Mehler-Dirichlet at s=ia the multiplier is
+ sqrt(2)/pi integral_0^a cosh(rt)/sqrt(cos t-cos a) dt
+ >= sqrt(2)/(pi e) exp(ar)/sqrt(1+r)
+by restricting to the last 1/(1+r) for r>=2 and using cos t-cos a<=a-t.
+
+For F the projection of C to r>R, pass to increasing bands by Parseval. With K=5 sqrt(pi/(3 cos a)) pi e/sqrt(2)<42,
+ ||F|| <= K M_d sqrt(1+R) exp(-aR),
+ ||grad F|| <= K M_d (1+R)^(3/2) exp(-aR).
+Indeed sqrt(lambda)<=1+r and both majorants decrease from 2 since a>1/2. In u=log y>=0 write h(u)=exp(-u/2) F_1(exp u), using the complex Fourier coefficient. Parseval in the embedded cusp gives ||h||<=||F|| and ||h'+h/2||<=||grad F||. The H1 representative therefore satisfies |h|^2<=2||h|| ||h'|| by integrating from infinity. This costs at most sqrt(2(1+1/6)) K<65 in the desired estimate with a and M_d. The same argument gives uniform convergence of band traces.
+
+At angle 1 the necessary damping in this argument can fall to cos(1)/(1+sin(1)), even at x=0,y=1 with horizontal tangent, yielding paired upper half-plane heights about .293 and 3.408. No simultaneous modular move puts both above sqrt(3)/2 cos(1) there (nonzero lower-left entry sends the higher point to height <=1/3.408). Vertical complex dilation alone misses those directions. I have no argument controlling their average by the given M at the requested rate or showing that the actual projected trace violates it. Exposure limited to supplied instructions/brief, quota section, two specified skills and guard/watch telemetry. No prior feedback or outside evidence.

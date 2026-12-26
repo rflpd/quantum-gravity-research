@@ -1,5 +1,17 @@
 # Physics research decisions
 
+## 26 December 2026 — Project Einstein, E74–77
+
+See docs/einstein_window_20261226.md and docs/einstein_local_wave_20261226.md.
+The E73 transformed cusp response requires a frequency through
+99 and both signs through 500. A compact translated test isolates
+spin-two multiplicities in a short band if the amplitudes are
+known. No full spectrum or actual count obtained. Next test the
+spin-two band directly as in docs/project_einstein.md. Twenty
+tests passed. Three internal reviewers covered separate conditional
+steps. Check the guard and start a fresh watcher for long work.
+No VM provisioned.
+
 ## 26 December 2026 — Project Einstein, E69–73
 
 Read docs/einstein_cusp_20261226.md and docs/einstein_radius_20261226.md.
@@ -1868,3 +1880,73 @@ condition redirects work to the full smoothed spectral response.
 Do not treat the divergent absolute sum of stripped amplitudes
 as a failure of the trace. See the reports for the checks,
 independent challenges and the limits of the result.
+
+E74–75 · 26 December 2026. Can the E73 limiting condition force
+a nonzero contribution at bounded Maass frequency? Enclose the
+spin-one transformed ratio at y=12, then reserve y=10 and y=16.
+Use absolute bounds for all unobserved levels and the continued
+kernel. Test E73 lattice cancellation and a nonzero single K
+wave. Derive a uniform spectral tail via complex wave time and
+a Sobolev trace estimate. Seek a positive finite window with a
+tail below the measured signal, or revert to direct crossing if
+neither height nor control supports the inference. No frequency
+catalogue until the tail is bounded. Arithmetic and independent
+challenge within the 1800 aggregate CPU second local batch ceiling.
+This is a necessary condition only for milestone 1.
+
+E76 · 26 December 2026. Test whether the E73 coefficient
+non-summability must involve both signs, and whether finite
+frequency windows already require positive and negative groups.
+Compare the normalized K functions below their turning points.
+Use θ=1.3 and heights 80,160. Reserve 100,240 for comparison.
+If the arithmetic envelope obscures the difference, isolate
+q=2 before discarding the test. Enclose both spectral remainders
+independently. No large eigenfunction computation.
+
+E76 refinement. The two high-height intervals force mixed
+signs. Try to enlarge the certified cancellation using y=8,
+cutoff 120, against y=80, cutoff 500, with contour translation
+before the turning point. This choice follows inspection of the
+heights and is exploratory. Check the low spin-one normalization
+again because an earlier implementation used sqrt(j/2) instead
+of sqrt(j) in the rapidity substitution.
+
+E77 · 26 December 2026. Can a compact rapidity test remove
+the unknown primary budget altogether? Derive an absolute bound
+on the Bessel-stripped amplitudes in unit frequency bins from
+the shifted wave. Use a compact sum of uniform variables and a
+second rapidity translation to justify exchange at large height.
+Test the forced density throughout [0,0.8]. Seek a rigorous
+finite tail with no enumeration of modes. Do not infer an exact
+unsmoothed Fourier series. Use only analytic bounds and small
+interval checks within the local solver cap.
+
+E77 design. Use the law of two copies of independent uniforms
+on ±100/j² for each j>1000. Its support fits in ±0.2 and its
+transform is nonnegative. Compare the test centered at zero
+with a translation by 0.6 inside the empty band. Use 131072
+as the first omitted frequency. The density strip was inspected
+in selecting these parameters. This is a derived inequality,
+not a blind prediction. Aim for absolute errors below one here.
+
+E77 extension after the first inspection. A second translation
+to 0.75 samples beyond the spin-two gap but within the transformed
+spin-one gap. Retain a one-sided inequality only. This use of
+positivity can increase the lower bound on total cancellation.
+
+E77 corollary. On the short interval where only spin two can
+enter, use integrals of increasingly narrow filters to recover
+the signed-pair multiplicity sum, including edge atoms. This
+will test whether the shifted identity reaches the integrality
+assumption. Require a growing but explicit frequency cutoff,
+no exchange of an uncontrolled unsmoothed series.
+
+E74–77 outcome. Three internal reviewers separately checked the
+abstract wave estimate (on a second pass after a lead hint), sign
+implication and compact translation under supplied hypotheses.
+The earlier spherical-mean loss is preserved. The signed raw
+coefficients cannot be summed absolutely. Use the finite windows
+or explicit filters. Ask next whether the spin-two measure in
+the interval accessible to E77 is constrained by direct crossing.
+No eigenvalue catalogue, observed particle, gravity prediction or
+full solution follows.

@@ -1,0 +1,155 @@
+Project Einstein | Second referee report after the shifted-wave suggestion
+
+Verdict. Yes. For 0 < theta < pi/2 assume
+  sqrt(y) sum_j int exp(-2 pi y t cos(theta)) d|sigma_j|(t) <= M_theta
+for y >= y0 = sqrt(3)/2, with the other hypotheses as in the brief.
+Let P_{>R} be the spectral projection of Delta onto (1/4+R^2,infinity).
+For R >= 2, theta R >= 2, F = P_{>R} C, one has
+  |int_0^1 F(x+iy) exp(-2 pi i x) dx| / sqrt(y)
+       <= 12 M_theta sqrt(1+R) exp(-theta R),   y >= 2.             (1)
+This implies the requested estimate, including theta=1, M_1=M.
+I use the positive Laplacian, area dx dy/y^2, and T2 with prefactor 1/sqrt(2).
+
+1. Construction and absolute bounds.
+
+Put a = 2 pi, b = sqrt(t^2-j^2), and
+  q_±(s) = t cosh s ± b sinh s.
+In the given expansion for B replace exp(-a y t) by
+  [exp(-a y q_+(s)) + exp(-a y q_-(s))]/2
+and call the resulting function W(s). For j nonzero these are exactly the
+two rapidity shifts |j| cosh(u ± s), t=|j| cosh u. For j=0 these are
+t exp(±s). The measure stays fixed. There is no Jacobian, contour shift
+of a measure or singularity at an atom t=|j|, including zero.
+
+For s=v+iw with |w|<pi/2,
+  Re q_±(s) = cos(w)(t cosh v ± b sinh v) >= cos(w) exp(-|v|) t.
+On each compact subset of the strip take a uniform lower coefficient
+d>0. All fixed mixed derivatives in s and the hyperbolic frame y d/dx,
+y d/dy have integrands bounded in absolute value, including the prefactor,
+by const sqrt(y) (1+yt)^N exp(-a d y t)
+ <= const' sqrt(y) exp(-a d y t/2).
+Indeed |j|,b <= t and all s derivatives of q are O(t) there.
+This majorant is summable locally uniformly on the whole upper half-plane
+by the all-positive-height assumption. Its sum is bounded for y>=y0:
+apply the hypothesis at y'=d y/(2 cos(theta)) when y'>=y0, paying the
+fixed factor sqrt(y/y'), and use absolute convergence at d y0/2 on the
+remaining bounded range. This proves termwise differentiation and
+holomorphy, including as an L2 function on a standard fundamental domain
+by finite area and local domination in s. No uniform convergence in y of
+a signed series is needed for the L2 assertion. At s=i theta in particular
+the real part is exactly t cos(theta) for both signs. Thus
+  ||W(i theta)||_2 <= sqrt(pi/3) M_theta.                          (2)
+
+2. Wave equation and descent.
+
+For D=y d/dy, the operator Delta-1/4 on sqrt(y) exp(i a j x) g(y)
+induces (a j y)^2-D^2 on g. For g=exp(-a y q_±(s)), q''=q and
+(q')^2=q^2-j^2 give
+  partial_s^2 g = [(a y)^2(q^2-j^2) - a y q] g
+                = [D^2-(a j y)^2] g.
+Thus W''+(Delta-1/4)W=0, W(0)=B, W'(0)=0. This includes the scalar
+mode and does not use automorphy of any individual term.
+
+For real s compare W with its pullback by any modular transformation on
+the full hyperbolic plane. Their difference has zero data and solves the
+same equation. Uniqueness is local: integrate half the sum of squared
+time derivative, spatial gradient and function over a ball of radius
+L-s for 0<=s<L. The boundary flux is nonpositive by 2|ab|<=a^2+b^2
+after accounting for the shrinking radius. The interior term is
+(5/4) Re int conjugate(W_s) W for the difference in place of W,
+bounded by 5/4 times its energy. Zero initial energy gives zero energy
+for arbitrary center and L. Negative times follow by evenness.
+All such balls are compact. Automorphy follows for real times and then
+for complex s by scalar holomorphic uniqueness at each point.
+
+3. Spectral identification without assuming an analytic vector.
+
+For real s the bounds above put W(s), its gradient and Delta W(s) in
+L2. In particular it belongs to the operator domain: truncate in the cusp
+with a smooth cutoff equal to one for log y<=n and zero for log y>=n+1,
+with fixed derivative bounds in log y. Errors in the function and its
+Laplacian go to zero in L2 since the cutoff gradient and Laplacian are
+bounded and all errors are supported in the receding cusp. Hence the
+real wave equation holds strongly for the self-adjoint Laplacian.
+
+Project first to R<r<=L, r=sqrt(lambda-1/4), by E. There the generator
+is bounded, so uniqueness for the Hilbert-space ODE gives
+  E W(s) = cos(s r) E B
+for real s. Both sides are L2 holomorphic throughout the strip, the
+right side entire for finite L. This proves E W(i theta)=cosh(theta r) E B.
+In particular we never continue an infinite unweighted eigenfunction
+series by formal substitution. The same argument uses spectral measures
+in the presence of continuous spectrum.
+
+4. Hecke and norm constants.
+
+T2 f(z)=[f(2z)+f(z/2)+f((z+1)/2)]/sqrt(2) commutes with spectral
+projections and has norm at most 3/sqrt(2). Indeed the two projections
+from the level Gamma_0(2) correspondence, z -> z and z -> 2z, both
+have degree three (the two indices count the three lines mod 2).
+Pullback has norm sqrt(3), as does its adjoint, the fiber sum. Their
+composition with normalization gives the stated bound. The maps are
+local isometries in orbifold charts, so the correspondence intertwines
+the Laplacian on compactly supported smooth functions and hence on
+its self-adjoint closure. The real-time cosine defining C is bounded
+also below 1/4, where it is a hyperbolic cosine on a bounded interval.
+
+On this band,
+  E C = (T2 - 2 cos(log(2) r)) sech(theta r) E W(i theta).
+The first factor costs at most 3/sqrt(2)+2. Use sech(theta r) <=
+2 exp(-theta r), and note sqrt(r^2+1/4) exp(-theta r) decreases for
+r>=R since r/(r^2+1/4)<=1/r<=theta. By (2) and spectral monotone
+convergence as L increases, with
+  A=2(3/sqrt(2)+2) sqrt(pi/3) M_theta exp(-theta R),
+we get
+  ||F||_2 <= A,   ||grad F||_2=||Delta^(1/2) F||_2 <= sqrt(R^2+1/4) A.
+This deals with strict cutoff and multiplicity. Any fixed power of
+Delta is also allowed for regularity since a polynomial times the
+decaying exponential is bounded on the tail. Local elliptic regularity
+gives a smooth representative. Known cuspidality suffices to interpret
+this as the stated cusp tail. No Hecke eigenvalue lower bound is used.
+
+5. Trace and final estimate.
+
+For u=log y>0 put
+  h(u)=exp(-u/2) int_0^1 F(x+i exp(u)) exp(-2 pi i x) dx.
+The strip y>1 modulo translations embeds in the quotient. By Parseval
+and dy/y^2=exp(-u)du,
+  ||h||_{L2(du)} <= ||F||_2,
+  ||h'+h/2||_{L2(du)} <= ||y partial_y F||_{L2(cusp)} <= ||grad F||_2.
+Consequently ||h'|| <= (sqrt(R^2+1/4)+1/2) A <= (R+1) A.
+The H^1 representative is continuous. Integrate the derivative of |h|^2
+from u to a sequence going to infinity on which h tends to zero (such
+a sequence exists by L2). This yields, uniformly,
+  |h(u)|^2 <= 2 ||h|| ||h'|| <= 2(R+1) A^2.
+The same inequality for differences implies uniform convergence of
+the band traces since the bands converge in the form norm. Thus the
+projection and trace are legitimate even without using pointwise
+convergence of an eigenfunction expansion. Finally
+  [2 sqrt(2 pi/3)(3/sqrt(2)+2)]^2
+   = (8 pi/3)(17/2+6 sqrt(2)) < 144
+by pi<22/7 and sqrt(2)<1.415. This proves (1). A real cosine-series
+coefficient in the even convention doubles this bound, still within 100.
+
+Scope and exposure.
+
+The theta version uses the corresponding absolute bound at cos(theta).
+For theta<=1 the original M works by monotonicity. For theta>1 the
+corresponding supremum is finite by rescaling and compact-height
+convergence, but this proof does not use the original M as an upper
+bound for it. No endpoint theta=pi/2 is asserted. The rate does not
+rely on arithmetic multiplicity, positivity of sigma, or evenness.
+This is a mathematical implication conditional on the brief's inputs.
+
+The first verdict remains intact in /tmp/e75_ref.txt. It did not resolve
+the requested exponent. The new input was the user's shifted-wave hint.
+The spherical averaging loss in that report is avoided by the exact
+wave, whose imaginary-time shifts retain cos(theta) in every mode.
+Arithmetic erratum to that report only: its displayed K at angle 1 is
+about 42.0335, so use K<42.1 instead of K<42. The stated weaker bound
+with constant 65 there survives. The present proof is independent of it.
+Exposure beyond the original isolation inputs was limited to the user's
+follow-up and my own preceding analysis. Only the specified quota tools,
+time checks, elementary arithmetic and writing these reports were used
+in the second pass. No other review, project history, solver, external
+source or agent was consulted.

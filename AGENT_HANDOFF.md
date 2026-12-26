@@ -1,5 +1,17 @@
 # Agent Handoff: JWST Cosmic Cycle Study
 
+## 26 December 2026 — Project Einstein, E74–77
+
+See docs/einstein_window_20261226.md and docs/einstein_local_wave_20261226.md.
+The E73 transformed cusp response requires a frequency through
+99 and both signs through 500. A compact translated test isolates
+spin-two multiplicities in a short band if the amplitudes are
+known. No full spectrum or actual count obtained. Next test the
+spin-two band directly as in docs/project_einstein.md. Twenty
+tests passed. Three internal reviewers covered separate conditional
+steps. Check the guard and start a fresh watcher for long work.
+No VM provisioned.
+
 ## 26 December 2026 — Project Einstein, E69–73
 
 Read docs/einstein_cusp_20261226.md and docs/einstein_radius_20261226.md.

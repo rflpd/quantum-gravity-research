@@ -396,3 +396,15 @@ overlaps alone cannot be used after removing the first Fourier
 coefficient or its K kernel. Record the normalization of every
 tail estimate and keep limits inside the smoothed sum until
 separately justified.
+
+## E74–77 · 26 December 2026
+
+Use X=√j cosh(u/2) and s=√j sinh(u/2) for t=j cosh u.
+Recompute at several energies to catch a spurious factor of
+1/√2. Require a resolvable positive K denominator. For complex
+time estimates use the shifted wave and project onto bounded
+frequency intervals before analytic continuation. Circular means
+can lose thermal damping. Record which approach the reviewer
+saw. Take the large-height limit after smoothing, and distinguish
+a positive one-sided primary contribution from an empty interval.
+An aggregate cancellation bound does not apply to individual modes.

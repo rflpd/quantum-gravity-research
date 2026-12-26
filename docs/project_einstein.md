@@ -11,36 +11,34 @@ or a successful toy theory does not complete it.
 
 ## Current decision · 26 December 2026
 
-**Milestone 1 remains open.** [E69–71](einstein_cusp_20261226.md)
-separate the missing images in [E66–67](einstein_links_20261226.md)
-from discretization error. The full signed MWK continuum is an
-exact comparison trace. Discretizing its high spins directly
-with E65 nodes and E62 joint rounding fails the required rational
-cusp response. Adding six square lattices restores that leading
-response, but an additional nonvanishing mean square is necessary.
+**Milestone 1 remains open.** [E74–76](einstein_window_20261226.md)
+turn the necessary infinite cusp response of [E73](einstein_radius_20261226.md)
+into certified finite windows. Some grouped signed first Fourier
+amplitude in the transformed remainder must contribute at r≤99.
+Both signs are required by 500. With K kernels removed the two
+sign totals each diverge. The full trace can still converge.
 
-**Strategy review after E73.** [E72–73](einstein_radius_20261226.md)
-rule out all signed mixtures of circle lattices as the sole
-continuous correction. In the even square-integrable remainder
-any solution needs infinitely many Maass cusp frequencies.
-After applying the specified Hecke and wave operators, the
-first Fourier amplitudes with the Bessel kernels removed cannot
-be absolutely summable. This does not rule out convergence of
-the modular expansion. Internal referees separately challenged
-the cusp limit, radius argument and spectral implication under
-supplied assumptions. The arithmetic and large-rapidity estimates
-remain lead work. No priority, full CFT or gravity result.
+[E77](einstein_local_wave_20261226.md) gives compact tests immune
+to heavier states inside the empty band. A one-sided extension
+isolates spin two before the shifted spin-one spectrum can enter.
+Its count formula reaches the integer hypothesis over the two
+signs. It needs amplitudes we have not computed. See the reports
+for the assumptions supplied to internal reviewers and evidence
+still requiring independent verification.
 
-**Next decision.** Use the E73 large-height ratio as a target.
-First derive finite-height errors using gap suppression and
-the strongest available bounds on spin one and two. Compare
-with a smoothed sum of cusp modes with a proved omitted tail.
-Keep the Bessel factors until a justified limit. Test on an
-exact lattice and a known nonzero cusp response. If the spectral
-tail dominates, pursue an analytic bound or revert to direct
-crossing with the exact shifted-spin relation. Avoid a catalogue
-of modes without control of both tails. Continue to require
-all spins and the full infinite spectrum.
+**Decision.** Keep the finite tests. Do not attempt to tabulate
+all eigenforms through the E77 cutoff. Target the interval
+11/4≤t≤3 in signed spin two. Compare the translated identity
+with direct positive crossing inequalities. Test whether a
+zero count is excluded or can be realized under the strongest
+existing finite checks. Seek a usable upper and lower count at
+finite resolution, including atoms at 11/4 and 3, and test the
+cost of controlling the unknown amplitudes before scaling. Compare
+to [E55](einstein_mixed_20261226.md) and the known spin-one bounds.
+An algebraic identity alone cannot supply the missing coefficients.
+Keep the alternative of constructing the cusp response jointly
+with the primary levels. Review the strategy after E83 or sooner
+under the standing decision rule.
 
 ## Progression and decision rule
 
