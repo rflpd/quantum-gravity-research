@@ -1,6 +1,7 @@
 ---
 name: Propose an open problem
 about: Give a human and their agent a question that can change a research decision
+labels: "open-problem"
 title: "[Challenge] "
 ---
 

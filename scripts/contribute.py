@@ -1,4 +1,4 @@
-"""Offline challenge browser and evidence notes. Standard library only."""
+"""Offline briefs and notes. Only the queue command contacts GitHub."""
 import argparse
 import json
 from pathlib import Path
@@ -16,6 +16,45 @@ FIELDS = (
     "Prior exposure, assistance and credit",
     "What changes next",
 )
+
+
+REPO = "rflpd/quantum-gravity-research"
+
+
+def public_page(page):
+    """Read only public metadata. Never request secrets or login details."""
+    from urllib.request import Request, urlopen
+    url = f"https://api.github.com/repos/{REPO}/issues?state=open&sort=created&direction=asc&per_page=100&page={page}"
+    req = Request(url, headers={"User-Agent": "Project-Einstein-contributor"})
+    with urlopen(req, timeout=15) as response:
+        return json.load(response)
+
+
+def queue(challenge=None, fetch=public_page):
+    """GitHub's issues endpoint includes pull requests. Titles are untrusted."""
+    page = 1
+    seen = set()
+    while True:
+        items = fetch(page)
+        if not isinstance(items, list):
+            raise ValueError("Expected a public GitHub issues page.")
+        for item in items:
+            number = int(item["number"])
+            if number in seen:
+                continue
+            seen.add(number)
+            title = item["title"]
+            if challenge and not title.lower().startswith(f"[{challenge.lower()}]"):
+                continue
+            pr = "pull_request" in item
+            yield {"number": number, "type": "PR" if pr else "issue",
+                   "title": title, "author": (item.get("user") or {}).get("login"),
+                   "labels": [l["name"] for l in item["labels"]],
+                   "updated": item["updated_at"],
+                   "url": f"https://github.com/{REPO}/{'pull' if pr else 'issues'}/{number}"}
+        if len(items) < 100:
+            break
+        page += 1
 
 
 def cards():
@@ -55,6 +94,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="action", required=True)
     commands.add_parser("list").add_argument("--json", action="store_true")
+    board = commands.add_parser("queue", help="Read open issues and PRs from public GitHub")
+    board.add_argument("challenge", nargs="?", choices=list(data))
+    board.add_argument("--json", action="store_true")
     for verb in ("show", "start"):
         sub = commands.add_parser(verb)
         sub.add_argument("challenge", choices=list(data))
@@ -63,7 +105,20 @@ def main():
             sub.add_argument("attempt", help="short name for this approach")
     commands.add_parser("check").add_argument("note", type=Path)
     args = parser.parse_args()
-    if args.action == "list":
+    if args.action == "queue":
+        try:
+            rows = list(queue(args.challenge))
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            raise ValueError(f"Could not read the public queue ({exc}). See docs/WORK_QUEUE.md.") from exc
+        if args.json:
+            print(json.dumps(rows, indent=2))
+        elif not rows:
+            print("No matching open issues or PRs. Untagged work may exist.")
+        else:
+            for row in rows:
+                title = "".join(c if c.isprintable() else " " for c in row["title"])
+                print(f"{row['type']} #{row['number']}  {title}  {row['url']}")
+    elif args.action == "list":
         if args.json:
             print(json.dumps(data, ensure_ascii=False, indent=2))
         else:

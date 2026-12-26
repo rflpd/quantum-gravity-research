@@ -16,7 +16,7 @@ passes the first test can fail the second.
 | --- | --- |
 | Can we reproduce a published benchmark? | [Replication and limits](docs/modular_bootstrap_replication_20261223.md) |
 | Which spins must appear at low energies? | [A conditional bound](docs/einstein_spinning_20261226.md) |
-| Can the temperature example survive rotation? | [Candidate proof and proposed obstruction under review](https://github.com/rflpd/quantum-gravity-research/pull/1) |
+| Can the temperature example survive rotation? | [Candidate proof and proposed obstruction](https://github.com/rflpd/quantum-gravity-research/pull/1) |
 | Does any spectrum satisfy every constraint? | **Open** |
 
 For specialists, the first target is a modular invariant torus spectrum
@@ -25,7 +25,13 @@ positive integer multiplicities, Δ ≥ 8 and Δ − |J| ≥ 21/4 for all
 nonvacuum primaries. Even success would leave operator products, a
 gravity dual and experimental tests to establish.
 
-## Find your way in
+## Join the work
+
+[Live work queue](docs/WORK_QUEUE.md) · [Start an investigation](https://github.com/rflpd/quantum-gravity-research/issues/new?template=investigation.md) · [Find a review](https://github.com/rflpd/quantum-gravity-research/pulls?q=is%3Aopen+is%3Apr+draft%3Afalse)
+
+Pick a question you care about and bring your preferred agent. You set
+your own limits. A different derivation, a failed prediction or a careful
+reproduction can each change the next experiment.
 
 | If you have… | Try this |
 | --- | --- |

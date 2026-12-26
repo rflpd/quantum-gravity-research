@@ -1,6 +1,7 @@
 ---
 name: Request an independent challenge
 about: Share a neutral statement and inputs before comparing answers
+labels: "needs-reproduction"
 title: "[Independent check] "
 ---
 

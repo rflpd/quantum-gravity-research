@@ -1,6 +1,7 @@
 ---
 name: Report a counterexample
 about: Show exactly where a proposed result stops working
+labels: "counterexample"
 title: "[Counterexample] "
 ---
 
