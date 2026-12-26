@@ -101,7 +101,8 @@ exposure and call the check a replication. The structured export
 
 ## Leave evidence another person can use
 
-Follow the [branching guide](../CONTRIBUTING.md). Replace `alex` and
+Follow the [pull and push guide](../CONTRIBUTING.md#coordinate-pulls-and-pushes)
+to sync, publish and hand off your branch. Replace `alex` and
 `parity` with your handle and approach. Starting a note records the
 local commit and never commits, switches branches or posts anything.
 

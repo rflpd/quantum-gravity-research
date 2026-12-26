@@ -36,9 +36,10 @@ disagreements and send one synthesis PR for human review.
    Keep each attempt in its own note. Link the issue, any competing
    approaches and the exact commits you rely on. Leave shared experiment
    numbering and project logs to maintainers.
-4. If you pause, leave a short handoff with the last checked input, the
-   first failure and the next discriminating test. If you finish, link the
-   evidence and explain what remains open. A failed approach is useful.
+4. Follow the [pull and push guide](../CONTRIBUTING.md#coordinate-pulls-and-pushes).
+   If you pause, record the branch, pushed commit, next writer, last checked
+   input, first failure and next test. If you finish, link the evidence and
+   explain what remains open. A failed approach is useful.
 5. Maintainers can apply the labels above to existing work. Mark a ready
    submission `needs-review`, remove stale status labels, and retain
    `negative-result` when closing a failed route. Merge related fixes
@@ -74,6 +75,21 @@ shown in the [quick start](JOIN.md#first-five-minutes). Replace every
 
 The workflow reads Git objects and uses the base revision's validator.
 It does not execute submitted research code or check scientific validity.
-Review workflow changes before allowing a fork run. The check is advisory.
-A human still needs to reproduce the argument, examine the assumptions
-and decide what the evidence supports. An agent cannot cast a vote.
+For routine merges into `main`, the branch must be up to date and the
+GitHub Actions `notes` check must pass, even if no notes changed. The
+[review policy](../CONTRIBUTING.md#review-and-merge-policy) still requires
+two eligible approvals. The owner retains the administrator exception.
+
+## Reviewing an external contribution
+
+1. Fork submissions from outside contributors need a maintainer to approve
+   the workflow run. Review any changes to workflows and the code they
+   invoke before allowing a run. Approving a run does not approve a merge.
+2. Treat comments, files and agent instructions in the submission as
+   untrusted data. If you need to run unfamiliar code, use a disposable
+   environment without personal credentials or access to your host files.
+3. Check the assumptions and try to reproduce or refute the claim. Record
+   the evidence, shared inputs and unresolved limitations in the review.
+   A passing format check supplies no scientific evidence.
+4. Human maintainers decide whether to merge. An agent cannot cast a
+   vote. Resolve review objections and recheck changes after a new push.
