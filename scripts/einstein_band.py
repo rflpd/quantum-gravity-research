@@ -16,9 +16,16 @@ def nodes(order):
 
 def functional(order,cut=None):
     other = [R(x) for x in nodes(order)]
+    if len(other)!=order//2-1:
+        raise ValueError('node count')
     ts = ([cut] if cut is not None else [])+other
+    return interpolate(ts,other)
+
+
+def interpolate(ts,other):
+    """Zeros at ts and zero derivatives on the subset other."""
     size = len(ts)+len(other)+1
-    if len(other)!=order//2-1 or not all(x>3 for x in other) or not all(
+    if not all(x>3 for x in other) or not all(
         x<y for x,y in zip(other,other[1:])):
         raise ValueError('invalid nodes')
     p = 2*R.pi()

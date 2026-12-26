@@ -79,12 +79,25 @@ on the support restriction. The fixed-count control passes the
 finite test at less than 1/22 of the E115 lower bound on [6,9].
 The reserved interval passes but 21 of 60 cell tests fail.
 
-**Decision.** Test the same interval constraints with external
-inputs allowed to overlap the cells. Include direct contributions
-on both sides of each boundary. Compare to separated support.
-Preserve a distinct check for the next control. Prioritize a
-transferable constraint over another finite optimum. Review by
-E125 or earlier on a major discovery.
+[E118–120](einstein_overlap_20261226.md) construct a signed
+example passing all 60 cell tests. It fails local positivity and
+the thermal budget. [E121–122](einstein_occupation_20261226.md)
+give constraints on every positive thermal completion. Two cells
+of that example individually exceed all-spin ceilings. Every
+integer solution needs at least 386092497315645051420888 primary
+states counted with multiplicity strictly between Δ=9.01 and 9.99.
+Dimensions can be noninteger. This is compatible with the milestone.
+
+**Decision.** Major-result review at E122. Retire optimization of
+the 60 cell signs alone. Focus next on how the required population
+can be distributed among spins 0 through 4. Try angular crossing
+to constrain a parity or spin subset inside the open window.
+Require signs at all allowed dimensions and integer spins, including
+the infinite tail. Compare with the thermal test, challenge a
+specific counterexample, and check the physical interpretation and
+prior work before any novelty claim. If a sector cannot be isolated,
+test that limitation with a positive finite control. Review again
+by E132 or earlier on a major finding.
 
 ## Progression and decision rule
 

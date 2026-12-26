@@ -522,3 +522,12 @@ An aggregate cancellation bound does not apply to individual modes.
 * E116 exposed a pitfall in interval comparisons. Take the
   maximum of upper endpoints when bounding a norm. A maximum
   over overlapping balls may silently retain the wrong row.
+* State exactly how kernels at domain boundaries are truncated.
+  E119's reviewers used inward windows with different lengths,
+  then reproduced the same variation once aligned. Include the
+  physical direct response in each cell.
+* A positive interval can already exceed the available thermal
+  budget, regardless of negative values elsewhere. Check both
+  signs and ceilings. Try a root at the lower support edge when
+  designing a forced open window. Always distinguish integer
+  multiplicities from integer conformal dimensions.

@@ -2576,3 +2576,56 @@ The 21 negative cells reject the example. Preserve E118–119
 grid candidates as unverified leads only. The arithmetic
 referee corrected the E116 defect calculation. The corrected
 check, independent replay, 60 signs and 37 tests passed.
+
+E119 freeze · Use half-width 10⁻⁶ in z on [3,4] or [4,9],
+one-sided at branch boundaries. Use margin 10⁻⁶ on scale 10²⁶.
+After the 60 cells and threshold, test the three smooth densities
+at t=3.01 without refitting. The point was used in E115 but
+excluded from this search. Check separation from every packet.
+Also test E111 scalar moments with the direct response included
+if needed. Seek a bound which controls negative input concentrated
+next to a cell boundary.
+
+E120 design · Use the E15 thermal budget across the whole region
+through 4, including all retained and observed masses in one sum.
+Allow negative cell weights only if the thermal functional pays
+for them. Test how much this all-spectrum consistency requirement
+changes E118, including in the free-band model. Do not infer
+anything about unrestricted modular spectra from a bound on f.
+
+E121 design · Apply E15 directly to the E119 cell outputs,
+including the four positive extras. Can positive modular
+spectra reproduce a subset of these masses irrespective of
+input family, with or without the fixed count? Look for a
+bound using one cell or one energy band, allowing arbitrary
+spins and completion at all other energies.
+
+E122 design · Move from upper counts to a forced occupation test.
+Can a positive modular spectrum have a state solely at the allowed
+edge t=g followed by a large empty interval? Remove the lowest
+prescribed double zero from E15, keep the higher ones, and require
+simple roots at g and b. Seek a positive quotient and positive
+vacuum forcing weight strictly inside (g,b), including when the
+first population varies. Quantify the minimum count if possible.
+
+E122 extension · A simple zero at g in addition to the two
+window endpoints preserves the sign on the whole domain and
+can reduce the cost of the first population. Test the open
+interval between consecutive integer dimensions 9 and 10.
+Aim to force weight a definite distance from either endpoint.
+Compare with the ordinary two-root witness at the same cutoff.
+
+E118–122 major-result review · Previous checkpoint made progress.
+E118–119 show that allowing direct overlap reduces the finite
+cell cost by more than 3180 times. The signed control fails
+two density signs, and E120 excludes its entire fixed-count
+budget even for alternative inputs in the same family.
+E121 excludes preserving either of two masses in any positive
+completion. E122 forces noninteger dimensions in (9.01,9.99).
+Both universal results passed independent internal challenge.
+See docs/einstein_occupation_20261226.md for the proofs and
+docs/einstein_overlap_20261226.md for conditional computations.
+Retire fitting cell signs alone. A modular spectrum is still
+undecided. Even such a spectrum would leave correlation functions,
+a gravity dictionary and evidence in nature unresolved. Next
+seek angular constraints on this forced band. Reset at E122.

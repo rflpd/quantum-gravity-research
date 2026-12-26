@@ -1,5 +1,18 @@
 # Research State: Start Here
 
+## 26 December 2026 — Project Einstein, E118–122
+
+Read docs/einstein_occupation_20261226.md first. Under the thermal
+milestone assumptions E122 forces ≥386092497315645051420888
+primaries counted with multiplicity in 9.01 < Δ < 9.99. E121
+bounds all spins on 8.25 ≤ Δ ≤ 8.70. Independent internal
+replays passed. Integer counts are required, integer dimensions
+are excluded as a universal restriction. No complete spectrum.
+The signed E119 example fails despite 60 positive interval tests.
+See docs/einstein_overlap_20261226.md. Next target spin content
+in the forced window per docs/project_einstein.md. Review reset
+at E122. Fresh quota guard and watcher for long work. No guest.
+
 ## 26 December 2026 — Project Einstein, E116–117
 
 Read docs/einstein_cells_20261226.md. Moving the external signed
