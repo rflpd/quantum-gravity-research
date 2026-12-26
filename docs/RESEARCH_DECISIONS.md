@@ -1,5 +1,15 @@
 # Physics research decisions
 
+## 26 December 2026 — Project Einstein, E51
+
+Read docs/einstein_jet_20261226.md and the current decision in
+docs/project_einstein.md. Feasibility at unbounded derivative orders
+in a finite integer hierarchy is equivalent to the milestone. Two
+nested paths pass through order 22 and have no order 23 descendants
+even from their first nodes. Three robust exclusions passed internal
+challenge. Other branches remain open. The next test needs to free
+the low groups. Run the guard on resume and watcher for long work.
+
 ## 26 December 2026 — Project Einstein, E50
 
 Unrestricted signed scalar corrections can interpolate arbitrary
@@ -1283,3 +1293,24 @@ protected tests. The analytic pivot succeeds for finite temperatures
 and finite auxiliary observations as scoped in einstein_seed_20261226.md.
 Retire finite scalar interpolation as a decision rule. Next test continuation
 between successive E4 witnesses. No VM created.
+
+E51 · 26 December 2026. E50 was progress. Seek an equivalent
+hierarchy using only complete odd derivatives through increasing
+degree at the self-dual point with vanishing residuals, no other
+temperature assumptions on the finite approximants. Use positivity
+of high-energy moments, then propagate convergence of the limit.
+Check the next complete degree after E49's paired degree 21.
+Can a degree 23 combination already exclude continuation when
+low dimensions may move by a stated amount, spins and counts fixed
+there and completely free above? Target Δ≥15 for the free region,
+then compare 18 and any stronger cutoff. No restriction to paired
+spins in the exclusion. Require proof over the whole tail and
+intervals around movable dimensions. Preserve the previous controls.
+
+E51 result. The complete odd derivative hierarchy suffices with
+vanishing errors. The quantitative version has explicit integer
+rows and nested projection. Both E49 paths survive to 22. Degree
+23 excludes both relaxed cores below 15 and the scalar example
+below 14 with a tighter movement budget. The analogous spin-one
+search at 14 and a sign argument using a triangle bound failed.
+Next free the low populations entirely. See einstein_jet_20261226.md.

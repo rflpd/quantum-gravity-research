@@ -11,21 +11,23 @@ or a successful toy theory does not complete it.
 
 ## Current decision · 26 December 2026
 
-**Milestone 1 remains open.** [E50](einstein_seed_20261226.md)
-explains why adding finitely many scalar temperatures cannot exclude
-unrestricted signed corrections. Both explicit examples fail the
-protected step, even allowing other initial spins to change.
+**Milestone 1 remains open.** [E51](einstein_jet_20261226.md)
+reduces the question to finite integer feasibility at arbitrarily
+high derivative orders. Both E49 branches reach order 22 but are
+excluded at 23 even allowing movement and count changes below
+Δ=15 and complete replacement above it.
 
-**Next decision.** Park the anchor search. Return to
-[E4 compactness](einstein_threshold_20261223.md) which already proves uniform bounds and integer closure for a sequence
-of increasingly accurate witnesses. The missing part is constructing
-those witnesses for every N. Test a continuation step from N to N+1
-with movable levels, integer counts and a certified budget for changing
-all earlier rows. Seek a sufficient bound that can be propagated with
-N, or derive a specific obstruction to the step. Use E49 as a failure
-control. A single larger fit does not meet this objective.
-Reopen the anchor approach only with a justified size constraint,
-a genuinely infinite test or a controlled construction.
+**Next decision.** Can the full degree 23 equations constrain
+all possible low populations without tying them to either E49
+example? Project onto totals by spin and energy interval below 15
+using dual polynomials positive above the cutoff. Seek a separating
+inequality for all support or a universal tradeoff stronger than
+E45. Compare the same low populations against the E47 projected
+moments. If the projection is too loose, identify the missing
+correlation before increasing degree. Avoid enumerating the mesh
+or refitting isolated examples. Require independent review of the
+integer discretization and change of basis before relying on these
+for a general exclusion.
 
 ## Progression and decision rule
 
@@ -483,3 +485,10 @@ a constraint on all spectra. E4 addresses the shared limiting
 spectrum directly. Zero consecutive uninformative experiments.
 The next review is due after ten more substantive experiments or a
 major discovery. No physical correspondence advances this cycle.
+
+## E51 checkpoint · 26 December 2026
+
+One continuation decision, zero consecutive uninformative outcomes.
+The equivalent finite hierarchy and certified failure at the next
+degree change the search strategy. No general exclusion or infinite
+construction yet. Keep the permanent physical objective unchanged.

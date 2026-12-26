@@ -240,3 +240,14 @@ Signed interpolation can defeat every finite list of the former.
 Ask when positivity is required. A negative initial density by itself
 does not disprove a positive replacement. Use a nonnegative test that
 transfers through the actual modular change and its tail allowance.
+
+## E51 · 26 December 2026
+
+Keep complete odd degrees together. Passing hundreds of unevenly
+selected rows can miss the next complete degree. Bound the sum
+of absolute change-of-basis coefficients before transferring an
+exact exclusion to rounded tests. A failed proposed child is weak
+evidence. Test a whole parent cell with arbitrary exterior and give
+a quantitative allowance for splitting, motion and count changes.
+Separate convergence of the limiting trace from uniform convergence
+of the approximating spectra at all higher temperatures.
