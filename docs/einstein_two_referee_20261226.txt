@@ -1,0 +1,73 @@
+First isolated verdict — PASS, conditional on the stated spectrum and invariance.
+
+The combined multiplicity for |J|=2 and 11/4 <= t <= 3 is at most
+296472490411450259012. This includes both endpoints and both signs with
+each primary counted according to its multiplicity. No pairing assumption
+or extra factor of two is used. This gives no existence or optimality claim.
+
+Exposure
+I had the user brief, the AGENTS instructions supplied in the conversation
+and the quota section read on disk, the two permitted review skills and
+/tmp/e79_input.json. I used the prescribed quota tools, local Python and
+python-flint, and my own checker and outputs. No prior verdict, other
+project material, feedback, agents, external research or optimizer output
+was consulted. T=15 was used as suggested. The eps field is unused.
+
+Crossing membership
+Let b=y-i x, h=y+i x. Removing sqrt(y) leaves a sum Z of terms
+N exp[-pi b(t-J)-pi h(t+J)], with the four signed vacuum terms included.
+S gives Z(b,h)=(b h)^(-1/2) Z(1/b,1/h). Near 1 put b=(1+z)/(1-z)
+and h=(1+w)/(1-w). Thus Z / sqrt((1-z)(1-w)) is invariant under
+(z,w) -> (-z,-w), with branches fixed at 1. On the physical slice w is
+the conjugate of z, which suffices to compare all real-analytic Taylor
+coefficients in z and its conjugate. For the positive integer counting
+measure on the stated gap and spin lattice, convergence at x=0 implies
+local finiteness. In a small closed bidisk all four real parts of b,h and
+their inverses exceed 1/2. Since t +/- J >= 0, absolute nonvacuum terms
+including derivatives through order 45 are bounded by a constant times
+N (1+t)^45 exp(-pi t), summable by convergence at y=1/4. The vacuum is
+finite. This justifies coefficient extraction on both sides.
+
+Put X=2 pi (t-J), Y=2 pi (t+J). The generating function
+(1-z)^(-1/2) exp(-X z/(1-z)) for L_p^(-1/2)(X) gives vanishing weighted
+sums of L_p^(-1/2)(X) L_q^(-1/2)(Y) at odd p+q, with weight exp(-2 pi t).
+These products form a polynomial basis by triangularity. They diagonalize
+D = X partial_XX + (1/2-X) partial_X + Y partial_YY + (1/2-Y) partial_Y
+with eigenvalues -(p+q). In s=X+Y and d=Y-X, D maps s^i d^j to
+  -(i+j)s^i d^j + i(i+2j)s^(i-1)d^j + j(j-1)s^(i+1)d^(j-2).
+The checker verifies by integer coefficients for all 140 rows that
+n! s^m T_(m/2)(1-2d^2/s^2) L_n^(2m)(s)
+has eigenvalue -(m+n), with m+n odd. Removing n! (4 pi)^m gives precisely
+the proposed row. Therefore V + sum_nonvac N exp(-2 pi t) P(t,J) = 0.
+
+Sign verification
+/tmp/e79_ref.py uses exact rational decimal parsing and 512-bit Arb balls.
+It builds Chebyshev polynomials by recurrence and Laguerre by the finite
+binomial expansion. For each polynomial p on a closed interval [l,r], it
+expands p(l+(r-l)u)=sum a_k u^k and tests all degree-n Bernstein coefficients
+sum_{k<=i} a_k binom(i,k)/binom(n,k) strictly positive, n >= deg p.
+The Bernstein basis is nonnegative and sums to one. Failed tests bisect
+and require both children to pass. All tests succeeded.
+
+For |J|=0,...,14 this covers [max(11/4,|J|),15] at degree 45, with maximum
+bisection depth 10. Evenness covers negative spins. For t>=15 set
+v=J^2/t^2 in [0,1]. Expand P as sum_{i=0}^45 (t-15)^i A_i(v).
+Every A_i is certified strictly positive on [0,1] at degree 6 with maximum
+depth 3. This includes |J|=15 at the join, all larger spins, and |J|=t.
+On [11/4,3], 2 pi P(t,2) - partial_t P(t,2) passes without subdivision,
+so the weighted response decreases and its minimum is at 3.
+
+Conversion
+For F(t,J)=exp(-2 pi t)P(t,J) the unit vacuum gives
+V=F(-21/4,0)-F(-17/4,1)-F(-17/4,-1)+F(-13/4,0).
+Independent direct Laguerre and Chebyshev recurrences agree with the
+polynomial construction on these four terms. The enclosures imply
+ -9287837422341.400 < V < -9287837422341.399
+ 3.13278220500376231e-8 < L=F(3,2) < 3.13278220500376232e-8.
+For counted multiplicity M, positivity gives M L <= -V. Using the full
+balls, 296472490411450259012.87580 < -V/L < 296472490411450259012.87581.
+The checker verifies both adjacent integer comparisons before reporting
+the floor.
+
+Replay from the project directory under the quota rule with
+PYTHONPATH=$PWD/.venv-bootstrap/lib/python3.14/site-packages OPENBLAS_NUM_THREADS=1 python /tmp/e79_ref.py

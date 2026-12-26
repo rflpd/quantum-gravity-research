@@ -1,0 +1,19 @@
+Project Einstein | Independent first verdict | Before feedback
+
+YES for the d additive real equations with independently movable energies. Physical admissibility requires domain checks. The guarantee is for every allowed injection there exists a correction, with a common size bound. No common correction or continuous selection across injections follows.
+
+Fix an injection and any exact adjusted solution. Write n_i for the rounded count and b_i=n_i u_i for its unshifted weight. Rounding w'_i/u_i to the stated lattice gives b_i-w'_i=u_i e_i with |e_i| <= 1 (<= 1/2 for ordinary counts), including ties. The endpoints imply 0.1 w_i <= b_i <= 2 w_i, hence counts are positive with the required parity. Order free indices as in J and set D=diag(b_i/w_i) on those indices. Then ||D^{-1}||_infty <= 10.
+
+With fixed terms and target canceled by the exact adjusted solve, the residual is
+ F(h)=sum_all u_i e_i A_i(t_i) + sum_free b_i (L_i(h_i)-L_i(0)).
+This uses the shifted weight n_i u_i exp(-p h_i) at fixed integer n_i. Thus ||J^{-1} F(0)||_infty <= 4e-18 by the all-column row-sum bound, with no count-of-anchors factor. Put E(h)=J^{-1}[w_i(L_i'(h_i)-L_i'(0))]_free. Then J^{-1} F'(h)=(I+E(h))D. In particular the rounded Jacobian at zero is JD, which can differ appreciably from J.
+
+Set y=Dh and T(y)=y-J^{-1}F(D^{-1}y). On ||y||_infty <= 1e-17, ||h||_infty <= 1e-16 and T'(y)=-E(h). Integration along segments gives Lipschitz constant 0.01. Since ||T(y)||_infty <= 4e-18 + 0.01*1e-17 = 4.1e-18, this is a contraction into the closed cube. Its fixed point solves F=0 and obeys
+ ||h||_infty <= 10*(4e-18)/0.99 < 4.05e-17.
+The same Lipschitz inequality on the convex image under D of the full allowed shift cube rules out a second root there for these rounded data. Only the positive lower ratio bound is needed in this proof beyond the rounding and derivative estimates. C^1 suffices.
+
+Scope. Require a finite additive base, a fixed target (including any vacuum), fixed extra contributions during correction, the stated per-count conversion with paired spins moving together, and d independent real shifts with the indicated columns valid throughout the box used. Bounds must hold simultaneously and rigorously for the relevant data. For a finite spectrum require finite, admissible injections with appropriate counts and spins, and verify allowed energies, gap, band membership, ordering or separation wherever required. Collisions add counts if permitted but need not preserve distinct levels. The endpoint bounds concern unshifted weights only. Real feasibility for every injection is a premise. No verification of particular data, infinite limit, further crossing equations or full theory follows.
+
+Boundary test. If t >= 0 is required, take one ordinary free anchor at t=a=0, N=w=10^18, u=1, A(t)=exp(pt)(1+t), target N, and a fixed extra contribution 1/4. Then w'=N-1/4 satisfies the endpoint margins, J=N, the rounding matrix norm is 1e-18 and E=0. Rounding gives N, so the unique repair is h=-1/(4N), outside that domain. Thus a symmetric admissible neighborhood of sufficient radius or a separate feasibility argument matters.
+
+Exposure. Only the supplied brief and operating instructions, AGENTS.md quota section, mandated quota tools and the two permitted skill texts. No prior verdict, feedback, repository research sources, network research, delegation or solver use.

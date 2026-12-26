@@ -1950,3 +1950,43 @@ or explicit filters. Ask next whether the spin-two measure in
 the interval accessible to E77 is constrained by direct crossing.
 No eigenvalue catalogue, observed particle, gravity prediction or
 full solution follows.
+
+E78–79 · 26 December 2026. In the E77 accessible spin-two
+band g≤t≤3 first replay the E58 integer example, including its
+known failure, and test the new question of zero count on the
+closed interval. Try adding its failed equation at (0.21,1.9)
+to the integer test, leaving (0.22,1.84) and (0.165,2.1) for
+checks known from E60 but not used for selection initially.
+In parallel seek a global count ceiling by a positive crossing
+functional, separately from finite fits. Compare to the direct
+self-dual thermal bound. If an exact zero survives, avoid claiming
+a necessity from the same finite constraints. Before expanding
+costly systems check positivity, conditioning and tail accounting.
+Local limit 1800 aggregate solver CPU seconds per batch.
+
+E80 · 26 December 2026. The enlarged finite real bases survive.
+Test whether a single basis covers an entire range of integer
+spin-two counts with rigorous rounding and interval Newton bounds.
+Try both closed endpoints t=11/4 and 3. Treat interior points
+only with separate or uniform validation. Preserve the 133
+equalities and 205 ceilings. If feasible, this discriminates
+finite non-identifiability from a population theorem. Keep a
+held S residual at (0.2,1.8) outside selection. Do not assume
+that finite freedom persists in a full modular solution.
+
+E81 · 26 December 2026. Test a positive combination of the E79
+spin-two certificate with E55. The saved unit-spin witness has
+positive response near t=3 in spin two. A successful combination
+can improve the cap beyond subtracting a guaranteed number of
+spin-one copies. Check the mixed sign on j=1 over [g,3], the
+normalized response derivative at j=2 and the new vacuum. Use
+the E55 proof elsewhere. Validate the entire band after selecting
+a coefficient from the known grid. Local analytic checks only.
+
+E78–81 outcome · 26 December 2026. The combined all-support
+ceiling is 282765463085857669872 for both spin signs together.
+E79 alone received an independent check. Zero and all even counts
+through 5e17 can pass 133 rows and 205 caps, yet two further
+rows separately eliminate this family. Use both next and test
+whether a separating inequality works without a spin cutoff.
+See einstein_two_20261226.md for assumptions, limitations and replay.

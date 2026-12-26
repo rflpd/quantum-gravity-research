@@ -1,5 +1,18 @@
 # Research State: Start Here
 
+## 26 December 2026 — Project Einstein, E78–81
+
+Read docs/einstein_two_20261226.md. The new spin-two count
+ceiling for a full spectrum is about 229 times tighter than
+the simple thermal bound. Zero still survives 133 equations and
+205 caps. Two further tests each reject the entire constructed
+family. Full existence remains open. E79 independently checked
+internally, E80 contraction reviewed conditionally, E81 combination
+awaits independent check. Both main replays and 17 tests passed.
+Next use the failed tests together and review the strategy by
+E83. Check quota before resuming and start the watcher for long
+work. No VM provisioned.
+
 ## 26 December 2026 — Project Einstein, E74–77
 
 See docs/einstein_window_20261226.md and docs/einstein_local_wave_20261226.md.

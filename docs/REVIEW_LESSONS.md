@@ -408,3 +408,20 @@ can lose thermal damping. Record which approach the reviewer
 saw. Take the large-height limit after smoothing, and distinguish
 a positive one-sided primary contribution from an empty interval.
 An aggregate cancellation bound does not apply to individual modes.
+
+## E78–81 · Families of rounded solutions
+
+* Replay a feasible control before tightening all inequalities.
+  Near saturation can make an imposed numerical margin infeasible.
+  If an inequality repeats a crossing row, try bounding its dual.
+* For Arb intervals crossing zero, check finiteness of powers.
+  Direct multiplication d*d avoided a nonfinite power in the search.
+* Transform Taylor coefficients before interval evaluation and
+  recenter high-degree polynomials in the displacement. Keep a
+  rigorous remainder for every nonpolynomial column.
+* Preserve rounded/base weight ratios in the Jacobian. A diagonal
+  change of variable handles large relative changes. Check the
+  displacement domain separately, especially for locked endpoints.
+* Reject a whole family with a uniform residual when possible.
+  Record the distinction between checking the contraction argument
+  and independently verifying the input bounds.

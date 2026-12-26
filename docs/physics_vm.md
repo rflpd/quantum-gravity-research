@@ -109,3 +109,16 @@ against the same private commit. The current 32 hardware threads
 and roughly 47 GiB available RAM are a snapshot. Guest reservations,
 including whether Cyber or Poke use this host, remain unverified.
 No installation, allocation or cross-project access was performed.
+
+## E81 benchmark · 26 December 2026
+
+The [spin-two replay](einstein_two_20261226.md#replay) is the current
+acceptance test. A 42 MiB clean export of the staged research tree
+passed all 17 quick tests in 1.7 seconds and reproduced the standalone
+E79 integer bound using the host Python with -S and only the bootstrap
+site-packages on PYTHONPATH. The full E79/E81 and E80 checks in the
+working checkout took 122.0 and 134.7 seconds elapsed, with 121.6 and
+134.2 user CPU seconds. The two checks can run side by side. Compare
+the reported bounds and residual signs from a fresh guest installation
+before making this routine. Keep provisioning on hold until the host
+and competing reservations are known. No guest was created.

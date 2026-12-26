@@ -11,34 +11,22 @@ or a successful toy theory does not complete it.
 
 ## Current decision · 26 December 2026
 
-**Milestone 1 remains open.** [E74–76](einstein_window_20261226.md)
-turn the necessary infinite cusp response of [E73](einstein_radius_20261226.md)
-into certified finite windows. Some grouped signed first Fourier
-amplitude in the transformed remainder must contribute at r≤99.
-Both signs are required by 500. With K kernels removed the two
-sign totals each diverge. The full trace can still converge.
+**Milestone 1 remains open.** [E78–81](einstein_two_20261226.md)
+bound the spin-two count in the [E77](einstein_local_wave_20261226.md)
+interval 11/4≤t≤3 from above. The lower bound remains zero.
+An entire family with integer multiplicities satisfies 133
+equations and 205 inequalities. Two new constraints each reject
+every member. This is a limitation of these finite checks.
 
-[E77](einstein_local_wave_20261226.md) gives compact tests immune
-to heavier states inside the empty band. A one-sided extension
-isolates spin two before the shifted spin-one spectrum can enter.
-Its count formula reaches the integer hypothesis over the two
-signs. It needs amplitudes we have not computed. See the reports
-for the assumptions supplied to internal reviewers and evidence
-still requiring independent verification.
-
-**Decision.** Keep the finite tests. Do not attempt to tabulate
-all eigenforms through the E77 cutoff. Target the interval
-11/4≤t≤3 in signed spin two. Compare the translated identity
-with direct positive crossing inequalities. Test whether a
-zero count is excluded or can be realized under the strongest
-existing finite checks. Seek a usable upper and lower count at
-finite resolution, including atoms at 11/4 and 3, and test the
-cost of controlling the unknown amplitudes before scaling. Compare
-to [E55](einstein_mixed_20261226.md) and the known spin-one bounds.
-An algebraic identity alone cannot supply the missing coefficients.
-Keep the alternative of constructing the cusp response jointly
-with the primary levels. Review the strategy after E83 or sooner
-under the standing decision rule.
+**Decision.** Combine the E79 equality with the unused S equation
+at (0.2,1.8). Seek a separating inequality valid on the entire
+support with zero spin two in that band. If a new finite control
+survives, identify what the high-spin sector must contribute
+jointly to these two equations. Do not iterate adding individual
+rows without a route to uniform tail control. Compare with an
+analytic construction of the [E73](einstein_radius_20261226.md)
+cusp response tied to primary levels. Review after E83 or sooner
+under the decision rule below.
 
 ## Progression and decision rule
 
