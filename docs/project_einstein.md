@@ -11,36 +11,37 @@ or a successful toy theory does not complete it.
 
 ## Current decision · 26 December 2026
 
-**Milestone 1 remains open.** [E53](einstein_common_20261226.md)
-requires zero spin in the first band. [E54](einstein_spinning_20261226.md)
-requires nonzero spin there too. Both exclusions hold with the entire
-exterior free and passed independent internal challenge. The first
-dimension, the spin at that dimension, and existence remain open.
+**Milestone 1 remains open.** [E55](einstein_mixed_20261226.md)
+forces unit spin in the first band, in addition to the
+[E53](einstein_common_20261226.md) scalar. Spin two cannot replace
+it. Both signs are included in the unit-spin count. Three exact
+integer controls place the entire band at one dimension and pass
+the joint 105 equations including every derivative through degree
+23. They reach order 24 of the [E51 hierarchy](einstein_jet_20261226.md).
+None of their first cells can reach 25. No result yet decides
+whether any full spectrum can satisfy these conditions.
 
-**Strategy review after E54.** Retire both pure first-band branches.
-Keep the change that made a difference at fixed degree. Relaxing
-three prescribed double zeros exposed a contradiction that adding
-one low thermal equation to the original six rows missed. However,
-two integer examples in the new 24 rows can have all their first
-states at Δ=8, with either spin one or spin two alongside scalars.
-Both violate the first derivative with excess primary weight. The
-old E49 controls failed in the opposite direction, passing many low
-equations while missing the new high-order tests. Neither finite
-family alone is a reliable proxy for full crossing.
+**Strategy review after E55.** Retire the scalar plus spin-two
+branch without unit spin. The joint low and high derivative test
+worked. A single first dimension can pass these tests. The new
+two-term obstruction U weighs the angular distribution at degree
+25 against the thermal distribution. It excludes large variations
+of the three examples below Δ=22. It leaves different low spectra
+open. Continuing to fit one more derivative to the same three
+low cores cannot resolve existence.
 
-**Next decision.** Test joint consistency of the mandatory mix
-with low-order crossing. Start with the 24 E54 rows, the E53
-scalar rows and low thermal and angular moments through degree 23.
-Seek a whole-support contradiction for a freely mixed band first.
-If feasible, can all its copies still share one unknown dimension
-in [8,8.0877188851640)? A result for a single chosen dimension
-is insufficient. Test a positive control as well as a dual. Keep
-low rows in the original normalization at the high rows' zeros.
-For a negative result there must be no unexamined support between
-grid points or in the tail. A surviving control must face a held-out
-equation before adding further complexity. Preserve the distinction
-between real and integer weights and revisit the physical map if the
-full support fails.
+**Next decision.** Can the required angular distribution be
+realized with freely movable low levels? Impose the full E55
+system and U, separating the thermal and angular degree-25 rows.
+First allow the entire mixed band. Seek a whole-support dual or
+a positive control with independently checked counts. If feasible,
+test whether a single common dimension still works. Compare with
+all degree-25 rows and identify the first additional obstruction.
+For a surviving control measure how much the population below 22
+must move, and test a crossing equation at a different modular
+point. Avoid treating isolated finite paths as evidence for an
+infinite completion. If this does not distinguish a mechanism,
+redirect to controlled construction or a uniform analytic bound.
 
 ## Progression and decision rule
 

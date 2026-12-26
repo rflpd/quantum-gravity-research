@@ -286,3 +286,17 @@ unfactored rows changes what can be cancelled at those points.
 Challenge any finite high-degree success with L₁ before adding
 more high-degree rows. Negative L₁ residuals on this support cannot
 be corrected by appending positive states.
+
+## E55 · 26 December 2026
+
+Distinct high-order groups need separate polynomial factors.
+In the compact region check the sum without dividing any group.
+In the tail each group may be proved nonnegative separately
+after removing only its own shared squares. Impose the shifted
+coefficient conditions during discovery to avoid large-spin failures.
+Keep the positive control and dual searches separate. A strict
+signed vacuum bound can coexist with exact finite controls when
+they occupy the charged window. Test the rounded hierarchy by
+direct integer replay and transfer every obstruction using a
+change-of-basis error budget. A failed next node alone gives no
+proof about its siblings.

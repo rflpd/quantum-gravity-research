@@ -1,5 +1,17 @@
 # Physics research decisions
 
+## 26 December 2026 — Project Einstein, E55
+
+Unit spin is compulsory. The verified lower bound is
+4,227,299,750,366,337,071 primary copies across both signs in
+8≤Δ<8.25. Three mixed single-dimension bands yield exact integer
+controls through degree 23 with 27 additional combinations. All
+three paths reach order 24. A two-term order-25 obstruction kills
+the three first cells, with arbitrary replacement above Δ=22.
+See docs/einstein_mixed_20261226.md and docs/project_einstein.md.
+Existence is open. Check the guard on resume and start a fresh
+watcher before long work. The local VM remains a proposal.
+
 ## 26 December 2026 — Project Einstein, E54
 
 Both zero and nonzero spin must occur in 8≤Δ<8.25. E54 forces
@@ -1409,3 +1421,22 @@ the second pure branch. The mixed band can have just one dimension
 in the 24 tests even with integer counts. Both controls fail L₁
 with a sign that additional levels worsen. Combine high and low
 orders next. See the strategy review in project_einstein.md.
+
+E55 · 26 December 2026. E54 was progress. Test the 24 E54 rows,
+three P=200 E53 rows and the complete degree-23 derivative tests
+jointly. Use even spin combinations for the search and opposite
+pairs in controls. Seek a contradiction on unrestricted mixed
+support first, then test a common unknown first dimension. Require
+enclosure of all support for exclusions, exact weights for controls
+and a held-out equation. If a one-level band survives, challenge
+what it really takes to rule out either spin mix before scaling.
+Compare E49, E51 and E54. No CFT or gravity inference from a
+finite pass. Limit 1800 cumulative solver seconds.
+
+E55 result. The joint space forces spin one, with a 48-row
+subspace sufficient for the bound. The referee reproduced the
+ceiling. Integer controls with one first dimension survived at
+8, 8.03125 and 8.0625. All are excluded at order 25 from the
+first cell by the same two-term inequality. The new path depth
+is 24. Keep all low levels free in the next test. No full spectrum
+or corresponding gravity theory has been shown.
