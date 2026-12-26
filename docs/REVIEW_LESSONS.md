@@ -558,3 +558,10 @@ An aggregate cancellation bound does not apply to individual modes.
   may improve under an orthogonal basis and a variation estimate.
   Check every scalar control against an untouched spin row before
   investing in additional temperature tests.
+
+- E140–144. An infinite population at each spin and 100 temperature
+  equations can still miss the leading hot coefficient. Check the
+  hot limit analytically first. To control a signed exterior seed,
+  solve for the test on the cleared band and use exterior Plancherel
+  after cancellation. Bound the continued kernel at the vacuum
+  points separately from the error on the real band.

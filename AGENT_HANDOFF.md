@@ -1,5 +1,15 @@
 # Agent Handoff: JWST Cosmic Cycle Study
 
+## 26 December 2026 — Project Einstein, E140–144
+
+Read docs/einstein_diagonal_20261226.md and docs/project_einstein.md.
+The E142 control passes 100 thermal equations plus E138 floors and
+E59/E132 populations, then fails hot asymptotics. E144 excludes
+band-only radial seeds and costs exterior changes. Two internal
+reviews. Next work on the infinite problem. Review by E149 or a
+major result. Read CLAUDE.md for collaboration, check open work
+before starting. Fresh weekly guard and watcher for long work.
+
 ## 26 December 2026 — Project Einstein, E137–139
 
 Read docs/einstein_blocks_20261226.md and docs/project_einstein.md.

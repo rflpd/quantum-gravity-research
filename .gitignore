@@ -3,6 +3,7 @@
 !/.gitignore
 !/README.md
 !/AGENTS.md
+!/CLAUDE.md
 !/AGENT_HANDOFF.md
 !/requirements*.txt
 !/docs/

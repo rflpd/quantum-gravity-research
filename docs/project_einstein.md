@@ -116,6 +116,14 @@ condition for simultaneous integer replacement at fixed charge.
 The continuous input must already solve full modular invariance.
 The two-moment control fails E132 at spin 13.
 
+[E140–144](einstein_diagonal_20261226.md) separate a finite thermal
+success from exact inversion. The exterior cost applies to the
+radial seed family. No positive input has been found. Retire the
+100 thermal equations with the population bounds alone for excluding
+the continuous input. Seek a controlled exterior repair in the full
+angular problem or use the exact diagonal case to test a new method.
+Check for parallel work described in [CLAUDE.md](../CLAUDE.md).
+
 **Decision.** Major-result review at E139. The priority is to
 construct or exclude a positive modular input with the E138 floors.
 Test necessary spinning and scalar constraints together, including

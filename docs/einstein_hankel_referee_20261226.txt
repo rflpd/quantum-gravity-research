@@ -1,0 +1,32 @@
+Isolated first challenge, 2026-12-26 | Conditional pass
+No counterexample found. Only the supplied hypotheses are assumed. No
+project history or other verdict consulted. Numerical premises unchecked.
+
+Put Q=q 1_A, g=w-Q, B=6.20 x 10^23. In the planar Fourier transform
+with phase -i p x dot xi, t=|x|^2/2 and u=|xi|^2/2 give radial kernel
+p J0(2p sqrt(tu)) dt. Plancherel cancels p on both sides, so
+integral_E F^2 = ||g||^2 - ||Q||^2 = 0.1. The Fourier gradient is
+xi F'(u), dual to -i p x g. Cancelling 2p in squared norms gives
+integral u F'^2 = p^2 integral t g^2. Only a finite moment is needed.
+Subtract integral_A t q'^2 to get exterior energy <68. No jump terms.
+
+On supp(mu), g>=0 including 11/4 and 3. Symmetry and Fubini give
+0 <= integral g dmu = F(-5.25)-2F(-4.25)+F(-3.25)+integral (g+F) dsigma.
+The vacuum pairing is compact and the positive-axis kernel bounded by p.
+Since g+F vanishes pointwise through 3, integral_E (w+F) dsigma > B.
+Both closed w endpoints count even for atoms. F tends to zero by Fourier
+decay. Integrating (F^2)' to infinity and applying Cauchy-Schwarz yields
+|F(t)|^2 <= 2 sqrt(0.1*68/t) on E. Hence
+|sigma|(E) > B/[1+(27.2/3.15)^(1/4)] > 2.28427 x 10^23,
+as off w the smaller bound (27.2/3)^(1/4) suffices.
+
+For sigma|E=s dt, ||w+F||_E^2 <= 0.4 immediately gives
+integral_E s^2 > 9.61 x 10^47. Sharpen using Hw=Q+HQ on A, giving
+<w,F>=<w,Hw>-||Q||^2-<Q,HQ> <= <w,Hw> by isometry.
+For y=sqrt(x) J0(x), a=1+1/(4x^2), y''=-ay implies
+(y^2+y'^2/a)'=-a'y'^2/a^2 >=0 with limit of y^2+y'^2/a equal to
+2/pi by standard J0,J1 asymptotics. Hence |H(t,u)| <= sqrt(2/sqrt(tu))
+on the w square. Thus ||w+F||_E^2 <= D=0.2+0.02 sqrt(2/3.15).
+Cauchy-Schwarz gives ||s||_2 > B/sqrt(D) > 1.33422 x 10^24 and
+integral_E s^2 > B^2/D > 1.78015 x 10^48. This requires the full
+exterior restriction to have a density.

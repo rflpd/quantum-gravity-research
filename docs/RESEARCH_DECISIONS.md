@@ -2869,3 +2869,68 @@ check E132. The two scalar packets plus floor pass both thermal
 tests but fail spin 13 by over 26 orders of magnitude. See
 docs/einstein_blocks_20261226.md. All 27 targeted tests passed.
 Strategy review at E139 moves to the positive input problem.
+
+E140 design · Prior turn made progress at E138. Test a construction
+assumption beyond E139. Starting at t=T, retain the entire positive
+q=1 vacuum image in every spin and the E138 floor additively.
+How far can this baseline extend down before the two normalized
+E15 equations exclude every positive remainder at the fixed
+E108 protected count? Compare with retaining only j≥11 to address
+E132. Seek a lower bound valid for all other support and a positive
+control above the transition. Failure redirects to signed changes
+to the leading image. Success tests only two thermal equations,
+never full crossing. Budget 350 CPU seconds for the pilot and
+enclosures. Test the necessary counts and an independent angular
+or thermal condition before interpreting success.
+
+E140 first result · The full q=1 mass above t=7 exceeds the F
+allowance at fixed count. Above t=8 both costs fit separately.
+E20 already precludes a genuine additive q=1 tail at large odd
+spin. Use this finite-energy diagnostic for signs and magnitudes.
+E141 design · Optimize the double zeros in the F functional to test
+whether the count itself can be ruled out, prior to any anchor work.
+Use a single inverse of the confluent system for an approximate
+root search, then independent exact decimal interpolation. A bound
+above the count retires this branch. Otherwise use the better
+bound in testing the t=8 control. Limit 300 CPU seconds.
+
+E141 first search · Moving the 49 double roots gave a numerical
+bound 1.43672·10^20, short of the retained count. Use a constructive
+test instead. Split the roots from a nearby thermal solution with
+second level at 3.1 into pairs ±0.05, plus 3.01 and 3.11. At
+0.003 one count was negative. E142 design · Test all 100 thermal
+equations with the E138 floor, fixed g count and the E134 limiting
+density for every signed j≥11. Replace the sharp floor by a larger
+analytic envelope, evaluate moments exactly via the generating
+function, and vary 100 positive scalar packets. Check E59/E132
+and hold out the spin-zero high temperature law. A positive control
+retires the entire 100 thermal rows plus these populations for this
+exclusion. Failure does not exclude other inputs. 350 CPU seconds.
+
+E142 pilot found positive solutions. E143 design · Instead of adding
+more thermal rows test every diagonal inversion by solving a radial
+integral equation on t≤3. Complete the vacuum by the I0 transform,
+plus compact signed input and its J0 transform, retaining a scalar
+at g. The normalized Hankel transform is p J0(2p√(tu)).
+Use finite rank Taylor enclosure and check exterior signs for the
+whole range of protected counts. Failure will test the need for
+additional exterior seeds. Success would still need angular crossing.
+Budget 250 CPU seconds. No transfer of full torus conclusions.
+
+E143 pilot · The radial ansatz with no exterior input fails near
+t=3.05 for h=166·10^18. E144 design · Search bounded signed
+exterior densities at t=5 to 9 through the projected Hankel
+kernel to cancel the low oscillations. Use exact power integrals
+and check all exterior signs if the sample survives. Budget 300
+CPU seconds. Success could solve all diagonal equations. E138
+still requires angular crossings.
+
+E140–144 outcome · See docs/einstein_diagonal_20261226.md.
+E142 passed all 100 odd rows with positive packets, both floors and
+spin windows. Independent internal challenge confirms the high
+temperature failure. E144 rules out every band-only radial seed
+and bounds exterior repair cost. A second internal reviewer checked
+the conditional argument. Retire these finite checks in isolation.
+The next question is positivity of a full modular input with
+unrestricted signed corrections or a general exclusion. No full
+spectrum or gravity conclusion. Checkpoint E144, review by E149.

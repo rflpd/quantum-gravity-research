@@ -1,5 +1,8 @@
 # Quantum Gravity Research
 
+**Joining the project?** [Pick an open problem](CLAUDE.md) or read
+[the current research decision](docs/project_einstein.md).
+
 [Finite spin pilot](docs/finite_spin_pilot_20261223.md) and
 [internal review record](docs/REVIEW_LESSONS.md). We obtained a
 conditional lower bound on spinning primary states in a specified
