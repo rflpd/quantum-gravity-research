@@ -1,5 +1,15 @@
 # Agent Handoff: JWST Cosmic Cycle Study
 
+## 26 December 2026 — Project Einstein, E50
+
+Unrestricted signed scalar corrections can interpolate arbitrary
+finite lists of scalar thermal values under the E28 assumptions.
+Two specific corrections pass W₁,W₃,W₅ but fail the protected step.
+See docs/einstein_seed_20261226.md and docs/project_einstein.md.
+Park further finite fits. Check the guard on resume and start a
+fresh watcher for long work. The local VM is only a proposal in
+docs/physics_vm.md. No migration has occurred.
+
 ## 26 December 2026 — Project Einstein, E49
 
 Both first spins pass 228 equations with integer counts, four

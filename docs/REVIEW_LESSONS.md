@@ -231,3 +231,12 @@ Separate the error from cutting off proposed towers from an
 additional exterior bound. They start at different energies.
 The certified towers here are analytic. Exercise the failed basis
 and direct sum regressions in tests/test_einstein_orbit.py.
+
+## E50 · 26 December 2026
+
+Before optimizing more temperatures, separate direct seed responses
+from scattered terms and compare their growth under continuation.
+Signed interpolation can defeat every finite list of the former.
+Ask when positivity is required. A negative initial density by itself
+does not disprove a positive replacement. Use a nonnegative test that
+transfers through the actual modular change and its tail allowance.

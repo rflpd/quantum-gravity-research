@@ -11,30 +11,21 @@ or a successful toy theory does not complete it.
 
 ## Current decision · 26 December 2026
 
-**Milestone 1 remains open.** [E49](einstein_orbit_20261226.md)
-satisfies all 228 combined tests for either first spin. Four
-distinct dimensions per signed spin and the entire bounded
-additional exterior are compatible with those finite equations.
-The projected moments still reject both cores below Δ=18.
-Stop enlarging this finite fit. Preserve E45 and E47–48 as
-necessary conditions on any proposed full solution.
+**Milestone 1 remains open.** [E50](einstein_seed_20261226.md)
+explains why adding finitely many scalar temperatures cannot exclude
+unrestricted signed corrections. Both explicit examples fail the
+protected step, even allowing other initial spins to change.
 
-**Next decision.** Return to modular construction. Can any
-threshold-preserving scalar correction on [6,9] repair the
-[E37](einstein_wide_20261223.md) sign failure while maintaining
-positive density on its own support? [E40](einstein_anchor_20261223.md)
-eliminated one direction. Its lower norm bound lacks a justified
-upper budget. Test the entire function space through the adjoint
-of the direct plus inverse response. Seek nonnegative weights on
-the corrected scalar density and protected probes whose combined
-response vanishes modulo the threshold constraint. A negative
-baseline would then rule out the entire allowed family. Check
-precisely when density positivity is required in the construction.
-
-If a feasible correction emerges, test other spins and the full
-exterior before accepting it. If neither a witness nor a principled
-bound survives, park this initialization and compare a different
-modular construction with the E4 compactness route. Review at E50.
+**Next decision.** Park the anchor search. Return to
+[E4 compactness](einstein_threshold_20261223.md) which already proves uniform bounds and integer closure for a sequence
+of increasingly accurate witnesses. The missing part is constructing
+those witnesses for every N. Test a continuation step from N to N+1
+with movable levels, integer counts and a certified budget for changing
+all earlier rows. Seek a sufficient bound that can be propagated with
+N, or derive a specific obstruction to the step. Use E49 as a failure
+control. A single larger fit does not meet this objective.
+Reopen the anchor approach only with a justified size constraint,
+a genuinely infinite test or a controlled construction.
 
 ## Progression and decision rule
 
@@ -479,3 +470,16 @@ Two independent internal challenges passed on the finite equations
 and series bounds. No external validation. No evidence of existence,
 a complete CFT, gravity dual or physical discovery. See the
 [proof and replay](einstein_orbit_20261226.md).
+
+## Strategy review at E50 · 26 December 2026
+
+E41–43 constrain angular response and spin distributions. E44–46
+rule out spin two alone in the first band while permitting finite
+controls for either lower spin. E47–48 force many distinct levels.
+E49 shows why matching 228 equations can still fail completion.
+E50 proves arbitrary finite scalar interpolation under the signed
+repair assumptions. This separates a limitation of the method from
+a constraint on all spectra. E4 addresses the shared limiting
+spectrum directly. Zero consecutive uninformative experiments.
+The next review is due after ten more substantive experiments or a
+major discovery. No physical correspondence advances this cycle.

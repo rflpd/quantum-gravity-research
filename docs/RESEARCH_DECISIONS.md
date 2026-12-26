@@ -1,5 +1,15 @@
 # Physics research decisions
 
+## 26 December 2026 — Project Einstein, E50
+
+Unrestricted signed scalar corrections can interpolate arbitrary
+finite lists of scalar thermal values under the E28 assumptions.
+Two specific corrections pass W₁,W₃,W₅ but fail the protected step.
+See docs/einstein_seed_20261226.md and docs/project_einstein.md.
+Park further finite fits. Check the guard on resume and start a
+fresh watcher for long work. The local VM is only a proposal in
+docs/physics_vm.md. No migration has occurred.
+
 ## 26 December 2026 — Project Einstein, E49
 
 Both first spins pass 228 equations with integer counts, four
@@ -1227,3 +1237,49 @@ node files. Local solver work stayed under 1800 cumulative
 seconds. See docs/einstein_orbit_20261226.md. Retire these joint
 rows for deciding the first spin and redirect to the adjoint
 positivity question in docs/project_einstein.md. E50 review due.
+
+### E50 — adjoint test for the scalar correction
+
+Previous turn changed the decision (ce38066). E40 excludes the
+best one-probe direction. Test any scalar seed on [6,9] with
+threshold fixed. First check pointwise nonnegativity of the
+corrected density on [6,9] jointly with protected W1,W3,W5.
+CLM v2 Appendix C.2 explicitly permits a signed input, so this
+additional condition could only narrow alternative constructions.
+For the signed route look for a dual using protected probes or
+a constructive direction that repairs them, testing other spins
+and distinguishing necessary signs from a valid construction.
+Use exact moments when possible. Count one experiment. No claims
+based on a sampled inequality. Stop this initialization without
+a justified budget or a positive witness. Compare against E4
+compactness at the strategy review. Cap 1800 solver seconds.
+
+E50 refinement. Direct 17-column piecewise constant seed on
+17 equal intervals of [6,9], in du/u. Target 6 for threshold
+cancellation, 10^24 on three spin edges and 10^24/(y+1) on
+scalar heights 12 through 24. This uses exposed heights and
+h=166×10^18 copies at g=11/4. Certify full rank with a split
+tail estimate. Reserve exterior output on t=6,7.5,9 for the
+anchor and y=11 followed by y=10 as new scalar probes. Compare
+whether the exact input is forced to be signed. A smaller
+subset of these same probes with less seed norm is an
+alternative if the anchor or the validation probes fail.
+
+E50 analytic pivot. The enlarged-band inverse diagnostic gave
+threshold radius above 10^121 and cannot prove a sign. In the
+signed case consider the full adjoint response on a compact
+scalar cell containing [6,9]. The direct exponentials have order
+two in √u, while the compact integral and inverse responses have
+at most exponential type in √u. Test whether this proves
+surjectivity for arbitrary finite height sets, preserving finitely
+many lower-growth observations and the threshold. This would
+retire a whole class of sign tests without a justified budget.
+Retain the numerical 17-target example as a check, including
+failure at any selected validation point.
+
+E50 result. The 16-bin alternative solves the three old signs with
+positive scalar density on its own support. Both seeds fail stronger
+protected tests. The analytic pivot succeeds for finite temperatures
+and finite auxiliary observations as scoped in einstein_seed_20261226.md.
+Retire finite scalar interpolation as a decision rule. Next test continuation
+between successive E4 witnesses. No VM created.
