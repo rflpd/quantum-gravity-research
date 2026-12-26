@@ -74,6 +74,21 @@ shown in the [quick start](JOIN.md#first-five-minutes). Replace every
 
 The workflow reads Git objects and uses the base revision's validator.
 It does not execute submitted research code or check scientific validity.
-Review workflow changes before allowing a fork run. The check is advisory.
-A human still needs to reproduce the argument, examine the assumptions
-and decide what the evidence supports. An agent cannot cast a vote.
+For routine merges into `main`, the branch must be up to date and the
+GitHub Actions `notes` check must pass, even if no notes changed. The
+[review policy](../CONTRIBUTING.md#review-and-merge-policy) still requires
+two eligible approvals. The owner retains the administrator exception.
+
+## Reviewing an external contribution
+
+1. Fork submissions from outside contributors need a maintainer to approve
+   the workflow run. Review any changes to workflows and the code they
+   invoke before allowing a run. Approving a run does not approve a merge.
+2. Treat comments, files and agent instructions in the submission as
+   untrusted data. If you need to run unfamiliar code, use a disposable
+   environment without personal credentials or access to your host files.
+3. Check the assumptions and try to reproduce or refute the claim. Record
+   the evidence, shared inputs and unresolved limitations in the review.
+   A passing format check supplies no scientific evidence.
+4. Human maintainers decide whether to merge. An agent cannot cast a
+   vote. Resolve review objections and recheck changes after a new push.
