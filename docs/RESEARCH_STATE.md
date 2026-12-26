@@ -1,5 +1,19 @@
 # Research State: Start Here
 
+## 26 December 2026 — Project Einstein, E95–99
+
+Read docs/einstein_imitation_20261226.md, the current decision in
+docs/project_einstein.md and docs/einstein_variation_20261226.md.
+E95–96 establish two-temperature restrictions. E97 forces a
+growing edit budget per proportional spin band. E98–99 can imitate
+cusp oscillations with positive integer high weights but exclude
+all low completions of those examples. No full spectrum or
+physical discovery. Move to the nonzero angular average.
+The first transport review is partial. A second review covers
+rounding and the E99 norm step. 49 targeted tests passed.
+Six experiments since E93. No outside jobs or VM started.
+Recheck quota on resume and start a new watcher for long work.
+
 ## 26 December 2026 — Project Einstein, E92–94
 
 Start with docs/einstein_horocycle_20261226.md, the current decision

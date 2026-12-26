@@ -1,0 +1,77 @@
+E97 | Independent first verdict
+
+Yes. For the stated unit spherical summand the two-sided horizontal Fourier
+measure is absolutely continuous, with density
+  D_vw(ξ) = (4 cosh(πr)/π) √(vw) K_{ir}(2πv|ξ|) K_{ir}(2πw|ξ|).
+There is no atom at zero. The fixed-open-interval lower bound holds both
+for the limit and for the liminf of the discrete masses.
+
+Exposure
+Only the supplied challenge and operating instructions, the AGENTS.md
+quota section, the requested infinite-spectrum-verification skill and
+quota guard/watcher readings. No answer key, feedback, other research
+inputs, web, solver or delegated work.
+
+Derivation
+Let a=1/2+ir, P_z(t)=y/((t-x)^2+y^2) for z=x+iy, and
+F_z(t)=π^(-1/2) P_z(t)^a on the real line with measure dt.
+Then ||F_z||_2^2=1 by the Cauchy integral. The pairing
+  H(z,u)=∫ F_z(t) conjugate(F_u(t)) dt
+is invariant under simultaneous real Möbius isometries of determinant one.
+Indeed P_{gz}(gt)=P_z(t)/|g'(t)| and a+conjugate(a)=1 cancels the
+Jacobian. Thus it is radial about u. Direct differentiation gives
+-y²(∂_x²+∂_y²)F_z=a(1-a)F_z. On compact subsets of the half-plane F_z
+and its first two derivatives are bounded by C/(1+|t|), giving an
+integrable product bound. Regularity, the diagonal value 1 and the given
+uniqueness identify H with φ_r.
+
+Write f_v=F_{iv}. With the negative 2πi Fourier convention, for ξ≠0
+  fhat_v(ξ) = v^a/Γ(a) ∫_0^∞ h^(a-3/2) exp(-v²h-π²ξ²/h) dh
+            = 2√v (π|ξ|)^(ir) K_{ir}(2πv|ξ|)/Γ(a).
+For rigor replace a by a+ε, 0<ε≤1/4, throughout f and the transform.
+The Gamma integral and Gaussian Fourier integral then interchange absolutely
+(the h power at zero after integrating in t is -1+ε). The functions
+converge in L² by the same C_v/(1+|t|) bound. For ξ away from zero
+the h integral converges locally uniformly as ε decreases to zero by
+exponential domination at both ends. Plancherel thus identifies the L²
+transform a.e., using the integral representation of K in the last line.
+
+F_{s+iv}(t)=f_v(t-s), so H(s+iv,iw)=∫ exp(-2πiξs) D_vw(ξ) dξ by
+Plancherel, with D_vw=fhat_v conjugate(fhat_w). The common phase cancels,
+K_{ir} is real on positive arguments, and Gamma reflection gives
+|Γ(a)|²=π/cosh(πr). Evenness also gives the inverse-transform sign.
+Each product is L¹ by Cauchy-Schwarz and ∫D_vv=1, checking normalization.
+
+For any finite list let q_l(ξ)=√v_l K_{ir}(2πv_l|ξ|) and A=4 cosh(πr)/π.
+The matrix density A q q* is positive semidefinite pointwise a.e., hence
+on every Borel set. Individual cross entries can have either sign.
+
+Limit
+For fixed c let μ_X be the stated positive measure on j/X, with the
+given scaling. Its assumed limiting transform is the full covariance
+contracted with c_l conjugate(c_m) at (v_l,v_m). The positive definite
+remainder for this contraction is continuous at zero by subtraction.
+Bochner gives it a finite positive measure ρ_c. Thus the full limit is
+  μ_c = A |Σ_l c_l q_l(ξ)|² dξ + ρ_c.
+The √v_l in q_l comes from the spherical kernel. The 1/√v_l on b_j
+is already included in the convergence hypothesis. Any extra rescaling
+of the limiting kernel itself would rescale its measure in both indices.
+
+At s=0 the masses converge to μ_c(R). If positive, normalize to probability
+measures and apply Lévy continuity, then restore the masses. If zero,
+total mass convergence suffices. This proves weak convergence with no loss
+at infinity. Portmanteau gives for each fixed open interval I
+  liminf_X μ_X(I) ≥ μ_c(I) ≥ A ∫_I |Σ_l c_l q_l(ξ)|² dξ.
+No endpoint assumption is needed. Remainder atoms at endpoints can
+prevent convergence of interval masses. The last integral is positive on
+every nonempty open interval unless all coefficients cancel after grouping
+equal heights. Indeed on ξ>0 the sum is real analytic in ξ, and as ξ→∞
+q_l ~ exp(-2πv_l ξ)/(2√ξ) by the large-argument K asymptotic, so the
+smallest surviving height cannot cancel identically. Evenness covers ξ<0.
+
+Checks. Unit diagonal gives total spherical mass one for a single height.
+Rounding a draw from this measure to the nearest j/X changes its transform
+by at most π|s|/X and realizes the sharp limiting bound. In contrast δ_n
+escapes every compact set and fails the transform hypothesis (at s=1/2
+its transform alternates). The conclusion concerns weighted measures,
+with no assertion of integer multiplicities or a bound at individual spins.

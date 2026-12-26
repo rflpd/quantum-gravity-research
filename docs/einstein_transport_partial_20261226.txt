@@ -1,0 +1,25 @@
+E98   |   Independent first verdict
+
+Exposure. I saw the supplied challenge, including the proposed interpolation and rounding direction, the operating instructions, quota readings and the infinite-spectrum-verification skill. No other research inputs, prior answer, feedback, agents or solver. Independent assessment of a disclosed method.
+
+Verdict. Feasible for real a_j. Clamp the initial unbracketed interval to the first node. Thereafter use global consecutive nodes and choose the rounding of each cumulative target by the sign of the area accumulated BEFORE the next gap. No lower bound on spacings or uniform upper bound on panel counts is needed.
+
+I take j to be integer, the kernel to be exp(-2πyt), and each panel to have finite count at least two. Work separately for either sign of spin ±j, using the same rule for both if their data coincide. The result concerns just these sectors, with t>j, no boundary nodes, and no vacuum change or assertion of modular equality.
+
+1. Transport. Fix j, write λ=2πy and x=t-j=2s², and remove the factor exp(-λj). With u=2 asinh(s/√j) the defining real integral for K gives
+
+ exp(λj) a_j K_{ir}(λj) = ∫₀^∞ f(2s²) h(s) ds,
+ f(x)=exp(-λx),    h(s)=2a_j cos(ru)/√(j+s²),    |h|≤2C.
+
+Order the distinct positions x_n=2s_n². The first has s_1<1 and consecutive s-gaps are <2, including gaps between panels. Use the linear interpolant If in x between consecutive positions and f(x_1) on [0,x_1]. Its nonnegative basis weights φ_n sum to one. Set d_n=∫φ_n(2s²)h(s)ds. Each support has s-length ≤4, hence |d_n|≤8C. At repeated positions assign the contribution to one copy and give the rest zero, retaining all copies in rounding.
+
+The edge costs ≤2C λ x_1 s_1 ≤4Cλ. There is no bracket to the left. Extrapolation with the first two nodes could produce unbounded coefficients as they coalesce. For an interior bracket [L,R] containing 2s²,
+
+ R-L ≤ 8(s+1),    L ≥ 2 max(s-2,0)²,
+ |If-f| ≤ λ²(R-L)² exp(-λL)/8.
+
+Thus the total absolute integrated interpolation error is at most
+
+ 4Cλ + 16Cλ² ∫₀^∞ (1+s)² exp(-2λ max(s-2,0)²) ds = O_C(√λ)
+
+for 0<λ≤2π, by scaling s-2 on the tail. The same Gaussian majorant without the polynomial or λ² bounds If, so ∑ |d_n| f(x_n) ≤ ∫ |h| If ds is finite at every λ>0. This justifies transport of the infinite signed measure even though its total variation before thermal weighting need not be finite.

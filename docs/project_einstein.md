@@ -36,16 +36,25 @@ of scaled spin must carry power. No bounded number of moving
 spins can carry it, even truncating both spectra at t=K/y² with
 K>21 for small y.
 
-**Decision.** Challenge the E94 analytic continuation, uniformity
-and energy cutoff. Next compute the scaled power for an explicit
-class of proposed discretizations. Use the joint law at two
-temperatures to test whether passing the one-temperature limit
-is sufficient. Compare against a genuine lattice difference and
-E69's failed discretization. Seek an obstruction for all models
-in a class, or a controlled construction retaining integrality,
-positivity and the entire angular law. Do not claim that correcting
-a signed amplitude recovers a CFT. One experiment since the
-E93 review. Review again by E103 or earlier on a major discovery.
+[E95–96](einstein_joint_20261226.md) make the two-temperature
+comparison and exclude bounded mean square corrections to a
+particular integer baseline. [E97](einstein_variation_20261226.md)
+gives an obstruction in each proportional spin band.
+[E98–99](einstein_imitation_20261226.md) build integer sectors
+imitating genuine cusp oscillations and exclude all completions
+of those sectors. A viable modular correction must change the
+scalar average too.
+
+**Decision.** Next treat the component with nonzero angular
+average. Start from the compulsory scalar Laplace difference
+in E99. Test whether an explicit modular function with that
+average can both match the low-energy scalar gap and remain
+a thermal sum with t≥|J| in every spinning sector. Compare to
+E88's averaging failure and E72's spin-one and spin-two
+incompatibility for circle mixtures. A signed target is useful
+only with a clear path to discrete positive weights. Check the
+E97 fixed grid and E99 arithmetic independently. Six experiments
+since E93. Review by E103 or earlier on a major discovery.
 
 ## Progression and decision rule
 

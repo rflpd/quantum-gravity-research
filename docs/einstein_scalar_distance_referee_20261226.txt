@@ -1,0 +1,77 @@
+Independent local review of E98b and E99
+
+Exposure. I saw the supplied statements, the suggested cumulative rounding
+rule and the proposed RMS threshold before giving a verdict. I used only
+the supplied instructions and inputs, the quota tools and the local
+infinite-spectrum-verification skill. No prior proofs, feedback, other
+project files, web, agents or solver.
+
+First verdict before feedback. Both pass. For E99 I read zero angular
+mean at the stated heights as including the high cusp Y >= 4 and both
+members of each height pair. The proof gives RMS > 2.4 x 10^7.
+
+E98b
+
+Fix j. Write the sorted nonnegative nodes as s_i, i >= 1, with base
+weights w_i >= 4. Each unit panel contains a finite nonzero number of
+nodes, so s_i tends to infinity and s_{i+1} - s_i <= 2. Ties are fine.
+Let W_i = sum_{k<=i} w_k, W_0 = N_0 = 0. Choose N_i to be either
+floor(W_i) or ceil(W_i), and put D_i = N_i - W_i. Define D(s) = D_i
+on [s_i,s_{i+1}), zero before s_1, and A(s) = integral_0^s D(u) du.
+At s_i the value A(s_i) is already determined. Use floor when it is
+positive and ceil when negative, with either choice at zero.
+
+Then |D_i| < 1 and A(s_i) D_i <= 0. On the next interval, even after
+a sign change, |A(s)| <= max(|A(s_i)|, (s-s_i)|D_i|) <= 2 by induction.
+The assigned weights n_i = N_i - N_{i-1} are integers with
+n_i = w_i + D_i - D_{i-1} > 2, using D_0 = 0. Also n_i <= 1.5 w_i.
+Thus absolute thermal convergence is preserved by comparison, uniformly
+in the tail on y >= epsilon > 0 for j >= 0 by comparison at epsilon.
+The support including any endpoint s=0 is unchanged. At coincident nodes
+the weights add. This is a single locally finite construction for all y.
+
+Set f(s) = exp(-4 pi y s^2). The signed atomic error has cumulative
+function D. Integrating twice gives
+  exp(2 pi y j) sum_i (n_i-w_i) exp(-2 pi y (j+2s_i^2))
+    = -integral_0^infty D f' ds = integral_0^infty A f'' ds.
+Indeed the first integration starts at 0- to include a possible atom
+at zero, and A(0)=0. At a finite upper cutoff L the boundary terms
+are D(L)f(L) - A(L)f'(L), which vanish in the limit. The remaining
+integral tail is bounded by 2 integral_L^infty |f''| ds. These bounds
+vanish uniformly for epsilon <= y <= 1 by Gaussian decay. For all y>0,
+f' starts and ends at zero with a single minimum, so
+  2 integral_0^infty |f''| ds = 4 sqrt(8 pi y / e).
+This proves the required unscaled estimate with an absolute constant.
+No uniform truncation at y=0 is needed. Integer base weights give zero
+error identically, and the bound permits arbitrarily many nodes per panel.
+
+If the prefix is integrated in energy instead, the same conclusion holds.
+Use x=2s^2 and choose the sign against H(x_i), where H is the integral
+of the cumulative discrepancy in x. Every gap starting at s_i is at most
+8s_i+8 in x. The same induction gives |H(x)| <= 8 sqrt(x/2)+8.
+With a=2 pi y the corresponding normalized error is bounded by
+  a^2 integral_0^infty (8 sqrt(x/2)+8) exp(-a x) dx
+    = 8 sqrt(a/2) Gamma(3/2) + 8a,
+again O(sqrt(y)) for 0<y<=1.
+
+E99
+
+Let M be the Haar RMS. Infinite M is immediate. A complex constant
+can be replaced by its real part for a lower bound on the squared
+angular mean. Write c real and b(Y)=B0(Y)-c. At all heights used below
+the standard domain has full angular width one. By angular Jensen and
+the mean hypothesis, M^2 dominates the integral of b(Y)^2 against
+3 dY/(pi Y^2) on any of these strips.
+
+If c < -5 x 10^7, then b(Y) >= 5 x 10^7 - 4000 throughout Y >= 4.
+This strip has mass 3/(4 pi), giving
+  M >= (5 x 10^7 - 4000) sqrt(3/(4 pi)) > 2.4 x 10^7.
+
+Otherwise, for Y in I=[1.36,1.44],
+  R(Y)b(Y) - b(Y+.08) >= 2 x 10^8 + (1-R(Y))c >= 1.5 x 10^8.
+By Cauchy-Schwarz,
+  b(Y)^2 + b(Y+.08)^2 >= (1.5 x 10^8)^2 / 1.09.
+The two strips I and I+.08 overlap only at one endpoint of measure
+zero. On both the density is at least 3/(pi 1.52^2). Hence
+  M >= 1.5 x 10^8 sqrt(3 x .08 / (pi 1.52^2 x 1.09)) > 2.6 x 10^7.
+Both cases strictly exceed the requested 1.7 x 10^7.

@@ -1,0 +1,28 @@
+E97 | Independent first verdict
+
+Yes to both, with a chosen geometric progression. A single infinite progression works for all fixed prefix lengths, along every subsequence X → ∞. The claim would be false for every prescribed progression.
+
+Write J_X = {j ≥ 1 : AX < j ≤ BX}, ||a||_X² = X⁻¹ Σ_{J_X}|a_j|², and ||·||₂ for L²([A,B],dx). Ordinary block RMS divides ||·||_X by (|J_X|/X)^{1/2} → √(B−A).
+
+Take q = exp(−π/r), v_l = s q^l for l ≥ 0. Put F_l(x) = K_{ir}(2πv_l x). For 0 < s ≤ 1,
+  F_l = (−1)^l H_s + R_l,
+  H_s(x) = Re[Γ(ir)(πsx)^{−ir}],    ||R_l||₂ ≤ C s² q^{2l}.
+Indeed the standard I_{±ir} series and K_ν = π(I_{−ν}−I_ν)/(2 sin πν) give the real part above at v_l with the extra factor
+  Σ_{k≥0} (πv_l x)^{2k}/(k! ∏_{h=1}^k(h−ir))
+inside the real part. Its terms after k=0 sum absolutely to at most (πv_l B)² Σ_{k≥1}(πB)^{2k−2}/(k!)². The phase changes by π per step.
+
+Let m = |Γ(ir)| min_{θ∈[0,2π]} ||cos(θ−r log x)||₂ > 0 by continuity, compactness and nonconstant phase on the interval. Thus ||H_s||₂ ≥ m. Fix s small enough that Cs² ≤ m/2. For N ≥ 1 define the finite linear test
+  L_N a = Σ_{l=0}^{N−1}(−1)^l(a_l−a_{l+1}).
+Then ||L_N F||₂ ≥ 2Nm − 2NCs² ≥ Nm. For D_{j,l} = d_j(v_l/X), let V_{j,N} = Σ_{l<N}|D_{j,l}−D_{j,l+1}|. Pointwise V_{j,N} ≥ |L_N D_j|. The hypothesis applied once to the collected real coefficients of this test yields
+  liminf_{X→∞} ||V_N||_X ≥ √w ||L_N F||₂ ≥ √w m N.
+Hence c = √w m/√(B−A) for ordinary RMS. Reversing a finite list preserves variation. The signed sum aligns the oscillations before taking a norm. Separate lower bounds on the norms of increments alone would not justify adding them.
+
+For any finite signed measures μ_{j,X} on [j,∞), take P_{j,l} = ∫ exp(−2πt v_l/X) dμ_{j,X}(t), M_j = |μ_{j,X}|([j,∞)). The kernels increase with l and lie in [0,1]. Summing the absolute increments of P costs at most the integral against |μ_{j,X}| of the last kernel minus the first, hence at most M_j. Consequently
+  ||V_N||_X ≤ ||M||_X + 2 Σ_{l=0}^N ||D_{·,l}−P_{·,l}||_X.
+This controls even mass escaping to infinity, without any weak limit. For example δ_{j²} has unit mass yet its transform is bounded by exp(−2πA²Xv_l) at each fixed sample in the block, so vanishing samples alone would not imply vanishing mass.
+
+On any common subsequence tending to infinity with errors o(1) in mean square at each fixed l, liminf ||M||_X ≥ √w m N for every fixed N, hence ||M||_X → ∞ there. The original liminf lower bound survives every restriction. Even if the subsequence and measures depend on N, a common finite bound is impossible by first choosing N large enough. A uniform bound on all prefix means through BX also bounds the block means. No uniformity of the error or onset in N is needed. This argument requires common measures across the samples being compared and simultaneous accuracy on each finite list along the sequence used. It does not assert a bound for N growing arbitrarily with X, or exclude fits with unrelated sample-specific subsequences or bounds growing with list length.
+
+Control and scope. Taking d_j(u) = √w K_{ir}(2πju) gives equality in the premise by Riemann sums for every fixed finite test. For q = exp(−2π/r) with fixed s, the leading phase then repeats, and all successive differences are uniformly O(s²q^{2l}) on the block, giving bounded variation independent of N. Thus the choice of spacing matters.
+
+Exposure before verdict was confined to the supplied challenge and operating instructions, the infinite-spectrum-verification skill, and required quota telemetry. No history, other research inputs, web, agents, external jobs, solver, repository writes or goal changes.

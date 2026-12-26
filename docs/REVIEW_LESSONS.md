@@ -469,3 +469,24 @@ An aggregate cancellation bound does not apply to individual modes.
    zero after rescaling. Test for atoms of the limit and loss
    at infinity separately. A single cosine passes a broad band
    and fails the distribution test in test_einstein_horocycle.py.
+
+## E95–99 · What high-temperature agreement can hide
+
+* Test a horizontal shift against a vertical change at equal
+  hyperbolic distance. In E95 the apparent agreement at n=32
+  fails in the limit. A fixed finite temperature pair can reject
+  an entire family outside every fixed low-spin cutoff.
+* Distinguish total variation in a signed measure from variation
+  of its observed response. A full-period grid can alias the
+  oscillation. E97 uses a fine grid containing approximate
+  half periods for each allowed frequency. Keep the list fixed
+  while taking the spin limit.
+* A continuum target with a quiet scalar sector is a poor test
+  of whether the primary gap has been enforced. E99 compares
+  two scalar windows and a far interval before fixing a mean.
+  Check error enclosures for overlap. Demand strict nesting only
+  with a resolved slack beyond the last rounded interval radius.
+* Confirm an agent's terminal status before closing it. A written
+  first verdict alone does not imply that all promised proof
+  sections are complete. Keep partial and replacement reviews
+  separate.

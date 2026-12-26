@@ -1,0 +1,56 @@
+E97 quantitative constant check — first verdict
+
+YES, conditional on the stated hypotheses. Some r in [3,99] satisfies
+||P_r B||_prob^2 > 9.6 × 10^(-28). No fatal flaw in the plan.
+
+Exposure. I saw the user’s hypotheses, target, proposed grid and Sobolev
+plan, the supplied operating instructions, quota outputs and the requested
+physics-certificate-review skill. No project history, other research inputs,
+agents or web. I checked the arithmetic locally with rational numbers.
+
+Use dμ = dx dy/y², V = π/3, ||u||² = ∫_D |u|² dμ, and
+E(u) = ∫_D (|u_x|² + |u_y|²) dx dy. The norm comparison is unchanged
+by rescaling both norms. For any finite sum u of the selected cusp modes,
+E(u) ≤ (99² + 1/4)||u||² < 10000||u||² for u nonzero.
+
+Dimension. Take the 10^8 ordinary Euclidean cell integrals on the full
+rectangle R in the question, extending u by modular invariance. For z in
+R outside D, |z| < 1 and |Re(-1/z)| ≤ |x|/(x²+3/4) ≤ 1/2.
+Thus -1/z lies in D. Inversion is injective and preserves the Dirichlet
+integral by conformality, so E_R(u) ≤ 2E(u). This also explains why cells
+should be kept whole across the circular boundary.
+
+If all cell integrals vanish, the first nonzero Neumann eigenvalue on
+each rectangle is at least π²/(.001)² since both side lengths are ≤ .001.
+Using y^(-2) ≤ 4/3 and summing gives
+  ∫_{D, y≤100} |u|² dμ ≤ (8/3) 10^(-6) E(u)/π².
+Above 100 the zero constant coefficient gives the period-one Poincaré
+bound at every height, hence
+  ∫_{D, y>100} |u|² dμ ≤ E(u)/(4π² 100²).
+The two bounds together imply ||u||² ≤ (8/300 + 1/4)||u||²/π²,
+forcing u = 0. The cell map is injective on every finite span, so the
+dimension including multiplicities is ≤ 10^8.
+
+Evaluation. Set u = PC, a(y) = ∫_{-1/2}^{1/2} u(x+iy)e^(-2πix) dx,
+f(t) = e^(-t/2)a(e^t) for t ≥ 0. The full strip y ≥ 1 lies in D.
+Cauchy–Schwarz in x and the change of variables give
+  ||f||_2² ≤ ||u||²,    ||f' + f/2||_2² = ∫_1^∞ |a'(y)|² dy ≤ E(u).
+Consequently ||f'||_2 ≤ 100.5||u||, or more sharply < 100||u||
+since sqrt(99²+1/4) < 99.5. Integrate (|f|²)' from log 7 to a sequence
+going to infinity on which f tends to zero. This avoids any boundary
+assumption at t = 0 and gives
+  |f(log 7)|² ≤ 2||f||_2 ||f'||_2 ≤ 200||u||².
+
+Numerical lower bound. In K₀(14π) = ∫_0^∞ exp(-14π cosh s) ds,
+restrict to 0 ≤ s ≤ 1/5. The series gives cosh s ≤ 1/(1-s²/2)
+≤ 1 + (25/49)s². Since 14π < 44 and 44·25/49 < 23, the integrand
+is ≥ e^(-44)(1-23s²). Hence
+  K₀(14π) ≥ e^(-44)(1/5 - 23/375) > 9 × 10^(-21).
+Here e ≤ Σ_{j=0}^5 1/j! + 7/(6·6!) < 68/25 and
+(68/25)^44 < 14 × 10^18 by integer comparison.
+
+Thus |f(log 7)| > 2.25 × 10^(-8). The hypothesis gives
+||PB||² ≥ ||u||²/25. Summing orthogonally over distinct r, at most
+10^8 of them, and dividing by V to convert to probability measure gives
+  max_r ||P_r B||_prob² ≥ ||PB||²/(V·10^8)
+    > (2.25 × 10^(-8))²/(200·25·10^8·(22/21)) > 9.6 × 10^(-28).

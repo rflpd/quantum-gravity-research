@@ -2244,3 +2244,76 @@ discretization against this law next and preserve a joint
 temperature comparison as a separate challenge. One experiment
 since E93, no consecutive null results. The 32 targeted tests
 passed. The largest lattice check used n=128.
+
+E95 · 26 December 2026. Compare the full continued quadrature
+(E69) after threshold repair with E94. Construct positive integer
+high spins by controlling an integrated prefix discrepancy at
+each spin. Try a bounded change near t=|J| with signs balanced
+at rational angles. Test E70, the E94 qualitative limiting law
+and an independent two-temperature correlation fixed by hyperbolic
+distance. Require uniform thermal tails and allow arbitrary
+repairs on finitely many low spins. Preserve a true lattice control.
+If the two-temperature test adds no power, retire this direction.
+Challenge E94 separately. Local batch cumulative solver cap 1800s.
+
+E96 · 26 December 2026. Generalize the example. After the
+threshold repair and a baseline with vanishing squared power,
+can signed changes of bounded average squared total variation per
+spin fix the spectrum? Allow arbitrary t/j≥1, spin dependence and
+subdominant squared errors. Compare the two-temperature large-ratio
+law with the required nonzero Maass components from E73. Try
+logarithmic averaging over heights, without assuming limits of the
+changes. If discreteness of cusp frequencies gives no obstruction,
+retain a direct finite-profile comparison. Same batch and CPU cap.
+
+E97 design · Can the obstruction apply separately on every
+proportional spin block, with a growth law as the range of sampled
+temperatures widens? Test via the Fourier density of the joint
+correlation, using a normalized boundary wave for one compulsory
+cusp frequency. Compare with the E96 averaged result. Require
+explicit handling of the number of observations versus the
+high-spin limit and arbitrary movement of levels. Seek challenge.
+
+E98 design · 26 December 2026. Reverse the E97 test. Try to
+realize the high-spin thermal signals of any fixed finite sum
+of real even Maass cusp forms using positive integer populations
+at E69 nodes with no uniform edit cap. Include true Fourier
+coefficients. Compare against E68 and E94 by checking whether
+vanishing hot squared distance to the selected target forces
+equality globally. Require control of both angular signs, large
+energy, rounding, collisions and the low-spin completion.
+Same local batch cap, request isolated challenge.
+
+E99 design · Use E91's positive continuum and E94 equidistribution
+to seek a universal quantitative separation of a possible full
+solution from all purely cuspidal targets. Compare to qualitative
+E73 and E98. Optimize two disjoint test heights using the E47
+envelope. Certify both signs on whole intervals with outward
+bounds and minimize over the missing overall constant. Check if
+the lower bound survives any fixed finite-spin deletion.
+
+E95–99 outcome · 26 December 2026.
+
+* [E95–96](einstein_joint_20261226.md) use a pair of temperatures.
+  An integer high sector imitates the qualitative E94 power rule
+  and E70 yet fails the pair. Bounded mean square edits cannot
+  repair the new baseline. The E94 application passed its
+  independent challenge given the earlier estimates.
+* [E97](einstein_variation_20261226.md) needs unbounded RMS edit
+  cost separately on every proportional band. The explicit
+  fixed-list constant is small. No explicit spin onset.
+* [E98–99](einstein_imitation_20261226.md) can imitate cusp modes
+  with integer high data, but every target with the specified
+  vanishing angular means fails quantitatively. The replay
+  confirms the reviewer's stronger 24 million floor. This is
+  in absolute reduced-trace units. No completed modular spectrum,
+  full CFT, gravitational dual or result about nature.
+
+The transport reviewer was closed before finishing its rounding
+write-up. Its saved proof covers interpolation. A separate referee
+checked rounding and the last norm comparison. Other challenges
+cover the conditional spectral and average arguments, with the
+uniform-grid transfer and E99 continuum arithmetic still lead work.
+The earlier E62 rounding has not been identified with the new
+baseline. Six experiments since E93, no consecutive null results.
+Continue with the noncuspidal part as in project_einstein.md.

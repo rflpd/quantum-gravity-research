@@ -1,0 +1,74 @@
+E96b | Independent first verdict
+
+Yes. A finite limit is impossible for any finite positive Borel measure
+σ on [0,∞) with σ({a}) > 0 at a = r0 > 0. Any nonzero finite positive
+measure on the added imaginary spectrum forces divergence to +∞, even
+without the real atom.
+
+Proof
+
+Write F(d) for the scaled real-spectrum integral, M = σ([0,∞)) and
+C(t) = ∫ cos(rt) dσ(r). Thus |C| ≤ M. Put
+  K(u) = (1-exp(-u))^(-1/2) = 1 + h(u),  u > 0.
+Here h ≥ 0 is integrable, O(u^(-1/2)) near zero and O(exp(-u)) at
+infinity. Factoring cosh d - cosh t gives exactly
+  F(d) = (2/π) ∫_0^d K(d-t) K(d+t) C(t) dt.
+For 0 < d ≤ 1 the product is bounded by a constant times
+(d²-t²)^(-1/2), of integral π/2 before the constant. For d ≥ 1,
+K(d+t) is bounded and ∫_0^d K ≤ d + ||h||_1. These absolute bounds
+justify the spectral interchange and give F(d) = O(M(1+d)).
+Consequently
+  F = (2/π) K*C + E,   E ∈ L¹(0,∞),
+where * denotes convolution on the half-line. Indeed E is bounded near
+zero and is O(M exp(-d)(d+||h||_1)) for d ≥ 1 by the bound on h(d+t).
+
+For s > 0 put z = s+ia and take the average
+  A(s) = s ∫_0^∞ exp(-zd) F(d) dd.
+If F tends to a finite L then A(s) → 0 as s ↓ 0. The constant gives
+sL/z → 0, the error on each fixed initial interval is O(s), and the
+remaining error is bounded by sup_{d≥D}|F(d)-L| for cutoff D.
+
+On the other hand, writing H(z) = ∫_0^∞ exp(-zu) h(u) du, we obtain
+  A(s) = (2/π)(1/z + H(z))
+         × (1/2) ∫ [s/(s+i(a-r)) + s/(s+i(a+r))] dσ(r) + O(s||E||_1).
+Indeed the convolution integral before multiplication by s is absolutely
+bounded by (M/s)(1/s + ||h||_1), permitting both interchanges.
+Each fraction has modulus ≤ 1 for every r ≥ 0. The first tends to the
+indicator of {a}, the second to zero. In particular the contribution
+inside the half-weighted integral from r > R is at most σ((R,∞))
+uniformly in s. Dominated convergence for σ and for h gives
+  lim A(s) = σ({a})/π × (1/(ia) + H(ia)).
+
+This coefficient cannot vanish. The binomial expansion gives
+  h(u) = Σ_{n≥1} c_n exp(-nu),   c_n = binom(2n,n)/4^n > 0.
+Tonelli gives Σ c_n/n = ||h||_1, so termwise integration at ia is
+absolutely justified. Thus
+  Re H(ia) = Σ_{n≥1} c_n n/(n²+a²) > 0.
+This contradicts the zero average. No condition was imposed near zero,
+including on σ({0}), or on accumulation at a.
+
+Imaginary frequencies
+
+Let ν be nonzero, finite and positive on (0,1/2]. Some [b,1/2] with
+b > 0 has mass m > 0 by countable exhaustion. For each d the same
+kernel formula applies with cosh(κt), bounded by cosh(d/2) on [0,d].
+Since both K factors are ≥ 1, the added scaled term is at least
+  (2m/π) ∫_0^d cosh(bt) dt = (2m/(πb)) sinh(bd).
+This dominates the entire O(M(1+d)) real contribution.
+
+Checks
+
+For atomless dσ = (1-r) dr on [0,1], C(t) = (1-cos t)/t² is integrable
+and tends to zero. The constant part of K gives a finite limit, h*C
+tends to zero by domination by M h(u) in the lag variable, and E → 0.
+For σ_n = δ_n escaping to infinity, the average at fixed a is eventually
+zero in the s ↓ 0 limit, while testing each at a = n detects its atom.
+The tail bound above is for one fixed measure, with no uniform tightness
+claim for varying measures.
+
+Exposure
+
+Before this verdict I saw only the supplied instructions and question,
+the infinite-spectrum-verification skill and quota outputs. No other
+project material, prior verdict, feedback, external source, agent or
+solver was used.

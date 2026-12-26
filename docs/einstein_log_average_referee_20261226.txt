@@ -1,0 +1,68 @@
+E96a | Independent local referee
+
+Exposure. I saw the neutral question, including the suggested logarithmic
+average and compactification, the supplied operating instructions, the
+infinite-spectrum-verification skill and quota readings. No other project
+inputs, prior verdicts or feedback. No solver, agents or external research.
+
+First verdict. Yes. The limit is finite. Its value can be read from any
+one subsequential weak limit of the logarithmically weighted products
+below, with both coordinates restricted to finite values.
+
+Argument. Write u=b-r, a_j=||μ_j||_TV² and A(x)=Σ_{j≤x} a_j ≤ Mx
+for x≥0, increasing M if needed. For t>0, Tonelli gives
+  Σ a_j exp(-tj) = t ∫₀^∞ A(x) exp(-tx) dx ≤ M/t.
+Thus ||u(y)||₂² ≤ y Σ a_j exp(-4πyj) ≤ M/(4π) = B².
+For fixed h≥1 the absolute error on removing r from the correlation is
+at most B(||r(y)||₂+||r(hy)||₂)+||r(y)||₂||r(hy)||₂, which tends to zero.
+Remove r before averaging, so even measurability of r is unnecessary.
+
+Set s=λ+hη, P_j=μ_j ⊗ μ_j, and
+  F_h(y) = √h Σ u_j(y)u_j(hy) = hy Σ ∫ exp(-2πyjs) dP_j.
+For each fixed h this bounded function tends to √h C(h) as y↓0.
+On [1/N,1] the absolute sum after integration against variations is
+majorized by h Σ a_j exp(-4πj/N), finite with vanishing tails for
+each N. The terms are continuous by finite variation. We can therefore
+integrate termwise. The Cesàro mean in -log y gives
+  √h C(h) = lim_{N→∞} (1/log N) ∫_{1/N}^1 F_h(y) dy/y
+          = lim_{N→∞} (1/log N) Σ_{j≥1} (1/j)
+              ∫ K_h [exp(-2πjs/N)-exp(-2πjs)] dP_j,
+where N runs through integers ≥2 and K_h=h/(2πs).
+
+Replace the bracket by 1_{j≤N}. Here are absolute error bounds before
+division by log N, using ||P_j||_TV ≤ a_j and 0≤K_h≤1/(2π).
+  • The upper endpoint exp(-2πjs) costs at most
+    (1/(2π)) Σ a_j exp(-4πj)/j, finite.
+  • For j≤N, K_h(1-exp(-2πjs/N))/j ≤ h/N, so the total
+    cost is ≤ h A(N)/N ≤ hM, even for arbitrarily large λ or η.
+  • For j>N the lower endpoint costs at most
+    (1/(2πN)) Σ a_j exp(-4πj/N) ≤ M/(8π²).
+Hence the normalized error vanishes for every fixed h.
+
+On Q=[1,∞]² with each coordinate compactified separately, form
+  ν_N = (1/log N) Σ_{j≤N} P_j/j.
+Partial summation bounds its variation by M(1+log N)/log N.
+Since Q is compact metrizable, weak-* sequential compactness gives
+one subsequence converging against all continuous functions to a
+finite real signed measure ν. Extend K_h by zero whenever either
+coordinate is infinite. This is continuous for fixed h, by the bounds
+K_h≤h/(2πλ) and K_h≤1/(2πη). Consequently
+  √h C(h) = ∫_Q K_h dν  for every h≥1.
+Indeed the full scalar sequence converges for each h by the average,
+and the same subsequence tests every continuous function.
+
+Now send h to infinity. On the finite quadrant K_h tends to 1/(2πη).
+On both infinite faces, including the corner, it stays zero. Dominated
+convergence against |ν| with bound 1/(2π) proves
+  lim_{h→∞} √h C(h) = (1/(2π)) ∫_{[1,∞)²} η⁻¹ dν(λ,η).
+This value is independent of the subsequence by the preceding identity.
+The limiting kernel can jump at λ=∞. Taking h large before passing to
+ν could count escaped mass there. No uniformity in h was used.
+
+Checks with r=0. For μ_j=δ₁ the geometric sum gives
+C(h)=√h/(2π(1+h)), hence limit 1/(2π). For μ_j=δ₁+δ_j the extra
+three terms in F_h are together bounded by
+3hy Σ exp(-2πyj²)=O_h(√y) by integral comparison. The limit is unchanged,
+although ν has unit atoms at (1,∞), (∞,1) and (∞,∞) as well as (1,1)
+by logarithmic averaging. Integrating 1/(2πη) over the face (∞,1)
+would incorrectly double the answer.
