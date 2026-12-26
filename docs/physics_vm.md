@@ -96,3 +96,16 @@ elapsed time. The balance check used 123.9 user CPU seconds in
 124.4 seconds elapsed on the host. This suggests running independent
 checks concurrently when the budget allows. A guest will not give
 the team a separate weekly allowance or survive a host reboot.
+
+## E60 checkpoint · 26 December 2026
+
+Use the guest for repeatable checks when capacity is confirmed. Keep
+the 4 vCPU starting size. The high-spin sums now parallelize well on
+the host. For a first comparison run the 10 quick packet and strip
+tests and the single-process probe in the [E60 report](einstein_packet_20261226.md).
+For the full fit set both worker defaults to four through the replay
+option. Record elapsed time, cumulative CPU seconds and peak memory
+against the same private commit. The current 32 hardware threads
+and roughly 47 GiB available RAM are a snapshot. Guest reservations,
+including whether Cyber or Poke use this host, remain unverified.
+No installation, allocation or cross-project access was performed.

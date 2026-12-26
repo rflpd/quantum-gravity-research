@@ -338,3 +338,12 @@ right chiral normalization when reprojecting individual spins.
 A deficit can preclude extensions by positive additions if the
 missing spin groups have independent lower bounds. Report
 reviewer coverage separately from later quantitative refinements.
+
+## E60 · compare two limits and subtract before fitting
+
+Check high temperature at fixed spin separately from large spin
+at fixed temperature. Scale each low budget after subtracting the
+entire high trace in interval arithmetic. A slack of order 10⁻²⁵
+vanishes in binary64 around one. The first proposed support had
+two negative weights after exact refitting. Preserve it as a
+regression case. Recheck the held equation after any repair.

@@ -11,38 +11,23 @@ or a successful toy theory does not complete it.
 
 ## Current decision · 26 December 2026
 
-**Milestone 1 remains open.** [E58](einstein_strip_20261226.md)
-found a required population excluded by the old grid and a
-new integer control with 125 equations plus 205 trace ceilings.
-[E59](einstein_twist_20261226.md) gives two-sided bounds at
-each signed spin from 161 in the strip between the shifted and
-classical rotating thresholds. The prior lower guarantee started
-at 948. The tighter finite onset and multiplicity calculation
-are lead results. A fresh reviewer confirmed distinct-dimension
-bounds at 45–129 and 170–947. No full spectrum follows.
+**Milestone 1 remains open.** [E60](einstein_packet_20261226.md)
+constructed a positive integer spectrum for every spin magnitude
+from 23 up. It reproduces both limiting expansions and passes all
+tested E59 projections. The specific real-weight low completion
+passes 125 equalities and 205 ceilings yet fails at the held E58
+temperature pair. Its finite low part also omits required hot tails.
+Independent internal review covered the analytic high limits only.
 
-**Strategy review.** Retire the E57 support and the E58 plan
-of keeping these 128 groups while adding missing copies. The
-E58 example underfills one held-out chiral trace by 96.7% of
-its ceiling, yet already leaves insufficient room for spins
-23–82. Requiring one representative per spin is insufficient.
-At 45–129 at least five different offsets are necessary.
-Shift effort to construction. Further small improvements of
-the numerical spin onset alone would not decide existence.
-
-**Next decision.** Can positive discrete measures at each
-signed spin reproduce multiple E59 projected moments while
-leaving a viable low spectrum? Construct candidate quadrature
-rules in exp(−πhδ) starting with spins 23–99. Preserve the two
-required intervals and integer counts. Reserve different
-temperatures for an independent test. First verify the predicted
-fractions of the E58 held-out trace and measure errors in the
-unseen moments. Compare at fixed E58 equalities and ceilings.
-Derive a uniform tail estimate before claiming any infinite
-extension. If the residual low equations fail, distinguish
-the chosen high-spin measures from all admissible measures by
-a separating inequality. Reassess the gravitational dictionary
-and competing constructions before a large search.
+**Next decision.** At fixed l+r, isolate the bounded-spin Laurent
+polynomial that remains after high subtraction. Test if any low
+completion can work, with the entire unbounded energy range allowed.
+Use a rigorous dual remainder. If incompatible, identify the
+specific high-choice dependence and compare with other quadratures.
+If viable, develop infinite low tails and address integer counts.
+Keep the physical correspondence and alternatives under review.
+The E58–59 [strategy](einstein_twist_20261226.md) and [E60
+construction](einstein_packet_20261226.md) document the change.
 
 ## Progression and decision rule
 

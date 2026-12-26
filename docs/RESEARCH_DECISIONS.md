@@ -1,5 +1,17 @@
 # Physics research decisions
 
+## 26 December 2026 — Project Einstein, E60
+
+An explicit integer high spectrum for |J|≥23 passes both E20–21
+limits, 3,424 projections and 205 budgets. A positive real low
+fit meets 125 equations and fails the held S test at −8.544×10⁻⁷.
+The two limits received independent internal mathematical review.
+See docs/einstein_packet_20261226.md for caveats and replay.
+Existence remains open. Test whether any low spectrum could work
+by exploiting bounded spin at fixed total inverse temperature.
+Check the guard on resume and start a fresh watcher for long work.
+The proposed VM remains unprovisioned.
+
 ## 26 December 2026 — Project Einstein, E58–59
 
 The E6 multiplicity formula now holds from |J|=161, with
@@ -1614,3 +1626,25 @@ The count extension to 161 and the upper bound passed two lead
 calculations with different tail estimates. See both new reports.
 Next try construction with projected measures. No milestone
 closure, external validation or physical discovery.
+
+E60 · 26 December 2026. E59 advanced the necessary bounds.
+Construct a positive high-spin spectrum using the E20 rational
+vacuum images and Gauss–Legendre quadrature per unit interval
+in s=√V, with the denominator cutoff growing in both j and s.
+E21 fails at high temperature for fixed j. Address both E20
+limits and the E22–25 spacing failures. First test j=23–99
+against E59 signed projections, both required intervals and
+E58 trace fractions at (0.21,1.9). Reserve (0.22,1.84) and
+(0.165,2.1) before solving. Enclose omissions. Check all
+205 budgets on the high contribution and the residual
+125-equation problem. If any upper bound fails, separate
+an exclusion of this family from a universal obstruction.
+If only the finite-support trial fails, assess the infinite
+spectrum separately. Cap 1800 solver seconds.
+
+E60 outcome. Both limiting estimates passed isolated analytic
+challenge. All 3,424 spin projections and all 205 high budgets
+passed. The repaired low solution is positive with real weights.
+It fails the E58 held equation by about −8.544×10⁻⁷ of the budget.
+The next question concerns every low completion of this high
+choice. Retire this specific fit. See einstein_packet_20261226.md.
