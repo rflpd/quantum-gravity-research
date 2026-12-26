@@ -2832,3 +2832,40 @@ The lead ran 32 tests and two inverse computations using under
 400 aggregate solver CPU seconds including preliminary tests.
 Next explore higher moments on the compact range. A positive
 modular input with sufficient slack has not been found.
+
+E137 design · The previous turn made progress. In the E136 framework,
+try replacing the 3<t<37 signed region conditional on an alternative
+exact modular input with a uniform positive density. Use unit
+barycenters and reserve one controlled unit around each of 35
+Chebyshev zeros per length-0.1 block. Correct moments of degrees
+one through 35 continuously in the input. Use the nominal cumulative
+mass rounded at each block boundary to keep all labels fixed, even
+as the input changes. Keep a separate high tail from near 38 using
+E135. Seek a sufficient density per dω of at most 10^9. Compare
+the cost against E121 and E15. This does not give a modular input
+with such a floor. Budget 180 CPU seconds and two isolated checks.
+
+E137 candidate control · The single-reserve estimate by sup norms
+missed the 35-column factor in the derivative bound. Retain that
+failure. Use 64 equal subcells around each Chebyshev node, centered
+symmetrically, with a common displacement ≤10^-5 per cluster. The
+odd part of the derivative error cancels. The new coarse cost is
+0.31372 and the image radius below 9.27·10^-6. The moment error
+bound for the compact region uses a transport cost rather than
+the total input mass. E138 design · Close this selector with
+E136 using a t² plus t^36 majorant. Use a protected band through
+3, compact quantiles to near 38 and E135 beyond. Check every
+spin row and the moving cut at a nominal grid endpoint. Include
+the direct anchor density and convergence of thermal sums.
+
+E137–138 result · The clustered selector passes. An isolated reviewer
+also recovered one reserve by changing the norm and using variation.
+A second internal review checked the modular map conditionally.
+The E138 floors suffice by Schauder under E136 assumptions. No
+qualifying positive modular input has been found.
+
+E139 · Compare the floor with the two E15 tests and independently
+check E132. The two scalar packets plus floor pass both thermal
+tests but fail spin 13 by over 26 orders of magnitude. See
+docs/einstein_blocks_20261226.md. All 27 targeted tests passed.
+Strategy review at E139 moves to the positive input problem.

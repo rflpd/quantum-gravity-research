@@ -1,0 +1,141 @@
+E137 isolated internal referee | 26 December 2026 | First verdict
+
+Conditional pass. Schauder closes the simultaneous image map. I use the
+hypothesized even exact input with finite thermal variation at each
+positive height, the E135 transform and E136 linear lift (including their
+continuation hypotheses), and the assumed continuous selector. W1 means
+total transport cost for equal finite masses in the rescaled coordinate.
+Neither existence of this positive input nor the selector is proved here.
+The signed E108 example does not qualify.
+
+Ball and floor
+
+Take continuous even images on closed spin rays t >= j = |J| with
+bounded continuous quotient by
+    B(t) = t^2 max(1,(t/3)^34),
+extended at scalar zero. Use the closed convex ball of quotient sup
+radius r = 2e-38. E136 applies using the band restriction alone since
+B=t^2 there (one can extend D/t^2 constantly above 3 on band rows).
+Thus TV(sigma) <= 3.1e32 r = 6.2e-6. For t>3 the induced density
+costs <= 6000 sqrt(t) TV by the E109 argument without the direct term.
+The direct scalar density Q on [6,9] is a polynomial in x=sqrt(t).
+On [sqrt(6),3] its Lebesgue L1 norm is <= (3/2) TV since
+domega=2 dx/x and this seed is disjoint from the band. The shifted
+Legendre reproducing kernel has sup <= 449^2/(3-sqrt(6)) by summing
+the normalized squared endpoint values. Thus sup |Q| < 4.
+
+On 3<t<=39 the sum of absolute density changes is <2400
+(r B(39)<2300). On t>=37 both B/H and sqrt(t)/H decrease, since
+in x=sqrt(t) the polynomial log derivative is at most 74.5/x
+against 2 pi sqrt(10.5). H(37)>3e46. Thus the corrected density
+rho=f+D+R sigma+sigma on the open region is >=0.0025 H above
+37 and >=0.99e9 throughout the block region through 39, per domega.
+All changes admit a common thermally integrable absolute envelope.
+
+Labels and endpoints
+
+Count 7*350 + 2 sum_{j=4}^{37} 10(38-j) = 14350 signed blocks.
+Use identical choices on opposite signs. For each row start at
+a=max(3,j), excluding the protected band. Every nominal increment
+has mass >=0.1e9/39, so rounded cumulative labels strictly increase.
+Through 39 the primitive perturbation is <19200 since the row
+domega length is <= 2 sqrt(39/3)<8 by t+j>=3. Moving 0.001 either
+way from any nominal positive step sweeps >=0.001*0.99e9/39>25000
+corrected mass. This covers rounding as well. The actual endpoints
+therefore move by <0.001, the last exceeds 37, and each affine map
+u=m+h x from [-1,1] has 0.049<=h<=0.051. The pulled back density
+is >=0.049*0.99e9/39>1.2e6 per dx. The labels are fixed independent
+of D. Primitives converge uniformly on compact intervals under norm
+convergence of D by the same lift bounds. Their inverses vary
+continuously by the common lower slope. Restricted rescaled measures
+vary weakly continuously (also in L1 for densities by continuity of
+translation and dilation in L1).
+
+Endpoint precaution. A selector on the closed interval alone could
+put a node at t=3. For block measure mu of fixed mass N, choose a
+fixed s<1 sufficiently close to 1. Add to mu a polynomial density P
+of degree <=35 determined by
+    integral x^k P dx = (s^(-k)-1) integral x^k dmu,  0<=k<=35.
+The Lebesgue Gram matrix is positive definite. Uniformly in D the
+right sides tend to zero since moments cost <=N. Choose sup |P|<1/8
+and (1-s)N<1/2. This is continuous, preserves mass and leaves the
+selector floor. Select for mu+P dx and multiply nodes by s. Moments
+now match mu exactly and all nodes are interior. Total W1 against
+mu is <=3+(1-s)N+2 sup |P|<4 by moving nodes and transporting
+the zero-mass correction. No uniform bound on N across inputs is
+needed. If already interior one can use 3 directly.
+
+If the specified floor allows additional singular positive mass,
+use inverse cumulative with atoms split in label order, including
+any unprotected mass at j>3. The same displacement proof uses left
+and right primitives. Inverse continuity follows from the lower
+slope, and integration over fixed label intervals gives weak
+continuity even across a split. For a density-only selector first
+retain 1.2e6 dx and smear the residual by a continuous probability
+kernel supported within epsilon of each point (normalized triangular
+kernel clipped at the endpoints). This costs <=N epsilon and depends
+continuously in uniform density on weak input. In the polynomial
+system subtract the smeared full moments instead of the original
+moments from the target s^(-k) moments. The extra discrepancy is
+<=35 N epsilon. Choose epsilon small enough for the same 1/8 bound
+and N epsilon<1/4. The cost remains <4. Tail cells of zero width
+make zero error, and split endpoint mass only increases the mass
+available in the E135 width inequality.
+
+Self-map estimate
+
+Use selected atoms minus corrected mass in each block. For the E135
+cosine product Phi subtract its degree 35 Taylor polynomial at x=0.
+The derivative of the remainder costs <=sup |d_x^36 Phi|/35!.
+Using the given derivative estimate and total W1, the block integral
+therefore costs at most
+    4 * 36 * (4 p^2 h t/q^2)^36 / 72!.
+This uses transport on the remainder, with no multiplier N.
+Include 2|S|/q<=2, zeta(72)<2 and t^36/B<=3^34. The entire
+block quotient costs at most
+    4 * 14350 * 4 * 36 * (160 * 0.051 * 3)^36 / (9 * 72!)
+    < 2e-48.
+For the unit barycenter tail starting at the last actual boundary
+or j for j>=38, E135 applies with lower cutoff 37 on every row.
+Its quotient bound is <=(C/8)1200 I_2(37)<1.2e-38 using
+I_2(37)<3.2e-44 from the stated integral estimate, p^2<40 and
+zeta(4)<1.1. The sum lies strictly inside the ball.
+
+Compactness and exactness
+
+Truncate q uniformly using the q^-72 and q^-4 bounds. Tail cells
+starting above L cost <=(C/8)1200 I_2(L) uniformly. Keep fixed
+finite label prefixes covering all possible starts <=L by integrating
+the common upper measure through L and allowing one extra cell per
+row. Only j<=L contribute there. Each fixed tail label has uniformly
+bounded support by width <=1 and bounded starting boundary. Its
+endpoints, measure and mean vary continuously as above, adding the
+fixed last cumulative label when applicable. For retained terms on
+compact output sets subtract the constant and linear input terms of
+the scalar small-t expansion before dividing by B. The resulting
+kernel extends continuously by the cosine series. Weak continuity
+then gives uniform convergence there, and bounded masses on compact
+input supports give equicontinuity. At output infinity the undivided
+integral costs at most twice the fixed mass for each retained term,
+so the quotient vanishes uniformly, including large spins. Thus
+finite truncations are continuous with relatively compact range in
+the strong norm. Their uniform limit is continuous and compact.
+Schauder gives existence, without a uniqueness claim.
+
+The finitely many blocks also satisfy E135's grouped coset convergence
+by mass and first moment cancellation (finite sum of mass times
+squared width). The tail uses its summable squared widths. Absolute
+grouped image bounds are polynomial times t^2 and integrable at
+every positive thermal height by t domega=d sqrt(t^2-j^2) and
+t>=(j+sqrt(t^2-j^2))/sqrt(2). This works locally uniformly at
+both modular arguments and leaves no extra edge or origin atom.
+Tail atoms beyond L cost at most the common thermal envelope beyond
+L-1 by Jensen. Thus there is no escape of thermal mass. Finite
+blocks and finite tail prefixes on bounded sets ensure local
+finiteness. At the fixed point the image is D, the lift cancels
+its band effect with zero net threshold, and the identity errors
+subtract exactly rho outside the band. The unit vacuum, protected
+scalar count at 11/4 and empty remainder through 3 are unchanged.
+Only positive integer counts on integer spins survive elsewhere,
+with collisions allowed and t>=j. This is conditional exact modular
+invariance of the trace, with no claim of a CFT realization.

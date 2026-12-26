@@ -551,3 +551,10 @@ An aggregate cancellation bound does not apply to individual modes.
   survival function before differentiating. Track the threshold
   and total variation costs separately. A large inverse coefficient
   bound can hide a small functional norm after integration.
+
+- E137–139. Keep cumulative integer labels fixed when moving block
+  boundaries. Bound the Taylor remainder by total transport cost
+  to avoid a factor of the number of states. A failed sup bound
+  may improve under an orthogonal basis and a variation estimate.
+  Check every scalar control against an untouched spin row before
+  investing in additional temperature tests.

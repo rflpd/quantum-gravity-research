@@ -111,16 +111,20 @@ before discretization. The contraction estimate is below 0.373.
 There is still negative scalar mass on (3,3.05] and a signed
 continuum in the compact region 3<t<37. Milestone 1 remains open.
 
-**Decision.** Major-result review at E136. Focus on the compact
-region. Seek a sufficient quantitative condition on an alternative
-modular input there for simultaneous integer replacement. Test
-higher moment matching with continuous dependence on the trial
-density, including moving cells and spin edges. Check whether
-the required positive margins are compatible with the E121 and
-other thermal ceilings before optimizing a new base. Compare
-against the E108 negative interval and E119 failure. Do not
-repeat simple tail rounding to cure low signs. Review by E146,
-on a major finding or after three consecutive uninformative
+[E137–139](einstein_blocks_20261226.md) give a sufficient density
+condition for simultaneous integer replacement at fixed charge.
+The continuous input must already solve full modular invariance.
+The two-moment control fails E132 at spin 13.
+
+**Decision.** Major-result review at E139. The priority is to
+construct or exclude a positive modular input with the E138 floors.
+Test necessary spinning and scalar constraints together, including
+the mandatory high-spin population. Seek either a separating
+functional valid on all remaining support or a modular correction
+with controlled signs on the compact region and the tail. Failure
+of the floor alone would leave the general milestone open. Avoid
+further selector refinements until an input needs them. Review by
+E149, on a major finding or after three consecutive uninformative
 experiments. Check prior work before novelty claims.
 
 ## Progression and decision rule

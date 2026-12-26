@@ -1,0 +1,73 @@
+E137 | First independent verdict | 2026-12-26
+
+PASS for the stated normalized cell, counting atoms with multiplicity.
+There is a continuous labelled choice with Euclidean norm of the 35
+displacements at most 0.0001 and total absolute transport cost < 1.001.
+
+Let h = 2e-6, n = 35, theta_j = (2j-1)pi/70 and c_j = cos(theta_j)
+for j = 1,...,35. The endpoint clearance is 1-cos(pi/70) > 0.001
+and the minimum spacing is 2 sin(pi/35) sin(pi/70) > 0.008.
+The disjoint width-h uniform units centered at c_j consume density
+500000 on their intervals. The residual positive atomless measure
+dominates 500000 dx, even if the input also has a singular part.
+Its continuous strictly increasing cumulative mass cuts it into N-35
+consecutive unit pieces of widths at most h. Each barycenter lies
+strictly inside its piece. Take these and the c_j as initial sites.
+
+Write F_k(x) = integral from 0 to x of T_k(t) dt, 0 <= k <= 34.
+Let e_k be the input integral of F_k minus the initial sum. For any
+unit piece with random coordinate X in [a,b], mean m and width w,
+E[(X-m)_+] = E[(m-X)_+] <= w/4
+by Cauchy-Schwarz and Var(X) <= E[(X-(a+b)/2)^2] <= w^2/4.
+Subtract T_k(m)(X-m) from F_k(X)-F_k(m) before averaging. On each
+side of m the absolute remainder is at most |X-m| times the variation
+of T_k on that side. Thus the absolute error is at most
+(w/4) Var_[a,b](T_k), where Var here denotes total variation.
+The residual intervals partition the cell and the reserve intervals
+are separately disjoint. Count both layers. Since cos(k theta) has
+variation 2k on [0,pi], |e_k| <= 2(h/4)(2k) = h k, including e_0 = 0.
+
+Use Euclidean norms. Put
+  G_k(d) = sum_j [F_k(c_j+d_j)-F_k(c_j)],   A_kj = T_k(c_j).
+Summing cos(l theta_j) gives zero for 1 <= l <= 68 by the finite
+cosine sum. Hence AA^t = diag(35,35/2,...,35/2) and
+||A^{-1}|| = sqrt(2/35). With S = sum_{k=0}^{34} k^2 = 13685,
+  ||A^{-1}e|| <= h sqrt(2S/35) < 5.6e-5.
+
+On the closed ball of radius r = 1e-4 all shifted sites are interior.
+Since |T'_k| <= k^2 by the sine multiple-angle bound, entry (k,j)
+of DG(d)-A has magnitude <= k^2 |d_j|. The Frobenius bound gives
+  ||A^{-1}(DG(d)-A)|| <= sqrt((2/35) sum_k k^4) ||d||
+                       <= 34 sqrt(2S/35) ||d|| < 5700 ||d||
+for d nonzero, with zero bound at zero. Therefore
+  H(d) = A^{-1}[e - (G(d)-Ad)]
+is 0.57-Lipschitz on the ball. Integration along the radius gives
+  ||H(d)|| <= 5.6e-5 + 2850 r^2 = 8.45e-5 < r.
+Its unique fixed point there solves G(d)=e. In particular sum_j d_j=0
+from k=0. Mass and the F_k span the required tests through degree 35.
+Couple each piece to its final site. The residual cost is at most
+sum w/2 = 1. The reserve cost is at most 35h/2 + sqrt(35) r, by the
+triangle inequality. These are total costs without dividing by N.
+
+Continuity and boundaries. Subtracting the fixed reserves is weakly
+continuous. At every admissible input, weak convergence of residuals
+gives uniform convergence of their cumulative masses by atomlessness,
+monotonicity and a finite grid. The inverse cumulative functions then
+converge uniformly (inverse Lipschitz constant <= h). Integrating each
+inverse over its fixed unit mass range gives continuous barycenters.
+Thus e is continuous. The fixed points differ by at most
+sqrt(2/35) ||Delta e||/(1-0.57), so every label is continuous.
+Coincidences give integer multiplicities. Compactness and fixed finite
+mass preclude escape, and all sites stay interior at admissible limits.
+There is no claim of uniform endpoint clearance for residual sites.
+
+For continuously moving physical endpoints L<R, use x=(2t-L-R)/(R-L).
+Weak continuity passes through this normalization by local uniform
+convergence of the affine maps on the cells. If restricting a varying
+ambient measure first, atomlessness at the limiting endpoints suffices
+for continuity of restriction under weak convergence, by squeezing the
+boundary strips to zero mass. This also gives continuity of fixed-rank
+quantile endpoints when the limiting cumulative function is strictly
+increasing there. The normalized density bound and fixed integer cell
+mass must still hold. Mapping back preserves polynomial degree and
+multiplies distances by (R-L)/2. Degenerate cells are outside the claim.
