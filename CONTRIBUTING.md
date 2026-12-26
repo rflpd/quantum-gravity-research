@@ -1,5 +1,8 @@
 # How to work together
 
+Read [licensing and credit](docs/COLLABORATION.md) before submitting work.
+Anyone can fork the repository and open a pull request.
+
 New collaborators can [choose a challenge](docs/JOIN.md) or run
 `python scripts/contribute.py list`. For isolated review, use only
 the supplied brief, permitted inputs and applicable operating rules.

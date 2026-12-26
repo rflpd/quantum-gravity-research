@@ -1,0 +1,24 @@
+version = 1
+
+# Default terms for original project material. See LICENSE.md for exceptions.
+# Keep data/ and raw execution logs out of these mappings.
+[[annotations]]
+path = [
+  ".gitignore", "requirements*.txt", "config/**", "native/**",
+  "scripts/**/*.py", "scripts/**/*.jl", "scripts/**/*.cpp",
+  "scripts/**/*.c", "scripts/**/*.inc", "scripts/**/*.sh",
+  "tests/**/*.py", "docs/**/*.json", "docs/**/*.yaml"
+]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Project Einstein contributors"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = [
+  "*.md", ".github/**/*.md", "docs/**/*.md", "docs/**/*.txt",
+  "scripts/**/*.md", "scripts/review/e91/verdict.txt",
+  "scripts/review/**/FIRST_VERDICT.txt", "CITATION.cff"
+]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Project Einstein contributors"
+SPDX-License-Identifier = "CC-BY-4.0"
