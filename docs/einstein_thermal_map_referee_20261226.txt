@@ -1,0 +1,108 @@
+E148   Isolated first verdict before feedback   2026-12-26
+
+Conditional PASS for diagonal invariance, assuming the supplied inverse
+and continuous selector, with W1 the unnormalized transport cost of the
+whole block. No angular or spin conclusion. If "keeping diagonal" means
+keeping the numerical function for every y, that stronger claim fails
+by uniqueness of the Laplace transform (first tilt by any positive
+temperature to get finite measures).
+
+Use real continuous functions on [0,infinity) with finite sup norm
+after division by (1+t)^37, a Banach space. Use its closed convex ball
+of radius 1e-99. Extend sigma by zero outside A, as a density. Then
+||sigma||_infty <= 1e-48 4^37 and |H sigma| <= 3p ||sigma|| < 4e-25.
+Write q = D + H sigma. Thus q = -sigma on A. On the open upper region
+rho = f + q is locally integrable by thermal finiteness and these bounds.
+
+Moving cuts
+
+Put X(b)=max(1,b/11). The term of index 40 in the I0 series gives
+f(u) >= 4e17 X(u)^40 a.e. above 3, since
+.04 (p^2 5.25*11)^40/(40!)^2 > 1e36.
+Also |q(u)| <= 5e-25 X(u)^37, so rho >= 3e17 X(u)^40.
+Its cumulative integral R from 3 is continuous, strictly increasing
+and unbounded. For each original cut b in [k,k+1] take N(b) the nearest
+integer to the original cumulative integral with fixed tie rule.
+N(3)=0. These labels strictly increase since each original block has
+mass >= 4e17 X(k)^40/(1000k). Use one label at each shared endpoint.
+
+|R(b)-N(b)| <= 1/2 + 11*5e-25 X(b)^38.
+On either side of b within h=1e-6/k and above 3, u >= .99b, hence
+rho >= 1e17 X(b)^40. For b other than 3 the left interval fits.
+Each side gives mass >= 1e11 X(b)^40/k, larger than the discrepancy
+since k <= 11 X(b). Therefore |R^{-1}(N(b))-b| <= h, also at
+integer endpoints with either adjacent k. The first cut stays at 3.
+
+Every moved block from strip k has half-length a between .00049/k
+and .00051/k. Throughout it rho >= 1e17 X(k)^40, so the pullback
+to [-1,1] has density >= a 1e17 X(k)^40 > 1e6. Its integer mass
+is the fixed label difference. The moving cuts vary continuously
+since R varies locally uniformly and is strictly increasing. For each
+fixed block the pulled measures vary weakly continuously by dominated
+convergence against continuous tests, using local integrability of f,
+bounded perturbations and null endpoint masses. This also gives W1
+continuity on the compact interval at fixed mass. Even L1 continuity
+of pulled densities follows by local continuous approximation of f in
+L1 and affine change of variables. Fix a selector for each mass.
+All labelled nodes in each fixed block thus vary continuously.
+
+Kernel error and fixed point
+
+Let E_B be the counting measure minus rho du on a moved block B.
+Its moments through 35 vanish and transport cost is <= 3a. For
+K(t,u)=p J0(2p sqrt(tu)),
+|partial_u^36 K| <= p (p^2 t)^36/36!.
+Indeed termwise differentiation of the entire series gives this
+prefactor times the normalized order-36 Bessel function, an average
+of exp(i 2p sqrt(tu) s) with probability weight proportional to
+(1-s^2)^(36-1/2) on [-1,1], also at zero by continuity.
+Subtract the degree-35 Taylor polynomial at the midpoint. Its residual
+has Lipschitz constant <= sup|partial_u^36 K| a^35/35! by Taylor
+on the first derivative. Consequently
+sum_B |H E_B(t)| <= C t^36,
+C <= 3000 p (p^2*.00051)^36 (3^-35 + 3^-34/34)/(36! 35!)
+  < 1e-153,
+using sum_{k>=3} k^-35. A probability-normalized W1 alone would
+insert an uncontrolled block mass here.
+
+The sum defines a self-map T. Strip tails vanish uniformly in weighted
+norm by the same convergent series. Each finite part is continuous
+in D uniformly on compact t intervals by the block continuity and
+joint kernel continuity. Its images are equicontinuous there by
+uniform kernel continuity on compact rectangles and fixed finite
+block masses. The absolute bound above divided by (1+t)^37 tends
+uniformly to zero at infinity, including for partial sums. Hence T
+is norm continuous with relatively compact image by Arzela-Ascoli
+and tail control. Schauder gives an actual D=T(D).
+
+Thermal check
+
+Write L_y m = integral exp(-p y t) dm. For y and 1/y in [c,1/c],
+0<c<1, the sum of absolute thermal contributions from nodes and
+rho in strips k>=n is bounded by
+(1+exp(p c)) integral_{n-1}^infty exp(-p c u) rho(u) du
+(for n>=4), by equal block masses and diameter <1. This tends to
+zero uniformly in D by the f and q bounds. Thus E=sum E_B is
+thermally absolutely integrable. For each finite block the kernel
+Laplace integral gives L_y H E_B = y^-1 L_{1/y} E_B by Fubini
+and the J0 series (absolute integrated series finite on bounded u).
+Sum after transforming using C t^36 exp(-p c t) on the left and
+the thermal tail on the right. Hence L_y D = y^-1 L_{1/y} E.
+The same transform identity applies to compact sigma.
+
+The full change from the original measure is
+E + D dt + sigma dt + (H sigma) dt,
+since the last three densities cancel on A. Each pair has invariant
+sqrt(y)-weighted Laplace sum. The signed vacuum at -5.25,-4.25,-3.25
+and all original integer atoms at or above 2.75 stay fixed. New unit
+nodes lie strictly above 3, collisions add integer multiplicities,
+and only finitely many finite blocks meet any compact set. There
+is no residual continuum or boundary atom.
+
+Checks on the limit argument
+
+A single unit mass at u gives the paired thermal expression
+sqrt(y) exp(-p y u) + exp(-p u/y)/sqrt(y), confirming the factors.
+In contrast ceil(exp(p n)) units at n converge vaguely to zero
+while retaining thermal weight tending to one at y=1. The uniform
+thermal tail proved above excludes that failure here.

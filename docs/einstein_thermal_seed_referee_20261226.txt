@@ -1,0 +1,79 @@
+E147 | Isolated first verdict | 2026-12-26
+
+CONDITIONAL PASS for the thermal measure. The stated density bounds hold
+on (3,11] and (11,infinity). At t=3 the specified indicator convention
+gives density zero. A literal pointwise claim there fails for that
+representative. The right limit exceeds 4e17 and the density can be
+redefined at 3 without changing the measure.
+
+I used only the supplied brief, quota guard and review skill. No feedback,
+project evidence or solver was used. I take the input bounds, interval
+positivity, inverse and exact truncated polynomial identity as hypotheses.
+I round the 18 weights with positions fixed. The L1 bound is on A.
+
+Correction and symmetry
+
+Write r=H(V+sigma)-q, delta=rounded P minus P, and
+S=sigma+delta-1_A l dt. Then ||delta||_TV <= 9. The corrected candidate
+is mu'=HV+(I+H)S. On A its continuous part has density
+r+Hdelta-l-H_A l=0 by the stated equation. Atoms in A survive with
+positive integer weights. Reversing the definition of delta would
+require reversing its sign in both source equations.
+
+With L_b M = integral exp(-p b t) dM(t), b>0, integration of the
+kernel on t>=0 gives b^(-1) exp(-p u/b). Indeed the series term
+p(-p^2 u t)^k/(k!)^2 integrates to b^(-1)(-p u/b)^k/k!.
+Absolute term integrals sum uniformly for u in compact support,
+including negative u. Thus for F=V+S,
+L_b(V+mu') = L_b F + b^(-1) L_(1/b) F.
+This gives exact weight-one thermal symmetry including the vacuum
+whose transform is exp(p a b)(1-exp(-p b))^2. It requires no iterated
+H integral on a growing density.
+
+Remainders
+
+For the first N terms (k=0 through N-1), X >= p^2 |tu| and
+X < (N+1)^2, the absolute kernel error is bounded by
+B(N,X) = 7 X^N / ((N!)^2 (1-X/(N+1)^2)).
+This follows by the consecutive term ratio and works for either sign
+of u. With 6.28<p<6.29 and p^2<40, integer comparisons give
+
+ B(156,1320) < 1e-64     A against rounded-weight changes
+ B(156,360)  < 1e-152    A against A
+ B(760,35640)< 1e-262    t<=81 against |u|<=11.
+
+Let T be the 156-term kernel operator. Subtracting the polynomial
+equation from the full one yields
+ (I+H_A)(l-l0)=r+(H-T)delta-(H_A-T_A)l0.
+Consequently
+ ||l-l0||_inf <= 1e51 (1e-81 + 9e-64 + 8.2e16 * 1e-152) < 1e-12.
+Hence ||l||_1 <= 8.2e16 + 3e-12. For t>=0, |J0|<=1 on real
+arguments gives |Hdelta-H_A l| <= p(9+||l||_1) < 5.2e17,
+where the integral over A is now evaluated also outside A.
+
+Density
+
+For 3<t<=11 the density is 1e18+r+Hdelta-H_A l,
+at least 1e18-1e-81-5.2e17 > 4e17. This includes the q subtraction
+at 11. For t>11 both local background terms disappear.
+
+Put z=2p sqrt(a t). For 11<t<=81 the 760-term positivity assumption
+implies H(V+sigma) > .05 p I0(z) - 2e-162, since the error is at most
+(4+1e100+.05) B(760,35640). This covers truncating the comparison
+term as well as keeping it exact. The k=47 term alone gives
+I0(z) >= (6.28^2 a 11)^47/(47!)^2 > 1e38.
+Thus .01 p I0(z) absorbs both errors, leaving more than .04 p I0(z).
+
+For t>=81, z>250 and sqrt((a-1)/a)<.9. From the angular integral
+for I0 restricted to [0,.1], I0(z)>=exp(.995 z)/(10 pi).
+The negative vacuum term relative to the leading one is bounded by
+ 2 I0(z sqrt((a-1)/a))/I0(z) <= 20 pi exp(-.095 z) < .01.
+The third vacuum term is positive. Also
+ I0(z) >= (6.28^2 a 81)^129/(129!)^2 > 1e109.
+The remaining signed source on nonnegative u costs at most
+p * 1e100 + 5.2e17 < .01 p I0(z). The density therefore exceeds
+.98 p I0(z) throughout this tail.
+
+The numerical power comparisons above were checked by integer
+arithmetic. This verdict establishes the implications only. It does
+not certify the supplied data or imply angular consistency.
