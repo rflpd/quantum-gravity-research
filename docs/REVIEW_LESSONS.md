@@ -508,3 +508,14 @@ An aggregate cancellation bound does not apply to individual modes.
   final rounded coefficients over the full interval and account
   for direct atoms. For continuous measures round a lower count
   bound down. The integer ceiling requires integer counts.
+* For mixed spin inputs keep the full unanchored responses.
+  Store the normalization point of each polynomial and mark
+  whether the threshold constant is included. The spin-three
+  edge is a separate point. Test all scalar columns against a
+  different expansion before relying on an extension.
+* A tight estimate of a relaxed problem may still be far from
+  the real objective. E113–115 bracketed the moment-only cost
+  to within 0.63%, then independent density signs increased
+  the necessary variation more than 57 times at fixed count.
+  Use a different observation type as a holdout before another
+  optimization. Once used to design a test, retire the holdout.

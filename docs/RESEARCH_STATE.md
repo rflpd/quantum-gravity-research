@@ -1,5 +1,21 @@
 # Research State: Start Here
 
+## 26 December 2026 — Project Einstein, E111–115
+
+Start with docs/einstein_spin_control_20261226.md, the E111
+conventions in docs/einstein_spin_cost_20261226.md and the
+decision in docs/project_einstein.md. At fixed first level a
+near-minimal continuous repair passes 17 finite equations
+and restores the E29 scalar mass. The same solution is negative
+in both spinning sectors at t=3.05. The extra positivity tests
+rule out all inputs at that cost even with free low spins.
+These statements concern a restricted family, conditional
+on E28. No full positive modular spectrum, quantization or
+physical discovery. Next test the external support restriction.
+All 18 point checks are exposed. Review reset at E115.
+37 targeted tests passed. Guard on resume and watcher for
+long work. No guest or outside jobs.
+
 ## 26 December 2026 — Project Einstein, E108–110
 
 Read docs/einstein_edge_floor_20261226.md, the E110 scalar test

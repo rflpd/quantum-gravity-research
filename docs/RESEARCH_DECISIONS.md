@@ -2468,3 +2468,66 @@ lower bound remains 7.49·10²⁵. The moving-band step uses the real
 E15 lower bound rounded down. No exclusion for low spinning
 populations or arbitrary modular completions. Check the spinning
 columns next. One experiment since the E109 review.
+
+E111 design · Test the frozen E110 functional on the whole
+retained band including both signs of spins one and two and
+the spin-three edge. Expose the E28 inverse once to tabulate
+unanchored threshold, scalar responses and three independently
+necessary boundary signs. If the spinning rows escape, test
+positive combinations with the boundary rows. If they fail,
+extend the input cost comparison to external spins one and two.
+Use the same E109 correction and local solver cap.
+
+E111 outcome · The frozen E110 test has a positive response
+to spin one throughout the low band. The E15 thermal weight
+caps its gain. With scalar exterior only it still needs
+variation above 4·10²⁵. E112 design · Test positive polynomials
+adapted to all low inputs, then also arbitrary signed exterior
+spins one and two. E113 design · At the fixed scalar count
+try a matching upper bound for the finite moment test itself.
+Require exact threshold, all 13 moments represented together
+by a positive measure and three positive edge densities.
+Avoid negative atoms in the external input. Record the budget,
+challenge a separate observation and distinguish a finite
+control from an actual spectrum.
+
+E113 fit frozen · Seven exterior intervals as in
+scripts/einstein_spin_control.py with width parameter 10⁻⁴.
+The 17-row solve is positive after preconditioning. Check
+E29 scalar mass on (3,3.05] first, then density by spin at
+3.01, 3.05, 3.1, 3.25, 3.5 and 4. A negative point plus
+continuity rejects the candidate. Also bound the compact
+seed using the same weighted Gram form as E108.
+
+E112 outcome · The optimized scalar-only and spinning exterior
+tests require variation above 2.25·10²⁶ and 7.88·10²⁵ respectively,
+for every retained band, using E15. E114 design · Close the
+finite-test bracket for E113's fixed retained count. Search
+for a positive scalar polynomial certified on all X by local
+Bernstein coefficients. Enclose the response on every exterior
+input interval and compare against the E113 control. Keep the
+held-out energy test separate.
+
+E113 holdout outcome · E29 narrow mass is now positive but
+both spin densities at 3.05 and the scalar density at 3.1
+are negative, with further failures. E115 design · Make the
+six previously held-out energies at spins zero through two
+available as full columns. Demand positivity there for the
+entire input family and test whether the resulting lower bound
+can reject all controls at E113's budget. Check the frozen
+candidate's signs by direct evaluation of the saved rows.
+No further tuning on these points counts as held-out validation.
+
+E114–115 result and major-result review · 26 December 2026.
+At fixed low count the moment and edge problem costs between
+1.123·10²⁷ and 1.130·10²⁷ in external variation. The E113
+solution meets the high-energy bound but fails the point tests.
+Adding the exposed checks forces >6.54·10²⁸ at fixed count and
+>3.34·10²⁸ with a free retained population. These lower bounds
+remain far short of excluding this family at every cost.
+They also provide no upper bound on the total allowable repair.
+The E114 unshifted Bernstein test failed and a small positive
+constant was needed. The 64-cell E115 signed-coefficient grid
+had unresolved negative local coefficients. Retain the simpler
+positive witnesses instead. Challenge exterior support before
+another solve. Zero experiments since this review.

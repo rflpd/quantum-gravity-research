@@ -118,7 +118,7 @@ def local_polynomial(values, spin, norm):
     return out
 
 
-def run(filename,n, probe_family=probes, collect=None, inspect=None, observe=None):
+def run(filename,n, probe_family=probes, collect=None, inspect=None, observe=None, inspect_operator=None):
     assert n == 225
     tab = coefficients(filename,n)
     print("coefficients ready",flush=True)
@@ -170,6 +170,8 @@ def run(filename,n, probe_family=probes, collect=None, inspect=None, observe=Non
     Le = inv*e
     assert sum(abs(v) for v in Le.entries()) < R("1e72")
     ze = 4-(c*Le)[0,0]
+    if inspect_operator is not None:
+        inspect_operator(U, Le, l, c, G, norms, diags, edge, mwk)
     cU = (c*U).entries()
     zs = [local_polynomial(cU[i*n:(i+1)*n],i,norms[i]) for i in range(3)]
     if inspect is not None:

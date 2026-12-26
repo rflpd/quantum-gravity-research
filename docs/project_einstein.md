@@ -63,16 +63,29 @@ low spectrum contains scalars only. At the fixed first level
 the necessary variation exceeds 2.58·10²⁶. This is a bound
 on a construction, with no exclusion of the full target.
 
-**Decision.** Test the E110 observable against all allowed
-spinning inputs in the retained band, including spin three
-at equality. Use a combined observation with E28's inverse.
-If these inputs evade it, exhibit the responsible interval and
-test it against an independent spin measurement. If they cannot,
-move the exterior seed itself beyond the scalar sector. Compare
-the variation required with the E109 sufficient budget after
-inversion. Retain the discrete integer target. Major-result
-review at E109. One experiment since, review by E119 or
-earlier on a major discovery.
+[E111–112](einstein_spin_cost_20261226.md) cover every
+retained spin and external inputs with |J|≤2 on [6,9].
+[E113–115](einstein_spin_control_20261226.md) bracket the
+fixed-count finite moment test within 0.63%. The constructed
+example fixes the sign of the first scalar mass but fails
+spin-resolved checks. Those additional checks raise the
+necessary external variation above 6.54·10²⁸ at the same
+count, or 3.34·10²⁸ with any retained band. These bounds
+apply only to this construction. They do not bound the full
+compact seed from above or resolve integrality.
+
+**Decision.** Test whether the [6,9] support choice causes
+the E115 cost. Evaluate both frozen witnesses on exterior
+inputs closer to 3, including their direct scalar moments.
+Use the existing columns where valid. Keep direct inputs
+away from the point probes or replace point tests by interval
+masses with the direct response included. Compare support
+choices at fixed total input variation and bound the full
+inverse contribution separately. Reserve an unexposed spin
+interval before fitting. Prioritize a transferable constraint
+over another improvement to the finite optimum. Major-result
+review at E115. Review again by E125 or earlier on a major
+discovery.
 
 ## Progression and decision rule
 
