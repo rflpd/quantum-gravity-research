@@ -1,0 +1,10 @@
+coefficients ready
+inverting
+inverse bound [2.15007e+44 +/- 9.37e+37]
+thresholds [7291685004.7682078654 +/- 1.20e-11] [-4.9114345525037780827e-12 +/- 4.78e-32] norm [2.81011015290723991e-32 +/- 1.54e-50]
+price, scale [-6476386863.0526 +/- 1.93e-5] [-2.3046736642520e+41 +/- 3.71e+27]
+band only [4.45341805217e+77 +/- 2.01e+65] TV upper [1.88752071293e+39 +/- 1.43e+27]
+anchor [+/- 2.85e+78] TV upper [4.77095760791e+39 +/- 4.27e+27]
+combined [+/- 3.24e+78] TV upper [5.08642087366e+39 +/- 9.83e+26]
+anchor variation upper [3.86341277147e+25 +/- 3.58e+13]
+center square [3.90312772244e+77 +/- 2.47e+64] center plus radii TV upper [1.76708545111e+39 +/- 4.95e+27]

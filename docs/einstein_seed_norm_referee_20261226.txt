@@ -1,0 +1,49 @@
+E108 | independent internal static review | 2026-12-26 UTC
+
+Exposure before first verdict
+User's brief including the proposed inequalities, AGENTS.md quota instructions, physics-certificate-review skill, the two named scripts einstein_seed_norm.py and einstein_band_response.py and the entire permitted einstein_repair_20261223.md (including its E27–30 results and discussion of earlier reviews). No other E108 conclusions or logs consulted. No agents, solver replay or git writes. E28 tabulation, reference operator estimates and finite solve taken as shared inputs.
+
+First verdict — conditional PASS. The stated combined square upper bound, with the other required gates in the supplied code and E28 hypotheses, suffices for TV < 6e39 uniformly in the allowed D. A zero-straddling enclosure is valid. No blocking defect found. The combined square alone controls the truncated band density. One also needs control of the direct anchor and of the errors in replacing the exact clearing solutions. The code supplies the anchor gate. This verdict concerns the specified sum of compact seeds, with cancellation in its band density, for every allowed extra image. It does not bound arbitrary alternative seed decompositions or establish any exterior claim.
+
+Proof and checks
+
+1. Work in the even sector. Let dμ sum the dω_j with multiplicities 1,2,2 on the three band rows, and dν=du/u on [6,9]. Spin 3 has only a measure-zero endpoint and there is no extra edge atom. Put z=(sqrt(t/3),1,1), ||f||_z=ess sup |f|/z. Then
+  ∫z dμ = 2 + 2 acosh(3) + 2 acosh(3/2) < 8.
+The threshold c has per-sign weights (-1,2,4), hence norm bounded by 2 + 4 acosh(3) + 8 acosh(3/2) < 17. The code's scalar c is the negative basis integral, and its spinning entries have multipliers 4j including both signs. No extra sign multiplicity belongs on the scalar atom or the anchor.
+
+Write l=P^{-1}M, d=P^{-1}D, L(u)=P^{-1}R(.,u), with P=I+R_band. For g=11/4, h=166000000000000000000 and scale s, the compact measure is
+  h δ_g + s Z dν - F dμ,
+  F = l + d + h L(g) + s ∫ L(u) Z(u) dν.
+Indeed the contribution -PF cancels M+D and the images of the two direct scalar seeds, leaving the desired atom. The threshold is
+  -6 + t0 - c(d) + h ζ(g) + s <Z,ζ>,
+  t0=-c(l),  ζ(u)=-1-c(L(u)).
+Thus s=(6-t0+c(d)-h ζ(g))/<Z,ζ>. This uses the true ζ in the denominator and the finite Z as profile. In particular there is no extra direct threshold from D by hypothesis.
+
+2. Use subscript N for the 225-mode truncation (0 through 224). The supplied E28 bounds cover g and all of [6,9]. As a tail-size check, replacing π by 22/7 in the E28 majorant with X=16π²·3.08·9 gives 1000 X^225/(450! (1-X/(451·452))) < 1.33e-178. With δ=1e-175 the operator error is at most 8δ, the source errors at most δ. The finite inverse gate 1+8 Σ|U_ij|<1e45 uses normalized synthesis bounded by z and analysis bounded componentwise by 8 in this norm. Thus ||P^{-1}||<2e45 by Neumann. The coefficient sum gates on l_N and the matrix for L_N give norms <1e72 since each normalized input power is at most one. For either solution the residual estimate is
+  ||l-l_N||_z, sup_u ||L(u)-L_N(u)||_z ≤ 2e45 (δ+8δ·1e72) < 2e-57.
+Consequently both threshold errors are <3.4e-56, safely below 1e-50. No truncation regularity for D is needed. On the scalar row t/z=sqrt(3t)≤3 and elsewhere t/z≤3, so
+  ||D||_z ≤ 3 exp(11 sqrt(3))·1e-290 < 6e-282,
+  ||d||_z < 1.2e-236,   |c(d)| < 2.1e-235.
+The price ball covers the latter by 1e-200 and the two threshold errors by (1+h)·1e-50. Reusing a symmetric Arb error ball in the two subtractions is safe by interval inclusion.
+
+3. The external basis is ψ=(sqrt(u)/3,(u/9),...,(u/9)^224). Let J be the Gram matrix of (1,ψ) in dν. Its exponents in sqrt(u)/3 are 0,1,2,4,...,448. The constant moment is log(3/2), and every positive exponent k uses ∫u^(k/2) dν divided by 3^k. The largest sum 896 is covered. In coefficient notation Z=(-1,-c L_N), so Z represents ζ_N. Then col=J Z^T includes the constant's contribution to every moment, and col[1:] gives exactly ∫ψ Z dν. N in inspect is the freshly recomputed <Z,Z>, with 2e-32<N<3e-32. This is the appropriate center despite ignoring the padded norm argument. Cauchy–Schwarz gives
+  ∫|Z| dν ≤ sqrt(log(3/2) N) < sqrt(N),
+  |<Z,ζ>-N| ≤ sqrt(N)·1e-50 < 1.74e-66.
+The 3e-66 radius suffices and the denominator stays strictly positive. The scale ball encloses the exact s. Its gate |s| sqrt(N)<4e25 controls direct anchor TV and the anchor factor in the truncation error. The separate |price|<7e9 gate is consistent and would also suffice with the norm bounds and a slightly relaxed TV allowance.
+
+4. For band synthesis Φ put F_N=Φ(B+sA), where B=l_N+h L_N ψ(g) and A=L_N col[1:] in coefficient notation. The common minus sign of the clearing density disappears in its square. The scale is the same exact s as above, so no extra scale approximation or small-denominator loss remains.
+
+The matrix W is Φ's Gram for dμ/z. On the scalar row x=sqrt(t/3), φ_i=x^p with p=max(1,2i), dμ=2 dx/x. Therefore W_ij=2∫_0^1 x^(p+q-2) dx=2/(p+q-1), finite even at i=j=0. On spin j>0, v=acosh(t/j) gives dμ=2 dv and z=1. Twice the cosh product gives exactly H_{i+k}+H_{|i-k|} before endpoint normalization, with H_0=acosh(3/j) and H_m=sinh(m acosh(3/j))/m. Different rows have disjoint spin labels. Hence
+  S=∫ F_N² dμ/z = B^T W B + s(2 A^T W B + s A^T W A).
+This is the last ('combined') loop entry used by the assertions. The true S≥0 by integration, even if the computed interval contains negative values. With a finite enclosure and upper endpoint U≥0, S lies in [0,U]. Only U enters the square root. An entirely negative interval or nonfinite ball fails the guard. Weighted Cauchy–Schwarz gives
+  ∫ |F_N| dμ ≤ sqrt(8 U) < sqrt(8·3.3e78) < 5.2e39.
+The center-plus-radii printout is unnecessary. Its radius allowance of 8 per normalized basis function follows independently from ∫z dμ<8.
+
+5. Taking absolute values only after combining the finite band terms,
+  ∫ |F-F_N| dμ ≤ 8 [1.2e-236 + 2e-57 (1+h+4e25)] < 7e-31.
+Adding the direct contributions gives
+  TV ≤ ∫|F_N| dμ + ∫|F-F_N| dμ + h + |s|∫|Z| dν
+     < 5.2e39 + 7e-31 + 1.66e20 + 4e25 < 6e39.
+
+Gate scope and issues
+Assume a genuine assertion-enabled run of the named entry point with its digest check, n=225, enclosed data, valid finite solve and interval operations, the reference gates above and especially the combined upper and scale gates. The rounded text output alone is insufficient evidence of these checks. Empty probes skip exterior checks, which do not enter this claim. The D hypothesis is used only as a bound on a measurable density with no additional singular component. No issues requiring a change to the certificate under the stated assumptions.

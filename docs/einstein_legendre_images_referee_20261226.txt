@@ -1,0 +1,95 @@
+E109 | Independent first verdict | PASS, conditional on the stipulated fixed-k transform
+
+Exposure and scope
+I saw the challenge, AGENTS instructions, quota outputs and the opening of
+einstein_edge_transport_20261226.md (its title and introductory context
+appeared with Step 1), Steps 1 and 2 including Step 2's closing note about
+the earlier family. I opened no linked review, later step or other research
+source. No agents or external work. I assume only the single fixed-k,
+zero-mass transform with its stated normalization. This verdict covers
+every signed integer k with j=|k|>=23, all output spins, and all positive
+heights. No assessment of positivity or low repair.
+
+Cancellation
+Write V_j for the total variation of one sign. On [-1,1], |P_l|<=1
+(e.g. average (b+i sqrt(1-b^2) cos theta)^l over 0<=theta<=pi,
+the Legendre integral formula). Also
+|P_{2n}(0)|=binom(2n,n)/4^n >= 1/(2n+1)
+by the largest term in the binomial sum. Thus
+ V_j <= sqrt(2w/j)(2n+1) exp(alpha sqrt j)/(20 n^(5/2))
+     <= exp(alpha sqrt j).
+The moments of (u-j)^m vanish for 0<=m<n by evenness and Legendre
+orthogonality to b^(2m) on [-1,1]. In particular each seed has mass
+zero. Taylor remainder on [j,j+w] gives for smooth f
+ |int f dnu_k| <= V_j w^n sup |f^(n)|/n!.
+This is applied inside each seed before taking absolute values.
+
+Modular side
+At any image height Y>0 the grouped term including sqrt Y is at most
+ sqrt Y V_j exp(-pYj) (pwY)^n/n!
+ <= p w Y^(3/2) V_j (w/j)^(n-1)/n,
+using exp(x)>=x^(n-1)/(n-1)!. Since w/j<exp(-1),
+n-1>=699+21 sqrt j and alpha<20.5, the coefficient after p w Y^(3/2)
+is at most exp(-699-sqrt(j)/2). Both signs sum absolutely. For
+tau=x+iy, Y=y/|c tau+d|^2. On each compact in y>0 the denominator
+is bounded below by a positive constant times c^2+d^2, by uniform
+invertibility. The lattice sum of (c^2+d^2)^(-3/2) over nonzero
+rows converges. This includes the identity and proves joint local
+uniform absolute convergence over cosets and grouped k, permitting
+reordering and Fourier integration on every horizontal period.
+At the identity even the ungrouped variations converge thermally
+by sum_j exp(alpha sqrt j-pyj)<infinity for y>0. The map b to u
+is strictly increasing, so the identity adds no atom.
+
+Image kernel
+Put F(x)=cos sqrt x. It is entire by its power series and
+ F'(x)=-1/2 int_0^1 F(s^2 x) ds.
+Differentiate m times under this finite integral (uniform on compact
+sets). The sup bound on x>=0 propagates by a factor 1/[2(2m+1)]
+from order m to m+1. Starting at 1 gives |F^(m)|<=m!/(2m)!,
+including x=0. Set A=p^2(t+J)/q^2 and B=p^2(t-J)/q^2.
+For t>=|J| both arguments of Phi=F(A(u+k)) F(B(u-k)) are
+nonnegative throughout the Taylor interval for either sign. Hence
+ |partial_u^n Phi|/n!
+ <= sum_{r=0}^n A^r B^(n-r)/[(2r)!(2n-2r)!]
+ <= (sqrt A+sqrt B)^(2n)/(2n)!
+ <= (4p^2 t/q^2)^n/(2n)!.
+The middle estimate keeps the even terms of a nonnegative binomial
+expansion, and the last uses 2(A+B). Since 4w=1,
+ |int Phi dnu_k| <= V_j q^(-2n) (p^2 t)^n/(2n)!.
+For all t>=0, use just term 2n-2 of exp(11 sqrt t) to obtain
+ (p^2 t)^n/(2n)! <= t exp(11 sqrt t)
+                  * 121 (p/11)^(2n)/[(2n)(2n-1)].
+The rational prefactor 121/[(2n)(2n-1)] is <=1. From pi<22/7,
+p^2/121<1/3<exp(-1) and alpha<20.5. Therefore
+ V_j (p/11)^(2n) <= exp(-700-sqrt(j)/2).
+In Step 2's normalization |S|/q<=1, even taking absolute values
+over the reduced residues separately. The sum of the absolute
+grouped density contributions per d omega_J is at most
+ 2 * 2 * zeta(2) * exp(-700) * sum_{j>=23} exp(-sqrt(j)/2)
+   * t exp(11 sqrt t)
+ <= 64 exp(-700) t exp(11 sqrt t) < 10^(-290) t exp(11 sqrt t).
+The factors 2 are the transform and the two signs. Use zeta(2)<2,
+the decreasing-function integral from 0 to infinity (=8), and
+exp(7)>1000. The estimate is uniform in J and locally uniform in t
+right up to the edges, with D_0(0)=0.
+
+Passage to the infinite family
+For any y>0, exp(11 sqrt t-pyt)<=exp(121/(2py)) exp(-pyt/2)
+by completing the square. With s=sqrt(t^2-J^2), t d omega_J=ds,
+the absolute thermally weighted image integral summed over spins
+is thus bounded up to the displayed constants by
+ sum_{J in Z} int_0^infty exp[-py(|J|+s)/(2 sqrt 2)] ds < infinity.
+This also holds uniformly on compact height intervals using their
+positive lower endpoint (sqrt y is bounded there). Thus all grouped
+seed, modulus, spin and thermal sums/integrals on the transformed
+side interchange absolutely. Apply the assumed transform to finite
+seed sums, then take limits on both sides by the two majorants.
+Equivalently the Fourier coefficients agree at each y and the
+absolutely convergent Fourier series identifies the continuous
+periodic function. No interchange of raw seed variation across
+cosets is needed. Thermal absolute convergence implies local
+convergence in measure total variation, so the absolutely continuous
+image measures acquire no endpoint or other atom, including at the
+scalar origin where the factor t cancels dt/t. No claim of uniform
+thermal convergence down to y=0 is required.

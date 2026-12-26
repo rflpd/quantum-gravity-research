@@ -52,15 +52,27 @@ interval at every sufficiently large odd spin.
 [E107](einstein_edge_transport_20261226.md) moves weight at
 fixed spin and restores the gaps. Conditional on the stated
 inputs, the resulting density is positive uniformly at high
-energy. We have no cutoff, no proof of positivity on the
-remaining compact region and no discrete integer solution.
+energy. Its cutoff is unknown.
 
-**Decision.** Obtain a combined challenge of E107 steps 3–4.
-Seek a computable low-energy repair using the earlier B=3
-finite-band inverse. Check edge control and quantitative costs
-before attempting scans. Keep the integer target and distinguish
-it from this continuous relaxation. Major-result review at E107.
-Review again by E117 or earlier on a major discovery.
+[E108–109](einstein_edge_floor_20261226.md) use a different
+correction. Its positive tail is explicit from t=37, including
+all spins. The example still has negative scalar mass on
+(3,3.05]. [E110](einstein_anchor_cost_20261226.md) rules out
+any signed scalar input of comparable size on [6,9] when the
+low spectrum contains scalars only. At the fixed first level
+the necessary variation exceeds 2.58·10²⁶. This is a bound
+on a construction, with no exclusion of the full target.
+
+**Decision.** Test the E110 observable against all allowed
+spinning inputs in the retained band, including spin three
+at equality. Use a combined observation with E28's inverse.
+If these inputs evade it, exhibit the responsible interval and
+test it against an independent spin measurement. If they cannot,
+move the exterior seed itself beyond the scalar sector. Compare
+the variation required with the E109 sufficient budget after
+inversion. Retain the discrete integer target. Major-result
+review at E109. One experiment since, review by E119 or
+earlier on a major discovery.
 
 ## Progression and decision rule
 

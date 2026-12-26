@@ -2429,3 +2429,42 @@ including spin edges, and whether its explicit constants yield
 a tractable compact positivity test. Preserve the earlier failed
 protected-cell construction as a control. Redirect if the cost
 is prohibitive. Zero experiments since this review.
+
+E108 design · Quantify the total variation of the B=3 repair
+for h=166000000000000000000 scalar states at the first energy
+by integrating the squared combined solution with exact moments.
+Use a truncated anchor profile normalized by its true response.
+Compare the resulting compact-region obstruction with E29.
+
+E109 design · Use an even Legendre correction at every high
+spin. Vanish many moments and test for a uniform lower bound
+of vacuum exponential order up to powers even at the edge.
+Control image growth, reinvert the low band and seek an explicit
+cutoff in the specific signed solution of E108. Preserve any
+negative low-energy findings. No positive-spectrum claim.
+
+E108–109 outcome and major-result review · A weighted Gram
+bound puts the compact seed below 6·10³⁹ in variation. The
+new moment cancellations yield a uniform positive continuum
+above t=37 at that budget. The original negative scalar mass
+survives on (3,3.05]. Retire this exact choice. Test variations
+against the compact sector instead of tuning the high edge.
+No statement of full solvability, integrality or a CFT.
+
+E110 design · At fixed h, use the scalar Laplace rows of E38
+directly with the three limiting densities at t=3. Seek positive
+combinations that force an expensive exterior scalar seed on
+[6,9], allowing arbitrary directions including threshold control.
+Test inequalities on the signed solution itself, without later
+discretization or a protected high cell. Quantify the smallest
+certified repair cost and compare it with the E108 choice.
+
+E110 outcome · An optimized positive polynomial forces total
+variation above 2.58·10²⁶ for any external scalar input on
+[6,9] with the current first level, over six times the E108
+direct anchor bound. A separate replay verified the fixed-level
+arithmetic. With arbitrary scalar data in the retained band the
+lower bound remains 7.49·10²⁵. The moving-band step uses the real
+E15 lower bound rounded down. No exclusion for low spinning
+populations or arbitrary modular completions. Check the spinning
+columns next. One experiment since the E109 review.

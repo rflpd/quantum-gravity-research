@@ -1,0 +1,154 @@
+E107 steps 3–4 | Independent combined challenge | 26 December 2026
+
+Exposure before first verdict
+I saw the task and supplied operating instructions. My only mathematical reading was
+docs/einstein_edge_transport_20261226.md
+docs/einstein_signed_gap_20261226.md
+docs/einstein_theta_tail_20261226.md
+These include the proposed argument, expected conclusion, and inline comments
+about earlier checks. This is an independent check with the proof visible.
+I opened no linked reviews, history, other research files or external sources.
+I used the quota guard and watcher, no agents, solvers or numerical tests.
+
+First verdict
+Conditional pass. I find no gap in combining the leakage repair with the
+uniform large-t sign estimate. One fixed choice of both interpolants suffices.
+The statement is eventual positivity of the continuum as a measure on the
+allowed region for either sign of spin. No effective onset follows here.
+
+Scope of inputs
+I take E107 steps 1–2, E105 interpolation and the stated prior inputs as
+given. In particular I use the completed M with its thermal variation,
+vacuum, origin mass −6, smooth even spinning inputs, positive scalar series
+and the two explicit spinning terms and remainder quoted in E106. I use
+the E101 thermal representation and E102 profile and moment lemma as in
+E105. I check the new data and the sign estimates below, without assuming
+the previous final repaired density or any bound on interpolation cost.
+
+1. Test the order of the two interpolations
+
+Write j=|J|, g=11/4, t=j cosh v for j>0, z=√(2t) at j=0,
+Z=√(2g), L=log Z, h=log 2, V=arcosh(g/2). Let D_j denote the
+transport image coefficient per dt/√(t²−j²). There are no direct packets
+at j=0,1,2. Reflection handles either sign. Since the spinning measure is
+dv and dt/t=2 dz/z, the new inputs are
+    B_j(v)=m_j(v)+D_j(j cosh v)   (j=1,2),
+    G(z)=F(z)+2D_0(z²/2).
+The one-sided smoothness at t=j suffices. In the Taylor expansion there,
+t−j=j(cosh v−1) vanishes quadratically and is even, and chain-rule
+derivatives from both sides match to every order. Likewise G is smooth
+with G(0)=G'(0)=0. There is no image atom at zero.
+
+First prescribe C(v)=B_1(h+v)+B_1(h−v)−B_2(v) on [−V,V].
+This real even smooth function has the third derivative and traces required
+by E105. Its cusp interpolant has no scalar or origin component and gives
+    A_2(v)−A_1(h+v)−A_1(h−v)=C(v).
+Indeed each cosine term contributes the multiplier λ(2)−2cos(rh),
+canceling the denominator in E105. The summable second frequency moments
+and bounded inverse multipliers give at least C² for A_1. Fix this solution
+before prescribing any radius data.
+
+2. Test inversion, folding and the independent atom
+
+For all finite real u set f_0(u)=−(1/2) Σ_{n≥1} μ(n)G(e^(−u)/n).
+For any fixed B and derivative order r, (w d/dw)^r G(w)=O_B,r(w²)
+on [0,B]. For r≥1 the first derivative term uses G'=O(w), and every
+higher derivative has at least two powers of w. Thus the defining sums
+and derivatives converge uniformly on compact sets, with O(e^(−2u))
+tails as u→+∞. In particular ∫_0^∞ e^u |f_0(u)| du is finite.
+For fixed z>0 the double sum of |μ(n)G(z/(kn))| is bounded by
+sup_{0<w≤z}|G(w)/w²| times z² ζ(2)². Regrouping by kn gives
+    G(z)+2 Σ_{k≥1} f_0(log(k/z))=0
+by the divisor sum of μ. No coefficient positivity of G is needed.
+
+Apply E102 to the real H¹ target −B_1(2u)−A_1(2u)−f_0(u) on
+[−L,L] and finite real moment 6−∫_0^∞ f_0(u)du. With its paired
+ℓ¹ coefficients a_n, put f(u)=f_0(u)+Σ a_n exp(−ρ_n u).
+Then f is even on that interval and the origin mass is exactly
+    −6+∫_0^∞ f_0(u)du+Σ a_n/ρ_n=0.
+Only f_0 is integrated as an ordinary theta mixture. The other terms
+are the volume-subtracted U_ρ of E101. For x=log(z/k)≥0 the true
+ordinary axes replace f_0(−x) by f_0(x), and each U_ρ supplies
+2(exp(−ρx)−exp(ρx)). For k>z there is no change to the formal sum.
+Hence the residual scalar density per dz/z is
+    2 Σ_{1≤k≤z} [f(log(z/k))−f(−log(z/k))].
+It vanishes for 0<z≤Z, including entries at z=k. This step never
+integrates the combined f against the unregularized scalar axes.
+
+3. Test both branches and total variation
+
+At nonzero spin the radius terms do combine as f(u)du on u≥0.
+Each absolute factorization |ab|=j has two sign choices for fixed J.
+The map v=|2u−log|a/b|| has inverse Jacobian 1/2 per branch. For
+spin one the correction is f(v/2), canceling B_1+A_1 through the gap
+since cosh(2L)=125/44>g. For spin two, (2,1) gives (h+v)/2 and,
+when v<h, (h−v)/2. For v>h the missing branch comes from (1,2)
+at (v−h)/2. Both arguments lie in [0,L] throughout the required range
+because exp(h+V)=(11+√57)/4<Z². Evenness therefore makes the residual
+    B_2(v)+A_2(v)−(B_1+A_1)(h+v)−(B_1+A_1)(h−v)=0
+by section 1. The branch switch and v=0 have null preimages in du.
+There is no atom from these or the transport endpoints. All j≥3 have
+t≥j>g, and all added terms leave the vacuum untouched.
+
+The ordinary first moment above and E101's uniform thermal bounds
+times Σ|a_n| control the radius pieces separately. For fixed j>0 the
+radius density per dv is bounded by 2 d(j) sup_{u≥0}|f(u)|, where
+d counts positive divisors and the supremum is finite by ℓ¹ summability.
+The cusp density is bounded by 2 Σ|b_n| σ_1(j)/√j in E105 notation.
+Since σ_1(j)≤j d(j) and d(j)≤2√j, both are O(j), uniformly in v.
+Integrating this bound against exp(−2πyj cosh v) is summable in j
+for every y>0 by cosh v≥1+v²/2. With step 2's O(t) image bound,
+the whole added spinning density apart from direct packets is O(t).
+Constants may depend on both fixed interpolants. The given convergence
+of M and transport completes thermal absolute convergence. These are
+sums of invariants with locally uniform convergence, and finite thermal
+variation implies local finiteness.
+
+4. Test the sign without extending a compact scaling limit
+
+For z≥1 use the actual axes, avoiding negative u in the large-z bound.
+The ordinary sum is O(z) from k≤z by boundedness and from k>z by
+Σ_{k>z}(z/k)²=O(z). The E101 scalar sum costs O(z²) times Σ|a_n|,
+and the images cost O(z²). Thus F(z)≥c_2 z⁴ with c_2>0 suffices.
+
+For j≥1 put s=√((t−j)/2), X=√(j+s²), α=2π√10.5, β=2π√6.5,
+D=α(X+s), H(w)=cosh(αw)−cosh(βw), P(w)=cosh(αw/2)+cosh(βw/2).
+Before adding direct packets the density per dv is
+    2H(X)H(s)+(−1)^j[P(X)P(s)−4]+E,
+    |E|≤8000√j+8α²t exp(D/3)+C t.
+For s≥δ=0.01, H(w)exp(−αw) has positive infimum on [δ,∞)
+by continuity and its limit 1/2. The first term thus dominates a
+positive multiple of exp(D), while the second costs ≤4 exp(D/2)+4.
+Since D≥α√t, all relative errors vanish uniformly. Direct packets
+have s≤exp(−α√23/4)<δ.
+
+For s≤δ we have j≥t−2δ², X²=t−s² and
+    |E| exp(−αX/2)=O(t exp(−αX/6+αδ/3))=o(1).
+At even j the second term is at least exp(αX/2)−4 since P(s)≥2,
+and the first is nonnegative. For odd j large enough there is a packet
+with ε=exp(−α√j/4). Outside it, ε<s≤δ, the positive Taylor
+coefficients give H(s)≥8π²s². Also H(X)≥0.4 exp(αX) eventually.
+Dividing by exp(αX/2), the first term is at least
+    0.8·8π² exp(α(X−√j)/2)≥0.8·8π²,
+whereas the adverse term costs at most 4 exp(αδ/2)<5. Thus no
+intermediate range with unbounded s/ε is left to a local limit.
+
+Inside, put s=bε, 0≤b≤1. Then X−√j≤ε²/(2√j),
+ε² exp(αX/2)→1 and ε⁴ exp(αX)→1 uniformly. Using
+H(s)=8π²s²+O(s⁴), P(s)=2+O(s²), H(X)~exp(αX)/2 and
+P(X)~exp(αX/2)/2, the density above times ε² is
+8π²b²−1+o(1) uniformly. From v=2 asinh(s/√j) we have
+dv/db=2ε/X, so the direct seed adds (X/√j)(2−6b²) on that
+scale. The sum is 1+(8π²−6)b²+o(1), uniformly bounded away
+from zero. This includes the negative part of the direct seed.
+Endpoint representatives do not affect the measure.
+
+Limitations
+The finite case split gives one existential high-energy cutoff for the
+chosen solution. It supplies no computable value here, no uniform cutoff
+over all interpolation choices, and no finite positivity test. The gap
+is a support inclusion, with no assertion of nonzero density at every
+allowed low energy. Possible negative nonvacuum weights are confined to
+a compact region. Global positivity, discreteness, integer multiplicities
+and physical realization remain unresolved. The prior completion, image
+transform and interpolation theorems were not independently certified.

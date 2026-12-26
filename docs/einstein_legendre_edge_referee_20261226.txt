@@ -1,0 +1,71 @@
+Exposure before verdict
+I used only the supplied abstract statement and operating instructions, basic
+mathematical facts and the mandated local quota checks. No research history,
+other reviewers, external sources or solver outputs were consulted.
+
+First verdict
+PASS for real t >= 23 and integer 0 <= j <= t, with b running from 0 to 1.
+The bound holds even for worst-case downward errors. The small positive
+central lobe covers the diagonal. A quadratic lower bound suffices against
+all subsequent lobes, including the left limit at the cutoff.
+
+Proof
+Write r = sqrt(t), a = alpha, c = beta, H = exp(ar)/N^(5/2),
+B = 2L(X)L(s) and E for the total error bound. We have
+r >= sqrt(23) > 4.79, 20 < a < 21, a-c > 4, X^2+s^2 = r^2,
+X >= r/sqrt(2) and ar <= D <= sqrt(2) ar. Therefore
+
+ E/H <= N^(5/2) [4 exp(-5.8r) + (4+8000r) exp(-20r)
+                   + 3528 r^2 exp(-10r) + 10^(-290) r^2 exp(-9r)]
+     < 0.0001.
+
+Indeed a(1-1/sqrt(2)) > 5.8 and a(1-sqrt(2)/3) > 10.
+Each summand decreases since the logarithmic derivative of its polynomial
+and N factors combined is at most 4.5/r. At r = 4.79 one can use
+N^(5/2) < 2 * 10^7, giving less than 0.000070 for the first term and
+less than 0.000001 for the others combined.
+
+The identity
+ 2L(y) exp(-ay) = (1-exp(-(a-c)y))(1-exp(-(a+c)y))
+gives 2L(X) >= 0.9 exp(aX) and 2L(s) >= 0.7 exp(as) for s >= 1/sqrt(8)
+(the latter restriction only concerns s). Thus when t-j >= 1/4,
+ B >= 0.315 exp(D) >= 0.315 exp(ar).
+This proves the bound wherever the correction is absent, including j = 0
+(where X = s and the reference measure is dt/t) and every j <= 22
+by integrality. It also handles the uncorrected side of the cutoff.
+
+Now take j >= 23 and t-j = w b^2, 0 <= b <= 1. The reference measure
+pulls back to 2 sqrt(w) db / sqrt(2j+w b^2), so the extra density is
+ C = sqrt(1+w b^2/(2j)) exp(a sqrt(j)) q(b) / (20 n^(5/2)),
+ q(b) = P_{2n}(b)/P_{2n}(0).
+The square root prefactor lies in [1,1.01], and n <= N. Also
+ a(r-sqrt(j)) <= 21/(8 sqrt(23)), hence exp(a sqrt(j)) > 0.55 exp(ar).
+Since s^2 = b^2/8 and a(r-X) = a s^2/(r+X) <= 21/(8(4.79+3.38)),
+exp(aX) > 0.7 exp(ar). The cosh series gives
+ L(s) >= (a^2-c^2)s^2/2 = 8 pi^2 s^2 >= 78 s^2.
+Consequently B >= 6 b^2 exp(ar).
+
+Let lambda = 2n(2n+1) <= 6n^2. The Legendre equation gives
+ (1-b^2) q'(b) = -lambda integral_0^b q(u) du
+since q is even and q(0)=1. Up to its first positive zero, q lies in
+[0,1] and decreases. Integrating again gives
+ q(b) >= 1 - lambda b^2/(2(1-b^2)) >= 0.8 for b <= 1/(4n)
+up to that zero. This precludes any such zero in this interval.
+Here C >= 0.55 * 0.8 H / 20 = 0.022 H and B >= 0.
+
+For the rest of the interval, put P = P_{2n}. The derivative of
+P^2+(1-b^2)(P')^2/lambda equals 2b(P')^2/lambda >= 0 on [0,1].
+Its value at 1 is 1, so |P| <= 1. Moreover
+ |P_{2n}(0)| = binom(2n,n)/4^n >= 1/(2 sqrt(n))
+by induction from n=1 since (2n+1)/(2n+2) >= sqrt(n/(n+1)).
+Thus |q| <= 2 sqrt(n) and for 1/(4n) <= b <= 1,
+ B+C >= (6/16 - 1.01/10) exp(ar)/n^2 >= 0.274 H.
+
+All bounds exceed 0.01 H after subtracting E. They apply to the
+corrected side at b=1 as well as the uncorrected right side above.
+At b=0 the pullback is regular and the right-hand correction is exactly
+exp(a sqrt(j))/(20 n^(5/2)); there is no atom or endpoint half-weight.
+At t=23 the allowed right side is covered by the same cases. For
+arbitrary errors lacking limits, the one-sided statements hold as
+lower bounds on the corresponding lower limits of density divided by H.
+This proves the measure inequality.

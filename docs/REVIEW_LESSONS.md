@@ -498,3 +498,13 @@ An aggregate cancellation bound does not apply to individual modes.
   moments. Bound the first absolute centered moment before
   summing modular images. Check scalar leakage at the origin
   again after every such move.
+* A common uncertain normalization in a positive quadratic form
+  can destroy interval precision if copied into each coordinate.
+  Keep it outside the Gram contractions. Bound variation from
+  the upper endpoint of the exact nonnegative square integral.
+  Check again by splitting center and radii before integration.
+* Reuse unconstrained response columns before running new solves.
+  A positive polynomial can be optimized on a grid. Certify its
+  final rounded coefficients over the full interval and account
+  for direct atoms. For continuous measures round a lower count
+  bound down. The integer ceiling requires integer counts.

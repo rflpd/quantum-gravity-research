@@ -193,3 +193,8 @@ the [finite-band alternative](einstein_wide_20261223.md). Check
 that it controls the spin edges before attempting a finite scan.
 Even full continuous positivity would leave the discrete positive
 integer requirement and the physical interpretation open.
+
+**Later review.** The [combined challenge](einstein_transport_combined_referee_20261226.txt)
+accepted steps 3–4 conditionally on the stated inputs. The
+[effective alternative](einstein_edge_floor_20261226.md) uses a
+different high-spin move and a different low-band inverse.
