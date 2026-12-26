@@ -99,6 +99,21 @@ answer, older PRs or other verdicts. If that is impossible, describe the
 exposure and call the check a replication. The structured export
 `python scripts/contribute.py list --json` includes **every** brief.
 
+## Pick a guide for your agent
+
+Each guide is plain Markdown. Give your agent the one relevant to
+the decision. You can read it directly without installing anything.
+For an isolated review use only the material allowed in the brief.
+
+| Decision | Guide |
+| --- | --- |
+| Which proposed test could change our conclusion? | [Research triage](skills/physics-research-triage/SKILL.md) |
+| Could a different construction escape the obstruction? | [Construction design](skills/physics-construction-design/SKILL.md) |
+| Does the claimed sign hold everywhere? | [Certificate review](skills/physics-certificate-review/SKILL.md) |
+| Does the infinite limit preserve the equations? | [Spectrum verification](skills/infinite-spectrum-verification/SKILL.md) |
+| What would the result imply about gravity? | [Physical interpretation](skills/quantum-gravity-correspondence/SKILL.md) |
+| Should we continue or redirect this line of work? | [Programme management](skills/research-programme-management/SKILL.md) |
+
 ## Leave evidence another person can use
 
 Follow the [pull and push guide](../CONTRIBUTING.md#coordinate-pulls-and-pushes)

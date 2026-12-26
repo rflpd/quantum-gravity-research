@@ -62,3 +62,7 @@ and a valid control. Record the first verdict before feedback. Repeat
 with unseen cases and track missed failures, false rejections and
 unresolved cases separately. Report learning only when comparable
 fresh trials improve. A familiar replay measures regression protection.
+
+When a construction fails and a replacement is proposed, use the
+[construction design guide](../physics-construction-design/SKILL.md)
+to check which premise actually changes before allocating another run.

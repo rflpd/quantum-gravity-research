@@ -41,3 +41,11 @@ conclusions or the author's solver. Treat reused evidence as shared.
 When an alternative check strengthens a result, send the exact test back
 to the lead for a separate replay. Keep arithmetic verification and
 interpretation of the physical assumptions separate.
+
+For a composite proof, list the inputs taken on trust and the exact
+implication checked. At each join match normalization, parameter
+dependence and allowed measures. In particular, a kernel estimate on
+continuous spins may be stronger than the data on integer spins. A
+bound uniform on one fixed band may lose its margin on a growing band.
+Test the joint claim independently of the component checks. Record
+which part remains conditional even if every component review passed.
