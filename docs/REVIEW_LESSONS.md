@@ -545,3 +545,9 @@ An aggregate cancellation bound does not apply to individual modes.
   that omission. Recheck the diagonal thermal input when a reviewer
   has kept it symbolic. Compare equal widths before interpreting
   a raw ratio across a threshold. E134 is a large-spin limit.
+
+- E135–136. Group atoms with the cells they replace before summing
+  modular images. For moving quantiles integrate the clipped
+  survival function before differentiating. Track the threshold
+  and total variation costs separately. A large inverse coefficient
+  bound can hide a small functional norm after integration.

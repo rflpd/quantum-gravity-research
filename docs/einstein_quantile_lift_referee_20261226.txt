@@ -1,0 +1,82 @@
+E136 — isolated first verdict, 26 December 2026
+
+PASS conditional on the stipulated arithmetic enclosures. I get
+TV(σ) ≤ 3.0064·10^32 η < 3.1·10^32 η for η>0, with σ=0 for η=0.
+I used E28, E108 and the three permitted scripts, taking their finite
+interval checks provisionally. I did not repeat the inversion.
+
+Band and moments
+
+Put f=D_band, d=P⁻¹f and b=‖f/z‖∞ with z as in E28. Then b≤9η,
+since t²/z₀=√3 t^(3/2) and the other rows have z=1. Use dt/t
+for spin zero and 2 dv for each even pair j=1,2 with t=j cosh v.
+The spin-three endpoint at t=3 carries zero continuous mass.
+There is no threshold input. Equalities of band measures include
+the upper endpoint and assert no pointwise value on a null row.
+With v_j=acosh(3/j),
+  m=∫z dω=2+2v₁+2v₂<8,    ‖c‖≤2+4v₁+8v₂<17
+in the weighted sup norm X. Thus TV(f dω)≤8b and ‖f‖₂≤√8 b
+in L²(dω), even at the scalar origin.
+
+Let Φ have E28's normalized columns. G and W integrate their products
+against dω and dω/z respectively. Scalar entries are 2/(p+q) and
+2/(p+q−1), p=max(1,2i), q=max(1,2k). For either spinning block,
+2 cosh(iv)cosh(kv) integrates to H[i+k]+H[|i−k|] before normalization.
+This includes both signs once. The threshold row r=cΦ has spinning
+entries 4j H[i] divided by the column normalization, scalar entries
+−2/p. These agree with gram and weighted_gram.
+
+Midpoint operator and tails
+
+Write C=mid(U), U=A⁻¹D_matrix, K=ΦCΦ*. The threshold functional
+cK has L²(dω) norm squared (rC)G(rC)ᵀ<50. The squared kernel norm
+with output dω/z and input dω is
+  tr(Cᵀ W C G) = Σ_ik (W C)_ik (C G)_ik < 2·10^53.
+This is precisely the paired entry sum, using symmetric G and W.
+No symmetry of C is required. Cauchy–Schwarz on input gives √8 b,
+then on output converting to TV gives another √8. The identity
+part of P_N⁻¹ is charged separately in X.
+
+Each column is bounded by z, so each input moment is at most 8b.
+The total U radius <10^−70 therefore costs ≤8·10^−70 b in X.
+For the infinite inverse, the E28 majorant with Z_tail=16π²·3.08·9
+has ratio ≤Z_tail/(451·452)<1 and first term times the geometric
+factor (including 1000) below 10^−175. Using E28's uniform weighted
+kernel estimate gives ‖P−P_N‖≤8·10^−175. The Neumann product is
+<8·10^−130, hence
+  ‖P⁻¹−P_N⁻¹‖ ≤ 2·10^45 · 8·10^−175 · 10^45 = 1.6·10^−84.
+This applies to arbitrary f in X. Multiplying the combined errors
+by either 17 or 8 costs <10^−50 b. Consequently
+  |c(d)| ≤ (17+√(8·50)+10^−50)b ≤ 334η,
+  TV(d dω) ≤ (8+8√(2·10^53)+10^−50)b ≤ 4·10^28 η.
+
+Unit anchor and sign
+
+Use E108's fixed Z=ζ_N, measure dμ=du/u on [6,9], and true
+Q=⟨ζ,Z⟩. Since μ([6,9])<1 and 2·10^−32<‖Z‖₂²<3·10^−32,
+|Q−‖Z‖₂²|≤10^−50 ‖Z‖₁<3·10^−66, so Q>0. Define
+  H = (Z dμ − [∫ L(u) Z(u) dμ] dω)/Q.
+The direct scalar seed induces the band image canceled by P on
+the negative band term. Its direct threshold coefficient is −1,
+so H has threshold ∫(−1−c(L(u)))Z(u)dμ/Q=1.
+
+To bound H choose the E108 price numerator p enclosed by price
+and put s=p/Q. The small E108 numerator error pertains only to
+this calibration. No smallness assumption on c(d) is needed.
+In anchor_gram the constant is included in Z and Q. Dropping
+only the constant output moment of anchor_gram times Zᵀ leaves
+the moments for the n columns of L_N, giving A for ∫L_N Z dμ.
+For pH the isolated band square s² Aᵀ W A has upper endpoint
+<3·10^78. Its exact value is nonnegative. This yields TV below
+√(24·10^78). The separate direct term costs |s|‖Z‖₁<5·10^25.
+E28's uniform L error bounds the integrated band tail in TV by
+8·(2·10^−57)·5·10^25<1, justifying integration of the limit.
+Thus
+  TV(H) ≤ (√(24·10^78)+5·10^25+1)/(6·10^9) < 9·10^29
+using |p|>6·10^9. The combined E108 square alone would not
+isolate this contribution.
+
+Finally σ=−d dω+c(d)H cancels f by −Pd and cancels the induced
+threshold −c(d) by +c(d). Triangle inequality gives the stated
+bound from 4·10^28 + 334·9·10^29. This is a signed seed estimate
+only. It makes no positivity, multiplicity or vacuum change claim.

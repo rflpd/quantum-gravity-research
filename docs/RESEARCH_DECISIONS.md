@@ -2796,3 +2796,39 @@ review resets here. Next require a tail construction to meet explicit
 spin-resolved counts and the changes across spins needed for crossing.
 Focus on what can be ruled out for whole construction families. A
 better fit alone is not a restart condition.
+
+E135 design · Previous turn made progress. E99 rules out a fixed
+cuspidal target and E108 supplies a signed modular trace with a
+uniformly positive tail. Try closing the discretization error by
+feeding its nonidentity Poincaré images back into the continuous
+density before rounding. In each signed spin group one unit of
+mass per cell and replace it by its barycenter. Unlike an arbitrary
+prefix rounding this cancels two moments in each cell. Seek a
+fixed point in the compact-open topology, controlling second moments,
+thermal convergence, local finiteness and all images. Then check
+whether the E108 low-band inverse can preserve t≤3 and the threshold
+atom. A signed compact remainder is still a milestone failure.
+Budget 240 local solver seconds. Seek isolated adversarial review.
+
+E136 design · Use a transport identity for moving unit quantiles
+to prove a Lipschitz estimate for the image map. An explicit compact
+feedback estimate is needed. E28's column norm multiplied by the
+anchor can be pessimistic. Measure the threshold functional and
+the inverse in weighted integral norms using Gram products. Include
+uncertainty of the inverse (midpoint plus radius residual) and E28
+truncation. Seek an explicit cutoff ≤225 and test 37 separately.
+Limit 600 solver CPU seconds. Keep E108's negative control.
+
+E135–136 result and major-result review · See
+einstein_quantile_20261226.md. Grouping unit cells and feeding
+their modular images back into the density works at T=37. The
+coarse estimate lost contraction. Weighted Gram bounds and
+integration of the moving-cell error give a Lipschitz cost below
+0.373. Both high and low protections hold. Only a signed modular
+trace has been constructed. Its mass discrepancy on (3,3.05]
+cannot improve by even 0.001. Four internal challenges separate
+image convergence, fixed point, band lift and contraction.
+The lead ran 32 tests and two inverse computations using under
+400 aggregate solver CPU seconds including preliminary tests.
+Next explore higher moments on the compact range. A positive
+modular input with sufficient slack has not been found.

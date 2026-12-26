@@ -1,0 +1,99 @@
+E136 | Independent first verdict | 26 December 2026
+
+PASS under the assigned E135 and linear lift estimates. The raw nonidentity
+image F of the unit-cell errors is a contraction with L < 0.372466 on
+the closed ball of radius 4.026e-39 in sup |D_J(t)|/t². No differentiability
+of the trial densities or their quantiles is needed. This verdict concerns
+the tail map only.
+
+Use t >= |J|, signed integer rows with parity, and take D_0(0)=0. One
+complete space is bounded measurable normalized functions on t>0 with
+the ordinary sup norm. One may equally require rowwise continuity of the
+normalized functions including the scalar limit, by E135. Use the domain
+on which the given linear estimates hold. Write M=3.1e32 and take the
+trial input on u >= A=max(37,|k|) to be f+D+R sigma(D) against dω_k.
+I use |R sigma| <= 6000 sqrt(u) ||sigma||TV there and ||sigma(D)||TV
+<= M ||D||. The compact seed itself is off the tail.
+
+Put P=250(2+1/37), r=38/37, C=4(2π)^4 ζ(4)/3. On the stated ball the
+relative correction in units of H is bounded by
+  4.026e-39 (37²+6000 sqrt(37) M)/H(37) < 1.479e-48.
+Indeed u²/H and sqrt(u)/H decrease by log differentiation. Thus .005 H
+leaves at least .004 H. The trial remains thermally integrable by the
+given input and polynomial correction bounds. Its dt density is at least
+H/(250u)>1 a.e. Each width w <= 1 satisfies w² <= ∫cell 250u/H(u) du
+by Cauchy-Schwarz. There are <= 2u+1 <= (2+1/37)u rows. Hence
+  Σ w² <= P I_2 < 1.432e-41,   ||F|| <= C P I_2/8 < 4.026e-39.
+Here I_h denotes the E135 integral starting at 37.
+
+Segment and edges
+
+Let D_s=D_0+sE for 0<=s<=1 in this ball (subscripts here denote segment
+parameters). In a fixed row write G_s(x) for trial mass from A to x.
+It is continuous, strictly increasing to infinity and affine in s with
+slope B(x). For j=|k|, linearity gives
+  |B(x)| <= ||E|| ∫_A^x (u²+6000 M sqrt(u)) du/sqrt(u²-j²)
+          <= ||E|| (x²+12000 M sqrt(x)).
+For the first term bound one u by x and integrate u/sqrt(u²-j²).
+For the second use sqrt(u)/sqrt(u²-j²) <= 1/sqrt(u-j). This includes
+A=j, where the integrable singularity creates no atom and B(A)=0.
+
+Number cells n=1,2,... from A. For φ in C² and the nth unit restriction,
+  μ_s(φ)=φ(A)+∫_A^{A+n} φ'(x) clip(n-G_s(x),0,1) dx.
+This is integration of the survival probability. The upper limit works
+for the whole segment by the density floor. At each s the two clipping
+levels occur only at the two endpoints a_s,b_s. Difference quotients
+are dominated by |φ' B| on this fixed compact interval. Thus
+  d μ_s(φ)/ds = -∫_{a_s}^{b_s} φ'(x) B(x) dx.
+This includes the first cell with fixed left endpoint and one-sided
+segment derivatives. The derivative is continuous by the same domination.
+Taking φ(x)=x first for the mean m_s gives
+  d ν_s(φ)/ds = ∫_{a_s}^{b_s} (φ'(x)-φ'(m_s)) B(x) dx.
+In particular affine tests give zero. No endpoint velocity occurs.
+Since ∫cell |x-m_s| dx = ((m_s-a_s)²+(b_s-m_s)²)/2 <= w_s²/2,
+the absolute derivative is bounded by
+  ||E|| supcell |φ''| (w_s²/2)(b_s²+12000 M sqrt(b_s)).
+
+Summation and limits
+
+Apply the given kernel estimate, valid also at either spin edge. With
+the factor 2 and |S|/q <= 1, the q sum of the second-derivative bounds
+is C t². At each s use b_s <= u+1 <= r u within each cell, then the
+width and row bounds above. Integrating the finite-cell identities in
+s and summing absolute bounds by Tonelli yields
+  ||F(D_1)-F(D_0)|| <= L ||E||,
+  L = C P/2 [r² I_4 + 12000 sqrt(r) M I_{5/2}].
+The two contributions are < 2.409e-35 and < 0.372465333 respectively.
+This uses no derivative of an infinite sum.
+
+More explicitly, for cells reaching above U>38 the same estimates start
+at U-1 instead of 37 in each integral, uniformly in s. For q>Q replace
+ζ(4) by Σ_{q>Q} q^-4. Both tails vanish, also for the undifferentiated
+image. Only finitely many labels can meet [37,U] along the segment,
+by the finite row count and the endpoint trial masses there. These
+bounds are uniform after division by t², so the continuous scalar
+extension passes to the limit. Absolute thermal integration follows
+from t² dω_J=t dv with v=sqrt(t²-J²), t >= (|J|+v)/sqrt(2). Heights
+on compact subsets and their modular images have a common positive
+lower bound, and phases have modulus one.
+
+Thus the iterates converge in norm to the unique fixed point in the ball.
+For each fixed cell, cumulative functions converge uniformly on compacts,
+so strict increase gives convergence of endpoints and the survival formula
+gives convergence of means. Fixed-point atoms are interior, locally finite
+and unit weighted per signed row, with multiplicities added at collisions.
+No finite cell label can escape (b <= A+n). Atoms above U have thermal
+mass bounded by the trial tail above U-1 by Jensen, uniformly using f and
+the polynomial envelope. This controls even labels tending to infinity.
+The tail starts strictly above A for atoms and leaves the vacuum alone.
+No inference about positivity or integrality of the remaining band is needed.
+
+Numerical check
+
+I used rational upper bounds independently of the script's flint import.
+Bracket π by 3.141592653589 and 3.141592653590, round square roots out
+on a 10^-12 grid, use ζ(4)=π^4/90, and lower-bound exp(α sqrt(37)) by
+terms 0 through 250 at the lower argument. With the E135 tangent bounds
+this gives H(37)>3.08157e46, C<2249.134 and upper bounds for I_2,
+I_{5/2}, I_4 of 2.825644e-44, 1.733674e-43, 4.006037e-41. Keeping
+the rational bounds before display rounding gives L < 0.372465333.

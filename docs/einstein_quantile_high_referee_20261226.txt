@@ -1,0 +1,138 @@
+E135   |   Isolated first verdict   |   26 December 2026
+
+PASS for the high-tail fixed point for every measurable density in the brief.
+The lift's stated bound suffices for this equation. Its gap cancellation and
+modularity must be properties of the supplied lift to draw those further
+conclusions. The size bound alone implies neither. I use the usual reduced
+trace convention sqrt(y) exp(-2 pi y u + 2 pi i j x) for a source (u,j).
+Continuity of densities refers to the coefficient of d omega, separately
+on each closed spin ray. The high part is the absolutely continuous part
+specified for replacement. Any additional singular measure would survive.
+
+1. Uniform control of cells
+
+Put A_j=max(T,|j|). Work in the closed unit ball B of the real Banach
+space of continuous D on the disjoint rays [A_j,infinity), with norm
+sup |D_j(u)|/u^2. Use all signed spins. For an even lift restrict to the
+closed even subspace if desired. For T sufficiently large,
+
+ d mu_j = (f_j+D_j) d omega_j >= b(u) du,
+ b(u)=.0025 H(u)/u,     H(u)=exp(2 pi sqrt(10.5 u))/(701+21 sqrt(u))^2.5.
+
+Here b eventually increases to infinity. Local integrability including
+the spin edge follows from thermal variation and integrability of the
+edge singularity for D. Thus the cumulative mass from A_j is continuous,
+strictly increasing, unbounded and zero at A_j. Invert at 0,1,2,... .
+This partitions the ray up to null endpoints with no final remainder.
+On [a,a+w] the barycenter m is strictly interior and w<=1/b(a)<=1.
+Write nu=delta_m-mu_j|cell. Its mass and first moment vanish.
+
+Uniformly on B, for R>=T the sum of w^2 over starts a>=R is at most
+
+ E(R) = integral_R^infinity (2 floor(u)+1)/b(u-1) du  -> 0.
+
+Indeed integrate w over each cell and use a>=u-1. For starts below R
+only finitely many labels (j,cell number) are possible uniformly on B.
+Each such cell ends by R+1, and the mass up to there is bounded by the
+integral of (f_j+u^2)d omega_j. This supplies a fixed finite truncation
+with uniformly small complement, even for extremely spiky f.
+
+2. Image regularity and convergence
+
+Here are details justifying the continuity needed in addition to the
+per-cell size estimate. For c>=1 and a unit residue d modulo c let p
+be its inverse. At output (t,k), t>=|k|, the cell contributes, summed
+over c,d,
+
+ (2/c) exp(2 pi i (j p+k d)/c) integral K_c(u,j,t,k) d nu(u),
+ K_c = product over signs +/- of
+       cos((2 pi/c) sqrt((u +/- j)(t +/- k))).
+
+Indeed write the bottom row as (c,d+nc), z=x+d/c+n and L=y-i z.
+After removing sqrt(y) and the source phase the transform is
+exp[-pi((u+j)/L+(u-j)/conj(L))/c^2]/(c |L|).
+Use the Gaussian integral of exp(-pi L s) cos(2 pi sqrt(A s)) ds/sqrt(s)
+on s>0, equal to exp(-pi A/L)/sqrt(L), twice. Setting s=t+k, r=t-k
+gives the factor 2 and initially real Fourier variable k.
+
+The cosine as a function of its nonnegative squared argument has bounded
+first two derivatives by its series at zero and differentiation away
+from zero. Hence |partial_u^2 K_c|<=C t^2/c^4 even on either edge.
+Taylor subtraction gives |integral K_c d nu|<=C w^2 t^2/c^4, also <=2.
+After the residue sum the first bound costs only C w^2 t^2/c^4.
+All these estimates precede any phase cancellation.
+
+To justify periodization, in z the paired cell is bounded after division
+by sqrt(y) by C w^2 y^2/(c^5 |L|^5) by the same Taylor subtraction in
+the exponential. This is summable over translates, residues, c and cells
+locally uniformly in the upper half-plane. The identity terms cost
+C y^2 w^2. At fixed c,d the real-frequency transform from the Gaussian
+formula is integrable and continuous including k=0. Indeed substitute
+t=sqrt(v^2+k^2) so t^2 d omega_k=t dv, with thermal damping giving
+local domination in k and exponential decay for large |k|. Fourier
+inversion therefore identifies the periodized coefficients at every
+integer k, with the shift phase shown above. There is no extra atom at
+zero. The same bound gives absolute thermal summability over integer k
+for each y>0. Thus Fourier reconstruction and all paired sums hold at
+each point and its modular image. This argument sums differences before
+taking absolute values over cells. No uncancelled constant seed is
+periodized separately. Opposite residues give reality, and reversing
+both spins preserves the summed kernel.
+
+3. Compactness with moving endpoints
+
+Write I(D) for the nonidentity sum. Take any sequence in B. The
+cumulative integrals of D_j d omega_j are locally uniformly bounded
+and equicontinuous by domination by u^2 d omega_j. By Arzela-Ascoli
+and diagonal extraction they converge locally uniformly on every ray.
+Add the fixed cumulative integral of f_j. The limiting increments still
+dominate b(u) du, so each fixed quantile converges by bracketing its
+inverse on a compact interval. The initial endpoint is fixed. This
+argument also works directly without extraction for D_n -> D in norm.
+
+For each fixed cell the restricted measures converge weakly. Indeed
+their cumulative functions are the total cumulative functions minus
+the starting integer, clipped to [0,1], and converge uniformly on a
+common compact support. Thus barycenters and the signed differences
+converge weakly too, with total variation at most two. No assertion of
+total variation convergence of moving point masses is needed.
+
+For fixed cell and c,d, kernel integrals converge uniformly on compact
+output ranges by joint continuity and a finite uniform net of test
+functions. Include t=0 for k=0. On high rays division by t^2 makes
+the rest uniformly small by the bound 2 for this fixed term, even as
+|k| grows. On 0<t<=3 convergence holds in the norm
+sup sqrt(t/3) |g_k(t)|, also in sup |g_k(t)|/sqrt(t/3) if that convention
+is intended, by the uniform O(t^2) bound near zero. Truncate first to
+finitely many cell labels using E(R), then to finitely many c using
+sum c^(-4). Both errors are uniform in the two output norms. Therefore
+the pair (I_high,I_low) is continuous and relatively compact in these
+norms, with continuous coefficients up to edges. The extracted limit
+of the input primitives need not come from a continuous D.
+
+4. Conclusion and scope
+
+For the given bounded linear lift L, restricted to its high output,
+
+ F(D)=I_high(D)+L(I_low(D)),
+ ||F(D)|| <= C E(T) (1+||L||_* T^(-3/2)),
+
+where ||L||_* uses output weight 1/sqrt(t). Thus F is a continuous
+compact self-map of B for every sufficiently large T. Bounded linear
+maps preserve relative compactness of their input sets. No independent
+equicontinuity hypothesis on the lift is required. Schauder gives the
+desired fixed point. For even data the even conclusion uses preservation
+of evenness by the lift, or its reflection average if the choice is free.
+An arbitrary fixed bounded lift need not preserve evenness.
+
+At that point f+D cancels exactly against the removed cells on the
+high rays. The replacements are locally finite unit atoms, with integer
+multiplicities under coincidences. For y>0 Jensen bounds each atom's
+thermal weight by its cell integral. Atoms above R use only cells above
+R-1, so their thermal tail tends uniformly to zero on B by domination
+by (f_j+u^2) d omega_j with thermal damping. This excludes thermal mass
+loss even in the extracted limits. The polynomial majorant is thermally
+integrable on these rays by the substitution in section 2. The spin
+edge is allowed and no atom reaches below T. The vacuum is untouched.
+The argument gives no positivity or integrality on the untouched
+intermediate range and makes no claim about sending T to infinity.

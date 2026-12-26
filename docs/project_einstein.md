@@ -104,17 +104,24 @@ At every signed spin with j=|J|≥11, a solution requires between
 width 1/12 adjacent to 16/3, the above-to-below count ratio tends
 to 6.47615824. This follows from a smooth limiting measure.
 
-**Decision.** Major-result review at E134. Return to construction.
-Use the E17 moment errors to constrain simultaneous integer
-discretizations on the two sides of the classical threshold. Test
-whether a family of candidate high sectors can meet both the
-single-spin requirements and the E94–97 angular constraints on
-differences from the vacuum completion. A useful negative result
-must cover a family including variation of weights or levels.
-Compare against the E65 failure and avoid repeating its fixed tail.
-Do not infer any finite-spin boundary from the limiting ratio alone.
-Review by E144, on a major finding or after three consecutive
-uninformative experiments. Check prior work before novelty claims.
+[E135–136](einstein_quantile_20261226.md) replace the entire
+E108 density at t≥37 by unit atoms with full modular symmetry
+and the gap intact. The modular images feed back into the density
+before discretization. The contraction estimate is below 0.373.
+There is still negative scalar mass on (3,3.05] and a signed
+continuum in the compact region 3<t<37. Milestone 1 remains open.
+
+**Decision.** Major-result review at E136. Focus on the compact
+region. Seek a sufficient quantitative condition on an alternative
+modular input there for simultaneous integer replacement. Test
+higher moment matching with continuous dependence on the trial
+density, including moving cells and spin edges. Check whether
+the required positive margins are compatible with the E121 and
+other thermal ceilings before optimizing a new base. Compare
+against the E108 negative interval and E119 failure. Do not
+repeat simple tail rounding to cure low signs. Review by E146,
+on a major finding or after three consecutive uninformative
+experiments. Check prior work before novelty claims.
 
 ## Progression and decision rule
 

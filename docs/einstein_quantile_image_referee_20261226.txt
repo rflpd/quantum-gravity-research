@@ -1,0 +1,104 @@
+E135 | Isolated first verdict, before feedback | 2026-12-26
+
+PASS for the grouped signed correction. With p = 2π and W the sum of
+squared widths over all cells and signed spins, one may take
+
+    C = p^4 ζ(4)/6.
+
+There is no additional threshold measure, even in the scalar channel.
+The conclusion concerns the image contribution. The input itself need
+not be modular. Adding this correction to an invariant trace preserves
+invariance, with no assertion of positivity or preservation of a gap
+above |J| by the images.
+
+Let i index the cells, μ_i their probability measures, k_i their integer
+spins, h_i = b_i − a_i, m_i their means, ν_i = δ_{m_i} − μ_i. Count
+shared endpoint mass only once, splitting it if needed. For any twice
+continuously differentiable f on the cell, the constant and linear
+Taylor terms at m_i cancel, so
+
+    |∫ f dν_i| ≤ (Var_i u)/2 sup |f''| ≤ h_i²/8 sup |f''|.
+
+Indeed Var_i u ≤ (b_i − m_i)(m_i − a_i) by averaging (b_i − u)(u − a_i).
+This applies also to point cells. Jensen bounds the atom's thermal
+weight by the input cell's at each height. Hence both direct parts
+converge absolutely and locally uniformly, with tails bounded by the
+input tails at the minimum height up to the bounded √y factor. The atoms
+are locally finite, have integer counts including collisions and stay
+on the allowed closed support.
+
+At any translated point X+iY the absolute grouped cell trace is at most
+p² h_i² Y^(5/2)/8, since u ≥ 0 and the spin phase is constant on the cell.
+For primitive bottom rows (q,d) up to sign, Y = y/|qτ+d|². On a compact
+subset of the upper half-plane the resulting majorant is a constant
+times h_i² (q²+d²)^(-5/2). This proves joint absolute convergence after
+grouping and uniform control of either tail, also on each fixed modular
+image of the compact set. Translation invariance and coset permutation
+give exact PSL(2,Z) invariance. Splitting even a single unit atom off
+before summing cosets fails absolute convergence along q=1, |d|→∞,
+where its magnitude is asymptotic to √y/|d|.
+
+For real ξ and t ≥ |ξ| write A = p²(t+ξ)/q², B = p²(t−ξ)/q² and
+Φ = F(A(u+k)) F(B(u−k)), F(s) = cos √s, k = k_i. With z = √s,
+|F'| ≤ 1/2 and |F''| = |sin z − z cos z|/(4z³) ≤ 1/12 by integrating
+v sin v from 0 to z. The bounds extend to zero. Consequently
+
+    |Φ_uu| ≤ (A²+B²)/12 + AB/2
+           = p^4(2t²−ξ²)/(3q^4),
+    |H_i(q,ξ,t)| = |∫ Φ dν_i| ≤ p^4 h_i² t²/(12q^4).
+
+This estimate is uniform even for unbounded seed energy and spin.
+
+To check for hidden terms, fix q>0, one invertible residue d mod q
+and a its inverse. Strip off exp(ipka/q). As a function of r=x+d/q
+the remaining transformed cell is
+
+    g(r) = √y/(q√(r²+y²)) ∫ exp[−p(uy+ikr)/(q²(r²+y²))] dν_i.
+
+It is L¹ by the Y^(5/2) bound with Y=y/[q²(r²+y²)]. Its inverse Fourier
+representation g(r)=∫ exp(iprξ) G(ξ) dξ has
+
+    G(ξ) = (2√y/q) ∫_{|ξ|}^∞ exp(−pyt) H_i(q,ξ,t) dt/√(t²−ξ²).
+
+Indeed the two half-line Gaussian cosine integrals in Step 2 with
+c=y∓ir and seed arguments (u±k)/2 give the denominator 2√(y²+r²)
+and the displayed exponent. Their variables ℓ,m give t=ℓ+m, ξ=ℓ−m,
+with dℓ dm/√(ℓm)=dt dξ/√(t²−ξ²). For one cell Fubini already follows
+from variation ≤2 and the damped product measure. No infinite sum of
+ungrouped transforms is used.
+
+Under t=√(ξ²+w²), the inner integral has integrand exp(−pyt) H_i/t
+against dw, w≥0. The quotient extends continuously by zero at the
+origin. For y≥η>0 the bound apart from p^4 h_i²/(12q^4) is
+
+    t exp(−pyt) ≤ [2/(e p η)] exp[−pη(|ξ|+w)/(2√2)].
+
+Thus G is continuous and L¹. Fourier inversion identifies the transform
+of g everywhere, including ξ=0, with no choice of exceptional values.
+Periodizing over d+qn and integrating over one period now samples G(J)
+with phase exp(ipJd/q). The translate sum is justified by the lattice
+bound. Restoring the seed phase gives the nonidentity coefficient
+relative to √y exp(ipJx−pyt) dω_J, dω_J=dt/√(t²−J²) on t>|J|,
+
+    D_J(t) = 2 Σ_i Σ_{q≥1} S(J,k_i;q) H_i(q,J,t)/q,
+    S(J,k;q) = Σ_{d mod q, (d,q)=1} exp[ip(Jd+k d⁻¹)/q].
+
+Even summing absolute values over residues costs at most q. This yields
+|D_J(t)| ≤ C W t² and uniform convergence on compact output intervals
+through the edge. The exponential majorant above is integrable in w
+and summable at ξ=J over all integers. Together with Σ_i h_i² Σ_q q^(-4)
+it controls all grouped thermal tails on compact height intervals,
+including the t tail since t≤|J|+w. Hence the reconstructed Fourier
+series converges absolutely and agrees pointwise with the continuous
+image sum by uniqueness. No regularization or extra constant is needed.
+
+At nonzero J the endpoint singularity in dω_J is integrable. At J=0
+the actual density against dt is O(t), despite dω_0=dt/t. Neither
+endpoint carries an image atom. In particular an escaping cell tail
+cannot deposit a hidden mass there, since its bound uses just its own
+vanishing tail of W. For a point cell the entire correction vanishes,
+as it must. A direct atom at the lower support endpoint is possible
+only for a cell concentrated there and then cancels in the correction.
+If counting the replacement spectrum alone, such atoms can remain.
+No spin reflection symmetry is implied without matching signed inputs,
+and the bound does not require differentiating the summed density.
