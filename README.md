@@ -1,29 +1,51 @@
-# Project Einstein · Quantum Gravity Research
+# Project Einstein
 
-**[Choose one of 12 research challenges](docs/JOIN.md)** · [Get access and set up](docs/JOIN.md#get-access) · [Contribute in your browser](https://github.com/rflpd/quantum-gravity-research/issues/new/choose)
+**Can one list of quantum states explain what we see at every temperature and rotation?**
 
-**Joining the project?** [Pick an open problem](CLAUDE.md), read
-[the current decision](docs/project_einstein.md) and follow the
-[branching and review guide](CONTRIBUTING.md).
+[Choose a challenge](docs/JOIN.md) · [Read the research plan](docs/project_einstein.md) · [Challenge a result](https://github.com/rflpd/quantum-gravity-research/issues/new/choose) · [Review open work](https://github.com/rflpd/quantum-gravity-research/pulls)
 
-[Finite spin pilot](docs/finite_spin_pilot_20261223.md) and
-[internal review record](docs/REVIEW_LESSONS.md). We obtained a
-conditional lower bound on spinning primary states in a specified
-dimension band. Existence of a full theory and novelty remain open.
+Our long-term question is how gravity and quantum mechanics fit together.
+We start with a mathematical model simple enough to test precisely.
+Temperature tells us how many states occur at each energy. Turning on
+rotation also tests how those states carry angular momentum. A list that
+passes the first test can fail the second.
 
-[23 December 2026 replication report](docs/modular_bootstrap_replication_20261223.md)
-contains the derivation, code, rerun commands and limits. We recovered
-the published leading constant and the displayed c = 64 gap estimate,
-and certified a finite upper bound. Alternative extrapolation models
-vary by more than the last displayed digit. We recommend stopping the
-tested spin extension. No new physics is claimed.
+## On the blackboard
+
+| Question | Where the evidence stands |
+| --- | --- |
+| Can we reproduce a published benchmark? | [Replication and limits](docs/modular_bootstrap_replication_20261223.md) |
+| Which spins must appear at low energies? | [A conditional bound](docs/einstein_spinning_20261226.md) |
+| Can the temperature example survive rotation? | [Candidate proof and proposed obstruction under review](https://github.com/rflpd/quantum-gravity-research/pull/1) |
+| Does any spectrum satisfy every constraint? | **Open** |
+
+For specialists, the first target is a modular invariant torus spectrum
+with cL = cR = 64, Virasoro symmetry, a single vacuum, integer spin,
+positive integer multiplicities, Δ ≥ 8 and Δ − |J| ≥ 21/4 for all
+nonvacuum primaries. Even success would leave operator products, a
+gravity dual and experimental tests to establish.
+
+## Find your way in
+
+| If you have… | Try this |
+| --- | --- |
+| Five minutes | [Flag a hidden assumption](https://github.com/rflpd/quantum-gravity-research/issues/new?template=challenge.md) in plain language. |
+| A counterexample | [Show the smallest case that breaks a claim](https://github.com/rflpd/quantum-gravity-research/issues/new?template=counterexample.md). |
+| A laptop or a coding agent | [Choose one of 12 problems](docs/JOIN.md) or bring a new one. |
+| An independent derivation | [Submit a review](CONTRIBUTING.md) and tell us what would change your mind. |
+
+Anyone can read, fork and propose changes. Merges normally need two
+eligible human approvals. The [review policy](CONTRIBUTING.md#review-and-merge-policy)
+explains the owner exception. New contributors are welcome at every level.
+
+## Research archive
 
 Start with [Research State](docs/RESEARCH_STATE.md) and
 [Agent Handoff](AGENT_HANDOFF.md). These contain dated progress, failures,
 limitations, sources and continuation instructions. Historical projects range
 from JWST observations to orbital tests and theoretical AdS3 calculations.
 
-This private repository preserves research notes, scripts, tests and configs.
+This public repository preserves research notes, scripts, tests and configs.
 Large datasets, downloaded papers, virtual environments and machine state stay
 local. Historical scripts may require excluded inputs and additional dependencies;
 this snapshot does not make every past analysis runnable from a clean clone.
@@ -43,10 +65,12 @@ theorem. Its output is retained in
 `data/derived/modular-bootstrap/input-checks.json`.
 
 The repository is maintained at `rflpd/quantum-gravity-research` on GitHub.
-Account quota scripts require the local Codex environment. Current research
+Account quota scripts require the local Codex environment. Research on the shared account
 stops at 10% weekly allowance remaining, as documented in AGENTS.md.
 
-## Historical project log
+<details>
+<summary>Historical project log · JWST and earlier investigations</summary>
+
 
 The entries below are retained from the original JWST project; their “Latest”
 labels refer to their historical dates, not the current checkpoint above.
@@ -731,3 +755,5 @@ Latest autonomous progress: [docs/overnight_progress_report.md](docs/overnight_p
 See [the published quantum-WEP audit](docs/quantum_wep_publication_audit_20260925.md):
 corrected publication identity and version; constant-eta discovery fitting
 closed pending independently qualified calibration. No new physics established.
+
+</details>

@@ -1,7 +1,8 @@
 # Can one spectrum survive rotation?
 
 The [candidate diagonal construction](https://github.com/rflpd/quantum-gravity-research/blob/877fe73c034e9c8ce27d5ad19a5293508423f722/docs/einstein_thermal_20261226.md)
-leaves the spin labels open. Work with t=Δ−21/4 and integer |J|≤t.
+leaves the spin labels open. [A proposed obstruction](https://github.com/rflpd/quantum-gravity-research/pull/1)
+is available for comparison after an independent attempt. Work with t=Δ−21/4 and integer |J|≤t.
 A spin assignment can split multiplicities but must preserve the count
 at every energy if you want to keep the same thermal function.
 

@@ -15,14 +15,19 @@ what you want to test and what result would surprise you.
 
 ## One branch per idea
 
+Anyone can [fork and contribute](docs/JOIN.md#get-access). These commands
+assume the two remotes in that guide. Push to your fork and open a pull
+request into `rflpd/quantum-gravity-research:main`. Collaborators with a
+direct clone may use `origin/main` in place of `upstream/main`.
+
 `main` is the shared record. Use `research/<handle>/<short-question>`
 for an experiment or `review/<handle>/<short-question>` for an
 independent check. Substitute your own GitHub handle and question.
 Here is an example for someone testing the angular constraint.
 
 ```sh
-git fetch origin
-git switch --no-track -c research/alex/angular-gap origin/main
+git fetch upstream
+git switch --no-track -c research/alex/angular-gap upstream/main
 ```
 
 Give the experiment its own note, for example
@@ -43,11 +48,11 @@ For a second experiment on the same computer, a separate working tree
 avoids switching branches while calculations run.
 
 ```sh
-git worktree add --no-track -b review/alex/edge ../edge-review origin/main
+git worktree add --no-track -b review/alex/edge ../edge-review upstream/main
 ```
 
-After committing your work, bring in changes with `git fetch origin`
-and `git merge origin/main` on your branch. Recheck any changed
+After committing your work, bring in changes with `git fetch upstream`
+and `git merge upstream/main` on your branch. Recheck any changed
 assumptions. Never force-push a shared branch. If work depends on an
 unmerged result, link its branch and exact commit.
 
@@ -61,17 +66,36 @@ unmerged result, link its branch and exact commit.
 3. The maintainer integrates the change, assigns any experiment number
    and updates shared decisions, state and handoff. That keeps people
    from reserving the same number or editing the same log at once.
-   The maintainer can checkpoint work in progress on main with its
-   review status explicit. A merge does not establish scientific validity.
-4. Delete the topic branch after its evidence is merged. Keep rejected
-   approaches discoverable with a brief reason and a condition for retrying.
 
-This is a team convention. GitHub branch protection is a separate setting.
-Private access is by invitation. When the team grows, give each newcomer
-a question and a review partner. Keep a list of live questions in Issues
-and link the relevant pull requests. Avoid assigning everyone to a single
-shared feature branch. Discuss external sharing with the owner first.
+## Review and merge policy
 
-For assistant use, follow [AGENTS.md](AGENTS.md) and [CLAUDE.md](CLAUDE.md).
-The Git commands illustrate the human workflow. They do not authorize an
-assistant to publish work or contact other contributors.
+Anyone can propose a change or leave a review. The initial approving
+group is **rflpd, todorgrozlekov3911, antongenchev and kpopzlatev**.
+An invitation only counts once accepted. For a routine merge, two members
+other than the author must approve the current work. Agent reviews are useful
+evidence and carry no votes. Treat the last push as needing fresh review
+by someone else. Resolve all review conversations before merging.
+
+GitHub counts eligible write and admin accounts. Keep write access
+limited to the approving group. Revisit this policy before granting
+additional write access.
+
+The owner (`rflpd`) may merge without waiting for approvals. This
+exception applies when the owner performs the merge. It does not
+allow someone else to bypass review on an owner-authored change.
+GitHub implements the exception through admin access. Revisit the
+rule before adding another administrator.
+
+Keep substantive objections visible. For a scientific claim, include
+an independent reproduction or a documented attempt to falsify it and
+label any gap. A merged note can still describe an open question.
+
+## Responsible participation
+
+Share only material you have permission to publish. Keep personal details,
+account data and private discussions out of issues and commits. Report
+suspected credentials privately to their owner without pasting the value.
+Do not run unfamiliar contributions with credentials or elevated access.
+
+For assistant use, read [AGENTS.md](AGENTS.md) and [CLAUDE.md](CLAUDE.md).
+Account-specific limits apply to the account they describe.
