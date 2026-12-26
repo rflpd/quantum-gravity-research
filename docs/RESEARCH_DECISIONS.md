@@ -1,5 +1,15 @@
 # Physics research decisions
 
+## 26 December 2026 — Project Einstein, E52
+
+Any full solution needs at least 18 distinct (J,Δ) pairs below 15.
+The first scalar plus spin-one count bound improved by about 29%.
+See docs/einstein_population_20261226.md and the current decision
+in docs/project_einstein.md. Next test one shared thermal budget
+across the required spin groups, protecting exact zeros. No full
+solution or general exclusion. Check the guard on resume and start
+a fresh watcher before long work.
+
 ## 26 December 2026 — Project Einstein, E51
 
 Read docs/einstein_jet_20261226.md and the current decision in
@@ -1314,3 +1324,29 @@ rows and nested projection. Both E49 paths survive to 22. Degree
 below 14 with a tighter movement budget. The analogous spin-one
 search at 14 and a sign argument using a triangle bound failed.
 Next free the low populations entirely. See einstein_jet_20261226.md.
+
+E52 · 26 December 2026. E51 was progress. Release all low groups.
+Test whether complete degree 23 can require low populations in
+individual spin sectors independent of the others. Compare E10's
+signed bounds below 12.28,12.41,12.82, E47's projected moments
+and E45's first-band tradeoff. First target below 12 separately.
+Try signed spins as well as absolute spins. Seek quantitative
+copy bounds and a strict tradeoff with the first population.
+Check positivity on the entire remaining support and spin tail.
+Make no exclusion based on LP status. Budget 1800 solver seconds.
+
+E52 extension. The first eight proposals on the stabilized matrix
+passed the interval checks, including separate signs. Now seek a
+second disjoint interval per signed spin through Δ<15, targeting
+a positive minimum separation where possible. E47 returned at most
+one required level for each sign below 15. Do not infer a gap in
+the population between the two mandatory groups.
+
+E52 result. All 14 signed or scalar window tests passed with full
+support. Disjoint intervals force two levels per sign through spin
+three, one each for four and five. Spin six timed out. The E15 and
+E45 combination strengthens the first tradeoff without any chosen
+core. Internal challenges passed on the signs and numbers. Use
+lower denominator endpoints for a conservative mixed inequality.
+The exact hierarchy discretization was not needed. Next determine
+whether the low groups can all share the E15 thermal budget.

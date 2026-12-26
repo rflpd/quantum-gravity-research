@@ -11,23 +11,23 @@ or a successful toy theory does not complete it.
 
 ## Current decision · 26 December 2026
 
-**Milestone 1 remains open.** [E51](einstein_jet_20261226.md)
-reduces the question to finite integer feasibility at arbitrarily
-high derivative orders. Both E49 branches reach order 22 but are
-excluded at 23 even allowing movement and count changes below
-Δ=15 and complete replacement above it.
+**Milestone 1 remains open.** [E52](einstein_population_20261226.md)
+forces at least 18 distinct signed spin and dimension pairs below
+15. Spins 0, ±1, ±2 each require two dimensions more than 1/2
+apart. Combining E15 and E45 raises the first scalar plus spin-one
+lower count by about 29%. All low populations were free.
 
-**Next decision.** Can the full degree 23 equations constrain
-all possible low populations without tying them to either E49
-example? Project onto totals by spin and energy interval below 15
-using dual polynomials positive above the cutoff. Seek a separating
-inequality for all support or a universal tradeoff stronger than
-E45. Compare the same low populations against the E47 projected
-moments. If the projection is too loose, identify the missing
-correlation before increasing degree. Avoid enumerating the mesh
-or refitting isolated examples. Require independent review of the
-integer discretization and change of basis before relying on these
-for a general exclusion.
+**Next decision.** Test whether the thermal and angular equations
+permit one common low population at all. Separate windows leave
+their correlation undetermined. Use the E15 nonnegative thermal
+weight and its exact budget together with the E52 signed rows
+and E45. Minimize the required share of that budget outside the
+first band. Can it exceed the available budget in either first-spin
+case, or force a new split of that band? Require one joint
+inequality on the whole support, including neighborhoods of the
+thermal weight's double zeros. Do not divide by the weight there.
+A failure to separate calls for a feasible joint control or a
+change of approach. Avoid extending the window table on its own.
 
 ## Progression and decision rule
 
@@ -492,3 +492,13 @@ One continuation decision, zero consecutive uninformative outcomes.
 The equivalent finite hierarchy and certified failure at the next
 degree change the search strategy. No general exclusion or infinite
 construction yet. Keep the permanent physical objective unchanged.
+
+## E52 checkpoint · 26 December 2026
+
+One substantive decision, zero consecutive uninformative experiments.
+The E51 failure was local to two examples. The new windows and
+population tradeoff apply to all full solutions. They do not
+establish existence or exclude either first spin. The classical
+threshold comparison classifies quantum numbers only. Two internal
+reviews, including a rounding caveat, are recorded in
+[the proof and replay](einstein_population_20261226.md).

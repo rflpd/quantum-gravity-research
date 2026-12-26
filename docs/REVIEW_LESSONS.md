@@ -251,3 +251,14 @@ evidence. Test a whole parent cell with arbitrary exterior and give
 a quantitative allowance for splitting, motion and count changes.
 Separate convergence of the limiting trace from uniform convergence
 of the approximating spectra at all higher temperatures.
+
+## E52 · 26 December 2026
+
+Signed tests require odd angular harmonics, including radial index
+zero. A paired search can hide this distinction. Translate high-spin
+polynomials in high precision before exporting the optimization
+matrix. Check the four vacuum contributions separately. For
+N₀/D₀+N₁/D₁≥1 round denominators down for a weaker mixed inequality.
+The upward rounding for individual pure-count minima applies only
+after isolating one integer. Check this direction even after an
+independent arithmetic pass.

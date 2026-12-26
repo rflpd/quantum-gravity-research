@@ -1,5 +1,15 @@
 # Research State: Start Here
 
+## 26 December 2026 — Project Einstein, E52
+
+Any full solution needs at least 18 distinct (J,Δ) pairs below 15.
+The first scalar plus spin-one count bound improved by about 29%.
+See docs/einstein_population_20261226.md and the current decision
+in docs/project_einstein.md. Next test one shared thermal budget
+across the required spin groups, protecting exact zeros. No full
+solution or general exclusion. Check the guard on resume and start
+a fresh watcher before long work.
+
 ## 26 December 2026 — Project Einstein, E51
 
 Read docs/einstein_jet_20261226.md and the current decision in
