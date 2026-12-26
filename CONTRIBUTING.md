@@ -64,19 +64,26 @@ unmerged result, link its branch and exact commit.
    and updates shared decisions, state and handoff. That keeps people
    from reserving the same number or editing the same log at once.
 
-## Two approvals for every merge
+## Review and merge policy
 
 Anyone can propose a change or leave a review. The initial approving
 group is **rflpd, todorgrozlekov3911, antongenchev and kpopzlatev**.
-An invitation only counts once accepted. Two different members other
-than the author must approve the current work. Agent reviews are useful
+An invitation only counts once accepted. For a routine merge, two members
+other than the author must approve the current work. Agent reviews are useful
 evidence and carry no votes. Treat the last push as needing fresh review
 by someone else. Resolve all review conversations before merging.
 
 GitHub counts eligible write and admin accounts. Keep write access
 limited to the approving group. Revisit this policy before granting
-additional write access. Admins follow the same merge rule. Do not dismiss
-a substantive objection to get around it. For a scientific claim, include
+additional write access.
+
+The owner (`rflpd`) may merge without waiting for approvals. This
+exception applies when the owner performs the merge. It does not
+allow someone else to bypass review on an owner-authored change.
+GitHub implements the exception through admin access. Revisit the
+rule before adding another administrator.
+
+Keep substantive objections visible. For a scientific claim, include
 an independent reproduction or a documented attempt to falsify it and
 label any gap. A merged note can still describe an open question.
 

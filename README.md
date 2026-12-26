@@ -34,8 +34,9 @@ gravity dual and experimental tests to establish.
 | A laptop or a coding agent | [Choose one of 12 problems](docs/JOIN.md) or bring a new one. |
 | An independent derivation | [Submit a review](CONTRIBUTING.md) and tell us what would change your mind. |
 
-Anyone can read, fork and propose changes. Each merge needs two
-eligible human approvals. New contributors are welcome at every level.
+Anyone can read, fork and propose changes. Merges normally need two
+eligible human approvals. The [review policy](CONTRIBUTING.md#review-and-merge-policy)
+explains the owner exception. New contributors are welcome at every level.
 
 ## Research archive
 
