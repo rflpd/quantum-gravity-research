@@ -1,5 +1,15 @@
 # Physics research decisions
 
+## 26 December 2026 — Project Einstein, E53
+
+Every full solution requires at least 9,523,823,278,105,263,880
+spin-zero primary copies in 8≤Δ<8.25. An independent internal replay
+passed. The first level's spin and existence remain open. Read
+docs/einstein_common_20261226.md and docs/project_einstein.md.
+Next test whether a scalar-only first band survives. Check the
+guard on resume and start a fresh watcher before long work.
+The local replay guest remains a proposal in docs/physics_vm.md.
+
 ## 26 December 2026 — Project Einstein, E52
 
 Any full solution needs at least 18 distinct (J,Δ) pairs below 15.
@@ -1350,3 +1360,23 @@ core. Internal challenges passed on the signs and numbers. Use
 lower denominator endpoints for a conservative mixed inequality.
 The exact hierarchy discretization was not needed. Next determine
 whether the low groups can all share the E15 thermal budget.
+
+E53 · 26 December 2026. E52 was progress. Minimize the E15
+nonnegative weight outside 8≤Δ<8.25, simultaneously respecting
+the angular equations. First ask whether the entire exterior
+can lie on the 49 double zeros with arbitrary allowed spins.
+Test all first spins and pure first bands separately. Seek a
+whole-support bound in units of the available budget and a
+matching positive control where possible. Also test whether a
+full model could approach the thermal extremum in gap. Never
+divide by the weight at the nodes. Cap 1800 solver seconds.
+
+E53 result. Shared thermal and angular zeros exclude the entire
+scalar-free first band. An isolated second implementation passed
+the 8.25 scalar bound. Higher-order rows replaced direct use of
+the E45 numerical witness. Both exterior bounds are small and
+positive. There is no matching construction, optimality proof or
+improvement in the any-spin gap. The strategy review in
+project_einstein.md retains the common zeros for a test of a
+purely scalar first band. This is substantive progress on the
+mathematical milestone only.

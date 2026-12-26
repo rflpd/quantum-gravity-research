@@ -11,23 +11,30 @@ or a successful toy theory does not complete it.
 
 ## Current decision · 26 December 2026
 
-**Milestone 1 remains open.** [E52](einstein_population_20261226.md)
-forces at least 18 distinct signed spin and dimension pairs below
-15. Spins 0, ±1, ±2 each require two dimensions more than 1/2
-apart. Combining E15 and E45 raises the first scalar plus spin-one
-lower count by about 29%. All low populations were free.
+**Milestone 1 remains open.** [E53](einstein_common_20261226.md)
+requires a scalar below 8.23. This rules out the entire scalar-free
+first band, even with freely moving higher levels. A nonzero spin
+can still occur first. The new mixed bound requires over 1.20 × 10²⁰
+scalar and spin-one copies in the stated windows. The separate
+[E52](einstein_population_20261226.md) signed-spin constraints remain.
 
-**Next decision.** Test whether the thermal and angular equations
-permit one common low population at all. Separate windows leave
-their correlation undetermined. Use the E15 nonnegative thermal
-weight and its exact budget together with the E52 signed rows
-and E45. Minimize the required share of that budget outside the
-first band. Can it exceed the available budget in either first-spin
-case, or force a new split of that band? Require one joint
-inequality on the whole support, including neighborhoods of the
-thermal weight's double zeros. Do not divide by the weight there.
-A failure to separate calls for a feasible joint control or a
-change of approach. Avoid extending the window table on its own.
+**Strategy review after E53.** Sharing exact zeros let us combine
+angle and temperature at much higher order. The zero-spin result
+survived a separate implementation. Keep this direction for one
+decisive test. A positive exterior budget is compatible with many
+spectra and shrinking it further alone has low value.
+
+**Next decision.** Can every state in 8≤Δ<8.25 be a scalar?
+Seek a functional nonnegative on that scalar band and on every
+allowed exterior state with positive signed vacuum. Include the
+fourth angular harmonic to constrain both ends and the interior
+of the spin range. Protect the common zeros and control growth
+at infinity with a thermal row of sufficient degree. In parallel
+seek a positive control for the same finite equations with the
+band restricted to scalars. If the control succeeds, identify
+which independent crossing equation it misses before increasing
+order. Keep the all-spin gap extremum question open. No inference
+about a CFT or gravity dual follows from a finite control.
 
 ## Progression and decision rule
 

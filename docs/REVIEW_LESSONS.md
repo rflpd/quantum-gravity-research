@@ -262,3 +262,13 @@ N₀/D₀+N₁/D₁≥1 round denominators down for a weaker mixed inequality.
 The upward rounding for individual pure-count minima applies only
 after isolating one integer. Check this direction even after an
 independent arithmetic pass.
+
+## E53 · 26 December 2026
+
+Impose common double roots through exact linear equations before
+removing the square factor. A small remainder alone cannot establish
+divisibility. Check monotonicity on the original weighted polynomial.
+The quotient derivative omits the derivative of the square factor.
+For a row affine in J², an independent verifier can check both ends
+of the allowed J² interval instead of checking the slope. Record
+which thresholds it tested. Use full precision before taking ceilings.

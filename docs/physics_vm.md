@@ -44,3 +44,36 @@ against [E50](einstein_seed_20261226.md). Before migrating routine work,
 also regenerate and compare the saved coefficients and verify interruption
 from the host. A local guest shares host power, storage and CPU, so a host
 reboot still interrupts it.
+
+## Decision after E53 · 26 December 2026
+
+Recommend a dedicated, on-demand replay guest. Keep the live research
+checkout and coordination on the host. Separate Cyber and Poke guests
+do not need access to physics files or a shared writable directory.
+The host exposes VT-x and a writable /dev/kvm. At this check it had
+46 GiB of available RAM and 337 GiB of free space. The QEMU system
+executable and virsh were absent from PATH. This check neither locates
+the other VMs nor establishes their reservations.
+
+Use [E53](einstein_common_20261226.md) as an additional benchmark.
+The order-200 host run took 110.55 seconds elapsed and 110.17 seconds
+of user CPU time, consistent with one busy core. More virtual CPUs
+alone are unlikely to accelerate that run. In a clean guest run
+
+```sh
+python -m unittest tests/test_einstein_common.py
+time python scripts/einstein_common.py 200
+```
+
+Check the lower bounds against the report. Compare the verified
+inequalities even if printed interval endpoints differ. Isolation
+tests reproducibility of the software environment. Independent
+mathematical challenge still requires a separate derivation or check.
+No guest was created or host packages installed for this decision.
+
+Host portability check passed. A 41 MiB archive of f90e39b plus
+the two E53 scripts and new test file reproduced the order-200
+bounds in 111.94 seconds. All 14 common, population and jet tests
+passed in 13.36 seconds. Python ran with -S and PYTHONPATH set
+only to the host bootstrap site-packages. A fresh installation
+and guest interruption test are still outstanding.
