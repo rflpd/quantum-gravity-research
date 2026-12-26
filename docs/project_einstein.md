@@ -11,41 +11,36 @@ or a successful toy theory does not complete it.
 
 ## Current decision · 26 December 2026
 
-**Milestone 1 remains open.** [E56](einstein_oriented_20261226.md)
-requires both signs of unit spin separately in the first band.
-Two new controls reach [E51](einstein_jet_20261226.md) order 26.
-Even arbitrary changes at high energy cannot repair their low
-populations. Both exceed independent parity and spin-three bounds.
+**Milestone 1 remains open.** [E57](einstein_prefix_20261226.md)
+reduces the problem to integer feasibility with polynomially many
+cells and rows per order. There is no proof of feasibility at
+unbounded orders. The [temperature checks](einstein_chiral_20261226.md)
+exclude all five recent integer examples by large factors.
+Three new positive real-weight controls pass the 118 E56 equations
+and seven additional S tests. In every case the spin-42 group alone
+exceeds the primary trace budget at (1/4,2) by a factor above 3,698.
 
-**Strategy review after E56.** Stop advancing one derivative at a
-time on this family. The general tail comparison suggests a different
-route to the infinite problem. Test whether polynomially many bins
-and one-sided linear inequalities suffice at each order. Challenge
-both directions of the proposed reduction before scaling a solver.
-Its proof would still leave feasibility open.
+**Strategy review after E57.** Keep the theorem and the
+counterexamples. Avoid adding one temperature at a time to the
+same controls. The immediate problem is concentration at high
+spin in a narrow energy range. Use the cumulative chiral ceiling
+across the entire search support to limit such concentrations
+during discovery. Compare with the same 125 equations and record
+which spin and energy are responsible if the obstruction moves.
+This still concerns boundary spectra. Neither gravity dynamics nor
+evidence for a physical model follows from the reduction.
 
-**E57 proposal, unverified.** For integer N≥3, bin g≤t<N at width
-1/N, trimming the first bin at g and respecting integer signed |J|≤t.
-Use a common nonnegative integer count per cell, at most 2^(16(N+6))
-in total (check via the degree-one mass bound). For every odd d≤N
-require R(P_0d,N)≥0. For d≥3 and m+n=d−2 also require
-
-    R(P_0d,N)/λ ± R(P_mn,N) ≥ 0
-
-for both signs using the E56 endpoint ratio. For each inequality
-bound each whole weighted summand above over its cell. Round these
-bounds and the vacuum upwards at scale 2^(32N). Prove polynomial
-encoding size and total rounding error tending to zero. For fixed d,
-a derivative bound should cost O_d((1+t)^d exp(−2πΔ)/N) per copy.
-
-Truncation should give necessity. For sufficiency first control
-weighted mass from d=1, then absorb bin errors into the negative
-leading thermal term at large t to bound every fixed moment. Check
-that λ grows quadratically for fixed d and the two signs force every
-fixed residual to zero. Test integer compactness, control of escaping
-moments and the E51 continuation argument on the limiting measure.
-Challenge this independently and try the E56 controls as finite
-checks. No claim of polynomial solving time or existence follows.
+**Next decision.** Can the 125 equations coexist with a family
+of bounds on all high-spin populations? Start with the analytic
+cost at each grid point, then enforce shared budgets on groups,
+including the two signs separately in exclusions. Preserve the
+candidate grid for comparison and add an unseen chiral challenge.
+A failure of this grid alone cannot settle the continuum. For a
+negative result require an all-support certificate with a tail
+proof. For a positive result verify the constraints and test
+integer counts if the support permits motion. If concentration
+moves again, switch to a continuous bound in both temperatures
+or a controlled infinite construction.
 
 ## Progression and decision rule
 

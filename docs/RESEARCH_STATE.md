@@ -1,5 +1,18 @@
 # Research State: Start Here
 
+## 26 December 2026 — Project Einstein, E57
+
+Proved a polynomial-size finite integer hierarchy equivalent
+at unbounded orders to the milestone. The isolated challenge
+agreed with both implications. The two E56 examples pass at
+N=27, but violate chiral population caps by huge factors.
+Three real-weight refits pass 125 equations and fail at the
+reserved (1/4,2) pair because of |J|=42, t=43. Existence
+remains open. See docs/einstein_prefix_20261226.md,
+docs/einstein_chiral_20261226.md and docs/project_einstein.md.
+Next constrain high spin uniformly while fitting. Check quota
+on resume, start a fresh watcher for long work. No VM provisioned.
+
 ## 26 December 2026 — Project Einstein, E56
 
 Both signs of unit spin are required separately, each with at least

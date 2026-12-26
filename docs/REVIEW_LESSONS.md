@@ -310,3 +310,18 @@ lower total degrees separately when padding Jacobi matrices since a
 power of x enters the determinant. Test partial populations against
 positive off-axis bounds. Record which probes were chosen after seeing
 the examples. Keep unverified infinite-limit arguments separate.
+
+## E57 · integer limits and concentration
+
+For optimistic cells, bound the combined summand before rounding.
+Control errors proportional to unknown moments by absorbing them
+into the negative thermal leading term at each fixed degree first.
+Protect all higher moments before passing lower ones to a limit.
+Equivalence with unbounded feasibility does not prove existence.
+A reviewer agreed with the equivalence but overstated its consequence
+in a closing sentence. Keep these verdicts separate.
+
+For finite fits, compare each spin group to the whole chiral
+primary budget. Record the largest contribution and a held-out
+temperature pair. Sparse positive supports can put almost the
+entire trace on a single rotating group at an unused pair.

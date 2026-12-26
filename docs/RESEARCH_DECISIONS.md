@@ -1,5 +1,18 @@
 # Physics research decisions
 
+## 26 December 2026 — Project Einstein, E57
+
+Proved a polynomial-size finite integer hierarchy equivalent
+at unbounded orders to the milestone. The isolated challenge
+agreed with both implications. The two E56 examples pass at
+N=27, but violate chiral population caps by huge factors.
+Three real-weight refits pass 125 equations and fail at the
+reserved (1/4,2) pair because of |J|=42, t=43. Existence
+remains open. See docs/einstein_prefix_20261226.md,
+docs/einstein_chiral_20261226.md and docs/project_einstein.md.
+Next constrain high spin uniformly while fitting. Check quota
+on resume, start a fresh watcher for long work. No VM provisioned.
+
 ## 26 December 2026 — Project Einstein, E56
 
 Both signs of unit spin are required separately, each with at least
@@ -1462,3 +1475,55 @@ controls. Test whether the sign of the required unit spin can
 be resolved by crossing. Seek an all-support proof or a positive
 control with protected held-out tests. No extrapolation to a
 CFT or gravity dual. Cap 1800 solver seconds.
+
+E57 · 26 December 2026. Previous turn advanced E56. Test the
+coarse reduction specified in project_einstein.md against the
+exponential E51 construction. Require both implications including
+thermal convergence, a fresh challenge and actual integer replay of
+both known E56 controls at N=25. Try a violent escaping population,
+then hold out the known odd-spin thermal cap to measure whether
+the allowed bins can still hide the failure. This is regression,
+not blind validation. If equivalence fails retain E51. If it works,
+compare the loss from independently rounding each inequality and
+seek bounds on arbitrary low populations. Neither a polynomial
+description nor a finite witness settles existence. 1800 cumulative
+solver seconds, internal verification only.
+
+E57 follow-up. The two controls pass all coarse rows at 25
+and even 27, whereas the held-out parity cap excludes both at
+25 by over 20% of the cap. Search for a stronger positive
+projection using the whole occupied portion of a signed spin
+rather than the E56 single window. Freeze on 88 then check 90 and
+the E55 inputs. Exposed cases, no blind claim. Target a guaranteed
+loss of over half a signed population under arbitrary replacement
+of other levels. Do not convert weighted loss to raw copies.
+
+E57 secondary decision. A power iteration on signed moment
+matrices for 88 suggested a spin-20 violation by thousands.
+The simpler unequal real temperature inequality alone appears
+to reject that group and the highest spin by much larger factors
+than the previous window test. Freeze l,r=(7/20,17/10) at J≥20,
+t≤22 and (7/40,9/4) at J≥84, t≤86, and test the unchanged 90
+and E55 populations. Also measure the displacement needed if one
+keeps an entire group. Treat all historical cases as exposed.
+
+E57 application. Try to avoid the now common high-spin failure
+while fitting the 118 equations. Add both unequal temperature S
+pairs, both dual minimum diagonal temperatures, the parity sample
+at b=11/16 with its diagonal pair and the old off-axis check at
+3/4. Retain unrestricted support and separately both single
+first dimensions. Require positive square solutions with validated
+arithmetic before interpreting any solver output. Hold out
+(l,r)=(1/4,2) on the first surviving controls. If it fails, compare
+its primary upper bound with the example to distinguish missing
+levels from excess. Stop after this comparison. Same E57 budget.
+
+E57 outcome. Both directions passed internal challenge. The
+compact hierarchy suffices in the limit, yet accepts both E56
+controls at 27. Chiral count bounds exclude all five recent
+examples. A separate Decimal reviewer confirmed the first two
+ceilings. The seven added rows admit three verified positive
+real fits. Each still exceeds the held-out budget by >3698 from
+the spin-42 pair alone. Next use uniform population constraints.
+See einstein_prefix_20261226.md and einstein_chiral_20261226.md.
+No solution, general exclusion or physical discovery is claimed.
