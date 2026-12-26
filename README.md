@@ -1,4 +1,6 @@
-# Quantum Gravity Research
+# Project Einstein · Quantum Gravity Research
+
+**[Choose a challenge for you and your agent](docs/JOIN.md)** · [Browse questions](docs/challenges/) · [Report a counterexample](https://github.com/rflpd/quantum-gravity-research/issues/new/choose)
 
 **Joining the project?** [Pick an open problem](CLAUDE.md), read
 [the current decision](docs/project_einstein.md) and follow the

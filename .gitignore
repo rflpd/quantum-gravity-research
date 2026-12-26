@@ -8,6 +8,7 @@
 !/.github/
 /.github/*
 !/.github/pull_request_template.md
+!/.github/ISSUE_TEMPLATE/
 !/AGENT_HANDOFF.md
 !/requirements*.txt
 !/docs/

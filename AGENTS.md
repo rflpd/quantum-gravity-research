@@ -1,5 +1,9 @@
 # Physics research operating instructions
 
+New collaborators can [choose a challenge](docs/JOIN.md) or run
+`python scripts/contribute.py list`. For isolated review, use only
+the supplied brief, permitted inputs and applicable operating rules.
+
 ## Weekly allowance reserve — updated user instruction, 2026-11-23
 
 The user explicitly changed the research stopping threshold to **10% of the

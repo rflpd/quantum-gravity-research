@@ -1,6 +1,10 @@
 # How to work together
 
-Start with [the two open problems](CLAUDE.md) or bring a question of
+New collaborators can [choose a challenge](docs/JOIN.md) or run
+`python scripts/contribute.py list`. For isolated review, use only
+the supplied brief, permitted inputs and applicable operating rules.
+
+Start with [the challenge board](docs/JOIN.md) or bring a question of
 your own. Read [the current decision](docs/project_einstein.md) and
 check the [open work](https://github.com/rflpd/quantum-gravity-research/pulls).
 For a longer investigation, open a draft pull request or an issue saying

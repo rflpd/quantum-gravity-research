@@ -1,5 +1,9 @@
 # Project Einstein
 
+New collaborators can [choose a challenge](docs/JOIN.md) or run
+`python scripts/contribute.py list`. For isolated review, use only
+the supplied brief, permitted inputs and applicable operating rules.
+
 Can one quantum system account for the geometry and thermodynamics of a
 black hole? Our first bet is a very specific spectrum. One counterexample
 can end a line of work. One working construction would change the next
@@ -29,16 +33,18 @@ Start with [the current decision](docs/project_einstein.md), then the
 full record see [research state](docs/RESEARCH_STATE.md). Check the
 latest entries before taking a direction. E numbers label experiments.
 
-## Two open problems
+## Choose among the [twelve research challenges](docs/JOIN.md)
 
-Anton and Todor can pick either side, swap, or propose a better attack.
+Start with any challenge or propose your own. The two routes below
+focus on the current mathematical bottleneck.
 Ask the person you are working with which direction interests them if
 they have not chosen. Keep the first exchange about the physics.
 
 ### Build it
 
-Can you find a **positive spectrum that works at every temperature**? Start with
-the exact radial construction in E143–144. It fails in a known interval.
+Can a spectrum that works at every temperature survive rotation?
+See the [candidate solution under review](https://github.com/rflpd/quantum-gravity-research/blob/877fe73c034e9c8ce27d5ad19a5293508423f722/docs/einstein_thermal_20261226.md).
+For a different approach start with E143–144, which fails in a known interval.
 Find a signed exterior seed whose completed density stays positive
 everywhere, preserves the low band and leaves enough mass for spinning
 states. The seed is allowed to change sign. The resulting spectrum must
