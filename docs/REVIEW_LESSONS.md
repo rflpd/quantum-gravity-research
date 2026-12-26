@@ -209,3 +209,14 @@ here disappeared on refinement. Before adding more derivatives,
 test a different torus point and bound all possible replacements
 above a cutoff. This distinguishes a bad low spectrum from a
 defect that could arise merely from stopping the sum early.
+
+## E47–48 · 26 December 2026
+
+Check older spin-resolved bounds before opening a residue test.
+For a finite Fourier average, distinguish projection to a residue
+from projection to one spin. Retain other representatives only
+if their localizing weight is nonpositive. Otherwise bound them
+explicitly. A moment matrix with four positive directions forces
+four distinct contributing sites even when multiplicities are
+unbounded. Exercise the repeated-site and cutoff controls in
+tests/test_einstein_rank.py.

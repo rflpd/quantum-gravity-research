@@ -1,5 +1,16 @@
 # Physics research decisions
 
+## 26 December 2026 — Project Einstein, E47–48
+
+Every signed spin needs at least four distinct primary dimensions
+with Δ−|J|<24 under the milestone assumptions. Both internal
+challenges passed. The separate fixed cutoff Δ<24 requires at
+least 64 distinct (J,Δ) pairs, including ±10 through ±13 missing
+from E46. See docs/einstein_rank_20261226.md and Current decision
+in docs/project_einstein.md. Next link spin projections to one
+shared spectrum. No solution or general exclusion. Run the guard
+on resume and start a fresh watcher for long work.
+
 ## 26 December 2026 — Project Einstein, E46
 
 Both first spins pass 187 equations with integer multiplicities.
@@ -1096,3 +1107,45 @@ that exclusion. Follow-up with D=24 also excludes both. See
 docs/einstein_angular_20261226.md. All 18 related tests passed.
 Local solver work stayed within 1800 cumulative seconds. Avoid
 extending the same derivative search.
+
+### E47 — distinct low dimensions at fixed signed spin
+
+Previous turn made progress (bac48a9). The proposed test for
+both even residues modulo four below 24 is already implied by
+E9–10. Retire it. E10 forces one dimension in each of spins
+0, ±1, ±2 below 12.82, E18 forces distinct levels asymptotically.
+Can one force multiple *distinct* dimensions below 24 in each
+signed sector using the full S projection? Test inertia of
+moment forms localized to that energy window, with rigorous
+errors, no assumption of paired spins, and analytic sign over
+the whole tail. Start on the E10 real temperature grid. Test
+also whether any sector requires at least two levels below
+15. Compare with the distinct levels of E46 and with E10,
+including implications of its own moment enclosures. Cost
+cap 1800 cumulative solver seconds. If the same restriction
+already follows or fails, pivot toward simultaneous thermal
+and angular crossing. Do not tune the earlier first dimension
+bound alone. Success constrains possible low spectra, leaves
+full existence and gravitational interpretation open.
+
+E47 proposal. The real-temperature matrix suggests four distinct
+dimensions for spins 0, ±1 and ±2 below 24. The smaller window
+15 has only one certified direction in the proposal. E46 has no
+levels at |J|=10 through 13 below 24, where the real calculation
+suggests at least one per sign. Stronger question E48. Can we
+prove four distinct dimensions for EVERY signed integer spin
+with Δ−|J|<24, with no onset condition? Use fixed chiral tilt or
+control aliases for moderate spins and E7 uniform saddle estimates
+above a finite join. Success would bridge E10 and E18. If rank
+four fails, record actual guaranteed coverage and gap. This
+expansion concerns spin coverage, not another derivative fit.
+
+E47–48 result. Below Δ=15 two levels per spin were not established.
+Below 18 two per signed spin through |J|=4 are required. Below 24
+at least 64 distinct (J,Δ) pairs are required. Every signed spin
+has at least four distinct dimensions below |J|+24. The two
+isolated referee first verdicts were passes, separately for
+0..167 and 168..infinity, on the last result. No external review.
+17 tests passed. The calculations stayed within the 1800-second
+solver budget. See docs/einstein_rank_20261226.md for comparison
+with prior work and docs/project_einstein.md for the next decision.

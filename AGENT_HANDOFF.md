@@ -1,5 +1,16 @@
 # Agent Handoff: JWST Cosmic Cycle Study
 
+## 26 December 2026 — Project Einstein, E47–48
+
+Every signed spin needs at least four distinct primary dimensions
+with Δ−|J|<24 under the milestone assumptions. Both internal
+challenges passed. The separate fixed cutoff Δ<24 requires at
+least 64 distinct (J,Δ) pairs, including ±10 through ±13 missing
+from E46. See docs/einstein_rank_20261226.md and Current decision
+in docs/project_einstein.md. Next link spin projections to one
+shared spectrum. No solution or general exclusion. Run the guard
+on resume and start a fresh watcher for long work.
+
 ## 26 December 2026 — Project Einstein, E46
 
 Both first spins pass 187 equations with integer multiplicities.

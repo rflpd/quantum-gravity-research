@@ -11,25 +11,28 @@ or a successful toy theory does not complete it.
 
 ## Current decision · 26 December 2026
 
-**Milestone 1 remains open.** [E46](einstein_angular_20261226.md)
-found both first spins still possible under 187 equations. Each
-specific low spectrum fails a nonlocal S test even with an
-arbitrary exterior above and including Δ=24. Retire discrimination
-by these rows alone. Preserve the [E45](einstein_first_20261225.md)
-exclusion of spin two alone.
+**Milestone 1 remains open.** [E47–48](einstein_rank_20261226.md)
+require four distinct primary dimensions at every signed spin
+with Δ−|J|<24. A separate calculation forces 64 distinct pairs
+below Δ=24. This identifies eight signed spin sectors missing
+there in both [E46](einstein_angular_20261226.md) examples.
+The simpler modulo-four question was settled by E9.
 
-**Next decision.** Can a full solution avoid either even spin
-class modulo four below Δ=24? At x=1/4 the real part measures the
-difference between the two classes. Combine it with x=0 and 1/2
-to isolate the classes. Include the vacuum, transformed channels
-and the entire infinite tail. Test the strongest available earlier
-bounds before claiming a new restriction. A forced population
-must hold independently of the E46 samples. Stop if the result
-only repeats a known constraint. Do not raise the derivative order.
+**Next decision.** Can exact spin projections and the first-band
+constraint hold for a single spectrum with either surviving first
+spin absent? Test a joint exclusion using the finite Fourier
+identities and E45 angular information. Keep the transformed
+primary contribution as a linear function of the very same
+levels. E11–13 showed why failure at fixed nodes is insufficient.
+Start with Δ≥8, then disallow the proposed missing spin only
+within 8≤Δ<8.25. For a dual certify all spin rays and the entire
+exterior. For a finite control require rigorous positive weights.
+Do not optimize the number four, raise derivative order or repeat
+the old grids alone.
 
-This route can constrain a whole class without fixing levels.
-Reopen infinite construction when a new mechanism addresses the
-E37 sign obstruction and controls the exterior.
+If the combined rows admit both finite controls, redirect to
+construction with enforced modular covariance. Revisit E37 only
+with a new mechanism that addresses its sign obstruction.
 
 ## Progression and decision rule
 
@@ -451,3 +454,15 @@ One substantive decision. The finite equations admit both cases,
 and the nonlocal test proves both low spectra need revision.
 Consecutive uninformative decisions 0. No full solution, CFT or
 physical prediction. [Verification and scope](einstein_angular_20261226.md).
+
+## Strategy review after E48 · 26 December 2026
+
+[Proof and reproduction](einstein_rank_20261226.md). E47 counts
+distinct pairs below common cutoffs. E48 covers the entire spin
+lattice with a fixed twist window. These change the requirements
+on candidate constructions. Consecutive uninformative decisions
+0. Two independent internal challenges passed on the all-spin
+statement. The literature gives stronger asymptotic results.
+No priority claim or physical discovery. The next comparison
+must couple different spins to test compatibility. Additional
+separate spin counts would not resolve full existence.
