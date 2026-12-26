@@ -2934,3 +2934,65 @@ the conditional argument. Retire these finite checks in isolation.
 The next question is positivity of a full modular input with
 unrestricted signed corrections or a general exclusion. No full
 spectrum or gravity conclusion. Checkpoint E144, review by E149.
+
+E145 design · E140–144 made progress. Test the full freedom to
+redistribute the compact prescription under exact diagonal symmetry.
+For each clearing radius allow every interior grid energy above 3,
+plus a count at g. Simultaneously solve for nonnegative exterior
+sample values using high precision pivot elimination on both sets
+of variables. Compare with the fixed support and exact zero attempts
+in E144. Reserve interior points of exterior intervals for sign
+checks. A surviving example needs full interval control, the infinite
+tail and a separate angular attack. A failed grid is no exclusion.
+Budget 500 CPU seconds. Redirect to spectral analysis or a test
+independent of seed cost if the simultaneous fit fails.
+
+E145 result · At R=5,7,9 all three projected sample programs failed,
+even with the g count free. No exclusion from these samples. E146
+design · Reverse the failed LP, allow arbitrary positive data on
+[g,R] and seek a strict dual with positive exterior observations
+and a negative band response and vacuum. Check the entire support
+using polynomial transformations and an operator tail. Try to cover
+at least 9, the E108 anchor endpoint, on the radial problem alone.
+A certificate for compact radial seeds cannot exclude general
+modular inputs. Cap combined E145–146 effort at 900 CPU seconds.
+
+E146 exploratory result · Unrestricted diagonal band inputs give a
+promising positive fit at R=11 and no such fit at 9. The first
+adjoint extraction for 7 and 9 lost signs in reconstruction due
+to precision. Thirteen overflowed. No dual certified. E147 design
+· Reconstruct the selected 18 levels and 18 exterior contacts with
+a validated solve. Test all exterior energies. For stability, allow
+a positive continuum between 3 and 11 and close a tiny residual
+only through 3. Budget 600 CPU seconds, accounting separately from
+the E145–146 total below 300 CPU seconds so far.
+
+E147 pilot · The 18 contact solve at R=11 has normalized sampled
+density >0.07 on the finer probe through 25. Add a uniform 10^18
+continuum on (3,11] then round all eighteen weights to integers
+and solve away the small low residual at radius 3. Aim for a
+positive thermal trace with exact integer states by treating the
+remaining continuum with the E137–138 selector adapted to the
+radial kernel. A successful diagonal proof requires separate
+angular tests, no matter how many temperatures it handles.
+
+E147 first numerical result · R=11, 18 rounded atoms, a positive
+uniform component on (3,11] and a polynomial repair on [0,3]
+appear to give a positive trace at every temperature. The
+exterior polynomial passed 193 panels. E148 design · Use the
+E137 selector on infinitely many shrinking blocks with a single
+weighted Schauder map on the radial image. This would solve
+all thermal equations with integer counts. Require two internal
+challenges and explicit checks that angular invariance still
+fails for the assigned spins. Major-result review if it works.
+
+E147–148 result and review · The radial seed verified on 193 panels
+plus the analytic tail. Two isolated internal challenges passed
+conditionally. E148 gives an argument for a discrete integer positive
+spectrum at every temperature, preserving the exact gap and unit
+vacuum. This is a candidate proof pending independent reproduction.
+The spin-zero assignment fails at x=1/2. Retire purely thermal
+exclusion conditional on verification. Prioritize the joint angular
+problem. Next review by E158, at a major finding or after three
+consecutive uninformative experiments. See
+docs/einstein_thermal_20261226.md on research/rflpd/thermal-spectrum.
