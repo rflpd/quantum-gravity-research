@@ -1,5 +1,16 @@
 # Research State: Start Here
 
+## 26 December 2026 — Project Einstein, E123–130
+
+Read docs/einstein_occupation_spin_20261226.md. E126 forces low
+absolute spin in the E122 window under the milestone assumptions.
+Two overlapping lower bounds passed internal review. E130 gives
+positive real controls on 170 equations, including spin one alone
+in the window. All three fail a further S equation with fixed low
+levels and free tail. No complete spectrum. Next vary low levels
+per docs/project_einstein.md. Review reset at E130. Check quota
+on resume and start a fresh watcher for long work. No guest created.
+
 ## 26 December 2026 — Project Einstein, E118–122
 
 Read docs/einstein_occupation_20261226.md first. Under the thermal

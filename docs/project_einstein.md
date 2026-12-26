@@ -88,16 +88,21 @@ integer solution needs at least 386092497315645051420888 primary
 states counted with multiplicity strictly between Δ=9.01 and 9.99.
 Dimensions can be noninteger. This is compatible with the milestone.
 
-**Decision.** Major-result review at E122. Retire optimization of
-the 60 cell signs alone. Focus next on how the required population
-can be distributed among spins 0 through 4. Try angular crossing
-to constrain a parity or spin subset inside the open window.
-Require signs at all allowed dimensions and integer spins, including
-the infinite tail. Compare with the thermal test, challenge a
-specific counterexample, and check the physical interpretation and
-prior work before any novelty claim. If a sector cannot be isolated,
-test that limitation with a positive finite control. Review again
-by E132 or earlier on a major finding.
+[E123–130](einstein_occupation_spin_20261226.md) force at least
+113097655770591786585633 primary copies with |J|≤1 and at least
+168700662701762454607558 with |J|≤2 in the open E122 window.
+These bounds overlap. The combined 170 rows admit positive real
+weights with only spin one in the window. Specific low spectra
+fail a further comparison even with arbitrary allowed tails.
+
+**Decision.** Major-result review at E130. Next allow the low
+levels and weights to move together. Test whether a family with
+only spin one in the window can satisfy the additional S comparison
+and the certified tail budget. Require coverage of every permitted
+spin and dimension for an exclusion. Challenge any finite control
+with an unused row and keep integer and real tests separate.
+Review by E140, on a major finding or after three consecutive
+uninformative experiments. Check prior work before claiming novelty.
 
 ## Progression and decision rule
 

@@ -2629,3 +2629,104 @@ Retire fitting cell signs alone. A modular spectrum is still
 undecided. Even such a spectrum would leave correlation functions,
 a gravity dictionary and evidence in nature unresolved. Next
 seek angular constraints on this forced band. Reset at E122.
+
+E123 design · Previous turn made progress with E121–122. Test
+whether the exact E122 open interval (3.76,4.74) in t must
+contain a particular spin class for milestone 1. E52 forces
+signed populations in wider intervals only. E122 uses just
+thermal S. Try E45 angular derivatives at fixed cutoffs for
+subsets including each parity and each singleton. Require
+positive vacuum, sign on every non-target spin and the full
+complement including endpoints and tail. If those derivatives
+allow a one-spin window, certify a finite positive real control
+before changing approach. First screen limited to 300 solver
+CPU seconds, 1800 cumulative cap on the local batch. No claim
+about an individual spin based on a sample or a union alone.
+
+E123 first screen · The coarse grid incorrectly suggests even
+unrestricted infeasibility. Adding intermediate spins restores
+134-column solutions, including singletons 0,1,2. Check exact
+counts by shifting boundary atoms into their own region and
+moving dimensions after rounding. Freeze a comparison on the
+unused modular image x=1/4,y=3/4 and challenge the low core
+with arbitrary positive tails. Probe |J|=3,4 separately.
+
+E124 result · Fixed spin-2 support proposed by the floating fit
+had one negative weight. An exact pivot changing (13.75,9) to
+(13.75,8) before the common perturbation restores positivity.
+Each singleton 0,1,2 now has an integer control for the same 134
+constraints, all fail the frozen S check even with a free tail
+starting at Δ=24. E125 design · Add this angle to the 134-row
+system. Test whether a window without spins 0 and 1 remains
+possible. Compare to adding other exact S evaluations as a group.
+Use the thermal tail allowance for any oscillatory term. No
+claim from the sampled optimization. Limit this follow-up to
+500 CPU seconds and preserve the same physical support.
+
+E125 controls · The 1,4,8,12 additional angle selections gave
+zero sampled separation margin for the low-spin pair. Freeze all
+12 extra points. Check the singleton supports with integral
+counts and a fresh exact S test at (x,y)=(5/16,11/16), which
+was omitted from this search. Allow arbitrary positive tails
+when evaluating failure. The old 1/4,3/4 row is now fitted.
+
+E126 design · E125 singles survive every additional fitted angle
+individually in separate integer examples. Try a different basis
+used successfully in E54, imposing common double roots high in the
+spectrum. Target |J|≤1 in the E122 window. Seek a sign on the
+quotient including every spin and the infinite tail. Budget 240 CPU
+seconds. If this fails, test if the high modes allow a positive
+control. Retire simple addition of a few angle samples.
+
+E126 first result · The 24 shared-root rows give positive
+vacuum and whole-complement signs for 01 and 012. Isolate
+the arithmetic challenge. E127 design · At these same 24
+rows try controls for 0 and 1 separately. Then combine the
+rows with E123 and test each singleton restriction and the
+parity split. Address the risk that a control with one spin
+is specific to the chosen basis. Use an integer control for
+the combined rows if feasible, or all-support verification
+if a new separator emerges. 450 CPU seconds.
+
+E127 result · The 24 rows permit real controls for spin 0 and
+spin 1 separately. The high-precision combined search found two
+false exclusions even for unrestricted support. The first fails
+at J=18 at a root t≈18.84208. Adding roots repairs that point.
+Both fail at t=10.25, J=8. E128 design · Test if either failed
+functional can at least control the entire unbounded tail. Combine
+the shifted polynomial sign with an independent thermal estimate
+for the non-polynomial evaluations above t=120. Compare potential
+tail cost with vacuum. Use the result to decide if future counterexample
+search can focus on a finite region. Limit 60 solver CPU seconds.
+
+E128 first result · The angular terms are tiny beyond t=120.
+All 202 shifted radial coefficient sign tests failed, including
+at shifts 160,240. Absolute thermal damping nevertheless bounds
+the polynomial and angle tails together below 2.18·10⁻³⁵.
+E129 design · A negative point alone defeats pointwise positivity,
+but the available population there may be tiny. Test whether
+the total allowed negative contribution on the compact part
+can reach the vacuum using E47 and a chiral extension. Compare
+a spin-independent bound at the same points. Fail closed if
+the bound is too loose. Budget 180 solver CPU seconds.
+
+E129 first result · For the second failed witness a sampled scan
+reveals substantial potential losses at untested intermediate
+spins when t>34, including t=79.525, J=14. The simple chiral
+upper estimate there alone exceeds the available vacuum, so
+it cannot certify the sign by discarding other constraints.
+E130 design · Put those missing intermediate spins back into the
+aggregate search. Check if this restores feasibility, including
+the single-spin restrictions 0,1. Require exact positive solutions
+for controls. A negative margin never proves anything. Allow up
+to 300 solver seconds for this comparison.
+
+E130 result and major-result review · E126 independently checked
+the new overlapping union bounds. Restoring intermediate spins gives
+verified real controls for 170 rows including spin one alone in the
+window. All three prefixes fail the additional S equation. The scalar
+only optimization was inconclusive. See einstein_occupation_spin_20261226.md.
+Retire the sampled exclusion and the 170-row scalar necessity target
+using positivity alone. Next seek a bound on a whole family of low
+spectra using the residual and a free tail, with the low spectrum
+allowed to vary. Reset at E130. No milestone closure.

@@ -187,3 +187,15 @@ the corrected defect, packet variation and all 60 signs. The host norm
 job used about 659 MiB peak resident memory. Start with the proposed
 4 vCPUs, 8 GiB RAM and 40 GiB thin disk after checking available
 capacity. Test cancellation from the host before longer batches.
+
+## E130 acceptance benchmark · 26 December 2026
+
+Use the [E130 replay](einstein_occupation_spin_20261226.md#replay)
+environment to run the last two commands. Compare the three positive
+solutions and their failures on the extra equation. The host joint
+checker used 31.24 seconds of user CPU in 31.43 seconds elapsed,
+peak RSS 166812 KiB. The 26 tests took 15.73 seconds. These numbers
+cover one workload. Keep the initial 4 vCPU, 8 GiB, 40 GiB growable
+proposal for parallel checks. No VM created. The host still has
+about 47 GiB available memory and 336 GiB of free storage. Confirm
+where the other guests run and what capacity is reserved first.

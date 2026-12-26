@@ -531,3 +531,10 @@ An aggregate cancellation bound does not apply to individual modes.
   signs and ceilings. Try a root at the lower support edge when
   designing a forced open window. Always distinguish integer
   multiplicities from integer conformal dimensions.
+
+- E123–130. Sample intermediate spins above the dense part of the
+  energy grid before interpreting apparent separation. Adding common
+  zeros can miss a counterexample even at t=10.25. In a control,
+  distinguish the allowed set from the occupied set. Check open
+  endpoints in integer grid units. When an extra S equation rejects a
+  fixed prefix, vary that prefix before inferring a sector exclusion.
