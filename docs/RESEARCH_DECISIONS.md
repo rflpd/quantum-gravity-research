@@ -1,5 +1,16 @@
 # Physics research decisions
 
+## 26 December 2026 — Project Einstein, E54
+
+Both zero and nonzero spin must occur in 8≤Δ<8.25. E54 forces
+at least 1,263,063,020,364,338,624 spinning primary copies. The
+exclusion passed internal challenge. Two integer examples with a
+single first dimension pass all 24 new rows but fail the first
+thermal derivative. Read docs/einstein_spinning_20261226.md and
+docs/project_einstein.md. Test the mixed band with low and high
+derivatives together. Existence remains open. Check the guard and
+start a fresh watcher for long work. No VM has been provisioned.
+
 ## 26 December 2026 — Project Einstein, E53
 
 Every full solution requires at least 9,523,823,278,105,263,880
@@ -1380,3 +1391,21 @@ improvement in the any-spin gap. The strategy review in
 project_einstein.md retains the common zeros for a test of a
 purely scalar first band. This is substantive progress on the
 mathematical milestone only.
+
+E54 · 26 December 2026. E53 was progress. Test a scalar-only first
+band in the complete shared-zero space through total degree 201
+(P=100, m=0,2,4). Solve both sides of the same six equations.
+Require a certified positive control with a held-out crossing test
+or a whole-support sign proof. Compare E53 and the scalar-only
+finite E49 control. If feasible, test where the first nonzero spin
+can be postponed to and why the control fails before scaling up.
+Do not infer a spectrum or a CFT. Cap 1800 cumulative solver seconds.
+
+E54 result. Six high rows admit a scalar-only positive control,
+and a different control survives adding L₁. Three fewer prescribed
+double zeros at the same degree produce 24 rows excluding a wholly
+scalar band. Independent internal reconstruction passed. This closes
+the second pure branch. The mixed band can have just one dimension
+in the 24 tests even with integer counts. Both controls fail L₁
+with a sign that additional levels worsen. Combine high and low
+orders next. See the strategy review in project_einstein.md.

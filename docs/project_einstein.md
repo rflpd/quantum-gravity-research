@@ -12,29 +12,35 @@ or a successful toy theory does not complete it.
 ## Current decision · 26 December 2026
 
 **Milestone 1 remains open.** [E53](einstein_common_20261226.md)
-requires a scalar below 8.23. This rules out the entire scalar-free
-first band, even with freely moving higher levels. A nonzero spin
-can still occur first. The new mixed bound requires over 1.20 × 10²⁰
-scalar and spin-one copies in the stated windows. The separate
-[E52](einstein_population_20261226.md) signed-spin constraints remain.
+requires zero spin in the first band. [E54](einstein_spinning_20261226.md)
+requires nonzero spin there too. Both exclusions hold with the entire
+exterior free and passed independent internal challenge. The first
+dimension, the spin at that dimension, and existence remain open.
 
-**Strategy review after E53.** Sharing exact zeros let us combine
-angle and temperature at much higher order. The zero-spin result
-survived a separate implementation. Keep this direction for one
-decisive test. A positive exterior budget is compatible with many
-spectra and shrinking it further alone has low value.
+**Strategy review after E54.** Retire both pure first-band branches.
+Keep the change that made a difference at fixed degree. Relaxing
+three prescribed double zeros exposed a contradiction that adding
+one low thermal equation to the original six rows missed. However,
+two integer examples in the new 24 rows can have all their first
+states at Δ=8, with either spin one or spin two alongside scalars.
+Both violate the first derivative with excess primary weight. The
+old E49 controls failed in the opposite direction, passing many low
+equations while missing the new high-order tests. Neither finite
+family alone is a reliable proxy for full crossing.
 
-**Next decision.** Can every state in 8≤Δ<8.25 be a scalar?
-Seek a functional nonnegative on that scalar band and on every
-allowed exterior state with positive signed vacuum. Include the
-fourth angular harmonic to constrain both ends and the interior
-of the spin range. Protect the common zeros and control growth
-at infinity with a thermal row of sufficient degree. In parallel
-seek a positive control for the same finite equations with the
-band restricted to scalars. If the control succeeds, identify
-which independent crossing equation it misses before increasing
-order. Keep the all-spin gap extremum question open. No inference
-about a CFT or gravity dual follows from a finite control.
+**Next decision.** Test joint consistency of the mandatory mix
+with low-order crossing. Start with the 24 E54 rows, the E53
+scalar rows and low thermal and angular moments through degree 23.
+Seek a whole-support contradiction for a freely mixed band first.
+If feasible, can all its copies still share one unknown dimension
+in [8,8.0877188851640)? A result for a single chosen dimension
+is insufficient. Test a positive control as well as a dual. Keep
+low rows in the original normalization at the high rows' zeros.
+For a negative result there must be no unexamined support between
+grid points or in the tail. A surviving control must face a held-out
+equation before adding further complexity. Preserve the distinction
+between real and integer weights and revisit the physical map if the
+full support fails.
 
 ## Progression and decision rule
 

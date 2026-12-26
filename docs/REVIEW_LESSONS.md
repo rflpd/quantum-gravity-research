@@ -272,3 +272,17 @@ The quotient derivative omits the derivative of the square factor.
 For a row affine in J², an independent verifier can check both ends
 of the allowed J² interval instead of checking the slope. Record
 which thresholds it tested. Use full precision before taking ceilings.
+
+## E54 · 26 December 2026
+
+A fourth harmonic makes the angular sign quadratic in J². Sampling
+only a few spins gave a false separation even with both endpoints.
+Test the interior minimum and the entire tail. A 1/32 energy grid
+missed negative values at t=4.015625. Keep the exact polynomial
+checks separate from candidate interpolation. At fixed degree,
+removing a few shared double zeros can change feasibility by freeing
+two independent radial directions per harmonic per zero. Adding
+unfactored rows changes what can be cancelled at those points.
+Challenge any finite high-degree success with L₁ before adding
+more high-degree rows. Negative L₁ residuals on this support cannot
+be corrected by appending positive states.
