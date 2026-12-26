@@ -42,3 +42,17 @@ family is X^m(1−X)^k on 0≤X≤1. Check the exact polynomial after
 adding the term that cancels the S image. A raw positive test can
 diagnose a signed density without constraining its modular repair.
 The example and controls are in tests/test_einstein_anchor.py.
+
+## At a critical growth rate
+
+Retain powers of the cutoff after exponential terms cancel. Track the
+residual and the absolute tail separately for each test degree. A bound
+on the Nth weighted moment controls lower moments at infinity. At order
+N try unit copies at t→∞ with count floor(exp(pt)/t^N) for weight
+exp(−pt), p>0. This sequence tests uniform integrability. To claim
+endpoint loss for exact solutions, verify their other equations too.
+
+For different sequences at different orders, write the diagonal selection
+with all constants and cutoffs. Pass every fixed test on the same local
+limit. Distinguish one construction that works at every order from
+separate constructions admitting a common subsequential limit.
