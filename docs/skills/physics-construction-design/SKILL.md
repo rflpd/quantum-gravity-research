@@ -48,6 +48,22 @@ minimum in a common dominating measure. This can reject an expensive
 repair even when the separate totals look adequate. Equality alone
 cannot settle the sign away from that set.
 
+## Before extending a fitted population
+
+A finite fit can already require negative weight in the missing tail.
+Choose two exact identities that every intended completion must obey.
+Include the signed vacuum and freeze the lower levels. Compute their
+residuals together in exact or enclosed arithmetic **before** converting
+to solver precision. Even the sign can change if large terms are rounded
+separately. Scale each proposed addition and its coefficient consistently.
+
+Test whether one nonnegative tail can cancel both residuals using the
+[paired inequality](../infinite-spectrum-verification/SKILL.md#can-one-tail-cancel-both-residuals).
+On rejection, change a premise used in the bound or free lower levels.
+For a refit put the proved inequality into the search, recompute it on
+the actual rounded counts and reserve another identity as a challenge.
+A check used to tune the fit has lost its independence.
+
 ## When rounding destroys a positive solution
 
 Freeze the fit. Record the first step where positivity fails, what was

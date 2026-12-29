@@ -23,6 +23,27 @@ solutions. State the quantifiers over cutoffs and errors. Test the
 argument on a positive control and a sequence losing mass. Name the
 first unjustified inequality if an argument fails.
 
+## Can one tail cancel both residuals?
+
+Write the exact identities as a + ∫f dμ = b + ∫g dμ = 0 with the
+same missing measure μ ≥ 0. Include all fixed contributions in a,b.
+Check convergence and prove f ≥ 0 and g − r f ≥ 0 everywhere additions
+are allowed, including every spin. Then a ≤ 0 and b − r a ≤ 0 are
+necessary. If using g/f to find r, handle zeros of f separately.
+For interval data only a strictly positive lower bound proves a
+violation. Equality forces the corresponding nonnegative integrand
+to vanish almost everywhere for μ. Check whether that support is allowed.
+
+For f = 1, g = t on t ≥ 3, residuals (−2,−5) pass both individual
+sign checks. The missing mass would have mean 5/2, which is impossible.
+At (−2,−6) the boundary atom works if t = 3 is allowed. Moving a
+fixed level or allowing smaller t changes the question. A pass leaves
+other constraints open. Never transfer a rejection of one prefix to
+a limiting sequence allowed to replace that prefix.
+
+Replay with
+`python -m unittest discover -s tests -p 'test_einstein_extension_controls.py'`.
+
 ## Testing a proposed repair
 
 When varying a spectrum to satisfy a failed linear test, separate
