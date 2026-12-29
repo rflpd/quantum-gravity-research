@@ -1,6 +1,6 @@
 ---
 name: physics-construction-design
-description: Design a mathematically distinct construction after a failed Project Einstein spectrum or a conditional obstruction. Use to determine which changes could evade the argument and derive a cheap discriminating test before another solve.
+description: Design a mathematically distinct construction after a failed Project Einstein spectrum, loss of rank during integer recovery or a conditional obstruction. Use to determine which changes could evade the argument and derive a cheap discriminating test before another solve.
 ---
 
 # Find the assumption that carries the obstruction
@@ -47,3 +47,29 @@ B⁺+(Kν)⁺ must reach T/2−δ. For densities integrate their pointwise
 minimum in a common dominating measure. This can reject an expensive
 repair even when the separate totals look adequate. Equality alone
 cannot settle the sign away from that set.
+
+## When rounding destroys a positive solution
+
+Freeze the fit. Record the first step where positivity fails, what was
+locked and which variables the solver chose to repair it. Count the
+independent directions available before raising precision or adding sites.
+
+For rows of the form fᵣ(t) T₂ₐ(J/t), with a from 0 through k and
+positive t, all columns at one energy lie in a space of dimension at
+most k+1. Reflected spins share a column. Sum min(k+1, number of distinct
+J²) over energies, then add one per free auxiliary column. Compute this
+upper bound twice, for the chosen columns and for all eligible columns.
+If only the chosen set falls short, change the selection and replay the
+same fit. If both fall short, test the actual right side for compatibility
+before ruling out even this repair. Meeting the bound never proves rank.
+
+For a nonsingular square choice S and eligible columns C, a large entry
+(i,j) of S⁻¹C suggests replacing column i with Cⱼ. Its absolute value is
+the factor by which the determinant magnitude changes. Exclude locked
+variables and the constant. Check the resulting error cost and positivity
+separately. A larger determinant alone guarantees neither.
+
+Use the certificate review guide for the simultaneous error test.
+
+Replay the exact examples with
+`python -m unittest discover -s tests -p 'test_einstein_rounding_controls.py'`.

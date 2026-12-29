@@ -1,6 +1,6 @@
 ---
 name: physics-certificate-review
-description: Independently challenge modular bootstrap inequalities or spectra in the jwst physics project. Use for mathematical sign certificates, claimed gap or spin bounds and adversarial validation of finite crossing calculations.
+description: Independently challenge modular bootstrap inequalities or spectra in the jwst physics project. Use for mathematical sign certificates, simultaneous rounding errors, claimed gap or spin bounds and adversarial validation of finite crossing calculations.
 ---
 
 # Challenge a bootstrap claim
@@ -67,3 +67,29 @@ bound on all omitted terms.
 
 After an isolated verdict, replay the paired-angle control in
 `python -m unittest discover -s tests -p 'test_einstein_review_controls.py'`.
+
+## Reviewing an integer recovery
+
+Freeze the square repair matrix S, the rounded columns B and each
+allowed error wⱼ, in matching units. A pair counted by total weight moves
+in steps of two before scaling. A spin-zero count moves in steps of one.
+Account separately for any pre-existing residual and every earlier step
+that can still move the same variables.
+
+For simultaneous independent errors |δⱼ| ≤ wⱼ the worst displacement
+is maxᵢ Σⱼ |(S⁻¹B)ᵢⱼ| wⱼ. One-at-a-time probes can miss it. Enclose
+r = ‖I−PS‖∞ using a frozen approximate inverse P and the maximum absolute
+row sum. If r < 1, replacing S⁻¹B by PB and dividing the resulting
+maximum by 1−r gives an upper bound. Otherwise the test is inconclusive.
+Compare with the smallest available margin in the same coordinates,
+including downstream constraints on auxiliary outputs.
+
+Redo the original physical checks on the resulting population. Algebra
+on decimal search coefficients covers only that system. Record exactly
+which kernels, signs, intervals and tails were verified independently.
+For a quick control take S with rows (1,1), (0,1), B the identity and
+w = (1/2,1). The worst displacement is 3/2 even though either column
+alone costs at most one.
+
+Replay the exact examples with
+`python -m unittest discover -s tests -p 'test_einstein_rounding_controls.py'`.
