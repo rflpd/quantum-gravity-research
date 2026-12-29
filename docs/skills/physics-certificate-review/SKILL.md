@@ -150,3 +150,25 @@ probability satisfying all rows without a reserve.
 
 After an isolated verdict, replay both cases with
 `python -m unittest discover -s tests -p 'test_einstein_limit_controls.py'`.
+
+## Integrating a changing optimum
+
+A smooth input can have a kink in its optimal value when the minimizing
+spins change. Use samples to propose a partition. On each interval, bound
+the objective from below by a linear combination of the fixed moments
+(reverse for an upper bound). Check the inequality on **every** allowed
+spin, including spins absent from the optimizer. Split where the allowed
+set changes and count boundary atoms once. Integrate the bound with
+its error, including any omitted tail of uncertain sign. A valid bound
+need not be optimal. A feasible example needs a simultaneous construction.
+
+For a control, take x uniform on [0,1], spins 0 to 3, unit mass and
+E[J² | x] = 2 + 4x. Both zero and (J² − 4)/5 bound the odd indicator
+from below. Use zero on the left half and the second bound on the
+right. Mixtures on {0,2} then {2,3} attain them. The minimum integrated
+odd mass is 1/10. The midpoint gives zero, reversing a test against
+1/20. If only the global mean E[J²] = 4 is fixed, constant spin 2
+really does give zero. The interval argument needs the local data.
+
+After an isolated verdict, replay the exact control with
+`python -m unittest discover -s tests -p 'test_einstein_interval_controls.py'`.

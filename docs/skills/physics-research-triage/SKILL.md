@@ -84,3 +84,19 @@ out that candidate only, unless a bound covers the whole family.
 
 After an isolated verdict, replay the equal-marginals control in
 `python -m unittest discover -s tests -p 'test_einstein_review_controls.py'`.
+
+## Can the same population pass both tests?
+
+Write down exactly what the two fits share. Equality of a low prefix
+leaves the two higher populations free to disagree. Before growing
+either fit, freeze the quantities that must survive and bound one
+missing observable over **all** allowed completions. If two necessary
+identities vanish, try a linear combination whose contribution from
+every free state has one sign. A finite excess can then decide the
+question without modelling the rest.
+
+If the bound fails, check whether its extremizers can satisfy the other
+identities simultaneously. If it succeeds, name the frozen data that
+must change. Keep weaker hypotheses open. For an example where fixing
+one average instead of a whole function reverses the answer, see
+[interval review](../physics-certificate-review/SKILL.md#integrating-a-changing-optimum).
