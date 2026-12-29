@@ -66,3 +66,21 @@ fresh trials improve. A familiar replay measures regression protection.
 When a construction fails and a replacement is proposed, use the
 [construction design guide](../physics-construction-design/SKILL.md)
 to check which premise actually changes before allocating another run.
+
+## When separate checks agree
+
+Ask which information the successful tests discarded. If a claim
+concerns the joint distribution of energy and spin, try swapping
+the energies of equal probability masses at two different spins.
+Both histograms survive. A test that still passes this swap may miss
+the association the claim needs. Compare energy phases within each
+spin group before spending more on either histogram. Distinguish a
+probability example from an admissible physical spectrum.
+
+Record which observations chose the candidate. A previous failure
+added to the fit becomes a regression check. Freeze a different test
+and the candidate before evaluating the new test. A failure rules
+out that candidate only, unless a bound covers the whole family.
+
+After an isolated verdict, replay the equal-marginals control in
+`python -m unittest discover -s tests -p 'test_einstein_review_controls.py'`.
