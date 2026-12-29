@@ -172,3 +172,24 @@ really does give zero. The interval argument needs the local data.
 
 After an isolated verdict, replay the exact control with
 `python -m unittest discover -s tests -p 'test_einstein_interval_controls.py'`.
+
+## Where does the error bound apply?
+
+For a score Σ cᵢ f(xᵢ) of magnitude at least m, write the reported
+error as D(x) = f(x)/s(x) with positive scale. Then some sampled
+|D| reaches at least m / Σ |cᵢ| s(xᵢ). List the actual points after
+each transformation. To claim this bound on a smaller region, cover
+every term there or subtract a proved upper bound for the outside
+contribution from m first. Divide the remaining positive margin by
+the in-region sum of |cᵢ| s(xᵢ), provided that sum is positive.
+Otherwise a quantitative claim needs a separate transfer estimate.
+
+Even analytic functions can have a large value outside the region
+and tiny values inside. The polynomial ((2−x)/(3/2))ⁿ equals one at
+x=1/2, yet its maximum magnitude on [1,2] is (2/3)ⁿ. Exact vanishing
+on an interval forces vanishing on the connected analytic domain.
+A numerical tolerance requires quantitative control, such as a
+uniform complex bound together with a continuation estimate.
+
+After an isolated verdict, replay with
+`python -m unittest discover -s tests -p 'test_einstein_transfer_controls.py'`.

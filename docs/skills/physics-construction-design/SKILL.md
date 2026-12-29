@@ -108,3 +108,26 @@ If the fitted rows admit a verified repair, retire the exclusion search
 for those exact assumptions. A failed reserved test rejects that repair.
 To rule out all repairs, include the new constraint in a fresh proof
 and reserve another test for the next fit.
+
+## How far must a repair move?
+
+Before refitting, reuse one proved inequality over a specified range
+of inputs. Suppose a score must vanish but is bounded below by m > 0.
+For a change v, combine its direct effect a·v and its induced effect
+b·Kv on dependent data. If the remaining loss is at most ε, a necessary
+condition is
+
+    −(a + Kᵀb)·v ≥ m − ε.
+
+When |vᵢ| ≤ r wᵢ, compare r Σ wᵢ |(a + Kᵀb)ᵢ| with m − ε. A smaller
+budget rules out the entire box. A zero coefficient vector can rule
+out the box without division. Recheck support, error bounds and the
+validity of K across the box. A derivative at one point needs a
+uniform remainder. At equality test whether the extremal direction
+also satisfies the other constraints.
+
+For example, a unit deficit with direct change −3x and induced change
++2x needs x ≥ 1. Freezing the induced term would suggest x = 1/3.
+The proposed repair still fails even with x as large as 1/2.
+
+Replay with `python -m unittest discover -s tests -p 'test_einstein_transfer_controls.py'`.
