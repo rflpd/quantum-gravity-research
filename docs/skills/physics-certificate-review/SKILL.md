@@ -49,3 +49,21 @@ continuous spins may be stronger than the data on integer spins. A
 bound uniform on one fixed band may lose its margin on a growing band.
 Test the joint claim independently of the component checks. Record
 which part remains conditional even if every component review passed.
+
+## Reviewing angular crossing
+
+Write the actual angles, endpoint weights and normalization on each
+side. Integer spins make the direct trace periodic. Applying S to x+1
+changes both image coordinates and the prefactor. Assuming periodicity
+of the image can assume the very crossing identity under test.
+
+For a finite candidate, compare x and x+1 at the same height using
+one positive normalization. Record both direct values and both image
+values before reducing any phase. Check reflection symmetry separately
+before folding a grid. For a Fourier projection modulo N, include every
+spin s+kN in residue s. Count self-paired residues once. A partial sum
+of positive terms can prove excess, while compliance needs an upper
+bound on all omitted terms.
+
+After an isolated verdict, replay the paired-angle control in
+`python -m unittest discover -s tests -p 'test_einstein_review_controls.py'`.

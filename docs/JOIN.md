@@ -114,6 +114,22 @@ For an isolated review use only the material allowed in the brief.
 | What would the result imply about gravity? | [Physical interpretation](skills/quantum-gravity-correspondence/SKILL.md) |
 | Should we continue or redirect this line of work? | [Programme management](skills/research-programme-management/SKILL.md) |
 
+For optional Codex discovery on a trusted local checkout, run this
+from the repository root in a shell with symbolic link support.
+It leaves existing entries alone. Links follow changes in this checkout,
+so use a separate directory for untrusted branches and isolated reviews.
+
+```sh
+mkdir -p .agents/skills
+for guide in docs/skills/*/SKILL.md; do
+  folder=${guide%/SKILL.md}
+  link=.agents/skills/${folder##*/}
+  if [ -f "$guide" ] && [ ! -e "$link" ] && [ ! -L "$link" ]; then
+    ln -s "../../$folder" "$link"
+  fi
+done
+```
+
 ## Leave evidence another person can use
 
 Follow the [pull and push guide](../CONTRIBUTING.md#coordinate-pulls-and-pushes)
