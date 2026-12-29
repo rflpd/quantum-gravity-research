@@ -101,7 +101,12 @@ intervals straddling unity one can lower h first by monotonicity of Q.
 Absolute angular heat of Q is bounded by its scalar heat.
 
 At each y=(29+k)/100 for 0≤k≤56, average the S equality at
-x=i/96, 0≤i<96, against cos(2π·5x). In a symmetric population this
+x=i/96, −48≤i<48, against cos(2π·5x). The checker combines ±i and
+uses +48 for the single endpoint by reflection symmetry. This corrects
+the original written range of 0≤i<96. The direct trace is periodic,
+but individual reflected terms for a partial population need not be.
+The numerical bounds below use the centered range throughout.
+In a symmetric population this
 selects the signed residue +5 modulo 96, including all aliases.
 Indeed the cosine projects half of the two residues +5 and −5, which
 have equal heat. Set z=exp(−pt/100) for each state. Let v be the
