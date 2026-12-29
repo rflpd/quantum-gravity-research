@@ -1,6 +1,6 @@
 ---
 name: infinite-spectrum-verification
-description: Assess infinite spectral constructions, truncations and limit claims in Project Einstein, including tail and convergence checks for modular crossing.
+description: Assess infinite spectral constructions, truncations and limit claims in Project Einstein, including cone closure, endpoint loss and convergence checks for modular crossing.
 ---
 
 Follow AGENTS.md before research. For an isolated challenge use only
@@ -77,3 +77,28 @@ For different sequences at different orders, write the diagonal selection
 with all constants and cutoffs. Pass every fixed test on the same local
 limit. Distinguish one construction that works at every order from
 separate constructions admitting a common subsequential limit.
+
+## When every separating inequality passes
+
+For finitely many rows, let C be the cone of finite nonnegative
+combinations of allowed columns. If every linear functional nonnegative
+on C is nonnegative on the target, the target belongs to the **closure**
+of C. An exact finite representation needs another argument. Searching
+a sample of functionals establishes even less.
+
+For columns (1,t) with t ≥ 1, weight 1/n at n approaches (0,1).
+Zero mass makes a first moment of one impossible. A uniform second
+moment bound M would prevent this escape by m₁² ≤ m₀ M. Also try a
+unit atom at 1+1/n on the open ray t > 1. Every fixed moment stays
+bounded, yet the limiting mean is attainable only if the endpoint is
+allowed. State who owns the endpoint when lower levels are frozen.
+
+For growing systems choose approximants controlling the extra moments
+as well as the fitted rows. Show local compactness and bound each fixed
+row's tail uniformly along the chosen subsequence. Check that its limit
+retains the required support. Prove integrality separately if the cone
+used real weights. Check any [required reserve](../physics-certificate-review/SKILL.md#does-the-same-reserve-survive-every-order)
+before passing to the limit.
+
+Replay with
+`python -m unittest discover -s tests -p 'test_einstein_limit_controls.py'`.

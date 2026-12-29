@@ -1,6 +1,6 @@
 ---
 name: physics-certificate-review
-description: Independently challenge modular bootstrap inequalities or spectra in the jwst physics project. Use for mathematical sign certificates, simultaneous rounding errors, claimed gap or spin bounds and adversarial validation of finite crossing calculations.
+description: Independently challenge modular bootstrap inequalities or spectra in the jwst physics project. Use for mathematical sign certificates, simultaneous rounding errors, required reserves across orders, claimed gap or spin bounds and adversarial validation of finite crossing calculations.
 ---
 
 # Challenge a bootstrap claim
@@ -124,3 +124,29 @@ gives zero with even totals for each nonzero spin.
 
 After the first verdict, run the controls from the repository root with
 `python -m unittest discover -s tests -p 'test_einstein_spin_vertices.py'`.
+
+## Does the same reserve survive every order?
+
+Some constructions need a minimum positive population for a later
+correction. Freeze the lower levels, exterior support, units and
+reference measure W. Write the required exterior as λW + Q with
+Q ≥ 0 and a specified λ ≥ 0. For a combination F of the tested rows
+nonnegative on that exterior, let b(F) be the required exterior value
+after subtracting fixed terms. Check b(F) ≥ λ W(F), including the
+case W(F) = 0. One strict violation rejects that reserve. To reject
+all nonnegative completions by this test requires b(F) < 0.
+
+For nested rows the infimum of b(F)/W(F) over admissible F with
+W(F) > 0 can only fall. A single ratio gives an upper bound. A
+verified construction supplies a lower bound at its tested order.
+For a common reserve prove the required lower bound uniformly, then
+check [attainment](../infinite-spectrum-verification/SKILL.md#when-every-separating-inequality-passes).
+
+For a probability on {0} ∪ {1/i for integers i ≥ 1}, fix mass 2⁻ⁱ
+at 1/i for i through D. The maximum mass at zero is 2⁻ᴰ, positive
+at each finite D and zero in the limit. Halving all prescribed masses
+allows a common reserve of 1/2. The first example still admits a
+probability satisfying all rows without a reserve.
+
+After an isolated verdict, replay both cases with
+`python -m unittest discover -s tests -p 'test_einstein_limit_controls.py'`.
