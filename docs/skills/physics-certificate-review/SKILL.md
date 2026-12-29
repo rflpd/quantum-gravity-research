@@ -93,3 +93,34 @@ alone costs at most one.
 
 Replay the exact examples with
 `python -m unittest discover -s tests -p 'test_einstein_rounding_controls.py'`.
+
+## Fixed moments at each energy
+
+Write down the allowed energies, all permitted spins and the number of
+levels that may change. Fix the count and even moments through power
+2k **at each level**. With n distinct absolute spins, the matrix of
+powers of J² has rank min(n, k+1). Full column rank fixes that level.
+Otherwise the count bounds the nonnegative weights. A vertex has at
+most k+1 positive entries, since a larger support admits a two-sided
+null displacement. For small blocks enumerate all k+1 subsets including
+initially empty spins, allowing zero weights. The [exact helper](../../../scripts/einstein_spin_vertices.py)
+uses interpolation for consecutive absolute spins starting at zero.
+Verify the recovered moments independently. A fractional vertex can
+bound a linear score even when an integer construction is required.
+
+Orient one witness so a strictly positive score excludes a solution.
+Prove the sign on all additional support. For each level bound the
+largest possible drop from its original score, including zero. Subtract
+the largest b drops from the baseline to test changes at up to b levels.
+For unrestricted changes subtract all drops. Additional coupling can
+make this bound conservative. If only global moments are fixed, local
+moment constraints can invalidate the bound. Rebuild the feasible set.
+
+A surviving subset still needs a simultaneous solution. For example,
+two levels each have counts (0,16,0) at absolute spins (0,1,2). Preserve
+count and second moment. The combined spin-one count minus eight stays
+positive after any one change. Replacing both by (12,0,4) and (6,8,2)
+gives zero with even totals for each nonzero spin.
+
+After the first verdict, run the controls from the repository root with
+`python -m unittest discover -s tests -p 'test_einstein_spin_vertices.py'`.

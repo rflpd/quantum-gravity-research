@@ -89,3 +89,22 @@ Use the certificate review guide for the simultaneous error test.
 
 Replay the exact examples with
 `python -m unittest discover -s tests -p 'test_einstein_rounding_controls.py'`.
+
+## Which spin changes could repair a failed fit?
+
+At fixed energies, list the quantities a repair must preserve. Include
+every allowed spin, even one with zero current weight. For an even
+kernel, group the two signs by absolute spin. Keep signed variables if
+any constraint distinguishes them.
+
+Use the [moment check](../physics-certificate-review/SKILL.md#fixed-moments-at-each-energy)
+to rank which levels can lower the rejecting score. Try the smallest
+surviving combinations first. For several equations use the same
+convex weights on a level's vertices in every row. Verify the recovered
+counts, sign split and all original equations on one population. Freeze
+that population before opening a reserved test.
+
+If the fitted rows admit a verified repair, retire the exclusion search
+for those exact assumptions. A failed reserved test rejects that repair.
+To rule out all repairs, include the new constraint in a fresh proof
+and reserve another test for the next fit.
