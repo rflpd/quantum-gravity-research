@@ -107,6 +107,9 @@ For an isolated review use only the material allowed in the brief.
 
 | Decision | Guide |
 | --- | --- |
+| How can we turn a conjecture into a precise lemma? | [Lean proof discovery](skills/lean-proof-discovery/SKILL.md) |
+| Where can we find an existing theorem? | [Lean Mathlib](skills/lean-mathlib/SKILL.md) |
+| What did Lean actually verify? | [Lean proof review](skills/lean-proof-review/SKILL.md) · [Worked example](../formal/README.md) |
 | Which proposed test could change our conclusion? | [Research triage](skills/physics-research-triage/SKILL.md) |
 | Could a different construction escape the obstruction? | [Construction design](skills/physics-construction-design/SKILL.md) |
 | Does the claimed sign hold everywhere? | [Certificate review](skills/physics-certificate-review/SKILL.md) |

@@ -23,6 +23,11 @@
 !/tests/
 !/config/
 !/native/
+!/formal/
+/formal/*
+!/formal/*.lean
+!/formal/lean-toolchain
+!/formal/README.md
 !/data/
 /data/*
 !/data/derived/

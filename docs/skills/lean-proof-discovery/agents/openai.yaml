@@ -1,0 +1,3 @@
+interface:
+  display_name: "Lean Proof Discovery"
+  short_description: "Find precise lemmas and challenge stronger claims"
