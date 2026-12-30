@@ -2,7 +2,7 @@
 
 **Can one list of quantum states explain what we see at every temperature and rotation?**
 
-[Choose a challenge](docs/JOIN.md) · [Read the research plan](docs/project_einstein.md) · [Challenge a result](https://github.com/rflpd/quantum-gravity-research/issues/new/choose) · [Review open work](https://github.com/rflpd/quantum-gravity-research/pulls)
+[Current research status](docs/RESEARCH_STATE.md) · [Choose a challenge](docs/JOIN.md) · [Read the research plan](docs/project_einstein.md) · [Challenge a result](https://github.com/rflpd/quantum-gravity-research/issues/new/choose) · [Review open work](https://github.com/rflpd/quantum-gravity-research/pulls)
 
 Our long-term question is how gravity and quantum mechanics fit together.
 We start with a mathematical model simple enough to test precisely.
@@ -17,6 +17,8 @@ passes the first test can fail the second.
 | Can we reproduce a published benchmark? | [Replication and limits](docs/modular_bootstrap_replication_20261223.md) |
 | Which spins must appear at low energies? | [A conditional bound](docs/einstein_spinning_20261226.md) |
 | Can the temperature example survive rotation? | [Candidate proof and proposed obstruction](https://github.com/rflpd/quantum-gravity-research/pull/1) |
+| Can a fit pass thousands of checks and still fail? | [6,400 samples and a failed prediction](docs/experiments/rflpd/integer-rectangle.md) |
+| Can matching spin probabilities hide an energy mismatch? | [A bound on the weight that must move](docs/experiments/rflpd/thermal-transport.md) |
 | Does any spectrum satisfy every constraint? | **Open** |
 
 For specialists, the first target is a modular invariant torus spectrum

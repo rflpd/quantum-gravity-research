@@ -9,7 +9,14 @@ testable prediction and independent validation before claiming success.
 Maintain this objective across milestones. A fit, a mathematical proof
 or a successful toy theory does not complete it.
 
-## Current decision · 26 December 2026
+## Current decision
+
+See [research status](RESEARCH_STATE.md) for the latest results,
+reproduction links and open question. Keep the full spectrum test as
+the first milestone. Compare energy and spin together and reserve
+independent tests before accepting a proposed population.
+
+## Earlier decision · 26 December 2026
 
 **Milestone 1 remains open.** [E86–87](einstein_sample_20261226.md)
 retire separation by the 234 E85 rows alone. They admit integer
