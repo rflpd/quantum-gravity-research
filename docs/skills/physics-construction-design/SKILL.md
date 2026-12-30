@@ -151,3 +151,22 @@ For a proposed exclusion of all combinations, try a
 [common bound](../physics-certificate-review/SKILL.md#checking-combined-repairs)
 before running a larger search. If that fails, keep the best pair
 as a test case for the remaining equations.
+
+## Can replacing states evade a bound on additions?
+
+Keep the same target and write down which counts are frozen. If a
+linear score starts at m > 0 and every new state contributes positively,
+adding states cannot reach zero. Moving one existing state from i to j
+can still lower the score by wᵢ − wⱼ. Include induced changes in w.
+Use this difference only when each move replaces one unit with one unit
+in the chosen normalization.
+
+Try the largest decreases first, spending each source count once.
+For example, take one state each with scores 7, 4, 3 and a fixed offset
+of −6. A new state scores 1. To reach zero, try moving the first state
+and two thirds of the second. Then seek an integer solution by changing
+which state moves second. Check every other required identity on the
+same moves. The cheapest real solution can miss an integer alternative.
+
+If the fit fails, [bound the best possible decrease](../physics-certificate-review/SKILL.md#how-much-can-replacement-gain)
+before freezing more levels or increasing the search budget.

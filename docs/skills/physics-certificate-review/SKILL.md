@@ -219,3 +219,26 @@ constraints with |x−y| ≤ 1. Test the axes and then the diagonal.
 
 After an isolated verdict, replay with
 `python -m unittest discover -s tests -p 'test_einstein_shared_budget_controls.py'`.
+
+## How much can replacement gain?
+
+For a linear score starting at m > 0, let gᵢ bound the decrease from
+moving one unit out of source i to **any** allowed destination. Check
+the whole destination set and include induced changes. If at most nᵢ
+units can leave each source and at most R units move in total, then
+for every p ≥ 0 the decrease is at most
+
+    p R + Σᵢ nᵢ max(0, gᵢ − p).
+
+Each moved unit contributes at most p plus its source's excess.
+Share nᵢ across all outgoing paths. Try p = 0 and the positive gains
+for a finite list. Include other allowed changes separately if they
+can lower the score. A bound strictly below m excludes zero. At
+equality, check which moves can saturate the bound together.
+
+For gains 6, 3, 2 and one unit per source, p = 3 gives 3R + 3.
+A decrease of 8 needs R ≥ 5/3. If counts are integral, try two moves.
+A conserved moment or a destination cap may still prevent equality.
+
+After an isolated verdict, replay with
+`python -m unittest discover -s tests -p 'test_einstein_replacement_controls.py'`.
