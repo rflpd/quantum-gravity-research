@@ -1,4 +1,14 @@
-# Agent Handoff: JWST Cosmic Cycle Study
+# Project Einstein agent handoff
+
+Start with [current results and the next open question](docs/RESEARCH_STATE.md),
+[operating instructions](AGENTS.md) and [open work](docs/WORK_QUEUE.md).
+For an isolated review, follow the supplied brief and operating rules
+before reading other verdicts.
+
+## Historical handoffs
+
+These entries record earlier work, including the original JWST project.
+Use the current instructions above for limits and collaboration.
 
 ## 26 December 2026 — Project Einstein, E140–144
 

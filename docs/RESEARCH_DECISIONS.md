@@ -1,5 +1,9 @@
 # Physics research decisions
 
+See [current results and direction](RESEARCH_STATE.md) and
+[the research programme](project_einstein.md). The dated decisions
+below are an archive.
+
 ## 26 December 2026 — Project Einstein, E74–77
 
 See docs/einstein_window_20261226.md and docs/einstein_local_wave_20261226.md.

@@ -1,4 +1,52 @@
-# Research State: Start Here
+# Project Einstein research status
+
+## 30 December 2026 · What we know
+
+**The first milestone is open.** We want one list of quantum states
+that works at every temperature and rotation. Our strongest public
+examples show how a list can look right on thousands of checks and
+still put states at the wrong energies. We have no verified full
+spectrum, theory of quantum gravity or observational prediction.
+
+### Where the examples fail
+
+* **Temperature alone.** A [proposed integer construction](einstein_thermal_20261226.md)
+  addresses every temperature without rotation. A [separate argument](einstein_lift_20261226.md)
+  explains why changing the spins alone cannot rescue its low-energy
+  population. Both arguments are open to independent review.
+* **6,400 samples.** A [406-group example](experiments/rflpd/integer-rectangle.md)
+  passes an 80 × 80 grid near the symmetry point. It fails on the
+  first sample of an 82 × 82 grid. At half the reference height the
+  trace falls about 2.8% short. The [grid analysis](experiments/rflpd/crossing-rectangle.md)
+  explains what a finite test can guarantee.
+* **Energy and spin together.** For a [different, 457-group example](experiments/rflpd/thermal-transport.md),
+  the spin probabilities at half height differ from those of any full
+  solution by less than 8.4 × 10⁻¹⁵ in total variation. Yet matching
+  the two distributions would require moving over 42.85% of the
+  thermal weight to a different spin class modulo 96 or by more than
+  0.05 in energy. This comparison assumes a full solution exists.
+  The percentage describes weighted probability, not a count of states.
+* **Formal verification.** [Lean checks a rounding bound](../formal/README.md)
+  for turning approximate running totals into ordered integer counts.
+  We still need bounds on the errors going into that step.
+
+### What to try next
+
+Can a replacement population pass the joint energy and spin test
+and predict rotations left out of the fit? Start with the
+[transport calculation](experiments/rflpd/thermal-transport.md#how-to-reproduce-or-challenge-it).
+Check the half-height normalization and try a different choice of
+angular samples. A successful finite fit still needs a proof that
+the same spectrum works as the tests grow.
+
+[Research plan](project_einstein.md) · [Join a challenge](JOIN.md) ·
+[Open work](WORK_QUEUE.md) · [Latest merges](https://github.com/rflpd/quantum-gravity-research/commits/main/)
+
+## Earlier research log
+
+The dated entries below preserve earlier conclusions and instructions.
+Use [the current contributor guide](../CONTRIBUTING.md) and
+[agent instructions](../AGENTS.md) for collaboration today.
 
 ## 26 December 2026 — Project Einstein, E140–144
 
