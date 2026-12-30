@@ -131,3 +131,23 @@ For example, a unit deficit with direct change −3x and induced change
 The proposed repair still fails even with x as large as 1/2.
 
 Replay with `python -m unittest discover -s tests -p 'test_einstein_transfer_controls.py'`.
+
+## Can two failed repairs work together?
+
+When an allowed addition lowers a positive score, compute how much of
+it would reach zero. Compare that amount with the available counts,
+positivity constraints and allowed integer steps. Include the induced
+changes to the other rows. A negative coefficient alone gives a
+direction to try.
+
+If each addition fails separately, look for a pair where one restores
+the slack the other consumes. For example, take nonnegative real x,y
+with |x−y| ≤ 1 and score 3−2x−2y. Each axis leaves at least one.
+Together x=y=3/4 reaches zero. Integer counts cannot give zero here,
+although x=y=1 crosses it. Check whether the target is equality or
+an inequality before calling a repair feasible.
+
+For a proposed exclusion of all combinations, try a
+[common bound](../physics-certificate-review/SKILL.md#checking-combined-repairs)
+before running a larger search. If that fails, keep the best pair
+as a test case for the remaining equations.

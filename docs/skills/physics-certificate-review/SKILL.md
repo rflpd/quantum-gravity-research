@@ -193,3 +193,29 @@ uniform complex bound together with a continuation estimate.
 
 After an isolated verdict, replay with
 `python -m unittest discover -s tests -p 'test_einstein_transfer_controls.py'`.
+
+## Checking combined repairs
+
+For nonnegative additions x, write the score as m + w·x and the
+necessary constraints as A x ≤ b. Use the same units and include
+dependent changes in both. To exclude a score of zero or less, find
+one vector λ ≥ 0 satisfying
+
+    w + Aᵀλ ≥ 0     and     m − λ·b > 0.
+
+Rebuild both inequalities from the original inputs. The score equals
+the margin m − λ·b plus (w + Aᵀλ)·x and λ·(b − A x). Charge errors
+before testing strict positivity. Changing λ for each column can
+miss compensation between columns. A failed choice leaves the claim
+open. Represent removals separately with their available counts as caps.
+
+For nonnegative measures, check the coefficient inequality over the
+whole support, including possible atoms at boundaries. Sampling can
+suggest λ. A proof needs a uniform check and well-defined integrals.
+
+Try score 3−2x−2y. With 2x+y ≤ 2 and x+2y ≤ 2, equal multipliers
+2/3 certify a margin of 1/3, attained at x=y=2/3. Replace those
+constraints with |x−y| ≤ 1. Test the axes and then the diagonal.
+
+After an isolated verdict, replay with
+`python -m unittest discover -s tests -p 'test_einstein_shared_budget_controls.py'`.
