@@ -7,6 +7,7 @@ path = [
   ".gitignore", ".github/workflows/evidence.yml", "requirements*.txt", "config/**", "native/**",
   "scripts/**/*.py", "scripts/**/*.jl", "scripts/**/*.cpp",
   "scripts/**/*.c", "scripts/**/*.inc", "scripts/**/*.sh",
+  "formal/*.lean", "formal/lean-toolchain", "docs/skills/**/scripts/*.py",
   "tests/**/*.py", "docs/**/*.json", "docs/**/*.yaml"
 ]
 precedence = "closest"
@@ -15,7 +16,7 @@ SPDX-License-Identifier = "Apache-2.0"
 
 [[annotations]]
 path = [
-  "*.md", ".github/**/*.md", "docs/**/*.md", "docs/**/*.txt",
+  "*.md", "formal/*.md", ".github/**/*.md", "docs/**/*.md", "docs/**/*.txt",
   "scripts/**/*.md", "scripts/review/e91/verdict.txt",
   "scripts/review/**/FIRST_VERDICT.txt", "CITATION.cff"
 ]
