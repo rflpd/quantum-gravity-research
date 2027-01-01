@@ -26,3 +26,16 @@ After preparing the pinned dependencies, replay from the repository root.
 ```sh
 python docs/skills/lean-mathlib/scripts/replay.py formal/PrefixRound.lean Einstein.Prefix.staircase Einstein.Prefix.errorBound Einstein.Prefix.sharp
 ```
+
+## Level matching on four-tori
+
+[TorusPair.lean](TorusPair.lean) checks the integer part of the
+[physical spectrum example](../docs/experiments/rflpd/level-matching.md).
+For the plus matrix, nonnegative integer extra costs cannot reach 316
+when zero extra costs require perpendicular labels. A minus label works,
+and dropping perpendicularity admits a plus label. The mass formula,
+multiplicities and generic proof are outside these theorems.
+
+```sh
+python docs/skills/lean-proof-review/scripts/replay.py formal/TorusPair.lean Einstein.TorusPair.excluded Einstein.TorusPair.present Einstein.TorusPair.unpaired
+```

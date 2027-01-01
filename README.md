@@ -1,5 +1,8 @@
 # Project Einstein
 
+**1 January 2027** · [Can two spaces with identical length lists have different string masses?](docs/experiments/rflpd/level-matching.md)
+Read the [three-page note](docs/einstein_level_2909_20270101.pdf) or try to disprove the example.
+
 **Can one list of quantum states explain what we see at every temperature and rotation?**
 
 [Current research status](docs/RESEARCH_STATE.md) · [Choose a challenge](docs/JOIN.md) · [Read the research plan](docs/project_einstein.md) · [Challenge a result](https://github.com/rflpd/quantum-gravity-research/issues/new/choose) · [Review open work](https://github.com/rflpd/quantum-gravity-research/pulls)

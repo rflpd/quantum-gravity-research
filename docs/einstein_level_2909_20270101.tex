@@ -1,0 +1,124 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,headheight=15pt,headsep=8mm,footskip=13mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,xcolor,fancyhdr}
+\definecolor{ink}{HTML}{14283F}
+\definecolor{blue}{HTML}{075F73}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=blue,pdftitle={Level matching on isospectral four-tori}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{blue}\textbf{PROJECT EINSTEIN}\quad / \quad THEORY NOTE 2909}
+\fancyhead[R]{\sffamily\small\color{ink}1 January 2027}
+\fancyfoot[L]{\small\sffamily\color{ink}\href{https://github.com/rflpd/quantum-gravity-research}{Project Einstein}\quad / \quad Working note for review}
+\fancyfoot[R]{\sffamily\color{blue}\thepage\enspace / \enspace 3}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\topic}[1]{\par\medskip{\large\bfseries\sffamily\color{blue}#1}\par\nobreak}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\titleline}[1]{{\LARGE\sffamily\bfseries\color{ink}#1\par}\medskip}
+\begin{document}
+\color{ink}
+\titleline{Level matching on isospectral four-tori}
+\textbf{Question.} If two tori have the same lists of momentum lengths and winding lengths, must their physical closed strings have the same masses?
+
+\textbf{Result.} In the Conway--Sloane family considered by Rabad\'an and Shiu [1], the answer is negative for free oriented type II strings with vanishing antisymmetric background. At one rational point the two sides give the following counts at $M^2=79/72$, in units with $\alpha'=2$.
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+& Plus & Minus\\ \midrule
+Signed labels passing the zero-mode energy test &8&8\\
+Labels also passing level matching &0&8\\
+Physical polarizations (bosons and fermions combined) &0&2,048\\
+\bottomrule
+\end{tabular}
+\end{center}
+A separate argument gives unequal mass supports on an open dense set of full measure. The underlying length isospectrality survives. The issue is the inference from the separate length lists to the physical single-string spectrum in \S8.1 of [1].
+
+\topic{The paired lattices}
+Use the vectors of [1] as columns. With $s=\pm3$ and $D=\diag(\alpha_1,\ldots,\alpha_4)>0$, take the period lattice $2\pi E_s\Z^4$,
+\[
+ B_s=\begin{pmatrix}
+ s&1&1&1\\-1&s&-1&1\\-1&1&s&-1\\-1&-1&1&s
+ \end{pmatrix},
+ \qquad E_s=D^{1/2}B_s/\sqrt{12},\qquad G_s=E_s^TE_s.
+\]
+Since $B_s^TB_s=12I$, the reciprocal basis is $E_s^{-T}=D^{-1/2}B_s/\sqrt{12}$. In particular $E_s(D)^{-T}=E_s(D^{-1})$ has the \emph{same} sign in these coordinates. The opposite-sign identification after (8.4) of [1] (preprint (8.39)) cannot be used to pair the labels without tracking their mutual inner product. The length-preserving bijection in [2] applies to both choices of weights, $D$ and $D^{-1}$. It need not preserve the pairing.
+
+\topic{The physical condition}
+Use periodic spin structures, the ordinary GSO projection, four noncompact dimensions and two further identical spectator circles at radius $\sqrt2$. Write $x,w\in\Z^4$ and $u,v\in\Z^2$ for momentum and winding labels. Set $p=(E_s^{-T}x,u/\sqrt2)$ and $z=(E_sw/2,v/\sqrt2)$. With nonnegative integer levels $h_L,h_R$ measured above the projected ground states, each chiral weight obeys $\alpha'(-M^2+|p\pm z|^2)/4+h_{L,R}=0$. Adding and subtracting these conditions fixes the factors directly,
+\begin{align*}
+ M^2&=|p+z|^2+2h_L=|p-z|^2+2h_R\\
+ &=|p|^2+|z|^2+h_L+h_R,\\
+ h_R-h_L&=2p\cdot z=x\cdot w+u\cdot v.
+\end{align*}
+Below $M^2=2$ both levels vanish. Two independent length counts determine the sum of squared lengths but do not determine the number of perpendicular pairs.
+\newpage
+\titleline{A gap that can be checked by hand}
+Fix $D=\diag(8,4,8/3,4/3)$. Define $Q(x)=96x^TG_s^{-1}x$ and $T(w)=9w^TG_sw$. Equivalently, square the components of $B_sx$ with weights $(1,2,3,6)$ and those of $B_sw$ with weights $(6,3,2,1)$. Both forms dominate twelve times the ordinary squared norm.
+
+Put $j=|u|^2+|v|^2$. At the target $288M^2=316$ the necessary and sufficient conditions on ground labels are
+\[
+ 3Q(x)+8T(w)+144j=316,\qquad x\cdot w+u\cdot v=0.
+\]
+
+\topic{1 \quad Restrict the winding}
+We need $T\le39$ and $T\equiv2\bmod 3$. Since $|w|^2\le3$, each entry is $0$ or $\pm1$. Substitution on this small box gives only $T=0,20,28,36$ in range on either side. Only $20$ passes the congruence, and then $w=\pm e_4$, where $e_i$ are the integer coordinate vectors.
+
+\topic{2 \quad Restrict the momentum}
+Now $Q+48j=52$. The value $Q=4$ is impossible by the lower bound, so $j=0$ and $Q=52$. Enumerate $|x|^2\le4$. A coordinate of magnitude two would be the only nonzero coordinate and gives $Q\ge80$. The remaining sign check on $\{-1,0,1\}^4$ gives
+\begin{center}
+\begin{tabular}{lcc}
+\toprule
+& $x$ up to overall sign & $|x\cdot w|$ \\ \midrule
+Plus & $e_1+e_4,\quad e_1+e_2+e_4$ & $1,\ 1$\\
+Minus & $e_1-e_3,\quad e_1-e_2-e_3$ & $0,\ 0$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Momentum and winding signs are independent. Only the minus labels survive. Each carries $(8+8)^2=256$ polarizations [3, Eq.~(14)]. Changing the oscillators to compensate for a failed pairing would also change the mass.
+
+\topic{3 \quad Check neighboring levels}
+The same enumeration yields the following adjacent occupied values, including spectator states. Counts are signed labels before multiplying by 256.
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+$288M^2$ &304&308&316&324\\ \midrule
+Plus&24&4&0&84\\
+Minus&20&4&8&84\\
+\bottomrule
+\end{tabular}
+\end{center}
+No other level occurs strictly between 308 and 324. If each full period Gram matrix changes by factors between $1/1.01$ and $1.01$ in quadratic form order, so does its inverse. At zero antisymmetric field each squared mass therefore changes by at most these factors. Level matching is unchanged. The closed bin $312\le288M^2\le320$ still contains zero versus eight labels, even if degeneracies split. This is stability under metric variation alone.
+
+\newpage
+\titleline{Why the distinction is generic}
+\textbf{Proposition.} With fixed spectator circles as above, the sets of physical single-string squared masses of the two tori differ on an open dense subset of full Lebesgue measure in the positive four-parameter orthant.
+
+\textbf{Proof.} Set $t_i=1/(12\alpha_i)$. Each label and level assigns a mass function
+\[
+ \sum_{i=1}^4\left(t_i(B_sx)_i^2+
+       \frac{(B_sw)_i^2}{576t_i}\right)+j/2+h_L+h_R.
+\]
+Select squared coordinate lists $(16,4,0,4)$ for momentum and $(1,1,1,9)$ for winding. The sums of these lists force $|x|^2=2$ and $|w|^2=1$. The latter selects column four. To get magnitude four in row one, the first label must be $e_1\pm e_r$ up to sign, with $r\ne1$. Requiring row three to vanish leaves $e_1+e_2$ on plus and $e_1-e_4$ on minus. Their absolute pairings with $e_4$ are zero and one, respectively.
+
+Let $F(t)$ be this mass function with no spectators excited and zero oscillator cost. It is physical on plus for every $t$. No physical minus label has mass function identically $F$. Indeed $1,t_i,1/t_i$ are linearly independent as functions on the orthant. Equality would force the same two squared lists and zero extra costs, contradicting level matching.
+
+Each particular minus label can agree with $F$ only on a proper polynomial zero set after clearing denominators. On any compact box inside the orthant, $F$ is bounded, while all charge forms are uniformly positive definite. Only finitely many labels and levels can therefore contribute on that box. The union of coincidence sets is relatively closed, null and has empty interior. Its complement proves the claim. \hfill$\square$
+
+The generic witness need not be the same as the rational witness. Exceptional parameters remain unclassified. For instance, equal weights give isometric lattices. For $M^2<1$ the integer $2p\cdot z$ has magnitude strictly below one by the quadratic inequality. Hence the two spectra always agree in that range.
+
+\topic{Relation to earlier work}
+The plus vectors here occur in [2, \S3.5 and Lemma 4.3] as $-v_6$ and $v_1$ after reflecting coordinate two. Their weighted theta argument detects non-isometry. In other models [4, \S6.8], summing over spin hides distinctions between theories. Here we impose the physical projection and exhibit a mass absent on one side, even allowing all oscillator levels.
+
+\topic{Scope and verification}
+We use [3] for the ground multiplet only. No interaction effect or observation is claimed. Lean 4 checks the integer exclusion, a surviving minus label and a plus label that fails level matching. Independent enumeration checks multiplicities. The physical interpretation and the generic argument require separate review. No priority claim is made.
+
+\footnotesize\setlength{\parskip}{3pt}
+[1] R. Rabad\'an and G. Shiu, \href{https://arxiv.org/pdf/hep-th/0212144#page=14}{\emph{(Re)constructing Dimensions}}, JHEP 05 (2003) 045, \S8.1.
+
+[2] J. M. Cervi\~no and G. Hein, \href{https://arxiv.org/abs/0910.2127}{\emph{The Conway--Sloane tetralattice pairs are non-isometric}}, \S\S2.4--2.6.
+
+[3] I. Bars, \href{https://arxiv.org/pdf/hep-th/9601164#page=4}{\emph{Consistency between 11D and U-duality}}, \S2.1. Level and length units are fixed here by $\alpha'=2$.
+
+[4] A. Dymarsky and A. Shapere, \href{https://arxiv.org/pdf/2009.01244#page=73}{\emph{Quantum stabilizer codes, lattices, and CFTs}}, after (6.41).
+\end{document}
