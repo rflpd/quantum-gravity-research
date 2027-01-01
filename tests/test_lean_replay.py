@@ -45,3 +45,8 @@ class LeanReplay(unittest.TestCase):
     def test_mismatched_compiler(self):
         r = self.sample("theorem claim : True := trivial",pin="leanprover/lean4:v0.0.0")
         self.assertNotEqual(r.returncode, 0)
+
+    def test_torus_pair(self):
+        r = self.invoke("formal/TorusPair.lean", "Einstein.TorusPair.excluded",
+                        "Einstein.TorusPair.present", "Einstein.TorusPair.unpaired")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)

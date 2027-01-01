@@ -1,5 +1,14 @@
 # Project Einstein research status
 
+## 1 January 2027 · A string spectrum counterexample
+
+[Level matching on isospectral four-tori](experiments/rflpd/level-matching.md)
+shows how the same momentum and winding lengths can yield different
+physical masses. At one squared mass, eight candidate labels on each
+side become zero on one and eight on the other. The [PDF](einstein_level_2909_20270101.pdf)
+gives the argument and its limits. Independent review is welcome.
+The separate modular spectrum problem below remains open.
+
 ## 30 December 2026 · What we know
 
 **The first milestone is open.** We want one list of quantum states
